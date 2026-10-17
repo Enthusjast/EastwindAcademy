@@ -1,0 +1,26 @@
+Scope: all 3 workspace projects
+✓ Lockfile passes supply-chain policies (verified 1h ago)
+Lockfile is up to date, resolution step is skipped
+[WARN] GET https://registry.npmjs.org/ajv/-/ajv-8.17.1.tgz error (Failed to fetch https://registry.npmjs.org/ajv/-/ajv-8.17.1.tgz: error sending request for url (https://registry.npmjs.org/ajv/-/ajv-8.17.1.tgz): client error (Connect): tls handshake eof) — 1
+Will retry in 10s. 1 retries left.
+Downloading @rolldown/binding-linux-x64-gnu@1.2.14: 0.00 B/8.27 MB
+Packages are hard linked from the content-addressable store to the virtual store.
+  Content-addressable store is at: /tmp/.pnpm-store/v11
+  Virtual store is at:             node_modules/.pnpm
+Downloading @img/sharp-libvips-linux-x64@1.2.4: 0.00 B/7.53 MB
+Downloading better-sqlite3@13.0.3: 0.00 B/11.40 MB
+Downloading better-sqlite3@13.0.3: 5.22 MB/11.40 MB
+Progress: resolved 110, reused 0, downloaded 110, added 96
+Packages: +110
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Progress: resolved 110, reused 0, downloaded 110, added 110, done
+.../sharp@0.34.5/node_modules/sharp install$ node install/check.js || npm run build
+.../sharp@0.34.5/node_modules/sharp install: Done
+
+dependencies:
++ @eastwind/shared link:shared
++ sharp 0.34.5
+
+Done in 11.2s using pnpm v12.3.4
+{"entrypoint":"server/dist/server.js","status":"PASS","health":{"version":"0.1.0","schemaVersion":1,"migrationVersion":2,"queue":0,"providers":{"asr":false,"llm":false},"database":"better-sqlite3/WAL"}}
+RUNTIME_BUNDLE PASS: production-only dependency install and startup outside source workspace

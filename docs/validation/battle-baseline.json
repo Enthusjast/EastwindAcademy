@@ -1,0 +1,1109 @@
+[
+  {
+    "difficulty": "tutorial",
+    "initialTeam": "three blue level-one zero-star characters",
+    "policy": "skill when available, otherwise normal attack",
+    "result": "won",
+    "finalRound": 4,
+    "rounds": [
+      {
+        "round": 1,
+        "status": "active",
+        "dragonHp": 198,
+        "actors": [
+          {
+            "characterId": "notekeeper",
+            "hp": 102,
+            "cooldown": 2
+          },
+          {
+            "characterId": "swordsman",
+            "hp": 120,
+            "cooldown": 2
+          },
+          {
+            "characterId": "assistant",
+            "hp": 120,
+            "cooldown": 2
+          }
+        ],
+        "events": [
+          {
+            "type": "skill",
+            "actor": "notekeeper",
+            "target": "dragon",
+            "amount": 0,
+            "round": 1
+          },
+          {
+            "type": "hit",
+            "actor": "notekeeper",
+            "target": "dragon",
+            "amount": 34,
+            "round": 1
+          },
+          {
+            "type": "skill",
+            "actor": "swordsman",
+            "target": "dragon",
+            "amount": 0,
+            "round": 1
+          },
+          {
+            "type": "hit",
+            "actor": "swordsman",
+            "target": "dragon",
+            "amount": 34,
+            "round": 1
+          },
+          {
+            "type": "skill",
+            "actor": "assistant",
+            "target": "dragon",
+            "amount": 0,
+            "round": 1
+          },
+          {
+            "type": "hit",
+            "actor": "assistant",
+            "target": "dragon",
+            "amount": 34,
+            "round": 1
+          },
+          {
+            "type": "attack",
+            "actor": "dragon",
+            "target": "notekeeper",
+            "amount": 0,
+            "round": 1
+          },
+          {
+            "type": "hit",
+            "actor": "dragon",
+            "target": "notekeeper",
+            "amount": 18,
+            "round": 1
+          }
+        ]
+      },
+      {
+        "round": 2,
+        "status": "active",
+        "dragonHp": 141,
+        "actors": [
+          {
+            "characterId": "notekeeper",
+            "hp": 102,
+            "cooldown": 1
+          },
+          {
+            "characterId": "swordsman",
+            "hp": 102,
+            "cooldown": 1
+          },
+          {
+            "characterId": "assistant",
+            "hp": 120,
+            "cooldown": 1
+          }
+        ],
+        "events": [
+          {
+            "type": "attack",
+            "actor": "notekeeper",
+            "target": "dragon",
+            "amount": 0,
+            "round": 2
+          },
+          {
+            "type": "hit",
+            "actor": "notekeeper",
+            "target": "dragon",
+            "amount": 19,
+            "round": 2
+          },
+          {
+            "type": "attack",
+            "actor": "swordsman",
+            "target": "dragon",
+            "amount": 0,
+            "round": 2
+          },
+          {
+            "type": "hit",
+            "actor": "swordsman",
+            "target": "dragon",
+            "amount": 19,
+            "round": 2
+          },
+          {
+            "type": "attack",
+            "actor": "assistant",
+            "target": "dragon",
+            "amount": 0,
+            "round": 2
+          },
+          {
+            "type": "hit",
+            "actor": "assistant",
+            "target": "dragon",
+            "amount": 19,
+            "round": 2
+          },
+          {
+            "type": "attack",
+            "actor": "dragon",
+            "target": "swordsman",
+            "amount": 0,
+            "round": 2
+          },
+          {
+            "type": "hit",
+            "actor": "dragon",
+            "target": "swordsman",
+            "amount": 18,
+            "round": 2
+          }
+        ]
+      },
+      {
+        "round": 3,
+        "status": "active",
+        "dragonHp": 84,
+        "actors": [
+          {
+            "characterId": "notekeeper",
+            "hp": 102,
+            "cooldown": 0
+          },
+          {
+            "characterId": "swordsman",
+            "hp": 102,
+            "cooldown": 0
+          },
+          {
+            "characterId": "assistant",
+            "hp": 102,
+            "cooldown": 0
+          }
+        ],
+        "events": [
+          {
+            "type": "attack",
+            "actor": "notekeeper",
+            "target": "dragon",
+            "amount": 0,
+            "round": 3
+          },
+          {
+            "type": "hit",
+            "actor": "notekeeper",
+            "target": "dragon",
+            "amount": 19,
+            "round": 3
+          },
+          {
+            "type": "attack",
+            "actor": "swordsman",
+            "target": "dragon",
+            "amount": 0,
+            "round": 3
+          },
+          {
+            "type": "hit",
+            "actor": "swordsman",
+            "target": "dragon",
+            "amount": 19,
+            "round": 3
+          },
+          {
+            "type": "attack",
+            "actor": "assistant",
+            "target": "dragon",
+            "amount": 0,
+            "round": 3
+          },
+          {
+            "type": "hit",
+            "actor": "assistant",
+            "target": "dragon",
+            "amount": 19,
+            "round": 3
+          },
+          {
+            "type": "attack",
+            "actor": "dragon",
+            "target": "assistant",
+            "amount": 0,
+            "round": 3
+          },
+          {
+            "type": "hit",
+            "actor": "dragon",
+            "target": "assistant",
+            "amount": 18,
+            "round": 3
+          }
+        ]
+      },
+      {
+        "round": 4,
+        "status": "won",
+        "dragonHp": 0,
+        "actors": [
+          {
+            "characterId": "notekeeper",
+            "hp": 102,
+            "cooldown": 2
+          },
+          {
+            "characterId": "swordsman",
+            "hp": 102,
+            "cooldown": 2
+          },
+          {
+            "characterId": "assistant",
+            "hp": 102,
+            "cooldown": 2
+          }
+        ],
+        "events": [
+          {
+            "type": "skill",
+            "actor": "notekeeper",
+            "target": "dragon",
+            "amount": 0,
+            "round": 4
+          },
+          {
+            "type": "hit",
+            "actor": "notekeeper",
+            "target": "dragon",
+            "amount": 34,
+            "round": 4
+          },
+          {
+            "type": "skill",
+            "actor": "swordsman",
+            "target": "dragon",
+            "amount": 0,
+            "round": 4
+          },
+          {
+            "type": "hit",
+            "actor": "swordsman",
+            "target": "dragon",
+            "amount": 34,
+            "round": 4
+          },
+          {
+            "type": "skill",
+            "actor": "assistant",
+            "target": "dragon",
+            "amount": 0,
+            "round": 4
+          },
+          {
+            "type": "hit",
+            "actor": "assistant",
+            "target": "dragon",
+            "amount": 16,
+            "round": 4
+          },
+          {
+            "type": "down",
+            "actor": "dragon",
+            "target": "dragon",
+            "amount": 0,
+            "round": 4
+          },
+          {
+            "type": "victory",
+            "actor": "party",
+            "target": "dragon",
+            "amount": 0,
+            "round": 4
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "difficulty": "standard",
+    "initialTeam": "three blue level-one zero-star characters",
+    "policy": "skill when available, otherwise normal attack",
+    "result": "won",
+    "finalRound": 9,
+    "rounds": [
+      {
+        "round": 1,
+        "status": "active",
+        "dragonHp": 504,
+        "actors": [
+          {
+            "characterId": "notekeeper",
+            "hp": 96,
+            "cooldown": 2
+          },
+          {
+            "characterId": "swordsman",
+            "hp": 120,
+            "cooldown": 2
+          },
+          {
+            "characterId": "assistant",
+            "hp": 120,
+            "cooldown": 2
+          }
+        ],
+        "events": [
+          {
+            "type": "skill",
+            "actor": "notekeeper",
+            "target": "dragon",
+            "amount": 0,
+            "round": 1
+          },
+          {
+            "type": "hit",
+            "actor": "notekeeper",
+            "target": "dragon",
+            "amount": 32,
+            "round": 1
+          },
+          {
+            "type": "skill",
+            "actor": "swordsman",
+            "target": "dragon",
+            "amount": 0,
+            "round": 1
+          },
+          {
+            "type": "hit",
+            "actor": "swordsman",
+            "target": "dragon",
+            "amount": 32,
+            "round": 1
+          },
+          {
+            "type": "skill",
+            "actor": "assistant",
+            "target": "dragon",
+            "amount": 0,
+            "round": 1
+          },
+          {
+            "type": "hit",
+            "actor": "assistant",
+            "target": "dragon",
+            "amount": 32,
+            "round": 1
+          },
+          {
+            "type": "attack",
+            "actor": "dragon",
+            "target": "notekeeper",
+            "amount": 0,
+            "round": 1
+          },
+          {
+            "type": "hit",
+            "actor": "dragon",
+            "target": "notekeeper",
+            "amount": 24,
+            "round": 1
+          },
+          {
+            "type": "charge",
+            "actor": "dragon",
+            "target": "party",
+            "amount": 0,
+            "round": 2
+          }
+        ]
+      },
+      {
+        "round": 2,
+        "status": "active",
+        "dragonHp": 450,
+        "actors": [
+          {
+            "characterId": "notekeeper",
+            "hp": 96,
+            "cooldown": 1
+          },
+          {
+            "characterId": "swordsman",
+            "hp": 96,
+            "cooldown": 1
+          },
+          {
+            "characterId": "assistant",
+            "hp": 120,
+            "cooldown": 1
+          }
+        ],
+        "events": [
+          {
+            "type": "attack",
+            "actor": "notekeeper",
+            "target": "dragon",
+            "amount": 0,
+            "round": 2
+          },
+          {
+            "type": "hit",
+            "actor": "notekeeper",
+            "target": "dragon",
+            "amount": 18,
+            "round": 2
+          },
+          {
+            "type": "attack",
+            "actor": "swordsman",
+            "target": "dragon",
+            "amount": 0,
+            "round": 2
+          },
+          {
+            "type": "hit",
+            "actor": "swordsman",
+            "target": "dragon",
+            "amount": 18,
+            "round": 2
+          },
+          {
+            "type": "attack",
+            "actor": "assistant",
+            "target": "dragon",
+            "amount": 0,
+            "round": 2
+          },
+          {
+            "type": "hit",
+            "actor": "assistant",
+            "target": "dragon",
+            "amount": 18,
+            "round": 2
+          },
+          {
+            "type": "attack",
+            "actor": "dragon",
+            "target": "swordsman",
+            "amount": 0,
+            "round": 2
+          },
+          {
+            "type": "hit",
+            "actor": "dragon",
+            "target": "swordsman",
+            "amount": 24,
+            "round": 2
+          }
+        ]
+      },
+      {
+        "round": 3,
+        "status": "active",
+        "dragonHp": 396,
+        "actors": [
+          {
+            "characterId": "notekeeper",
+            "hp": 72,
+            "cooldown": 0
+          },
+          {
+            "characterId": "swordsman",
+            "hp": 72,
+            "cooldown": 0
+          },
+          {
+            "characterId": "assistant",
+            "hp": 96,
+            "cooldown": 0
+          }
+        ],
+        "events": [
+          {
+            "type": "attack",
+            "actor": "notekeeper",
+            "target": "dragon",
+            "amount": 0,
+            "round": 3
+          },
+          {
+            "type": "hit",
+            "actor": "notekeeper",
+            "target": "dragon",
+            "amount": 18,
+            "round": 3
+          },
+          {
+            "type": "attack",
+            "actor": "swordsman",
+            "target": "dragon",
+            "amount": 0,
+            "round": 3
+          },
+          {
+            "type": "hit",
+            "actor": "swordsman",
+            "target": "dragon",
+            "amount": 18,
+            "round": 3
+          },
+          {
+            "type": "attack",
+            "actor": "assistant",
+            "target": "dragon",
+            "amount": 0,
+            "round": 3
+          },
+          {
+            "type": "hit",
+            "actor": "assistant",
+            "target": "dragon",
+            "amount": 18,
+            "round": 3
+          },
+          {
+            "type": "skill",
+            "actor": "dragon",
+            "target": "party",
+            "amount": 0,
+            "round": 3
+          },
+          {
+            "type": "hit",
+            "actor": "dragon",
+            "target": "notekeeper",
+            "amount": 24,
+            "round": 3
+          },
+          {
+            "type": "hit",
+            "actor": "dragon",
+            "target": "swordsman",
+            "amount": 24,
+            "round": 3
+          },
+          {
+            "type": "hit",
+            "actor": "dragon",
+            "target": "assistant",
+            "amount": 24,
+            "round": 3
+          }
+        ]
+      },
+      {
+        "round": 4,
+        "status": "active",
+        "dragonHp": 300,
+        "actors": [
+          {
+            "characterId": "notekeeper",
+            "hp": 72,
+            "cooldown": 2
+          },
+          {
+            "characterId": "swordsman",
+            "hp": 72,
+            "cooldown": 2
+          },
+          {
+            "characterId": "assistant",
+            "hp": 72,
+            "cooldown": 2
+          }
+        ],
+        "events": [
+          {
+            "type": "skill",
+            "actor": "notekeeper",
+            "target": "dragon",
+            "amount": 0,
+            "round": 4
+          },
+          {
+            "type": "hit",
+            "actor": "notekeeper",
+            "target": "dragon",
+            "amount": 32,
+            "round": 4
+          },
+          {
+            "type": "skill",
+            "actor": "swordsman",
+            "target": "dragon",
+            "amount": 0,
+            "round": 4
+          },
+          {
+            "type": "hit",
+            "actor": "swordsman",
+            "target": "dragon",
+            "amount": 32,
+            "round": 4
+          },
+          {
+            "type": "skill",
+            "actor": "assistant",
+            "target": "dragon",
+            "amount": 0,
+            "round": 4
+          },
+          {
+            "type": "hit",
+            "actor": "assistant",
+            "target": "dragon",
+            "amount": 32,
+            "round": 4
+          },
+          {
+            "type": "attack",
+            "actor": "dragon",
+            "target": "assistant",
+            "amount": 0,
+            "round": 4
+          },
+          {
+            "type": "hit",
+            "actor": "dragon",
+            "target": "assistant",
+            "amount": 24,
+            "round": 4
+          },
+          {
+            "type": "charge",
+            "actor": "dragon",
+            "target": "party",
+            "amount": 0,
+            "round": 5
+          }
+        ]
+      },
+      {
+        "round": 5,
+        "status": "active",
+        "dragonHp": 246,
+        "actors": [
+          {
+            "characterId": "notekeeper",
+            "hp": 48,
+            "cooldown": 1
+          },
+          {
+            "characterId": "swordsman",
+            "hp": 72,
+            "cooldown": 1
+          },
+          {
+            "characterId": "assistant",
+            "hp": 72,
+            "cooldown": 1
+          }
+        ],
+        "events": [
+          {
+            "type": "attack",
+            "actor": "notekeeper",
+            "target": "dragon",
+            "amount": 0,
+            "round": 5
+          },
+          {
+            "type": "hit",
+            "actor": "notekeeper",
+            "target": "dragon",
+            "amount": 18,
+            "round": 5
+          },
+          {
+            "type": "attack",
+            "actor": "swordsman",
+            "target": "dragon",
+            "amount": 0,
+            "round": 5
+          },
+          {
+            "type": "hit",
+            "actor": "swordsman",
+            "target": "dragon",
+            "amount": 18,
+            "round": 5
+          },
+          {
+            "type": "attack",
+            "actor": "assistant",
+            "target": "dragon",
+            "amount": 0,
+            "round": 5
+          },
+          {
+            "type": "hit",
+            "actor": "assistant",
+            "target": "dragon",
+            "amount": 18,
+            "round": 5
+          },
+          {
+            "type": "attack",
+            "actor": "dragon",
+            "target": "notekeeper",
+            "amount": 0,
+            "round": 5
+          },
+          {
+            "type": "hit",
+            "actor": "dragon",
+            "target": "notekeeper",
+            "amount": 24,
+            "round": 5
+          }
+        ]
+      },
+      {
+        "round": 6,
+        "status": "active",
+        "dragonHp": 192,
+        "actors": [
+          {
+            "characterId": "notekeeper",
+            "hp": 24,
+            "cooldown": 0
+          },
+          {
+            "characterId": "swordsman",
+            "hp": 48,
+            "cooldown": 0
+          },
+          {
+            "characterId": "assistant",
+            "hp": 48,
+            "cooldown": 0
+          }
+        ],
+        "events": [
+          {
+            "type": "attack",
+            "actor": "notekeeper",
+            "target": "dragon",
+            "amount": 0,
+            "round": 6
+          },
+          {
+            "type": "hit",
+            "actor": "notekeeper",
+            "target": "dragon",
+            "amount": 18,
+            "round": 6
+          },
+          {
+            "type": "attack",
+            "actor": "swordsman",
+            "target": "dragon",
+            "amount": 0,
+            "round": 6
+          },
+          {
+            "type": "hit",
+            "actor": "swordsman",
+            "target": "dragon",
+            "amount": 18,
+            "round": 6
+          },
+          {
+            "type": "attack",
+            "actor": "assistant",
+            "target": "dragon",
+            "amount": 0,
+            "round": 6
+          },
+          {
+            "type": "hit",
+            "actor": "assistant",
+            "target": "dragon",
+            "amount": 18,
+            "round": 6
+          },
+          {
+            "type": "skill",
+            "actor": "dragon",
+            "target": "party",
+            "amount": 0,
+            "round": 6
+          },
+          {
+            "type": "hit",
+            "actor": "dragon",
+            "target": "notekeeper",
+            "amount": 24,
+            "round": 6
+          },
+          {
+            "type": "hit",
+            "actor": "dragon",
+            "target": "swordsman",
+            "amount": 24,
+            "round": 6
+          },
+          {
+            "type": "hit",
+            "actor": "dragon",
+            "target": "assistant",
+            "amount": 24,
+            "round": 6
+          }
+        ]
+      },
+      {
+        "round": 7,
+        "status": "active",
+        "dragonHp": 96,
+        "actors": [
+          {
+            "characterId": "notekeeper",
+            "hp": 24,
+            "cooldown": 2
+          },
+          {
+            "characterId": "swordsman",
+            "hp": 24,
+            "cooldown": 2
+          },
+          {
+            "characterId": "assistant",
+            "hp": 48,
+            "cooldown": 2
+          }
+        ],
+        "events": [
+          {
+            "type": "skill",
+            "actor": "notekeeper",
+            "target": "dragon",
+            "amount": 0,
+            "round": 7
+          },
+          {
+            "type": "hit",
+            "actor": "notekeeper",
+            "target": "dragon",
+            "amount": 32,
+            "round": 7
+          },
+          {
+            "type": "skill",
+            "actor": "swordsman",
+            "target": "dragon",
+            "amount": 0,
+            "round": 7
+          },
+          {
+            "type": "hit",
+            "actor": "swordsman",
+            "target": "dragon",
+            "amount": 32,
+            "round": 7
+          },
+          {
+            "type": "skill",
+            "actor": "assistant",
+            "target": "dragon",
+            "amount": 0,
+            "round": 7
+          },
+          {
+            "type": "hit",
+            "actor": "assistant",
+            "target": "dragon",
+            "amount": 32,
+            "round": 7
+          },
+          {
+            "type": "attack",
+            "actor": "dragon",
+            "target": "swordsman",
+            "amount": 0,
+            "round": 7
+          },
+          {
+            "type": "hit",
+            "actor": "dragon",
+            "target": "swordsman",
+            "amount": 24,
+            "round": 7
+          },
+          {
+            "type": "charge",
+            "actor": "dragon",
+            "target": "party",
+            "amount": 0,
+            "round": 8
+          }
+        ]
+      },
+      {
+        "round": 8,
+        "status": "active",
+        "dragonHp": 42,
+        "actors": [
+          {
+            "characterId": "notekeeper",
+            "hp": 24,
+            "cooldown": 1
+          },
+          {
+            "characterId": "swordsman",
+            "hp": 24,
+            "cooldown": 1
+          },
+          {
+            "characterId": "assistant",
+            "hp": 24,
+            "cooldown": 1
+          }
+        ],
+        "events": [
+          {
+            "type": "attack",
+            "actor": "notekeeper",
+            "target": "dragon",
+            "amount": 0,
+            "round": 8
+          },
+          {
+            "type": "hit",
+            "actor": "notekeeper",
+            "target": "dragon",
+            "amount": 18,
+            "round": 8
+          },
+          {
+            "type": "attack",
+            "actor": "swordsman",
+            "target": "dragon",
+            "amount": 0,
+            "round": 8
+          },
+          {
+            "type": "hit",
+            "actor": "swordsman",
+            "target": "dragon",
+            "amount": 18,
+            "round": 8
+          },
+          {
+            "type": "attack",
+            "actor": "assistant",
+            "target": "dragon",
+            "amount": 0,
+            "round": 8
+          },
+          {
+            "type": "hit",
+            "actor": "assistant",
+            "target": "dragon",
+            "amount": 18,
+            "round": 8
+          },
+          {
+            "type": "attack",
+            "actor": "dragon",
+            "target": "assistant",
+            "amount": 0,
+            "round": 8
+          },
+          {
+            "type": "hit",
+            "actor": "dragon",
+            "target": "assistant",
+            "amount": 24,
+            "round": 8
+          }
+        ]
+      },
+      {
+        "round": 9,
+        "status": "won",
+        "dragonHp": 0,
+        "actors": [
+          {
+            "characterId": "notekeeper",
+            "hp": 24,
+            "cooldown": 0
+          },
+          {
+            "characterId": "swordsman",
+            "hp": 24,
+            "cooldown": 0
+          },
+          {
+            "characterId": "assistant",
+            "hp": 24,
+            "cooldown": 0
+          }
+        ],
+        "events": [
+          {
+            "type": "attack",
+            "actor": "notekeeper",
+            "target": "dragon",
+            "amount": 0,
+            "round": 9
+          },
+          {
+            "type": "hit",
+            "actor": "notekeeper",
+            "target": "dragon",
+            "amount": 18,
+            "round": 9
+          },
+          {
+            "type": "attack",
+            "actor": "swordsman",
+            "target": "dragon",
+            "amount": 0,
+            "round": 9
+          },
+          {
+            "type": "hit",
+            "actor": "swordsman",
+            "target": "dragon",
+            "amount": 18,
+            "round": 9
+          },
+          {
+            "type": "attack",
+            "actor": "assistant",
+            "target": "dragon",
+            "amount": 0,
+            "round": 9
+          },
+          {
+            "type": "hit",
+            "actor": "assistant",
+            "target": "dragon",
+            "amount": 6,
+            "round": 9
+          },
+          {
+            "type": "down",
+            "actor": "dragon",
+            "target": "dragon",
+            "amount": 0,
+            "round": 9
+          },
+          {
+            "type": "victory",
+            "actor": "party",
+            "target": "dragon",
+            "amount": 0,
+            "round": 9
+          }
+        ]
+      }
+    ]
+  }
+]

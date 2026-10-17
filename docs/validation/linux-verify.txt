@@ -1,0 +1,30 @@
+$ pnpm typecheck && pnpm codegen:check && pnpm test && pnpm build && pnpm check:server
+$ pnpm build:shared && pnpm --filter @eastwind/server typecheck && tsc -p tools/tsconfig.json --noEmit
+$ pnpm --filter @eastwind/shared build
+$ tsc -p tsconfig.json
+$ tsc -p tsconfig.json --noEmit
+$ pnpm build:shared && node tools/generate.ts --check
+$ pnpm --filter @eastwind/shared build
+$ tsc -p tsconfig.json
+Contracts synchronized: 35 endpoints
+$ pnpm build:shared && vitest run
+$ pnpm --filter @eastwind/shared build
+$ tsc -p tsconfig.json
+
+ RUN  v5.0.5 <repository>
+
+
+ Test Files  18 passed (18)
+      Tests  68 passed (68)
+   Start at  02:11:40
+   Duration  9.68s (tests 48%, import 48%, transform 3%, worker 1%)
+
+    Isolate  18 workers spawned · ~103ms startup each (spawn + environment, per file)
+             at least ~1.74s faster with isolate: false — reuses workers across files instead of one per file
+
+$ pnpm build:shared && pnpm --filter @eastwind/server build
+$ pnpm --filter @eastwind/shared build
+$ tsc -p tsconfig.json
+$ tsc -p tsconfig.json && node ../tools/scripts/copy-runtime.ts
+$ node tools/check-server.ts
+{"entrypoint":"server/dist/server.js","status":"PASS","health":{"version":"0.1.0","schemaVersion":1,"migrationVersion":2,"queue":0,"providers":{"asr":false,"llm":false},"database":"better-sqlite3/WAL"}}

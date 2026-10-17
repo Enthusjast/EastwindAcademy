@@ -1,0 +1,44 @@
+name: Verify
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+jobs:
+  backend:
+    strategy:
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Install package manager
+        run: npm install --global pnpm@12.3.4
+      - name: Linux audio tools
+        if: runner.os == 'Linux'
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - name: Windows audio tools
+        if: runner.os == 'Windows'
+        run: choco install ffmpeg --yes --no-progress
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm verify
+      - name: Verify lockfile unchanged
+        run: git diff --exit-code -- pnpm-lock.yaml pnpm-workspace.yaml
+  native:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: npm install --global pnpm@12.3.4
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg xvfb libgl1-mesa-dri
+      - run: pnpm install --frozen-lockfile && pnpm build:shared
+      - name: Install pinned Godot
+        run: |
+          curl -fL https://github.com/godotengine/godot-builds/releases/download/4.7-stable/Godot_v4.7-stable_linux.x86_64.zip -o godot.zip
+          unzip -q godot.zip -d /tmp/eastwind-godot
+          echo "GODOT_BIN=/tmp/eastwind-godot/Godot_v4.7-stable_linux.x86_64" >> "$GITHUB_ENV"
+      - run: xvfb-run -a env GODOT_RENDER_TESTS=1 node tools/run-godot-tests.ts

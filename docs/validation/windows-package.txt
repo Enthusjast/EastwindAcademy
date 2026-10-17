@@ -1,0 +1,5 @@
+portable PASS: actual Windows EXE, Chinese path, no Node or Godot editor on PATH
+installed PASS: actual Windows EXE, Chinese path, no Node or Godot editor on PATH
+upgrade PASS: user data preserved
+uninstall PASS: application and registry removed, user data retained by default
+WINDOWS_PACKAGE_SMOKE PASS; clean VM, display scaling and long-run performance remain unverified

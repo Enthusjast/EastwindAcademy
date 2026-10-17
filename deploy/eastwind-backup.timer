@@ -1,0 +1,8 @@
+[Unit]
+Description=Daily Eastwind Academy snapshot
+[Timer]
+OnCalendar=daily
+Persistent=true
+Unit=eastwind-backup.service
+[Install]
+WantedBy=timers.target

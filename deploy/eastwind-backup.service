@@ -1,0 +1,12 @@
+[Unit]
+Description=Eastwind Academy consistent SQLite snapshot
+[Service]
+Type=oneshot
+User=eastwind
+Group=eastwind
+WorkingDirectory=/opt/eastwind/server
+EnvironmentFile=/etc/eastwind/server.env
+ExecStart=/bin/sh -c '/usr/bin/node dist/db/backup.js "/var/lib/eastwind/backups/backup-$(date -u +%%Y%%m%%dT%%H%%M%%S).sqlite"'
+NoNewPrivileges=true
+ProtectSystem=strict
+ReadWritePaths=/var/lib/eastwind

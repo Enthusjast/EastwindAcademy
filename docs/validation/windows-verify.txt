@@ -1,0 +1,68 @@
+v24.20.0
+Scope: all 3 workspace projects
+✓ Lockfile passes supply-chain policies (verified 12m ago)
+Lockfile is up to date, resolution step is skipped
+Done in 121ms using pnpm v12.3.4
+SQLite package has no local build output; using packaged binary
+$ pnpm typecheck && pnpm codegen:check && pnpm test && pnpm build && pnpm check:server
+$ pnpm build:shared && pnpm --filter @eastwind/server typecheck && tsc -p tools/tsconfig.json --noEmit
+$ pnpm --filter @eastwind/shared build
+$ tsc -p tsconfig.json
+$ tsc -p tsconfig.json --noEmit
+$ pnpm build:shared && node tools/generate.ts --check
+$ pnpm --filter @eastwind/shared build
+$ tsc -p tsconfig.json
+Contracts synchronized: 35 endpoints
+$ pnpm build:shared && vitest run
+$ pnpm --filter @eastwind/shared build
+$ tsc -p tsconfig.json
+
+ RUN  v5.0.5 C:/Users/CJX/AppData/Local/Temp/EastwindAcademy-verify-20261018/final-prebuilt
+
+ ✓ server/test/ai-upload.test.ts (2 tests) 2459ms
+   ✓ real multipart/ffprobe/ffmpeg with injected model adapters (2)
+     ✓ rejects disguised containers and invalid audio, removes incomplete upload files 1382ms
+     ✓ streams valid audio, preserves retry stage, transcodes 16k mono and awaits confirmation 1074ms
+ ✓ server/test/gacha-http.test.ts (3 tests) 1275ms
+   ✓ battle/recruitment HTTP integration (3)
+     ✓ concurrent replay of one UUID produces one debit, identical results and one history entry 960ms
+ ✓ server/test/event-service.test.ts (2 tests) 1327ms
+   ✓ campus event HTTP and persistence (2)
+     ✓ isolates progress and makes duplicate first visits and experiment completion idempotent 1091ms
+ ✓ server/test/integration/assets.test.ts (1 test) 875ms
+   ✓ publishes, fetches and rolls back immutable assets while preserving player ownership 873ms
+ ✓ server/test/integration/core.test.ts (3 tests) 1183ms
+   ✓ HTTP account and persistent core (3)
+     ✓ runs real migrations, reports capabilities, rejects invalid credentials, and revokes old devices 959ms
+ ✓ server/test/integration/privacy.test.ts (1 test) 910ms
+   ✓ redacts credentials and classroom text in actual pino output 907ms
+ ✓ server/test/integration/leases.test.ts (1 test) 842ms
+   ✓ restores expired durable work and fences old lease owners 840ms
+ ✓ server/test/contract/http.test.ts (1 test) 982ms
+   ✓ validates actual HTTP responses against generated OpenAPI schemas 978ms
+ ✓ server/test/ai-service.test.ts (10 tests) 300ms
+ ✓ server/test/study-service.test.ts (6 tests) 179ms
+ ✓ server/test/battle-service.test.ts (4 tests) 148ms
+ ✓ server/test/gacha-service.test.ts (5 tests) 117ms
+ ✓ tools/asset-cli/validator.test.ts (1 test) 95ms
+ ✓ server/test/battle-rules.test.ts (9 tests) 36ms
+ ✓ server/test/unit/core.test.ts (5 tests) 27ms
+ ✓ server/test/gacha-rules.test.ts (10 tests) 13ms
+ ✓ server/test/event-rules.test.ts (3 tests) 18ms
+ ✓ server/test/integration/content.test.ts (1 test) 1290ms
+   ✓ validates configurable rules and rejects removing a character owned by existing saves 1287ms
+
+ Test Files  18 passed (18)
+      Tests  68 passed (68)
+   Start at  02:11:55
+   Duration  40.73s (import 63%, tests 35%, transform 1%, worker 1%)
+
+    Isolate  18 workers spawned · ~351ms startup each (spawn + environment, per file)
+             at least ~5.96s faster with isolate: false — reuses workers across files instead of one per file
+
+$ pnpm build:shared && pnpm --filter @eastwind/server build
+$ pnpm --filter @eastwind/shared build
+$ tsc -p tsconfig.json
+$ tsc -p tsconfig.json && node ../tools/scripts/copy-runtime.ts
+$ node tools/check-server.ts
+{"entrypoint":"server/dist/server.js","status":"PASS","health":{"version":"0.1.0","schemaVersion":1,"migrationVersion":2,"queue":0,"providers":{"asr":false,"llm":false},"database":"better-sqlite3/WAL"}}
