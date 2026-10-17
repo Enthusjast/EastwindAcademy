@@ -14,6 +14,15 @@ export function loadContent(): Content {
 }
 export function seed(db: DB, content: Content) {
   db.transaction(() => {
+    const owned = db.all<{ character_id: string }>(
+      "SELECT DISTINCT character_id FROM player_characters",
+    );
+    for (const row of owned)
+      if (!content.characters.some((c) => c.characterId === row.character_id))
+        throw new Error(
+          "Cannot remove a character still referenced by a save: " +
+            row.character_id,
+        );
     for (const c of content.characters)
       db.run(
         "INSERT INTO character_definitions VALUES(?,?) ON CONFLICT(id) DO UPDATE SET data_json=excluded.data_json",

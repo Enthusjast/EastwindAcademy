@@ -12,6 +12,7 @@ func _run() -> void:
 	api = Api.new()
 	root.add_child(api)
 	await process_frame
+	if not check(api._error_message({"error":"Not Found","message":"Wrong endpoint"}) == "Wrong endpoint", "plain HTTP error broke client"): return
 	original_url = OS.get_environment("EASTWIND_TEST_URL")
 	api.base_url = original_url
 	var login: Dictionary = await api.call_api("register", {"username":"net_" + api.new_operation_id().substr(0,12),"password":"network-test-password-12345"})

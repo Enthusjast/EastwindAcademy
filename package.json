@@ -19,9 +19,10 @@
     "codegen:check": "pnpm build:shared && node tools/generate.ts --check",
     "assets": "node tools/asset-cli/main.ts",
     "backup": "node server/src/db/backup.ts",
-    "verify": "pnpm typecheck && pnpm codegen:check && pnpm test && pnpm build",
+    "verify": "pnpm typecheck && pnpm codegen:check && pnpm test && pnpm build && pnpm check:server",
     "test:native": "pnpm build:shared && node tools/run-godot-tests.ts",
-    "format": "prettier --write server/**/*.ts shared/src/**/*.ts tools/**/*.ts *.json *.ts *.yaml content/*.json"
+    "format": "prettier --write server/**/*.ts shared/src/**/*.ts tools/**/*.ts *.json *.ts *.yaml content/*.json",
+    "check:server": "node tools/check-server.ts"
   },
   "devDependencies": {
     "@types/node": "24.10.1",

@@ -34,6 +34,15 @@ func _parse_json(text: String) -> Variant:
 	if parser.parse(text) != OK: return null
 	return parser.data
 
+func _error_message(data: Variant) -> String:
+	if data is Dictionary:
+		var detail: Variant = data.get("error", {})
+		if detail is Dictionary and detail.get("message", null) is String:
+			return str(detail.message).substr(0, 500)
+		if data.get("message", null) is String:
+			return str(data.message).substr(0, 500)
+	return "服务器响应异常，请检查服务地址。"
+
 func _set_offline(value: bool) -> void:
 	if offline != value:
 		offline = value
@@ -121,7 +130,7 @@ func call_api(operation: String, body: Dictionary = {}, params: Dictionary = {})
 		if not op_id.is_empty() and result[1] < 500:
 			pending.erase(op_id)
 			_save_pending()
-		return {"ok": false, "error": str(data.get("error", {}).get("message", "请求失败")) if data is Dictionary else "服务器响应异常", "status": result[1]}
+		return {"ok": false, "error": _error_message(data), "status": result[1]}
 	if not ApiContracts.validate_response(operation, data):
 		return {"ok": false, "error": "响应字段不完整，请更新客户端", "status": result[1]}
 	if not op_id.is_empty():
@@ -194,7 +203,7 @@ func upload_audio(path: String, course_id: String, operation_id: String) -> Dict
 		if result[1] < 500:
 			pending.erase(operation_id)
 			_save_pending()
-		return {"ok": false, "error": str(data.get("error", {}).get("message", "上传失败")) if data is Dictionary else "上传失败"}
+		return {"ok": false, "error": _error_message(data)}
 	if not ApiContracts.validate_response("aiUpload", data):
 		return {"ok": false, "error": "上传响应格式错误"}
 	pending.erase(operation_id)

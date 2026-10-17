@@ -103,6 +103,7 @@ func button(text: String, parent: Node, callback: Callable) -> Button:
 	return item
 
 func _login() -> void:
+	api.base_url = str(settings.get_value("network", "url", api.base_url))
 	for child in hud.get_children():
 		child.queue_free()
 	overlay = null
@@ -415,7 +416,8 @@ func _settings() -> void:
 	button("保存服务地址（重登后生效）", box, func():
 		settings.set_value("network", "url", url.text.strip_edges().trim_suffix("/"))
 		settings.save("user://settings.cfg")
-		notify("服务地址已保存，请退出后重新启动。"))
+		if api.token.is_empty(): api.base_url = url.text.strip_edges().trim_suffix("/")
+		notify("服务地址已保存，将在下次登录时使用。"))
 	if not api.token.is_empty():
 		button("退出登录", box, _logout)
 	label("服务端音频默认保留7天；纪要可在课堂纪要中主动删除。\n版本0.1.0 · 开发版 · 正式音源、美术和Windows设备验收待完成", box)
