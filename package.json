@@ -1,0 +1,35 @@
+{
+  "name": "eastwind-academy",
+  "version": "0.1.0",
+  "private": true,
+  "packageManager": "pnpm@12.3.4",
+  "engines": {
+    "node": ">=24 <25"
+  },
+  "type": "module",
+  "scripts": {
+    "build:shared": "pnpm --filter @eastwind/shared build",
+    "build": "pnpm build:shared && pnpm --filter @eastwind/server build",
+    "typecheck": "pnpm build:shared && pnpm --filter @eastwind/server typecheck && tsc -p tools/tsconfig.json --noEmit",
+    "test": "pnpm build:shared && vitest run",
+    "dev": "pnpm build:shared && pnpm --filter @eastwind/server dev",
+    "start": "pnpm --filter @eastwind/server start",
+    "migrate": "pnpm build:shared && pnpm --filter @eastwind/server migrate",
+    "codegen": "pnpm build:shared && node tools/generate.ts",
+    "codegen:check": "pnpm build:shared && node tools/generate.ts --check",
+    "assets": "node tools/asset-cli/main.ts",
+    "backup": "node server/src/db/backup.ts",
+    "verify": "pnpm typecheck && pnpm codegen:check && pnpm test && pnpm build"
+  },
+  "devDependencies": {
+    "typescript": "5.9.3",
+    "@types/node": "24.10.1",
+    "vitest": "5.0.5",
+    "ajv": "8.17.1",
+    "ajv-formats": "3.0.1"
+  },
+  "dependencies": {
+    "@eastwind/shared": "workspace:*",
+    "sharp": "0.34.5"
+  }
+}

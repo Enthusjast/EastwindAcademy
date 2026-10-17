@@ -1,0 +1,1 @@
+{"compilerOptions":{"target":"ES2023","lib":["ES2023","DOM"],"module":"NodeNext","moduleResolution":"NodeNext","strict":true,"noUncheckedIndexedAccess":true,"verbatimModuleSyntax":true,"erasableSyntaxOnly":true,"rewriteRelativeImportExtensions":true,"skipLibCheck":true,"resolveJsonModule":true,"declaration":true,"sourceMap":true,"forceConsistentCasingInFileNames":true}}

@@ -1,0 +1,2530 @@
+{
+  "schemaVersion": 1,
+  "review": {
+    "status": "example_internal_checked_pending_owner_review",
+    "notice": "120道项目自编示例题，已核对答案计算与基本概念；reviewed表示通过示例内部结构与内容检查，可供游戏日常练习。项目方人工教学验收仍待完成；不代表学校正式题库。",
+    "source": "每题sourceNote列出自编示例讲义主题，sources为稳定讲义条目编号。"
+  },
+  "questions": [
+    {
+      "courseId": "physics",
+      "questionId": "physics_01",
+      "kind": "single",
+      "prompt": "国际单位制中，力的单位是什么？",
+      "options": [
+        "焦耳",
+        "瓦特",
+        "帕斯卡",
+        "牛顿"
+      ],
+      "answer": 3,
+      "explanation": "由 F=ma，1 N=1 kg·m/s²，力的单位是牛顿。",
+      "sources": [
+        "sample_physics_01"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 力与运动；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "physics",
+      "questionId": "physics_02",
+      "kind": "single",
+      "prompt": "质量2 kg的物体受到6 N合外力时，加速度是多少？",
+      "options": [
+        "0.33 m/s²",
+        "6 m/s²",
+        "3 m/s²",
+        "12 m/s²"
+      ],
+      "answer": 2,
+      "explanation": "牛顿第二定律给出 a=F/m=6/2=3 m/s²。",
+      "sources": [
+        "sample_physics_02"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 力与运动；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "physics",
+      "questionId": "physics_03",
+      "kind": "single",
+      "prompt": "物体以3 m/s匀速直线运动4 s，位移大小是多少？",
+      "options": [
+        "24 m",
+        "12 m",
+        "7 m",
+        "0.75 m"
+      ],
+      "answer": 1,
+      "explanation": "匀速直线运动位移 s=vt=3×4=12 m。",
+      "sources": [
+        "sample_physics_03"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 运动学；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "physics",
+      "questionId": "physics_04",
+      "kind": "single",
+      "prompt": "静止物体以2 m/s²加速3 s，末速度是多少？",
+      "options": [
+        "6 m/s",
+        "3 m/s",
+        "9 m/s",
+        "12 m/s"
+      ],
+      "answer": 0,
+      "explanation": "匀加速运动 v=v₀+at=0+2×3=6 m/s。",
+      "sources": [
+        "sample_physics_04"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 运动学；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "physics",
+      "questionId": "physics_05",
+      "kind": "single",
+      "prompt": "速度与加速度方向相反时，物体速率如何变化？",
+      "options": [
+        "增大",
+        "必定为零",
+        "保持不变",
+        "减小"
+      ],
+      "answer": 3,
+      "explanation": "加速度在速度方向上的分量为负时，速率减小。",
+      "sources": [
+        "sample_physics_05"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 运动学；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "physics",
+      "questionId": "physics_06",
+      "kind": "single",
+      "prompt": "速度随时间图像下的有向面积代表什么？",
+      "options": [
+        "质量",
+        "动能",
+        "位移",
+        "加速度"
+      ],
+      "answer": 2,
+      "explanation": "位移等于速度对时间的积分，图像下的有向面积可正可负。",
+      "sources": [
+        "sample_physics_06"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 运动学；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "physics",
+      "questionId": "physics_07",
+      "kind": "single",
+      "prompt": "质量2 kg、速率3 m/s的物体动能是多少？",
+      "options": [
+        "3 J",
+        "9 J",
+        "6 J",
+        "18 J"
+      ],
+      "answer": 1,
+      "explanation": "动能 Eₖ=mv²/2=2×9/2=9 J。",
+      "sources": [
+        "sample_physics_07"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 能量；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "physics",
+      "questionId": "physics_08",
+      "kind": "single",
+      "prompt": "质量1 kg的物体升高2 m，取g=9.8 m/s²，重力势能增加多少？",
+      "options": [
+        "19.6 J",
+        "4.9 J",
+        "9.8 J",
+        "2 J"
+      ],
+      "answer": 0,
+      "explanation": "近地面重力势能变化 ΔEₚ=mgh=1×9.8×2=19.6 J。",
+      "sources": [
+        "sample_physics_08"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 能量；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "physics",
+      "questionId": "physics_09",
+      "kind": "single",
+      "prompt": "力与位移始终垂直时，该力做功多少？",
+      "options": [
+        "正功",
+        "负功",
+        "无法判断",
+        "零"
+      ],
+      "answer": 3,
+      "explanation": "功 W=Fs cosθ，θ=90° 时 cosθ=0。",
+      "sources": [
+        "sample_physics_09"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 功与功率；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "physics",
+      "questionId": "physics_10",
+      "kind": "single",
+      "prompt": "机器在5 s内做功100 J，平均功率是多少？",
+      "options": [
+        "105 W",
+        "0.05 W",
+        "20 W",
+        "500 W"
+      ],
+      "answer": 2,
+      "explanation": "平均功率 P=W/t=100/5=20 W。",
+      "sources": [
+        "sample_physics_10"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 功与功率；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "physics",
+      "questionId": "physics_11",
+      "kind": "single",
+      "prompt": "质量2 kg、速度4 m/s的物体动量大小是多少？",
+      "options": [
+        "2 kg·m/s",
+        "8 kg·m/s",
+        "4 kg·m/s",
+        "16 kg·m/s"
+      ],
+      "answer": 1,
+      "explanation": "动量 p=mv=2×4=8 kg·m/s；方向与速度相同。",
+      "sources": [
+        "sample_physics_11"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 动量；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "physics",
+      "questionId": "physics_12",
+      "kind": "single",
+      "prompt": "系统合外力为零时，总动量如何变化？",
+      "options": [
+        "保持不变",
+        "必为零",
+        "持续增大",
+        "持续减小"
+      ],
+      "answer": 0,
+      "explanation": "总动量变化率等于合外力；合外力为零时总动量守恒。",
+      "sources": [
+        "sample_physics_12"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 动量；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "physics",
+      "questionId": "physics_13",
+      "kind": "single",
+      "prompt": "力恒定为10 N，作用时间0.2 s，冲量大小是多少？",
+      "options": [
+        "50 N·s",
+        "10.2 N·s",
+        "0.02 N·s",
+        "2 N·s"
+      ],
+      "answer": 3,
+      "explanation": "恒力冲量 I=FΔt=10×0.2=2 N·s。",
+      "sources": [
+        "sample_physics_13"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 动量；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "physics",
+      "questionId": "physics_14",
+      "kind": "single",
+      "prompt": "在理想无摩擦水平面上，运动物体不受水平外力时会怎样？",
+      "options": [
+        "不断加速",
+        "自动转弯",
+        "保持匀速直线运动",
+        "逐渐停止"
+      ],
+      "answer": 2,
+      "explanation": "牛顿第一定律说明合外力为零时速度保持不变。",
+      "sources": [
+        "sample_physics_14"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 牛顿定律；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "physics",
+      "questionId": "physics_15",
+      "kind": "single",
+      "prompt": "作用力与反作用力分别作用在哪些物体上？",
+      "options": [
+        "只能是接触物体",
+        "两个不同物体",
+        "同一物体",
+        "只能是地球和物体"
+      ],
+      "answer": 1,
+      "explanation": "牛顿第三定律中的两力分属相互作用的两个物体，不能作为同一物体受力互相抵消。",
+      "sources": [
+        "sample_physics_15"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 牛顿定律；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "physics",
+      "questionId": "physics_16",
+      "kind": "single",
+      "prompt": "滑动摩擦力的方向通常与什么相反？",
+      "options": [
+        "接触面的相对滑动方向",
+        "物体加速度",
+        "物体所受重力",
+        "任何参考系中的速度"
+      ],
+      "answer": 0,
+      "explanation": "滑动摩擦阻碍接触面之间的相对滑动，不能简单等同于与地面速度相反。",
+      "sources": [
+        "sample_physics_16"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 摩擦；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "physics",
+      "questionId": "physics_17",
+      "kind": "single",
+      "prompt": "匀速圆周运动中，速度矢量是否恒定？",
+      "options": [
+        "恒定",
+        "大小持续增大",
+        "方向始终向圆心",
+        "不恒定，方向持续改变"
+      ],
+      "answer": 3,
+      "explanation": "匀速圆周运动速率恒定，但速度方向随位置改变。",
+      "sources": [
+        "sample_physics_17"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 圆周运动；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "physics",
+      "questionId": "physics_18",
+      "kind": "single",
+      "prompt": "半径2 m、速率4 m/s的圆周运动，向心加速度是多少？",
+      "options": [
+        "4 m/s²",
+        "16 m/s²",
+        "8 m/s²",
+        "2 m/s²"
+      ],
+      "answer": 2,
+      "explanation": "向心加速度 a=v²/r=16/2=8 m/s²。",
+      "sources": [
+        "sample_physics_18"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 圆周运动；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "physics",
+      "questionId": "physics_19",
+      "kind": "single",
+      "prompt": "匀速圆周运动的向心加速度方向是什么？",
+      "options": [
+        "竖直向下",
+        "指向圆心",
+        "沿切线向前",
+        "背离圆心"
+      ],
+      "answer": 1,
+      "explanation": "向心加速度指向瞬时轨道的圆心，与切向速度垂直。",
+      "sources": [
+        "sample_physics_19"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 圆周运动；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "physics",
+      "questionId": "physics_20",
+      "kind": "single",
+      "prompt": "弹簧劲度系数100 N/m，伸长0.02 m时弹力大小是多少？",
+      "options": [
+        "2 N",
+        "0.2 N",
+        "20 N",
+        "5000 N"
+      ],
+      "answer": 0,
+      "explanation": "胡克定律给出弹力大小 F=kx=100×0.02=2 N。",
+      "sources": [
+        "sample_physics_20"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 弹性与振动；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "physics",
+      "questionId": "physics_21",
+      "kind": "single",
+      "prompt": "劲度系数100 N/m的弹簧伸长0.1 m，弹性势能是多少？",
+      "options": [
+        "1 J",
+        "5 J",
+        "10 J",
+        "0.5 J"
+      ],
+      "answer": 3,
+      "explanation": "弹性势能 E=kx²/2=100×0.01/2=0.5 J。",
+      "sources": [
+        "sample_physics_21"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 弹性与振动；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "physics",
+      "questionId": "physics_22",
+      "kind": "single",
+      "prompt": "简谐运动中，加速度方向与位移方向是什么关系？",
+      "options": [
+        "始终垂直",
+        "无固定关系",
+        "相反",
+        "相同"
+      ],
+      "answer": 2,
+      "explanation": "简谐运动满足 a=−ω²x，恢复加速度总指向平衡位置。",
+      "sources": [
+        "sample_physics_22"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 弹性与振动；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "physics",
+      "questionId": "physics_23",
+      "kind": "single",
+      "prompt": "周期为0.5 s的振动，频率是多少？",
+      "options": [
+        "0.25 Hz",
+        "2 Hz",
+        "0.5 Hz",
+        "5 Hz"
+      ],
+      "answer": 1,
+      "explanation": "频率 f=1/T=1/0.5=2 Hz。",
+      "sources": [
+        "sample_physics_23"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 弹性与振动；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "physics",
+      "questionId": "physics_24",
+      "kind": "single",
+      "prompt": "小角度理想单摆的周期与摆球质量有什么关系？",
+      "options": [
+        "无关",
+        "成正比",
+        "成反比",
+        "与质量平方根成正比"
+      ],
+      "answer": 0,
+      "explanation": "T=2π√(L/g)，公式中不含摆球质量。",
+      "sources": [
+        "sample_physics_24"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 单摆；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "physics",
+      "questionId": "physics_25",
+      "kind": "single",
+      "prompt": "小角度理想单摆摆长变为原来的4倍，周期变为几倍？",
+      "options": [
+        "4倍",
+        "0.5倍",
+        "不变",
+        "2倍"
+      ],
+      "answer": 3,
+      "explanation": "单摆周期与摆长平方根成正比，√4=2。",
+      "sources": [
+        "sample_physics_25"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 单摆；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "physics",
+      "questionId": "physics_26",
+      "kind": "single",
+      "prompt": "单摆实验测量10个周期后取平均的主要作用是什么？",
+      "options": [
+        "消除所有误差",
+        "使摆长不必测量",
+        "降低计时误差对单周期的相对影响",
+        "改变重力加速度"
+      ],
+      "answer": 2,
+      "explanation": "若起止计时误差相近，测量多个周期再除以周期数，可降低单周期计时的相对误差。",
+      "sources": [
+        "sample_physics_26"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 单摆；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "physics",
+      "questionId": "physics_27",
+      "kind": "single",
+      "prompt": "单摆实验为什么采用较小初始摆角？",
+      "options": [
+        "使周期为零",
+        "保证小角度近似较准确",
+        "让重力消失",
+        "增大空气阻力"
+      ],
+      "answer": 1,
+      "explanation": "周期公式基于 sinθ≈θ，小摆角时这一近似更准确。",
+      "sources": [
+        "sample_physics_27"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 单摆；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "physics",
+      "questionId": "physics_28",
+      "kind": "single",
+      "prompt": "已知单摆摆长L与周期T，重力加速度表达式是什么？",
+      "options": [
+        "g=4π²L/T²",
+        "g=T²/(4π²L)",
+        "g=4π²T/L",
+        "g=L/T"
+      ],
+      "answer": 0,
+      "explanation": "由 T=2π√(L/g) 平方并整理，得到 g=4π²L/T²。",
+      "sources": [
+        "sample_physics_28"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 单摆；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "physics",
+      "questionId": "physics_29",
+      "kind": "single",
+      "prompt": "波长2 m、频率5 Hz的波，波速是多少？",
+      "options": [
+        "2.5 m/s",
+        "7 m/s",
+        "0.4 m/s",
+        "10 m/s"
+      ],
+      "answer": 3,
+      "explanation": "波速 v=λf=2×5=10 m/s。",
+      "sources": [
+        "sample_physics_29"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 波动；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "physics",
+      "questionId": "physics_30",
+      "kind": "single",
+      "prompt": "机械波在介质中传播时，主要传播的是什么？",
+      "options": [
+        "物质必定单向流动",
+        "静止的质量",
+        "振动状态与能量",
+        "所有介质质点一起远行"
+      ],
+      "answer": 2,
+      "explanation": "介质质点在平衡位置附近振动，波传播的是扰动和能量。",
+      "sources": [
+        "sample_physics_30"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 波动；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "physics",
+      "questionId": "physics_31",
+      "kind": "single",
+      "prompt": "理想气体温度不变、压强加倍时，体积如何变化？",
+      "options": [
+        "变为四倍",
+        "减为原来一半",
+        "变为两倍",
+        "不变"
+      ],
+      "answer": 1,
+      "explanation": "定量理想气体等温满足 pV=常量，所以压强加倍使体积减半。",
+      "sources": [
+        "sample_physics_31"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 热学；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "physics",
+      "questionId": "physics_32",
+      "kind": "single",
+      "prompt": "摄氏温度0°C大约对应多少开尔文？",
+      "options": [
+        "273.15 K",
+        "0 K",
+        "100 K",
+        "−273.15 K"
+      ],
+      "answer": 0,
+      "explanation": "热力学温度 T=t+273.15，故0°C对应273.15 K。",
+      "sources": [
+        "sample_physics_32"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 热学；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "physics",
+      "questionId": "physics_33",
+      "kind": "single",
+      "prompt": "使用ΔU=Q−W约定，系统吸热100 J、对外做功40 J，内能增加多少？",
+      "options": [
+        "140 J",
+        "40 J",
+        "100 J",
+        "60 J"
+      ],
+      "answer": 3,
+      "explanation": "热力学第一定律在对外做功为正的约定下给出 ΔU=100−40=60 J。",
+      "sources": [
+        "sample_physics_33"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 热学；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "physics",
+      "questionId": "physics_34",
+      "kind": "single",
+      "prompt": "同种点电荷之间的静电作用是什么？",
+      "options": [
+        "没有作用",
+        "仅受重力",
+        "相互排斥",
+        "相互吸引"
+      ],
+      "answer": 2,
+      "explanation": "同号电荷相斥，异号电荷相吸。",
+      "sources": [
+        "sample_physics_34"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 静电；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "physics",
+      "questionId": "physics_35",
+      "kind": "single",
+      "prompt": "真空中两点电荷距离加倍，库仑力大小变为原来的多少？",
+      "options": [
+        "四倍",
+        "四分之一",
+        "二分之一",
+        "两倍"
+      ],
+      "answer": 1,
+      "explanation": "库仑力 F=k|q₁q₂|/r²，r变为2r时力变为F/4。",
+      "sources": [
+        "sample_physics_35"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 静电；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "physics",
+      "questionId": "physics_36",
+      "kind": "single",
+      "prompt": "电场强度定义为试探电荷所受力除以什么？",
+      "options": [
+        "试探电荷的电荷量",
+        "试探电荷质量",
+        "电势能",
+        "距离"
+      ],
+      "answer": 0,
+      "explanation": "电场强度 E=F/q，使用足够小的正试探电荷定义方向。",
+      "sources": [
+        "sample_physics_36"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 电场；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "physics",
+      "questionId": "physics_37",
+      "kind": "single",
+      "prompt": "电阻10 Ω两端电压5 V，电流是多少？",
+      "options": [
+        "2 A",
+        "50 A",
+        "15 A",
+        "0.5 A"
+      ],
+      "answer": 3,
+      "explanation": "欧姆定律 I=U/R=5/10=0.5 A。",
+      "sources": [
+        "sample_physics_37"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 电路；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "physics",
+      "questionId": "physics_38",
+      "kind": "single",
+      "prompt": "两个3 Ω电阻串联，总电阻是多少？",
+      "options": [
+        "3 Ω",
+        "9 Ω",
+        "6 Ω",
+        "1.5 Ω"
+      ],
+      "answer": 2,
+      "explanation": "串联电阻相加，R=3+3=6 Ω。",
+      "sources": [
+        "sample_physics_38"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 电路；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "physics",
+      "questionId": "physics_39",
+      "kind": "single",
+      "prompt": "理想平面镜成像具有哪种特征？",
+      "options": [
+        "像距必为零",
+        "正立等大的虚像",
+        "倒立放大的实像",
+        "总是缩小的实像"
+      ],
+      "answer": 1,
+      "explanation": "平面镜形成正立等大的虚像，像与物到镜面距离相等。",
+      "sources": [
+        "sample_physics_39"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 光学；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "physics",
+      "questionId": "physics_40",
+      "kind": "single",
+      "prompt": "光由空气斜射入玻璃且折射率增大时，折射光相对法线如何变化？",
+      "options": [
+        "更靠近法线",
+        "远离法线",
+        "必沿界面传播",
+        "不发生折射"
+      ],
+      "answer": 0,
+      "explanation": "由 n₁sinθ₁=n₂sinθ₂，当n₂>n₁时θ₂<θ₁，光线更靠近法线。",
+      "sources": [
+        "sample_physics_40"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 光学；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "calculus",
+      "questionId": "calculus_01",
+      "kind": "single",
+      "prompt": "函数f(x)=x²在x=3处的导数是多少？",
+      "options": [
+        "3",
+        "9",
+        "2",
+        "6"
+      ],
+      "answer": 3,
+      "explanation": "由幂函数求导法则 f′(x)=2x，代入x=3得6。",
+      "sources": [
+        "sample_calculus_01"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 导数；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "calculus",
+      "questionId": "calculus_02",
+      "kind": "single",
+      "prompt": "常数函数f(x)=7的导数是什么？",
+      "options": [
+        "7",
+        "x",
+        "0",
+        "1"
+      ],
+      "answer": 2,
+      "explanation": "常数函数不随自变量变化，变化率为0。",
+      "sources": [
+        "sample_calculus_02"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 导数；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "calculus",
+      "questionId": "calculus_03",
+      "kind": "single",
+      "prompt": "sin x的导数是什么（x以弧度计）？",
+      "options": [
+        "−sin x",
+        "cos x",
+        "−cos x",
+        "sin x"
+      ],
+      "answer": 1,
+      "explanation": "三角函数求导公式为 (sin x)′=cos x。",
+      "sources": [
+        "sample_calculus_03"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 导数；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "calculus",
+      "questionId": "calculus_04",
+      "kind": "single",
+      "prompt": "cos x的导数是什么（x以弧度计）？",
+      "options": [
+        "−sin x",
+        "sin x",
+        "cos x",
+        "−cos x"
+      ],
+      "answer": 0,
+      "explanation": "三角函数求导公式为 (cos x)′=−sin x。",
+      "sources": [
+        "sample_calculus_04"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 导数；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "calculus",
+      "questionId": "calculus_05",
+      "kind": "single",
+      "prompt": "eˣ的导数是什么？",
+      "options": [
+        "xeˣ",
+        "1",
+        "ln x",
+        "eˣ"
+      ],
+      "answer": 3,
+      "explanation": "自然指数函数的导数仍为自身。",
+      "sources": [
+        "sample_calculus_05"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 导数；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "calculus",
+      "questionId": "calculus_06",
+      "kind": "single",
+      "prompt": "ln x在x>0时的导数是什么？",
+      "options": [
+        "ln x",
+        "eˣ",
+        "1/x",
+        "x"
+      ],
+      "answer": 2,
+      "explanation": "自然对数函数在正数域的导数是1/x。",
+      "sources": [
+        "sample_calculus_06"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 导数；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "calculus",
+      "questionId": "calculus_07",
+      "kind": "single",
+      "prompt": "f(x)=(3x+1)²的导数是什么？",
+      "options": [
+        "6x",
+        "6(3x+1)",
+        "2(3x+1)",
+        "3x+1"
+      ],
+      "answer": 1,
+      "explanation": "链式法则给出2(3x+1)乘内函数导数3，结果为6(3x+1)。",
+      "sources": [
+        "sample_calculus_07"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 复合函数；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "calculus",
+      "questionId": "calculus_08",
+      "kind": "single",
+      "prompt": "可导函数u、v的乘积导数是什么？",
+      "options": [
+        "u′v+uv′",
+        "u′v′",
+        "u′+v′",
+        "uv"
+      ],
+      "answer": 0,
+      "explanation": "乘积法则要求分别对两个因子求导并相加。",
+      "sources": [
+        "sample_calculus_08"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 求导法则；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "calculus",
+      "questionId": "calculus_09",
+      "kind": "single",
+      "prompt": "函数在某点可导，能推出它在该点具有什么性质？",
+      "options": [
+        "必有极值",
+        "导数必大于零",
+        "必是偶函数",
+        "连续"
+      ],
+      "answer": 3,
+      "explanation": "可导可以推出连续；连续不一定可导。",
+      "sources": [
+        "sample_calculus_09"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 连续与可导；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "calculus",
+      "questionId": "calculus_10",
+      "kind": "single",
+      "prompt": "f(x)=|x|在x=0处是否可导？",
+      "options": [
+        "可导且导数为1",
+        "不连续",
+        "不可导",
+        "可导且导数为0"
+      ],
+      "answer": 2,
+      "explanation": "左导数为−1、右导数为1，两者不同，因此不可导但连续。",
+      "sources": [
+        "sample_calculus_10"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 连续与可导；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "calculus",
+      "questionId": "calculus_11",
+      "kind": "single",
+      "prompt": "极限 lim(x→0) sin x/x 是多少（弧度制）？",
+      "options": [
+        "−1",
+        "1",
+        "0",
+        "无穷大"
+      ],
+      "answer": 1,
+      "explanation": "这是三角函数的基本极限，弧度制下极限为1。",
+      "sources": [
+        "sample_calculus_11"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 极限；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "calculus",
+      "questionId": "calculus_12",
+      "kind": "single",
+      "prompt": "极限 lim(x→0) (eˣ−1)/x 是多少？",
+      "options": [
+        "1",
+        "0",
+        "e",
+        "不存在"
+      ],
+      "answer": 0,
+      "explanation": "由eˣ在0处的导数定义，该极限等于e⁰=1。",
+      "sources": [
+        "sample_calculus_12"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 极限；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "calculus",
+      "questionId": "calculus_13",
+      "kind": "single",
+      "prompt": "极限 lim(x→∞) 1/x 是多少？",
+      "options": [
+        "1",
+        "无穷大",
+        "−1",
+        "0"
+      ],
+      "answer": 3,
+      "explanation": "分母无限增大时，正倒数趋于0。",
+      "sources": [
+        "sample_calculus_13"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 极限；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "calculus",
+      "questionId": "calculus_14",
+      "kind": "single",
+      "prompt": "数列aₙ=(−1)ⁿ是否收敛？",
+      "options": [
+        "收敛到1",
+        "收敛到−1",
+        "不收敛",
+        "收敛到0"
+      ],
+      "answer": 2,
+      "explanation": "奇数项与偶数项分别为−1和1，子列极限不同，所以不收敛。",
+      "sources": [
+        "sample_calculus_14"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 数列；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "calculus",
+      "questionId": "calculus_15",
+      "kind": "single",
+      "prompt": "f(x)=x³在整个实数轴上的单调性是什么？",
+      "options": [
+        "常数",
+        "严格递增",
+        "严格递减",
+        "先增后减"
+      ],
+      "answer": 1,
+      "explanation": "若x₁<x₂则x₁³<x₂³，导数3x²虽在0处为0，函数仍严格递增。",
+      "sources": [
+        "sample_calculus_15"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 单调性；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "calculus",
+      "questionId": "calculus_16",
+      "kind": "single",
+      "prompt": "f(x)=x²在x=0处取得什么？",
+      "options": [
+        "极小值",
+        "极大值",
+        "无极值",
+        "间断点"
+      ],
+      "answer": 0,
+      "explanation": "x²≥0，且在0处取0，因此0是极小值点也是全局最小值点。",
+      "sources": [
+        "sample_calculus_16"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 极值；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "calculus",
+      "questionId": "calculus_17",
+      "kind": "single",
+      "prompt": "f′(x₀)=0能否单独保证x₀是极值点？",
+      "options": [
+        "能保证极大值",
+        "能保证极小值",
+        "能保证间断",
+        "不能"
+      ],
+      "answer": 3,
+      "explanation": "例如f(x)=x³在0处导数为0，但函数在两侧持续递增，没有极值。",
+      "sources": [
+        "sample_calculus_17"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 极值；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "calculus",
+      "questionId": "calculus_18",
+      "kind": "single",
+      "prompt": "若区间内f′(x)>0，函数在该区间通常满足什么？",
+      "options": [
+        "恒为0",
+        "必有最大值",
+        "严格递增",
+        "严格递减"
+      ],
+      "answer": 2,
+      "explanation": "由拉格朗日中值定理，任意两点差商为某点正导数，故严格递增。",
+      "sources": [
+        "sample_calculus_18"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 中值定理；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "calculus",
+      "questionId": "calculus_19",
+      "kind": "single",
+      "prompt": "拉格朗日中值定理要求函数在闭区间上如何？",
+      "options": [
+        "必须为多项式",
+        "连续，且在开区间内可导",
+        "仅有界",
+        "仅在端点可导"
+      ],
+      "answer": 1,
+      "explanation": "中值定理的基本条件是闭区间连续、开区间可导。",
+      "sources": [
+        "sample_calculus_19"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 中值定理；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "calculus",
+      "questionId": "calculus_20",
+      "kind": "single",
+      "prompt": "∫x dx的不定积分是什么？",
+      "options": [
+        "x²/2+C",
+        "x²+C",
+        "1+C",
+        "ln x+C"
+      ],
+      "answer": 0,
+      "explanation": "对x²/2求导得到x，C为任意常数。",
+      "sources": [
+        "sample_calculus_20"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 不定积分；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "calculus",
+      "questionId": "calculus_21",
+      "kind": "single",
+      "prompt": "∫1/x dx（x≠0）是什么？",
+      "options": [
+        "x²/2+C",
+        "1/x²+C",
+        "eˣ+C",
+        "ln|x|+C"
+      ],
+      "answer": 3,
+      "explanation": "在不跨越0的区间上，ln|x|的导数为1/x。",
+      "sources": [
+        "sample_calculus_21"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 不定积分；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "calculus",
+      "questionId": "calculus_22",
+      "kind": "single",
+      "prompt": "∫cos x dx是什么？",
+      "options": [
+        "cos x+C",
+        "−cos x+C",
+        "sin x+C",
+        "−sin x+C"
+      ],
+      "answer": 2,
+      "explanation": "sin x的导数是cos x。",
+      "sources": [
+        "sample_calculus_22"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 不定积分；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "calculus",
+      "questionId": "calculus_23",
+      "kind": "single",
+      "prompt": "定积分∫₀¹ x dx是多少？",
+      "options": [
+        "2",
+        "1/2",
+        "1",
+        "0"
+      ],
+      "answer": 1,
+      "explanation": "原函数为x²/2，代入上下限得1/2。",
+      "sources": [
+        "sample_calculus_23"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 定积分；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "calculus",
+      "questionId": "calculus_24",
+      "kind": "single",
+      "prompt": "定积分∫₀² 3 dx是多少？",
+      "options": [
+        "6",
+        "3",
+        "2",
+        "0"
+      ],
+      "answer": 0,
+      "explanation": "常数函数积分等于矩形面积，3×(2−0)=6。",
+      "sources": [
+        "sample_calculus_24"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 定积分；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "calculus",
+      "questionId": "calculus_25",
+      "kind": "single",
+      "prompt": "连续奇函数在对称区间[−a,a]上的积分是多少？",
+      "options": [
+        "必为正数",
+        "必为负数",
+        "2a",
+        "0"
+      ],
+      "answer": 3,
+      "explanation": "奇函数满足f(−x)=−f(x)，对称部分的积分相互抵消。",
+      "sources": [
+        "sample_calculus_25"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 积分性质；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "calculus",
+      "questionId": "calculus_26",
+      "kind": "single",
+      "prompt": "连续偶函数在[−a,a]上的积分等于什么？",
+      "options": [
+        "∫₀ᵃ f(x)dx",
+        "−2∫₀ᵃ f(x)dx",
+        "2∫₀ᵃ f(x)dx",
+        "0"
+      ],
+      "answer": 2,
+      "explanation": "偶函数两侧对称，左右半区间积分相同。",
+      "sources": [
+        "sample_calculus_26"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 积分性质；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "calculus",
+      "questionId": "calculus_27",
+      "kind": "single",
+      "prompt": "交换定积分上下限后，积分值如何变化？",
+      "options": [
+        "取平方",
+        "变号",
+        "不变",
+        "变为0"
+      ],
+      "answer": 1,
+      "explanation": "定积分的有向性给出∫ᵇₐ f=−∫ᵃᵦ f。",
+      "sources": [
+        "sample_calculus_27"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 积分性质；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "calculus",
+      "questionId": "calculus_28",
+      "kind": "single",
+      "prompt": "若f在[a,b]连续且非负（a<b），∫ₐᵇ f(x)dx具有什么性质？",
+      "options": [
+        "非负",
+        "必为负",
+        "必为0",
+        "必大于b−a"
+      ],
+      "answer": 0,
+      "explanation": "连续非负函数的积分非负；零函数可使积分等于0。",
+      "sources": [
+        "sample_calculus_28"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 积分性质；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "calculus",
+      "questionId": "calculus_29",
+      "kind": "single",
+      "prompt": "分部积分公式是哪一个？",
+      "options": [
+        "∫u dv=uv+∫v du",
+        "∫u dv=u/v",
+        "∫u dv=∫v du",
+        "∫u dv=uv−∫v du"
+      ],
+      "answer": 3,
+      "explanation": "分部积分由乘积微分d(uv)=u dv+v du整理得到。",
+      "sources": [
+        "sample_calculus_29"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 积分方法；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "calculus",
+      "questionId": "calculus_30",
+      "kind": "single",
+      "prompt": "计算∫2x cos(x²)dx可令哪个变量换元？",
+      "options": [
+        "u=x+2",
+        "u=1/x",
+        "u=x²",
+        "u=cos x"
+      ],
+      "answer": 2,
+      "explanation": "令u=x²则du=2x dx，积分化为∫cos u du。",
+      "sources": [
+        "sample_calculus_30"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 积分方法；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "calculus",
+      "questionId": "calculus_31",
+      "kind": "single",
+      "prompt": "几何级数∑ₙ₌₀∞(1/2)ⁿ的和是多少？",
+      "options": [
+        "发散",
+        "2",
+        "1",
+        "1/2"
+      ],
+      "answer": 1,
+      "explanation": "公比绝对值小于1，几何级数和为1/(1−1/2)=2。",
+      "sources": [
+        "sample_calculus_31"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 级数；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "calculus",
+      "questionId": "calculus_32",
+      "kind": "single",
+      "prompt": "调和级数∑ₙ₌₁∞1/n是否收敛？",
+      "options": [
+        "发散",
+        "收敛到1",
+        "收敛到2",
+        "收敛到0"
+      ],
+      "answer": 0,
+      "explanation": "调和级数虽各项趋于0，但部分和无上界，可由分组法证明发散。",
+      "sources": [
+        "sample_calculus_32"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 级数；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "calculus",
+      "questionId": "calculus_33",
+      "kind": "single",
+      "prompt": "无穷级数收敛时，其一般项必满足什么？",
+      "options": [
+        "恒等于0",
+        "必为正",
+        "单调递增",
+        "趋于0"
+      ],
+      "answer": 3,
+      "explanation": "若部分和收敛，则相邻部分和之差即一般项趋于0；该条件仅是必要条件。",
+      "sources": [
+        "sample_calculus_33"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 级数；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "calculus",
+      "questionId": "calculus_34",
+      "kind": "single",
+      "prompt": "函数eˣ在0点的一阶泰勒近似是什么？",
+      "options": [
+        "1−x",
+        "x²",
+        "1+x",
+        "x"
+      ],
+      "answer": 2,
+      "explanation": "f(0)=1、f′(0)=1，因此一阶展开为1+x。",
+      "sources": [
+        "sample_calculus_34"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 泰勒展开；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "calculus",
+      "questionId": "calculus_35",
+      "kind": "single",
+      "prompt": "函数sin x在0附近的最低阶非零近似是什么？",
+      "options": [
+        "−x",
+        "x",
+        "1",
+        "x²"
+      ],
+      "answer": 1,
+      "explanation": "sin0=0、导数cos0=1，所以sin x=x+高阶项。",
+      "sources": [
+        "sample_calculus_35"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 泰勒展开；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "calculus",
+      "questionId": "calculus_36",
+      "kind": "single",
+      "prompt": "二元函数f(x,y)=x²+y²对x的偏导是什么？",
+      "options": [
+        "2x",
+        "2y",
+        "2x+2y",
+        "x²"
+      ],
+      "answer": 0,
+      "explanation": "求x偏导时把y视为常量，因此结果为2x。",
+      "sources": [
+        "sample_calculus_36"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 多元函数；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "calculus",
+      "questionId": "calculus_37",
+      "kind": "single",
+      "prompt": "f(x,y)=xy的梯度是什么？",
+      "options": [
+        "(x,y)",
+        "(1,1)",
+        "(xy,xy)",
+        "(y,x)"
+      ],
+      "answer": 3,
+      "explanation": "梯度由偏导组成，∂f/∂x=y，∂f/∂y=x。",
+      "sources": [
+        "sample_calculus_37"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 多元函数；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "calculus",
+      "questionId": "calculus_38",
+      "kind": "single",
+      "prompt": "在可微点，梯度指向函数怎样的方向？",
+      "options": [
+        "等值线切线方向",
+        "任意方向都相同",
+        "局部上升最快方向",
+        "下降最快方向"
+      ],
+      "answer": 2,
+      "explanation": "单位方向导数为梯度与单位方向的点积，沿梯度方向最大。",
+      "sources": [
+        "sample_calculus_38"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 多元函数；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "calculus",
+      "questionId": "calculus_39",
+      "kind": "single",
+      "prompt": "微分方程y′=y且y(0)=1的解是什么？",
+      "options": [
+        "y=−eˣ",
+        "y=eˣ",
+        "y=x",
+        "y=1"
+      ],
+      "answer": 1,
+      "explanation": "eˣ的导数等于自身，并且在0点值为1，满足微分方程及初值。",
+      "sources": [
+        "sample_calculus_39"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 微分方程；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "calculus",
+      "questionId": "calculus_40",
+      "kind": "single",
+      "prompt": "实数范围内，函数1/x在哪一点无定义？",
+      "options": [
+        "x=0",
+        "x=1",
+        "x=−1",
+        "x=2"
+      ],
+      "answer": 0,
+      "explanation": "分母不能为0，所以定义域为所有非零实数。",
+      "sources": [
+        "sample_calculus_40"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 函数定义域；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "programming",
+      "questionId": "programming_01",
+      "kind": "single",
+      "prompt": "程序中变量的主要用途是什么？",
+      "options": [
+        "替代所有注释",
+        "自动避免错误",
+        "只保存图片",
+        "用名称引用可参与计算的数据"
+      ],
+      "answer": 3,
+      "explanation": "变量把名称和数据关联起来，便于程序读取和更新数据。",
+      "sources": [
+        "sample_programming_01"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 变量；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "programming",
+      "questionId": "programming_02",
+      "kind": "single",
+      "prompt": "Python表达式3+2*4的值是多少？",
+      "options": [
+        "14",
+        "24",
+        "11",
+        "20"
+      ],
+      "answer": 2,
+      "explanation": "乘法优先于加法，先算2×4=8，再加3得11。",
+      "sources": [
+        "sample_programming_02"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 运算符；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "programming",
+      "questionId": "programming_03",
+      "kind": "single",
+      "prompt": "Python中7//2的结果是什么？",
+      "options": [
+        "1",
+        "3",
+        "3.5",
+        "4"
+      ],
+      "answer": 1,
+      "explanation": "//表示向下取整除法，7/2=3.5向下取整为3。",
+      "sources": [
+        "sample_programming_03"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 运算符；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "programming",
+      "questionId": "programming_04",
+      "kind": "single",
+      "prompt": "Python中7%3的结果是什么？",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "0"
+      ],
+      "answer": 0,
+      "explanation": "余数运算满足7=2×3+1，所以7%3=1。",
+      "sources": [
+        "sample_programming_04"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 运算符；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "programming",
+      "questionId": "programming_05",
+      "kind": "single",
+      "prompt": "Python中2**3表示什么？",
+      "options": [
+        "2乘3，值为6",
+        "2除3",
+        "字符串23",
+        "2的3次幂，值为8"
+      ],
+      "answer": 3,
+      "explanation": "**是幂运算符，2**3=8。",
+      "sources": [
+        "sample_programming_05"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 运算符；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "programming",
+      "questionId": "programming_06",
+      "kind": "single",
+      "prompt": "Python中判断两个值是否相等通常使用哪个运算符？",
+      "options": [
+        "!=",
+        "<=",
+        "==",
+        "="
+      ],
+      "answer": 2,
+      "explanation": "==用于相等比较；=是赋值语句中的符号。",
+      "sources": [
+        "sample_programming_06"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 比较；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "programming",
+      "questionId": "programming_07",
+      "kind": "single",
+      "prompt": "Python中not True的结果是什么？",
+      "options": [
+        "None",
+        "False",
+        "True",
+        "0.5"
+      ],
+      "answer": 1,
+      "explanation": "not是逻辑非，布尔真取反得到布尔假。",
+      "sources": [
+        "sample_programming_07"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 布尔逻辑；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "programming",
+      "questionId": "programming_08",
+      "kind": "single",
+      "prompt": "Python中True and False的结果是什么？",
+      "options": [
+        "False",
+        "True",
+        "None",
+        "2"
+      ],
+      "answer": 0,
+      "explanation": "and要求两个布尔条件都为真，这里第二个条件为假。",
+      "sources": [
+        "sample_programming_08"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 布尔逻辑；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "programming",
+      "questionId": "programming_09",
+      "kind": "single",
+      "prompt": "Python中False or True的结果是什么？",
+      "options": [
+        "False",
+        "None",
+        "0",
+        "True"
+      ],
+      "answer": 3,
+      "explanation": "or在布尔输入中，只要至少一个条件为真，结果就为真。",
+      "sources": [
+        "sample_programming_09"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 布尔逻辑；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "programming",
+      "questionId": "programming_10",
+      "kind": "single",
+      "prompt": "Python列表a=[10,20,30]，a[0]是多少？",
+      "options": [
+        "30",
+        "0",
+        "10",
+        "20"
+      ],
+      "answer": 2,
+      "explanation": "Python序列从索引0开始，第一个元素为10。",
+      "sources": [
+        "sample_programming_10"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 序列；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "programming",
+      "questionId": "programming_11",
+      "kind": "single",
+      "prompt": "Python列表a=[10,20,30]，a[-1]是多少？",
+      "options": [
+        "−1",
+        "30",
+        "10",
+        "20"
+      ],
+      "answer": 1,
+      "explanation": "负索引−1表示序列最后一个元素。",
+      "sources": [
+        "sample_programming_11"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 序列；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "programming",
+      "questionId": "programming_12",
+      "kind": "single",
+      "prompt": "Python中len([1,2,3])的值是多少？",
+      "options": [
+        "3",
+        "2",
+        "1",
+        "6"
+      ],
+      "answer": 0,
+      "explanation": "len返回容器中的元素个数，这里有3个元素。",
+      "sources": [
+        "sample_programming_12"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 序列；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "programming",
+      "questionId": "programming_13",
+      "kind": "single",
+      "prompt": "Python列表[0,1,2,3,4]的切片[1:3]是什么？",
+      "options": [
+        "[1,2,3]",
+        "[0,1,2]",
+        "[3,4]",
+        "[1,2]"
+      ],
+      "answer": 3,
+      "explanation": "切片起点包含、终点不包含，因此取索引1和2。",
+      "sources": [
+        "sample_programming_13"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 序列；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "programming",
+      "questionId": "programming_14",
+      "kind": "single",
+      "prompt": "Python中list(range(3))的值是什么？",
+      "options": [
+        "[0,1,2,3]",
+        "[3]",
+        "[0,1,2]",
+        "[1,2,3]"
+      ],
+      "answer": 2,
+      "explanation": "range(3)从0开始，终点3不包含。",
+      "sources": [
+        "sample_programming_14"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 循环；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "programming",
+      "questionId": "programming_15",
+      "kind": "single",
+      "prompt": "for循环中break的作用是什么？",
+      "options": [
+        "退出所有嵌套循环",
+        "立即退出最近的一层循环",
+        "跳过整个程序",
+        "仅跳过本次迭代"
+      ],
+      "answer": 1,
+      "explanation": "break终止它所在的最近循环，之后继续执行循环后的语句。",
+      "sources": [
+        "sample_programming_15"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 循环；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "programming",
+      "questionId": "programming_16",
+      "kind": "single",
+      "prompt": "for循环中continue的作用是什么？",
+      "options": [
+        "结束当前迭代，进入下一次迭代",
+        "终止函数",
+        "终止所有循环",
+        "重新启动程序"
+      ],
+      "answer": 0,
+      "explanation": "continue跳过本次迭代余下部分，继续最近循环的下一次迭代。",
+      "sources": [
+        "sample_programming_16"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 循环；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "programming",
+      "questionId": "programming_17",
+      "kind": "single",
+      "prompt": "循环缺少正确终止条件可能导致什么？",
+      "options": [
+        "自动提高效率",
+        "必定编译失败",
+        "必定输出0",
+        "无限循环"
+      ],
+      "answer": 3,
+      "explanation": "当循环条件一直为真且没有break等退出途径时，会无限循环。",
+      "sources": [
+        "sample_programming_17"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 循环；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "programming",
+      "questionId": "programming_18",
+      "kind": "single",
+      "prompt": "Python函数中的return主要做什么？",
+      "options": [
+        "重新调用自身",
+        "声明循环",
+        "结束函数并返回结果",
+        "仅显示文字"
+      ],
+      "answer": 2,
+      "explanation": "return把控制权交回调用者，可以携带返回值。",
+      "sources": [
+        "sample_programming_18"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 函数；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "programming",
+      "questionId": "programming_19",
+      "kind": "single",
+      "prompt": "Python函数没有执行带值return时，默认返回什么？",
+      "options": [
+        "空字符串",
+        "None",
+        "0",
+        "False"
+      ],
+      "answer": 1,
+      "explanation": "函数到达末尾或执行不带表达式的return时，返回None。",
+      "sources": [
+        "sample_programming_19"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 函数；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "programming",
+      "questionId": "programming_20",
+      "kind": "single",
+      "prompt": "递归函数为什么通常需要基本情况？",
+      "options": [
+        "在有限步骤内停止递归",
+        "让函数不能调用自己",
+        "自动加速所有输入",
+        "消除全部内存使用"
+      ],
+      "answer": 0,
+      "explanation": "基本情况直接给出结果；配合问题规模缩小，递归才能终止。",
+      "sources": [
+        "sample_programming_20"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 递归；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "programming",
+      "questionId": "programming_21",
+      "kind": "single",
+      "prompt": "Python中字符串是否可以通过索引直接修改某个字符？",
+      "options": [
+        "可以，始终原地修改",
+        "只能修改首字符",
+        "只能修改数字字符",
+        "不可以，字符串不可变"
+      ],
+      "answer": 3,
+      "explanation": "str是不可变序列，单字符索引赋值会报错，应构造新字符串。",
+      "sources": [
+        "sample_programming_21"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 字符串；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "programming",
+      "questionId": "programming_22",
+      "kind": "single",
+      "prompt": "Python中\"ab\"+\"cd\"的结果是什么？",
+      "options": [
+        "\"acbd\"",
+        "\"ab+cd\"",
+        "\"abcd\"",
+        "\"ab cd\""
+      ],
+      "answer": 2,
+      "explanation": "字符串的+运算连接两个字符串，不自动增加空格。",
+      "sources": [
+        "sample_programming_22"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 字符串；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "programming",
+      "questionId": "programming_23",
+      "kind": "single",
+      "prompt": "Python字典的主要访问方式是什么？",
+      "options": [
+        "只能保存一种固定类型",
+        "通过键查找关联的值",
+        "只能按数值下标",
+        "只能顺序读取"
+      ],
+      "answer": 1,
+      "explanation": "字典保存键值映射，可以按键查询对应的值。",
+      "sources": [
+        "sample_programming_23"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 映射；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "programming",
+      "questionId": "programming_24",
+      "kind": "single",
+      "prompt": "Python中集合set主要具有哪种性质？",
+      "options": [
+        "元素不重复",
+        "元素必须按插入顺序显示",
+        "允许相同元素无限重复",
+        "只能存放字符串"
+      ],
+      "answer": 0,
+      "explanation": "集合存储互异元素，不保证适合作为有序序列使用。",
+      "sources": [
+        "sample_programming_24"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 集合；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "programming",
+      "questionId": "programming_25",
+      "kind": "single",
+      "prompt": "Python中a=[1]; b=a; b.append(2)后，a是什么？",
+      "options": [
+        "[1]",
+        "[2]",
+        "[]",
+        "[1,2]"
+      ],
+      "answer": 3,
+      "explanation": "a与b引用同一个列表，对b的原地修改会通过a看到。",
+      "sources": [
+        "sample_programming_25"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 对象与引用；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "programming",
+      "questionId": "programming_26",
+      "kind": "single",
+      "prompt": "Python中要避免列表浅层共享，可对纯整数列表使用什么？",
+      "options": [
+        "b=(a)",
+        "b=id(a)",
+        "b=a.copy()",
+        "b=a"
+      ],
+      "answer": 2,
+      "explanation": "a.copy()创建新的外层列表；对于纯整数元素足以独立修改列表结构。",
+      "sources": [
+        "sample_programming_26"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 对象与引用；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "programming",
+      "questionId": "programming_27",
+      "kind": "single",
+      "prompt": "把文本\"12\"转换为整数，Python中使用什么？",
+      "options": [
+        "list(\"12\")",
+        "int(\"12\")",
+        "str(\"12\")",
+        "len(\"12\")"
+      ],
+      "answer": 1,
+      "explanation": "int可以解析有效的整数字符串，得到整数12。",
+      "sources": [
+        "sample_programming_27"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 类型转换；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "programming",
+      "questionId": "programming_28",
+      "kind": "single",
+      "prompt": "Python执行int(\"abc\")会怎样？",
+      "options": [
+        "抛出ValueError",
+        "得到0",
+        "得到None",
+        "得到字符串abc"
+      ],
+      "answer": 0,
+      "explanation": "abc不是合法整数文本，int转换会抛出ValueError。",
+      "sources": [
+        "sample_programming_28"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 异常；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "programming",
+      "questionId": "programming_29",
+      "kind": "single",
+      "prompt": "异常处理中finally代码块通常在何时执行？",
+      "options": [
+        "只在没有异常时",
+        "只在异常发生时",
+        "只在循环结束时",
+        "无论try是否正常结束，都用于清理"
+      ],
+      "answer": 3,
+      "explanation": "finally用于释放资源等清理动作；常规控制流离开try时都会执行。",
+      "sources": [
+        "sample_programming_29"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 异常；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "programming",
+      "questionId": "programming_30",
+      "kind": "single",
+      "prompt": "读取用户输入后执行数据库查询，应优先采用哪种方式？",
+      "options": [
+        "把输入作为代码执行",
+        "去掉空格后拼接",
+        "参数化查询",
+        "直接拼接成SQL"
+      ],
+      "answer": 2,
+      "explanation": "参数化查询分离SQL结构与数据，降低注入风险。",
+      "sources": [
+        "sample_programming_30"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 安全输入；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "programming",
+      "questionId": "programming_31",
+      "kind": "single",
+      "prompt": "对未知来源文本使用eval有什么主要风险？",
+      "options": [
+        "必定只返回数字",
+        "执行不可信代码",
+        "只会自动压缩文本",
+        "保证结果正确"
+      ],
+      "answer": 1,
+      "explanation": "eval会按代码解释表达式，不能直接用于不可信输入。",
+      "sources": [
+        "sample_programming_31"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 安全输入；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "programming",
+      "questionId": "programming_32",
+      "kind": "single",
+      "prompt": "升序数组中二分查找每次主要排除多少候选范围？",
+      "options": [
+        "约一半",
+        "固定一个",
+        "全部",
+        "随机比例"
+      ],
+      "answer": 0,
+      "explanation": "比较中间元素后保留相应一半区间，前提是序列有序。",
+      "sources": [
+        "sample_programming_32"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 查找；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "programming",
+      "questionId": "programming_33",
+      "kind": "single",
+      "prompt": "对n个元素做一次完整线性扫描，时间复杂度通常是什么？",
+      "options": [
+        "O(1)",
+        "O(log n)",
+        "O(n²)",
+        "O(n)"
+      ],
+      "answer": 3,
+      "explanation": "每个元素至多处理常数次，总步骤与n成正比。",
+      "sources": [
+        "sample_programming_33"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 复杂度；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "programming",
+      "questionId": "programming_34",
+      "kind": "single",
+      "prompt": "两个各执行n次的完整嵌套循环，时间复杂度通常是什么？",
+      "options": [
+        "O(log n)",
+        "O(1)",
+        "O(n²)",
+        "O(n)"
+      ],
+      "answer": 2,
+      "explanation": "外层n次，每次内层n次，总执行次数n×n。",
+      "sources": [
+        "sample_programming_34"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 复杂度；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "programming",
+      "questionId": "programming_35",
+      "kind": "single",
+      "prompt": "先进先出对应哪种数据结构？",
+      "options": [
+        "集合",
+        "队列",
+        "栈",
+        "二叉搜索树"
+      ],
+      "answer": 1,
+      "explanation": "队列按进入先后取出，称FIFO；栈为后进先出。",
+      "sources": [
+        "sample_programming_35"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 数据结构；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "programming",
+      "questionId": "programming_36",
+      "kind": "single",
+      "prompt": "后进先出对应哪种数据结构？",
+      "options": [
+        "栈",
+        "队列",
+        "数组排序",
+        "哈希映射"
+      ],
+      "answer": 0,
+      "explanation": "栈从同一端压入和弹出，最后压入的元素先弹出。",
+      "sources": [
+        "sample_programming_36"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 数据结构；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "programming",
+      "questionId": "programming_37",
+      "kind": "single",
+      "prompt": "单元测试中断言的主要作用是什么？",
+      "options": [
+        "替代所有实现",
+        "只打印运行时间",
+        "自动证明程序无缺陷",
+        "核对实际结果是否满足预期条件"
+      ],
+      "answer": 3,
+      "explanation": "断言明确表达期望，失败时帮助发现行为与约定不符。",
+      "sources": [
+        "sample_programming_37"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 测试；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "programming",
+      "questionId": "programming_38",
+      "kind": "single",
+      "prompt": "文件写入后及时关闭的主要原因是什么？",
+      "options": [
+        "让文件自动加密",
+        "防止文件有名称",
+        "释放句柄并完成缓冲写入",
+        "保证任意代码无错误"
+      ],
+      "answer": 2,
+      "explanation": "关闭文件释放系统资源，并刷新常规写入缓冲；持久化要求还需按场景考虑同步。",
+      "sources": [
+        "sample_programming_38"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 文件；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "programming",
+      "questionId": "programming_39",
+      "kind": "single",
+      "prompt": "UTF-8主要用于什么？",
+      "options": [
+        "给数据自动排序",
+        "把Unicode字符编码为字节",
+        "给图片裁剪",
+        "保证密码安全"
+      ],
+      "answer": 1,
+      "explanation": "UTF-8是一种Unicode字符编码，不是加密算法。",
+      "sources": [
+        "sample_programming_39"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 编码；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    },
+    {
+      "courseId": "programming",
+      "questionId": "programming_40",
+      "kind": "single",
+      "prompt": "版本控制系统中的commit主要记录什么？",
+      "options": [
+        "一组可追溯的项目变更及说明",
+        "自动部署到所有用户",
+        "删除全部旧版本",
+        "只保存运行截图"
+      ],
+      "answer": 0,
+      "explanation": "提交将选定变更形成版本记录，并配合说明帮助追踪原因。",
+      "sources": [
+        "sample_programming_40"
+      ],
+      "version": 1,
+      "reviewed": true,
+      "sourceNote": "项目自编示例讲义 / 工程实践；解析即完整依据，非真实录音或模型结果",
+      "reviewStatus": "example_internal_checked_pending_owner_review"
+    }
+  ]
+}
