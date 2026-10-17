@@ -1,0 +1,6 @@
+.local/
+artifacts/
+**/dist/
+node_modules/
+shared/openapi.json
+godot/gen/

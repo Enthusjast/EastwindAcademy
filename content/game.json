@@ -1,31 +1,305 @@
 {
- "schemaVersion":1,
- "characters":[
-  {"characterId":"notekeeper","name":"笔记员","quality":"blue","hp":120,"attack":24,"defense":10,"skillId":"notes","spriteId":"notekeeper_sprite","posterId":"notekeeper_poster"},
-  {"characterId":"swordsman","name":"算式剑士","quality":"blue","hp":120,"attack":24,"defense":10,"skillId":"formula","spriteId":"swordsman_sprite","posterId":"swordsman_poster"},
-  {"characterId":"assistant","name":"实验助手","quality":"blue","hp":120,"attack":24,"defense":10,"skillId":"experiment","spriteId":"assistant_sprite","posterId":"assistant_poster"},
-  {"characterId":"researcher","name":"白板研究员","quality":"purple","hp":126,"attack":25,"defense":10,"skillId":"deduction","spriteId":"researcher_sprite","posterId":"researcher_poster"},
-  {"characterId":"observer","name":"星图观测员","quality":"purple","hp":126,"attack":25,"defense":10,"skillId":"barrier","spriteId":"observer_sprite","posterId":"observer_poster"},
-  {"characterId":"eastwind","name":"东风引路人","quality":"gold","hp":132,"attack":26,"defense":11,"skillId":"eastwind","spriteId":"eastwind_sprite","posterId":"eastwind_poster"}
- ],
- "skills":[
-  {"skillId":"notes","cooldown":2,"effects":[{"type":"damage","multiplier":1.6}]},
-  {"skillId":"formula","cooldown":2,"effects":[{"type":"damage","multiplier":1.6}]},
-  {"skillId":"experiment","cooldown":2,"effects":[{"type":"damage","multiplier":1.6}]},
-  {"skillId":"deduction","cooldown":2,"effects":[{"type":"damage","multiplier":1.8}]},
-  {"skillId":"barrier","cooldown":2,"effects":[{"type":"shield","amount":18}]},
-  {"skillId":"eastwind","cooldown":2,"effects":[{"type":"damage","multiplier":1.8},{"type":"heal","amount":12}]}
- ],
- "courses":[{"courseId":"physics","name":"大学物理","buildingId":"first_building"},{"courseId":"calculus","name":"高等数学","buildingId":"building_a"},{"courseId":"programming","name":"程序设计","buildingId":"building_b"}],
- "places":[
-  {"placeId":"first_building","name":"第一教学楼","x":320,"y":256,"width":288,"height":192,"entranceX":464,"entranceY":480,"kind":"course","courseId":"physics","eventId":"pendulum"},
-  {"placeId":"building_a","name":"教学楼 A（暂名）","x":896,"y":224,"width":256,"height":192,"entranceX":1024,"entranceY":448,"kind":"course","courseId":"calculus"},
-  {"placeId":"building_b","name":"教学楼 B（暂名）","x":1408,"y":256,"width":288,"height":192,"entranceX":1552,"entranceY":480,"kind":"course","courseId":"programming"},
-  {"placeId":"feixi","name":"肥西路","x":128,"y":800,"width":192,"height":160,"entranceX":352,"entranceY":992,"kind":"gacha"},
-  {"placeId":"tunnel","name":"东区与中区连接隧道","x":832,"y":736,"width":320,"height":160,"entranceX":992,"entranceY":928,"kind":"tunnel","eventId":"tunnel"},
-  {"placeId":"youth","name":"少年班学院楼","x":1440,"y":800,"width":288,"height":192,"entranceX":1552,"entranceY":1024,"kind":"dialogue","eventId":"youth"},
-  {"placeId":"dragon","name":"恶龙挑战（虚构）","x":864,"y":1216,"width":256,"height":160,"entranceX":992,"entranceY":1184,"kind":"battle"}
- ],
- "audio":{"schoolSong":null,"status":"校歌音源待配置"},
- "temporary":true
+  "schemaVersion": 1,
+  "characters": [
+    {
+      "characterId": "notekeeper",
+      "name": "笔记员",
+      "quality": "blue",
+      "hp": 120,
+      "attack": 24,
+      "defense": 10,
+      "skillId": "notes",
+      "spriteId": "notekeeper_sprite",
+      "posterId": "notekeeper_poster",
+      "growth": {
+        "hp": 8,
+        "attack": 2,
+        "defense": 1
+      }
+    },
+    {
+      "characterId": "swordsman",
+      "name": "算式剑士",
+      "quality": "blue",
+      "hp": 120,
+      "attack": 24,
+      "defense": 10,
+      "skillId": "formula",
+      "spriteId": "swordsman_sprite",
+      "posterId": "swordsman_poster",
+      "growth": {
+        "hp": 8,
+        "attack": 2,
+        "defense": 1
+      }
+    },
+    {
+      "characterId": "assistant",
+      "name": "实验助手",
+      "quality": "blue",
+      "hp": 120,
+      "attack": 24,
+      "defense": 10,
+      "skillId": "experiment",
+      "spriteId": "assistant_sprite",
+      "posterId": "assistant_poster",
+      "growth": {
+        "hp": 8,
+        "attack": 2,
+        "defense": 1
+      }
+    },
+    {
+      "characterId": "researcher",
+      "name": "白板研究员",
+      "quality": "purple",
+      "hp": 126,
+      "attack": 25,
+      "defense": 10,
+      "skillId": "deduction",
+      "spriteId": "researcher_sprite",
+      "posterId": "researcher_poster",
+      "growth": {
+        "hp": 8,
+        "attack": 2,
+        "defense": 1
+      }
+    },
+    {
+      "characterId": "observer",
+      "name": "星图观测员",
+      "quality": "purple",
+      "hp": 126,
+      "attack": 25,
+      "defense": 10,
+      "skillId": "barrier",
+      "spriteId": "observer_sprite",
+      "posterId": "observer_poster",
+      "growth": {
+        "hp": 8,
+        "attack": 2,
+        "defense": 1
+      }
+    },
+    {
+      "characterId": "eastwind",
+      "name": "东风引路人",
+      "quality": "gold",
+      "hp": 132,
+      "attack": 26,
+      "defense": 11,
+      "skillId": "eastwind",
+      "spriteId": "eastwind_sprite",
+      "posterId": "eastwind_poster",
+      "growth": {
+        "hp": 8,
+        "attack": 2,
+        "defense": 1
+      }
+    }
+  ],
+  "skills": [
+    {
+      "skillId": "notes",
+      "cooldown": 2,
+      "effects": [
+        {
+          "type": "damage",
+          "multiplier": 1.6
+        }
+      ]
+    },
+    {
+      "skillId": "formula",
+      "cooldown": 2,
+      "effects": [
+        {
+          "type": "damage",
+          "multiplier": 1.6
+        }
+      ]
+    },
+    {
+      "skillId": "experiment",
+      "cooldown": 2,
+      "effects": [
+        {
+          "type": "damage",
+          "multiplier": 1.6
+        }
+      ]
+    },
+    {
+      "skillId": "deduction",
+      "cooldown": 2,
+      "effects": [
+        {
+          "type": "damage",
+          "multiplier": 1.8
+        }
+      ]
+    },
+    {
+      "skillId": "barrier",
+      "cooldown": 2,
+      "effects": [
+        {
+          "type": "shield",
+          "amount": 18
+        }
+      ]
+    },
+    {
+      "skillId": "eastwind",
+      "cooldown": 2,
+      "effects": [
+        {
+          "type": "damage",
+          "multiplier": 1.8
+        },
+        {
+          "type": "heal",
+          "amount": 12
+        }
+      ]
+    }
+  ],
+  "courses": [
+    {
+      "courseId": "physics",
+      "name": "大学物理",
+      "buildingId": "first_building"
+    },
+    {
+      "courseId": "calculus",
+      "name": "高等数学",
+      "buildingId": "building_a"
+    },
+    {
+      "courseId": "programming",
+      "name": "程序设计",
+      "buildingId": "building_b"
+    }
+  ],
+  "places": [
+    {
+      "placeId": "first_building",
+      "name": "第一教学楼",
+      "x": 320,
+      "y": 256,
+      "width": 288,
+      "height": 192,
+      "entranceX": 464,
+      "entranceY": 480,
+      "kind": "course",
+      "courseId": "physics",
+      "eventId": "pendulum"
+    },
+    {
+      "placeId": "building_a",
+      "name": "教学楼 A（暂名）",
+      "x": 896,
+      "y": 224,
+      "width": 256,
+      "height": 192,
+      "entranceX": 1024,
+      "entranceY": 448,
+      "kind": "course",
+      "courseId": "calculus"
+    },
+    {
+      "placeId": "building_b",
+      "name": "教学楼 B（暂名）",
+      "x": 1408,
+      "y": 256,
+      "width": 288,
+      "height": 192,
+      "entranceX": 1552,
+      "entranceY": 480,
+      "kind": "course",
+      "courseId": "programming"
+    },
+    {
+      "placeId": "feixi",
+      "name": "肥西路",
+      "x": 128,
+      "y": 800,
+      "width": 192,
+      "height": 160,
+      "entranceX": 352,
+      "entranceY": 992,
+      "kind": "gacha"
+    },
+    {
+      "placeId": "tunnel",
+      "name": "东区与中区连接隧道",
+      "x": 832,
+      "y": 736,
+      "width": 320,
+      "height": 160,
+      "entranceX": 992,
+      "entranceY": 928,
+      "kind": "tunnel",
+      "eventId": "tunnel"
+    },
+    {
+      "placeId": "youth",
+      "name": "少年班学院楼",
+      "x": 1440,
+      "y": 800,
+      "width": 288,
+      "height": 192,
+      "entranceX": 1552,
+      "entranceY": 1024,
+      "kind": "dialogue",
+      "eventId": "youth"
+    },
+    {
+      "placeId": "dragon",
+      "name": "恶龙挑战（虚构）",
+      "x": 864,
+      "y": 1216,
+      "width": 256,
+      "height": 160,
+      "entranceX": 992,
+      "entranceY": 1184,
+      "kind": "battle"
+    }
+  ],
+  "audio": {
+    "schoolSong": null,
+    "status": "校歌音源待配置"
+  },
+  "temporary": true,
+  "rules": {
+    "gacha": {
+      "price": 100,
+      "probabilities": {
+        "gold": 0.02,
+        "purple": 0.18,
+        "blue": 0.8
+      },
+      "purplePity": 10,
+      "goldPity": 50
+    },
+    "dragons": {
+      "tutorial": {
+        "hp": 300,
+        "attack": 24,
+        "defense": 8
+      },
+      "standard": {
+        "hp": 600,
+        "attack": 30,
+        "defense": 10
+      }
+    },
+    "rewards": {
+      "courseStones": 50,
+      "courseXp": 20,
+      "dragonStones": 50,
+      "dragonXp": 20,
+      "onboardingStones": 1000
+    }
+  }
 }

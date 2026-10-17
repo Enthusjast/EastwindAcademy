@@ -1,0 +1,463 @@
+extends Control
+
+const Api = preload("res://scripts/api.gd")
+const AssetCache = preload("res://scripts/asset_cache.gd")
+const Campus = preload("res://world/campus.gd")
+const StudyPanel = preload("res://study/study_panel.gd")
+const EventPanel = preload("res://events/event_panel.gd")
+const BattlePanel = preload("res://combat/battle_panel.gd")
+const GachaPanel = preload("res://recruitment/gacha_panel.gd")
+var api: Node
+var assets: Node
+var content: Dictionary = {}
+var save_data: Dictionary = {}
+var reduced_motion := false
+var map: Node2D
+var hud: CanvasLayer
+var overlay: PanelContainer
+var panel_body: VBoxContainer
+var balance_label: Label
+var toast: Label
+var team_label: Label
+var study: RefCounted
+var events: RefCounted
+var combat: RefCounted
+var recruitment: RefCounted
+var settings := ConfigFile.new()
+var pending_position := Vector2.ZERO
+var save_timer: Timer
+var _refreshing := false
+var saving_position := false
+
+func _ready() -> void:
+	focus_mode = Control.FOCUS_ALL
+	var version := Engine.get_version_info()
+	if version.major != 4 or version.minor != 7:
+		push_warning("工程锁定 Godot 4.7，当前版本 " + str(version.string))
+	content = JSON.parse_string(FileAccess.get_file_as_string("res://assets/game.json"))
+	api = Api.new()
+	add_child(api)
+	api.network_changed.connect(func(value: bool): notify("当前离线：只可无奖励复习，余额与进度来自上次同步。" if value else "已恢复连接；可查询未完成操作。"))
+	settings.load("user://settings.cfg")
+	reduced_motion = bool(settings.get_value("audio", "reduced_motion", false))
+	AudioServer.set_bus_volume_db(0, linear_to_db(float(settings.get_value("audio", "volume", 0.65))))
+	_setup_inputs()
+	var theme_data := Theme.new()
+	theme_data.default_font_size = 19
+	if ResourceLoader.exists("res://assets/font.ttc"):
+		theme_data.default_font = load("res://assets/font.ttc")
+	for kind in ["Button", "LineEdit", "TextEdit", "OptionButton"]:
+		var style := StyleBoxFlat.new()
+		style.bg_color = Color("244c47") if kind == "Button" else Color("102c2b")
+		style.border_color = Color("72998a")
+		style.set_border_width_all(1)
+		style.set_corner_radius_all(5)
+		style.content_margin_left = 14
+		style.content_margin_right = 14
+		style.content_margin_top = 10
+		style.content_margin_bottom = 10
+		theme_data.set_stylebox("normal", kind, style)
+		var focus := style.duplicate()
+		focus.border_color = Color("f2cc85")
+		focus.set_border_width_all(3)
+		theme_data.set_stylebox("focus", kind, focus)
+		theme_data.set_color("font_color", kind, Color("f4eddb"))
+		theme_data.set_color("font_hover_color", kind, Color("ffe0a0"))
+	theme_data.set_color("font_color", "Label", Color("eee9db"))
+	theme_data.set_constant("separation", "VBoxContainer", 12)
+	theme_data.set_constant("separation", "HBoxContainer", 10)
+	theme = theme_data
+	hud = CanvasLayer.new()
+	add_child(hud)
+	var background := ColorRect.new()
+	background.color = Color("102c2b")
+	background.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+	add_child(background)
+	move_child(background, 0)
+	_login()
+
+func _setup_inputs() -> void:
+	var keys := {"move_left": [KEY_A, KEY_LEFT], "move_right": [KEY_D, KEY_RIGHT], "move_up": [KEY_W, KEY_UP], "move_down": [KEY_S, KEY_DOWN], "interact": [KEY_E], "back": [KEY_ESCAPE]}
+	for action in keys:
+		if not InputMap.has_action(action):
+			InputMap.add_action(action)
+		for key in keys[action]:
+			var event := InputEventKey.new()
+			event.physical_keycode = key
+			InputMap.action_add_event(action, event)
+
+func label(text: String, parent: Node) -> Label:
+	var item := Label.new()
+	item.text = text
+	item.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+	item.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	parent.add_child(item)
+	return item
+
+func button(text: String, parent: Node, callback: Callable) -> Button:
+	var item := Button.new()
+	item.text = text
+	item.custom_minimum_size.y = 44
+	item.pressed.connect(callback)
+	parent.add_child(item)
+	return item
+
+func _login() -> void:
+	for child in hud.get_children():
+		child.queue_free()
+	overlay = null
+	var center := CenterContainer.new()
+	center.theme = theme
+	center.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+	hud.add_child(center)
+	var card := PanelContainer.new()
+	card.custom_minimum_size = Vector2(500, 550)
+	var style := StyleBoxFlat.new()
+	style.bg_color = Color("173b38")
+	style.set_content_margin_all(30)
+	style.set_border_width_all(2)
+	style.border_color = Color("94b8a7")
+	card.add_theme_stylebox_override("panel", style)
+	center.add_child(card)
+	var box := VBoxContainer.new()
+	card.add_child(box)
+	var title := label("东风学园", box)
+	title.add_theme_font_size_override("font_size", 42)
+	label("EASTWIND ACADEMY   /   校园冒险", box)
+	label("从一堂课出发，探索你的校园故事。\n校园主题虚构游戏 · 非学校官方产品", box)
+	var username := LineEdit.new()
+	username.placeholder_text = "用户名（3–32字）"
+	box.add_child(username)
+	var password := LineEdit.new()
+	password.placeholder_text = "密码（至少10字）"
+	password.secret = true
+	box.add_child(password)
+	var result_label := label("登录凭据仅保留在本次运行内。", box)
+	var actions := HBoxContainer.new()
+	box.add_child(actions)
+	var auth_callback := func(operation: String):
+		result_label.text = "正在连接校园…"
+		for b in actions.get_children():
+			b.disabled = true
+		var response: Dictionary = await api.call_api(operation, {"username": username.text.strip_edges(), "password": password.text})
+		if response.ok:
+			api.token = response.data.accessToken
+			api.user_id = response.data.userId
+			await _enter_campus()
+		else:
+			result_label.text = response.error
+			for b in actions.get_children():
+				b.disabled = false
+	button("登录", actions, func(): await auth_callback.call("login"))
+	button("创建账号", actions, func(): await auth_callback.call("register"))
+	button("服务地址与设置", box, _settings)
+	username.grab_focus()
+
+func _enter_campus() -> void:
+	await api.recover_pending()
+	var response: Dictionary = await api.call_api("save")
+	if not response.ok:
+		_login()
+		return
+	save_data = response.data
+	var content_result: Dictionary = await api.call_api("content")
+	if content_result.ok:
+		content = content_result.data
+	if not is_instance_valid(assets):
+		assets = AssetCache.new(api)
+		add_child(assets)
+	await assets.refresh()
+	for child in hud.get_children():
+		child.queue_free()
+	overlay = null
+	map = Campus.new(content, Vector2(save_data.position.x, save_data.position.y))
+	add_child(map)
+	map.place_entered.connect(_place)
+	map.position_saved.connect(_position_changed)
+	map.update_events(save_data.events)
+	await _load_leader()
+	study = StudyPanel.new(self)
+	events = EventPanel.new(self)
+	combat = BattlePanel.new(self)
+	recruitment = GachaPanel.new(self)
+	_build_hud()
+	save_timer = Timer.new()
+	save_timer.wait_time = 2.0
+	save_timer.timeout.connect(_save_position)
+	add_child(save_timer)
+	save_timer.start()
+	notify("WASD / 方向键移动 · E 或点击地点交互 · Esc 返回")
+
+func _hud_style() -> StyleBoxFlat:
+	var style := StyleBoxFlat.new()
+	style.bg_color = Color("173b38")
+	style.set_content_margin_all(12)
+	return style
+
+func _build_hud() -> void:
+	var top := PanelContainer.new()
+	top.theme = theme
+	top.add_theme_stylebox_override("panel", _hud_style())
+	top.set_anchors_and_offsets_preset(Control.PRESET_TOP_WIDE)
+	top.offset_bottom = 108
+	hud.add_child(top)
+	var box := VBoxContainer.new()
+	top.add_child(box)
+	var row := HBoxContainer.new()
+	box.add_child(row)
+	label("东风学园  /  校园", row)
+	balance_label = label("星石 %d" % save_data.balance, row)
+	button("课程", row, _courses)
+	button("课堂纪要", row, func(): study.open_minutes())
+	button("角色与编队", row, _characters)
+	button("探索日志", row, _journal)
+	button("设置", row, _settings)
+	team_label = label("", box)
+	_update_hud()
+	var bottom := PanelContainer.new()
+	bottom.theme = theme
+	bottom.add_theme_stylebox_override("panel", _hud_style())
+	bottom.set_anchors_and_offsets_preset(Control.PRESET_BOTTOM_WIDE)
+	bottom.offset_top = -75
+	hud.add_child(bottom)
+	var b := VBoxContainer.new()
+	bottom.add_child(b)
+	label("简化示意地图 · 临时程序美术 · 不作真实导航", b)
+	toast = label("", b)
+
+func _update_hud() -> void:
+	if not is_instance_valid(balance_label):
+		return
+	balance_label.text = "星石 %d" % save_data.balance
+	var names: Array[String] = []
+	for cid in save_data.team:
+		for c in save_data.characters:
+			if c.characterId == cid:
+				names.append("%s Lv.%d" % [c.name, c.level])
+	var task := "探索校园，挑战恶龙"
+	if not save_data.onboarding:
+		task = "新手任务：阅读一份示例纪要并通过一次课程答题（奖励1000星石）"
+	for event in save_data.events:
+		if event.eventId == "pendulum" and event.status == "in_progress":
+			task = "第一教学楼：继续未完成的单摆实验"
+	team_label.text = "编队：%s    |    %s" % [" / ".join(names), task]
+
+func refresh_save() -> void:
+	if _refreshing:
+		return
+	_refreshing = true
+	var response: Dictionary = await api.call_api("save")
+	_refreshing = false
+	if response.ok:
+		save_data = response.data
+		_update_hud()
+		if is_instance_valid(map):
+			map.update_events(save_data.events)
+			await _load_leader()
+	else:
+		notify(response.error)
+
+func notify(text: String) -> void:
+	if is_instance_valid(toast):
+		toast.text = text
+	else:
+		print(text)
+
+func open_panel(title: String) -> VBoxContainer:
+	close_panel()
+	if is_instance_valid(map):
+		map.paused = true
+	overlay = PanelContainer.new()
+	overlay.theme = theme
+	overlay.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+	overlay.offset_left = 70
+	overlay.offset_top = 110
+	overlay.offset_right = -70
+	overlay.offset_bottom = -42
+	var style := StyleBoxFlat.new()
+	style.bg_color = Color("102e2d")
+	style.border_color = Color("94b8a7")
+	style.set_border_width_all(2)
+	style.set_content_margin_all(20)
+	overlay.add_theme_stylebox_override("panel", style)
+	hud.add_child(overlay)
+	var outer := VBoxContainer.new()
+	overlay.add_child(outer)
+	var heading := HBoxContainer.new()
+	outer.add_child(heading)
+	var title_label := label(title, heading)
+	title_label.add_theme_font_size_override("font_size", 26)
+	button("返回校园  Esc", heading, close_panel)
+	var scroll := ScrollContainer.new()
+	scroll.size_flags_vertical = Control.SIZE_EXPAND_FILL
+	outer.add_child(scroll)
+	panel_body = VBoxContainer.new()
+	panel_body.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	scroll.add_child(panel_body)
+	return panel_body
+
+func close_panel() -> void:
+	if is_instance_valid(overlay):
+		overlay.queue_free()
+	overlay = null
+	if is_instance_valid(map):
+		map.paused = false
+	grab_focus()
+
+func _place(place: Dictionary) -> void:
+	match place.kind:
+		"course":
+			if place.get("eventId", "") == "pendulum":
+				var completed := false
+				for event in save_data.events:
+					if event.eventId == "pendulum" and event.status == "completed":
+						completed = true
+				if not completed:
+					events.open("pendulum")
+					return
+			if place.get("eventId", "") == "pendulum":
+				var choices := open_panel("第一教学楼")
+				label("实验已完成。选择日常课程或无奖励实验复习。", choices)
+				button("大学物理 · 每日课程", choices, func(): study.open("physics"))
+				button("单摆实验 · 复习", choices, func(): events.open("pendulum"))
+			else:
+				study.open(place.courseId)
+		"gacha": recruitment.open()
+		"tunnel": events.open("tunnel")
+		"dialogue": events.open("youth")
+		"battle": combat.open()
+
+func _courses() -> void:
+	var box := open_panel("学习课程")
+	label("每日北京时间零点刷新；每课最多一次奖励，失败可重试。", box)
+	var response: Dictionary = await api.call_api("courses")
+	if not is_instance_valid(box):
+		return
+	if not response.ok:
+		label(response.error, box)
+		return
+	for course in response.data.courses:
+		button("%s  ·  %s  ·  游戏成绩 %s" % [course.name, "今日已通过" if course.todayCompleted else "待学习", str(course.gpa) if course.gpa != null else "待复习"], box, func():
+			if course.courseId == "physics":
+				_place({"kind":"course", "eventId":"pendulum", "courseId":"physics"})
+			else:
+				study.open(course.courseId))
+	button("单摆实验复习 / 继续", box, func(): events.open("pendulum"))
+
+func _characters() -> void:
+	var box := open_panel("角色与编队")
+	label("等级上限10；三枚同角色碎片升一星。选择三名不同角色保存编队。", box)
+	var selected: Array = save_data.team.duplicate()
+	for c in save_data.characters:
+		var row := HBoxContainer.new()
+		box.add_child(row)
+		var check := CheckBox.new()
+		check.text = "%s  %s  Lv.%d  %d星" % [c.name, {"blue":"蓝","purple":"紫","gold":"金"}[c.quality], c.level, c.stars]
+		check.button_pressed = c.characterId in selected
+		row.add_child(check)
+		check.toggled.connect(func(on: bool):
+			if on and not c.characterId in selected:
+				selected.append(c.characterId)
+			elif not on:
+				selected.erase(c.characterId))
+		label("生命 %d / 攻击 %d / 防御 %d / 经验 %d / 碎片 %d" % [c.hp,c.attack,c.defense,c.xp,c.fragments], row)
+		button("升星", row, func():
+			var result: Dictionary = await api.call_api("star", {"operationId":api.new_operation_id(),"characterId":c.characterId})
+			if result.ok:
+				await refresh_save()
+				_characters()
+			else:
+				notify(result.error))
+	button("保存三人编队", box, func():
+		var result: Dictionary = await api.call_api("team", {"team":selected})
+		if result.ok:
+			await refresh_save()
+			close_panel()
+		else:
+			notify(result.error))
+	label("角色美术与海报为开发临时资源，正式画质待验收。", box)
+
+func _journal() -> void:
+	var box := open_panel("探索日志与游戏成绩")
+	label("此处均为游戏记录，不代表学校课程成绩。", box)
+	for event in save_data.events:
+		button("%s · %s" % [event.eventId, event.status], box, func(): events.open(event.eventId))
+	button("查询断线前的操作", box, func():
+		var recovered: Array = await api.recover_pending()
+		notify("已找到 %d 个已提交操作。" % recovered.size())
+		await refresh_save())
+
+func _settings() -> void:
+	var box := open_panel("设置")
+	label("总音量", box)
+	var volume := HSlider.new()
+	volume.min_value = 0
+	volume.max_value = 1
+	volume.step = 0.01
+	volume.value = db_to_linear(AudioServer.get_bus_volume_db(0))
+	box.add_child(volume)
+	volume.value_changed.connect(func(value: float):
+		AudioServer.set_bus_volume_db(0, linear_to_db(value))
+		settings.set_value("audio", "volume", value)
+		settings.save("user://settings.cfg"))
+	var motion := CheckBox.new()
+	motion.text = "减少动态效果、震屏与闪光"
+	motion.button_pressed = reduced_motion
+	box.add_child(motion)
+	motion.toggled.connect(func(value: bool):
+		reduced_motion = value
+		settings.set_value("audio", "reduced_motion", value)
+		settings.save("user://settings.cfg"))
+	button("切换全屏 / 窗口", box, func(): DisplayServer.window_set_mode(DisplayServer.WINDOW_MODE_WINDOWED if DisplayServer.window_get_mode() == DisplayServer.WINDOW_MODE_FULLSCREEN else DisplayServer.WINDOW_MODE_FULLSCREEN))
+	var url := LineEdit.new()
+	url.text = api.base_url
+	box.add_child(url)
+	button("保存服务地址（重登后生效）", box, func():
+		settings.set_value("network", "url", url.text.strip_edges().trim_suffix("/"))
+		settings.save("user://settings.cfg")
+		notify("服务地址已保存，请退出后重新启动。"))
+	if not api.token.is_empty():
+		button("退出登录", box, _logout)
+	label("服务端音频默认保留7天；纪要可在课堂纪要中主动删除。\n版本0.1.0 · 开发版 · 正式音源、美术和Windows设备验收待完成", box)
+
+func _position_changed(value: Vector2) -> void:
+	pending_position = value
+
+func _save_position() -> void:
+	if saving_position or pending_position == Vector2.ZERO or api.token.is_empty():
+		return
+	saving_position = true
+	var position := pending_position
+	pending_position = Vector2.ZERO
+	var result: Dictionary = await api.call_api("position", {"x":position.x,"y":position.y})
+	saving_position = false
+	if not result.ok:
+		pending_position = position
+
+func _logout() -> void:
+	await _save_position()
+	await api.call_api("logout")
+	api.token = ""
+	api.user_id = ""
+	if is_instance_valid(map):
+		map.queue_free()
+	if is_instance_valid(save_timer):
+		save_timer.queue_free()
+	save_data = {}
+	_login()
+
+func _unhandled_input(event: InputEvent) -> void:
+	if event.is_action_pressed("back") and is_instance_valid(overlay):
+		close_panel()
+		get_viewport().set_input_as_handled()
+
+func _load_leader() -> void:
+	if not is_instance_valid(map) or not is_instance_valid(assets) or save_data.get("team", []).is_empty():
+		return
+	var leader: String = save_data.team[0]
+	for character in content.characters:
+		if character.characterId == leader:
+			var frames: SpriteFrames = await assets.sprite_frames(character.spriteId)
+			if is_instance_valid(map):
+				map.set_leader_frames(frames, assets.definition(character.spriteId).get("anchor", {"x":32,"y":64}))
+			return

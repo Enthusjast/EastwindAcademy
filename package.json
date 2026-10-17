@@ -19,14 +19,17 @@
     "codegen:check": "pnpm build:shared && node tools/generate.ts --check",
     "assets": "node tools/asset-cli/main.ts",
     "backup": "node server/src/db/backup.ts",
-    "verify": "pnpm typecheck && pnpm codegen:check && pnpm test && pnpm build"
+    "verify": "pnpm typecheck && pnpm codegen:check && pnpm test && pnpm build",
+    "test:native": "pnpm build:shared && node tools/run-godot-tests.ts",
+    "format": "prettier --write server/**/*.ts shared/src/**/*.ts tools/**/*.ts *.json *.ts *.yaml content/*.json"
   },
   "devDependencies": {
-    "typescript": "5.9.3",
     "@types/node": "24.10.1",
-    "vitest": "5.0.5",
     "ajv": "8.17.1",
-    "ajv-formats": "3.0.1"
+    "ajv-formats": "3.0.1",
+    "prettier": "3.6.2",
+    "typescript": "5.9.3",
+    "vitest": "5.0.5"
   },
   "dependencies": {
     "@eastwind/shared": "workspace:*",
