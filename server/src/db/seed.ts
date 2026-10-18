@@ -23,6 +23,14 @@ export function seed(db: DB, content: Content) {
           "Cannot remove a character still referenced by a save: " +
             row.character_id,
         );
+    const eventIds = db.all<{ event_id: string }>(
+      "SELECT DISTINCT event_id FROM events WHERE event_id<>'minutes_guide'",
+    );
+    for (const row of eventIds)
+      if (!content.events.some((e) => e.eventId === row.event_id))
+        throw new Error(
+          "Cannot remove an event still referenced by a save: " + row.event_id,
+        );
     for (const c of content.characters)
       db.run(
         "INSERT INTO character_definitions VALUES(?,?) ON CONFLICT(id) DO UPDATE SET data_json=excluded.data_json",

@@ -1,3 +1,4 @@
+import { isWorldPositionWalkable } from "@eastwind/shared";
 import type { Context } from "../../context.ts";
 import type { Save, EventProgress } from "@eastwind/shared";
 import { AppError, requireRow } from "../../db/client.ts";
@@ -70,16 +71,8 @@ export function position(
   userId: string,
   body: { x: number; y: number },
 ) {
-  if (
-    ctx.content.places.some(
-      (p) =>
-        body.x > p.x - 10 &&
-        body.x < p.x + p.width + 10 &&
-        body.y > p.y - 10 &&
-        body.y < p.y + p.height + 10,
-    )
-  )
-    throw new AppError("COLLISION", "该位置位于建筑内");
+  if (!isWorldPositionWalkable(ctx.content.map, ctx.content.places, body))
+    throw new AppError("COLLISION", "该位置位于碰撞区域或地图边界之外");
   ctx.db.run(
     "UPDATE saves SET position_json=?,revision=revision+1 WHERE user_id=?",
     JSON.stringify(body),

@@ -1,8 +1,15 @@
 import { z } from "zod";
+import { id } from "./primitives.ts";
+import {
+  eventDefinitionSchema,
+  mapSchema,
+  isWorldPositionWalkable,
+} from "./world.ts";
+export { id } from "./primitives.ts";
+export * from "./world.ts";
 export { z };
 export const VERSION = "0.1.0";
 export const SCHEMA_VERSION = 1;
-export const id = z.string().regex(/^[a-zA-Z0-9][a-zA-Z0-9_-]{0,79}$/);
 export const operationId = z.string().uuid();
 export const quality = z.enum(["blue", "purple", "gold"]);
 export const jobStatus = z.enum([
@@ -305,6 +312,8 @@ export interface Endpoint {
 export const contentSchema = z
   .object({
     schemaVersion: z.literal(1),
+    map: mapSchema,
+    events: z.array(eventDefinitionSchema).min(3).max(200),
     characters: z
       .array(
         z.object({
@@ -355,6 +364,7 @@ export const contentSchema = z
       .array(
         z.object({
           placeId: id,
+          mapId: id,
           name: z.string().min(1),
           x: z.number().min(0).max(2048),
           y: z.number().min(0).max(1536),
@@ -434,7 +444,45 @@ export const contentSchema = z
           code: "custom",
           message: "unknown skill " + character.skillId,
         });
+    unique(
+      c.events.map((e) => e.eventId),
+      "eventId",
+    );
+    unique(
+      c.events.map((e) => e.completionFlag),
+      "completionFlag",
+    );
+    for (const [eventId, kind] of [
+      ["tunnel", "audio"],
+      ["youth", "dialogue"],
+      ["pendulum", "experiment"],
+    ])
+      if (!c.events.some((e) => e.eventId === eventId && e.kind === kind))
+        ctx.addIssue({
+          code: "custom",
+          message: "missing required event " + eventId,
+        });
+    const regions = c.map.layers.find((l) => l.kind === "events");
+    if (regions?.kind === "events") {
+      unique(
+        regions.regions.map((r) => r.placeId),
+        "event region placeId",
+      );
+      for (const r of regions.regions)
+        if (!c.places.some((p) => p.placeId === r.placeId))
+          ctx.addIssue({
+            code: "custom",
+            message: "unknown region place " + r.placeId,
+          });
+    }
     for (const place of c.places) {
+      if (place.mapId !== c.map.mapId)
+        ctx.addIssue({ code: "custom", message: "unknown map " + place.mapId });
+      if (place.x + place.width > 2048 || place.y + place.height > 1536)
+        ctx.addIssue({
+          code: "custom",
+          message: "building outside map " + place.placeId,
+        });
       if (
         place.courseId &&
         !c.courses.some((v) => v.courseId === place.courseId)
@@ -444,30 +492,69 @@ export const contentSchema = z
           message: "unknown course " + place.courseId,
         });
       if (
-        c.places.some(
-          (b) =>
-            place.entranceX > b.x - 12 &&
-            place.entranceX < b.x + b.width + 12 &&
-            place.entranceY > b.y - 12 &&
-            place.entranceY < b.y + b.height + 12,
+        place.eventId &&
+        !c.events.some(
+          (e) =>
+            e.eventId === place.eventId && e.trigger.placeId === place.placeId,
         )
+      )
+        ctx.addIssue({
+          code: "custom",
+          message: "unknown or mismatched event " + place.eventId,
+        });
+      if (["dialogue", "tunnel"].includes(place.kind) && !place.eventId)
+        ctx.addIssue({
+          code: "custom",
+          message: "place requires an event " + place.placeId,
+        });
+      if (
+        !isWorldPositionWalkable(c.map, c.places, {
+          x: place.entranceX,
+          y: place.entranceY,
+        })
       )
         ctx.addIssue({
           code: "custom",
           message: "entrance inside collision " + place.placeId,
         });
+      if (
+        regions?.kind === "events" &&
+        !regions.regions.some(
+          (r) =>
+            r.placeId === place.placeId &&
+            place.entranceX >= r.x &&
+            place.entranceX <= r.x + r.width &&
+            place.entranceY >= r.y &&
+            place.entranceY <= r.y + r.height,
+        )
+      )
+        ctx.addIssue({
+          code: "custom",
+          message: "missing entrance region " + place.placeId,
+        });
     }
-    // Check the complete walkable grid, including all entrances, against the spawn.
-    const blocked = (x: number, y: number) =>
-      c.places.some(
-        (p) =>
-          x > p.x - 12 &&
-          x < p.x + p.width + 12 &&
-          y > p.y - 12 &&
-          y < p.y + p.height + 12,
-      );
+    for (const e of c.events) {
+      const place = c.places.find((p) => p.placeId === e.trigger.placeId);
+      if (!place || place.eventId !== e.eventId)
+        ctx.addIssue({
+          code: "custom",
+          message: "unreachable event trigger " + e.eventId,
+        });
+      if (
+        regions?.kind === "events" &&
+        e.trigger.radius > regions.interactionRadius
+      )
+        ctx.addIssue({
+          code: "custom",
+          message: "event radius exceeds interaction range " + e.eventId,
+        });
+    }
+    if (!isWorldPositionWalkable(c.map, c.places, c.map.spawn))
+      ctx.addIssue({ code: "custom", message: "spawn inside collision" });
     const cells = new Set<string>(),
-      queue: [[number, number]] | [number, number][] = [[32, 37]];
+      queue: [number, number][] = [
+        [Math.floor(c.map.spawn.x / 32), Math.floor(c.map.spawn.y / 32)],
+      ];
     for (let i = 0; i < queue.length; i++) {
       const [x, y] = queue[i]!;
       const key = x + "," + y;
@@ -477,7 +564,10 @@ export const contentSchema = z
         y < 0 ||
         x >= 64 ||
         y >= 48 ||
-        blocked(x * 32 + 16, y * 32 + 16)
+        !isWorldPositionWalkable(c.map, c.places, {
+          x: x * 32 + 16,
+          y: y * 32 + 16,
+        })
       )
         continue;
       cells.add(key);
@@ -752,7 +842,14 @@ export const endpoints = {
     auth: true,
     params: paramsId("eventId"),
     body: op.extend({
-      action: z.enum(["start", "complete", "record", "answer", "pause"]),
+      action: z.enum([
+        "start",
+        "next",
+        "complete",
+        "record",
+        "answer",
+        "pause",
+      ]),
       length: z.number().optional(),
       modelTime: z.number().nonnegative().optional(),
       question: z.int().min(0).max(2).optional(),

@@ -22,6 +22,22 @@ it("validates configurable rules and rejects removing a character owned by exist
       f.db.get<{ n: number }>("SELECT COUNT(*) n FROM character_definitions")!
         .n,
     ).toBe(6);
+    const owner = await f.register("剧情引用同学");
+    const started = await f.app.inject({
+      method: "POST",
+      url: "/v1/events/youth",
+      headers: owner.headers,
+      payload: {
+        action: "start",
+        operationId: "7bff82ee-e112-449f-a2f9-5138e60cb250",
+      },
+    });
+    expect(started.statusCode).toBe(200);
+    const removedEvent = structuredClone(valid);
+    removedEvent.events = removedEvent.events.filter(
+      (e) => e.eventId !== "youth",
+    );
+    expect(() => seed(f.db, removedEvent)).toThrow("event still referenced");
   } finally {
     await f.close();
   }

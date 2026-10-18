@@ -52,10 +52,4 @@ export interface Place {
   courseId?: string;
   eventId?: string;
 }
-export interface Content {
-  rules: import("@eastwind/shared").GameContent["rules"];
-  characters: CharacterDefinition[];
-  skills: Skill[];
-  courses: Course[];
-  places: Place[];
-}
+export type Content = import("@eastwind/shared").GameContent;

@@ -48,9 +48,10 @@ export async function register(
       .slice(0, 3)
       .map((c) => c.characterId);
     ctx.db.run(
-      "INSERT INTO saves(user_id,team_json) VALUES(?,?)",
+      "INSERT INTO saves(user_id,team_json,position_json) VALUES(?,?,?)",
       userId,
       JSON.stringify(team),
+      JSON.stringify(ctx.content.map.spawn),
     );
     for (const cid of team)
       ctx.db.run(

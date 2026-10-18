@@ -193,7 +193,8 @@
       "entranceY": 480,
       "kind": "course",
       "courseId": "physics",
-      "eventId": "pendulum"
+      "eventId": "pendulum",
+      "mapId": "campus"
     },
     {
       "placeId": "building_a",
@@ -205,7 +206,8 @@
       "entranceX": 1024,
       "entranceY": 448,
       "kind": "course",
-      "courseId": "calculus"
+      "courseId": "calculus",
+      "mapId": "campus"
     },
     {
       "placeId": "building_b",
@@ -217,7 +219,8 @@
       "entranceX": 1552,
       "entranceY": 480,
       "kind": "course",
-      "courseId": "programming"
+      "courseId": "programming",
+      "mapId": "campus"
     },
     {
       "placeId": "feixi",
@@ -228,7 +231,8 @@
       "height": 160,
       "entranceX": 352,
       "entranceY": 992,
-      "kind": "gacha"
+      "kind": "gacha",
+      "mapId": "campus"
     },
     {
       "placeId": "tunnel",
@@ -240,7 +244,8 @@
       "entranceX": 992,
       "entranceY": 928,
       "kind": "tunnel",
-      "eventId": "tunnel"
+      "eventId": "tunnel",
+      "mapId": "campus"
     },
     {
       "placeId": "youth",
@@ -252,7 +257,8 @@
       "entranceX": 1552,
       "entranceY": 1024,
       "kind": "dialogue",
-      "eventId": "youth"
+      "eventId": "youth",
+      "mapId": "campus"
     },
     {
       "placeId": "dragon",
@@ -263,7 +269,8 @@
       "height": 160,
       "entranceX": 992,
       "entranceY": 1184,
-      "kind": "battle"
+      "kind": "battle",
+      "mapId": "campus"
     }
   ],
   "audio": {
@@ -301,5 +308,340 @@
       "dragonXp": 20,
       "onboardingStones": 1000
     }
-  }
+  },
+  "map": {
+    "mapId": "campus",
+    "tileSize": 32,
+    "width": 64,
+    "height": 48,
+    "spawn": {
+      "x": 1024,
+      "y": 1184
+    },
+    "temporary": true,
+    "layers": [
+      {
+        "layerId": "ground",
+        "kind": "tiles",
+        "assetId": null,
+        "fill": 0,
+        "stamps": [
+          {
+            "x": 2,
+            "y": 14,
+            "width": 60,
+            "height": 4,
+            "tile": 1
+          },
+          {
+            "x": 2,
+            "y": 28,
+            "width": 60,
+            "height": 6,
+            "tile": 1
+          },
+          {
+            "x": 29,
+            "y": 14,
+            "width": 4,
+            "height": 24,
+            "tile": 1
+          },
+          {
+            "x": 13,
+            "y": 14,
+            "width": 3,
+            "height": 19,
+            "tile": 1
+          },
+          {
+            "x": 47,
+            "y": 14,
+            "width": 3,
+            "height": 19,
+            "tile": 1
+          },
+          {
+            "x": 9,
+            "y": 29,
+            "width": 9,
+            "height": 3,
+            "tile": 1
+          },
+          {
+            "x": 26,
+            "y": 35,
+            "width": 12,
+            "height": 3,
+            "tile": 1
+          }
+        ],
+        "cells": [],
+        "temporary": true
+      },
+      {
+        "layerId": "buildings",
+        "kind": "tiles",
+        "assetId": null,
+        "fill": -1,
+        "stamps": [
+          {
+            "x": 10,
+            "y": 8,
+            "width": 9,
+            "height": 6,
+            "tile": 2
+          },
+          {
+            "x": 28,
+            "y": 7,
+            "width": 8,
+            "height": 6,
+            "tile": 2
+          },
+          {
+            "x": 44,
+            "y": 8,
+            "width": 9,
+            "height": 6,
+            "tile": 2
+          },
+          {
+            "x": 4,
+            "y": 25,
+            "width": 6,
+            "height": 5,
+            "tile": 2
+          },
+          {
+            "x": 26,
+            "y": 23,
+            "width": 10,
+            "height": 5,
+            "tile": 2
+          },
+          {
+            "x": 45,
+            "y": 25,
+            "width": 9,
+            "height": 6,
+            "tile": 2
+          },
+          {
+            "x": 27,
+            "y": 38,
+            "width": 8,
+            "height": 5,
+            "tile": 2
+          }
+        ],
+        "cells": [],
+        "temporary": true
+      },
+      {
+        "layerId": "decorations",
+        "kind": "tiles",
+        "assetId": null,
+        "fill": -1,
+        "stamps": [],
+        "cells": [
+          {
+            "x": 6,
+            "y": 19,
+            "tile": 3
+          },
+          {
+            "x": 22,
+            "y": 10,
+            "tile": 3
+          },
+          {
+            "x": 40,
+            "y": 10,
+            "tile": 3
+          },
+          {
+            "x": 58,
+            "y": 19,
+            "tile": 3
+          },
+          {
+            "x": 20,
+            "y": 35,
+            "tile": 3
+          },
+          {
+            "x": 42,
+            "y": 36,
+            "tile": 3
+          },
+          {
+            "x": 8,
+            "y": 40,
+            "tile": 3
+          },
+          {
+            "x": 49,
+            "y": 31,
+            "tile": 4
+          }
+        ],
+        "temporary": true
+      },
+      {
+        "layerId": "collision",
+        "kind": "collision",
+        "includeBuildings": true,
+        "regions": []
+      },
+      {
+        "layerId": "events",
+        "kind": "events",
+        "interactionRadius": 88,
+        "regions": [
+          {
+            "placeId": "first_building",
+            "x": 392,
+            "y": 408,
+            "width": 144,
+            "height": 144
+          },
+          {
+            "placeId": "building_a",
+            "x": 952,
+            "y": 376,
+            "width": 144,
+            "height": 144
+          },
+          {
+            "placeId": "building_b",
+            "x": 1480,
+            "y": 408,
+            "width": 144,
+            "height": 144
+          },
+          {
+            "placeId": "feixi",
+            "x": 280,
+            "y": 920,
+            "width": 144,
+            "height": 144
+          },
+          {
+            "placeId": "tunnel",
+            "x": 920,
+            "y": 856,
+            "width": 144,
+            "height": 144
+          },
+          {
+            "placeId": "youth",
+            "x": 1480,
+            "y": 952,
+            "width": 144,
+            "height": 144
+          },
+          {
+            "placeId": "dragon",
+            "x": 920,
+            "y": 1112,
+            "width": 144,
+            "height": 144
+          }
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "eventId": "tunnel",
+      "version": 1,
+      "kind": "audio",
+      "title": "东区与中区连接隧道",
+      "trigger": {
+        "mode": "first_enter",
+        "placeId": "tunnel",
+        "radius": 60
+      },
+      "steps": [
+        {
+          "stepId": "song",
+          "action": "audio",
+          "text": "《永恒的东风》",
+          "audioKey": "schoolSong"
+        }
+      ],
+      "completionFlag": "tunnel_visited",
+      "repeat": "manual",
+      "autoplayOnFirstVisit": true
+    },
+    {
+      "eventId": "youth",
+      "version": 1,
+      "kind": "dialogue",
+      "title": "少年班学院楼",
+      "trigger": {
+        "mode": "first_enter",
+        "placeId": "youth",
+        "radius": 60
+      },
+      "steps": [
+        {
+          "stepId": "legend",
+          "action": "dialogue",
+          "text": "你也听说了那个投蓝手的故事? 这里有很多传奇."
+        }
+      ],
+      "completionFlag": "youth_visited",
+      "repeat": "manual",
+      "autoplayOnFirstVisit": false
+    },
+    {
+      "eventId": "pendulum",
+      "version": 1,
+      "kind": "experiment",
+      "title": "第一教学楼 · 单摆实验",
+      "trigger": {
+        "mode": "first_enter",
+        "placeId": "first_building",
+        "radius": 60
+      },
+      "steps": [
+        {
+          "stepId": "intro",
+          "action": "scene",
+          "sceneId": "pendulum",
+          "text": "认识装置：依次设置 0.40 / 0.60 / 0.80 米，每组测 10 个周期。可暂停保存退出。"
+        },
+        {
+          "stepId": "length",
+          "action": "experiment",
+          "text": "选择摆长并启动摆动，观察周期。"
+        },
+        {
+          "stepId": "measurement",
+          "action": "experiment",
+          "text": "用同一模型时间完成三组 10 周期测量。"
+        },
+        {
+          "stepId": "comparison",
+          "action": "experiment",
+          "text": "比较摆长与周期，计算重力加速度。"
+        },
+        {
+          "stepId": "questions",
+          "action": "experiment",
+          "text": "回答三道固定实验题，答错可查看解析后重答。"
+        },
+        {
+          "stepId": "result",
+          "action": "complete",
+          "text": "游戏内实验成绩 3.3，仅保存一次；不代表真实课程成绩。"
+        }
+      ],
+      "completionFlag": "pendulum_completed",
+      "repeat": "review",
+      "autoplayOnFirstVisit": false
+    }
+  ]
 }
