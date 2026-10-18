@@ -58,6 +58,8 @@ Windows本机工具从签名FFmpeg 9.0.2源码构建，散列与官方签名指�
 
 Windows Sandbox尝试记录在`validation/sandbox-bootstrap.json`及`screenshots/sandbox-initialization-error.png`。仅映射本次只读输入与可写日志，网络/剪贴板/音视频输入关闭；原宿主安装保留。完整验收配置和不含映射/登录命令的最小配置均报Windows沙盒无法初始化/System.Exception，未执行来宾安装或后端测试。对应启动窗口已按本次PID和启动时间清理；未重置Hyper-V/WSL或启用系统组件。`tools/windows-sandbox`提供后续设备可运行的受保护脚本，脚本存在不计通过。
 
+录音尾部回归使用静音总线播放的合成PCM和真实AudioEffectCapture。旧实现面对12288帧捕获缓冲，只写出8192帧对应的2972个16kHz样本，低于应保存的4458个；修复后停止、失去焦点通知和积压处理均保存完整快照，WAV长度/数据头与单次完成信号一致。Linux和Windows十三项原生检查重新通过，当前导出玩家包也通过外部录音回归、开发资源排除及独立EXE启动。未启用麦克风。复现与结果见`validation/recorder-tail-regression.txt`。
+
 ## 未执行的正式验收
 
 三段2–5分钟真实中文教学录音及模型语义人工核对；真实麦克风权限拒绝/拔出/休眠；正式校歌、六角色动作与非像素海报；负责人确认校园布局/名称及120题人工复核；全新Windows安装、125%/150%缩放、10分钟50FPS与30分钟无崩溃、设备生命周期；真实HTTPS部署与服务常驻。安卓设备、APK和签名未开始。

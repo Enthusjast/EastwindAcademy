@@ -73,10 +73,13 @@ func _drain() -> void:
 	if _capture == null or _file == null:
 		return
 	var available := _capture.get_frames_available()
-	if available <= 0:
-		return
-	var frames := _capture.get_buffer(mini(available, 8192))
-	_write_frames(frames)
+	# Drain the current snapshot in bounded chunks. A delayed frame can leave more
+	# than 8192 samples in the capture ring; a single read loses that tail on stop.
+	while available > 0 and _samples < MAX_SAMPLES:
+		var frames := _capture.get_buffer(mini(available, 8192))
+		if frames.is_empty(): break
+		available -= frames.size()
+		_write_frames(frames)
 
 func _write_frames(frames: PackedVector2Array) -> void:
 	var chunk := PackedByteArray()
@@ -105,9 +108,9 @@ func _write_frames(frames: PackedVector2Array) -> void:
 func stop_recording(reason: String = "已停止，试听后可主动上传。") -> void:
 	if not active:
 		return
-	_drain()
 	active = false
 	_player.stop()
+	_drain()
 	_player.queue_free()
 	_player = null
 	AudioServer.remove_bus(_bus)

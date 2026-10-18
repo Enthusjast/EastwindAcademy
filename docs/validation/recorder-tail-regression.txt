@@ -1,0 +1,40 @@
+Recording capture tail regression — 2026-10-18
+
+Scope: PLAN section 5, preserve captured samples when stopping or losing focus.
+The test routes a generated PCM signal through a muted bus and the real
+AudioEffectCapture. It never creates AudioStreamMicrophone or uploads audio.
+
+Before: cb3d580 godot/study/audio_recorder.gd, loaded via an absolute temporary
+path by the same new recorder_smoke.gd test. Process exited 1 as expected:
+Godot Engine v4.7.stable.official.5b4e0cb0f - https://godotengine.org
+
+RECORDER_TAIL stop available=12288 expected_samples>=4458 saved=2972 buffered tail lost: expected >=4458 samples, saved 2972
+
+After: current recorder; direct Linux editor command exited 0:
+Godot --headless --path godot --script res://study/recorder_smoke.gd
+Godot Engine v4.7.stable.official.5b4e0cb0f - https://godotengine.org
+
+RECORDER_TAIL stop available=12288 expected_samples>=4458 saved=4458 PASS
+RECORDER_TAIL focus_out available=12288 expected_samples>=4458 saved=4458 PASS
+RECORDER_TAIL process available=12288 expected_samples>=4458 saved=4458 PASS
+RECORDER_SMOKE_PASS: 8/16/44.1/48kHz mono PCM; complete buffered tail on stop/focus loss and process; synthetic audio only
+
+Actual Windows native source run, exited 0:
+RECORDER_TAIL stop available=12288 expected_samples>=4458 saved=4458 PASS
+RECORDER_TAIL focus_out available=12288 expected_samples>=4458 saved=4458 PASS
+RECORDER_TAIL process available=12288 expected_samples>=4458 saved=4458 PASS
+RECORDER_SMOKE_PASS: 8/16/44.1/48kHz mono PCM; complete buffered tail on stop/focus loss and process; synthetic audio only
+
+Full thirteen-script native suites passed on Linux and Windows; see
+godot-flow.txt and windows-native-current.txt. A Windows Godot editor also
+loaded the actual newly exported EXE pack and ran this external regression;
+standalone export boot and developer/test exclusions passed separately.
+See windows-portable-current.txt. The release template itself was not used
+to execute --script. Temporary Windows user directories were isolated.
+
+Both observed source mix rates were 44100Hz: 12288 captured input frames
+correspond to 4458 complete output samples. The previous single read kept
+only 8192 input frames / 2972 output samples. Current snapshot draining keeps
+all captured frames in chunks of at most 8192 and finalizes the WAV header.
+This is software regression evidence, not microphone permissions, unplug,
+suspend/resume, listening-quality, or clean Windows installation acceptance.

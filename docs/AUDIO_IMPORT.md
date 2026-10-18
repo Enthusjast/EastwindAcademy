@@ -28,4 +28,6 @@ node tools/stage-audio-tools.ts artifacts/windows/audio-tools artifacts/windows/
 
 ## 验证边界
 
+麦克风录音每帧按当前捕获缓冲的快照分块写盘。停止、失去焦点和关闭页面时先停止输入播放器，再读完已有缓冲并完成WAV头；不会只读取8192帧后丢弃尾部。该修复的回归使用静音总线中的合成信号和真实AudioEffectCapture，测试不会创建AudioStreamMicrophone或请求麦克风权限；硬件权限、拔出和休眠仍需单独验收。
+
 `pnpm test:native` 生成合成音调与静音文件，验证七格式、额外Opus/无时长WebM、含视频MP4、中文及引号路径、超时长/超大小/伪装/损坏拒绝、解码中取消及进程消失、服务更换、手动上传前无任务和旧UUID恢复。清单测试使用明确标记的校验fixture；Windows功能测试使用实际交叉编译的EXE。合成文件不证明麦克风硬件、音效听感或真实模型质量。
