@@ -7,6 +7,10 @@ func _run() -> void:
 			push_error("Player package contains developer file: " + path)
 			quit(1)
 			return
+	if ResourceLoader.exists("res://recruitment/config_smoke.gd") or FileAccess.file_exists("res://recruitment/config_smoke.gd"):
+		push_error("Player package contains recruitment test")
+		quit(1)
+		return
 	var packed := load("res://scenes/main.tscn") as PackedScene
 	if packed == null:
 		push_error("Player main scene missing")

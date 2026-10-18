@@ -6,6 +6,7 @@ import { createApp } from "../server/src/app.ts";
 import { loadEnv } from "../server/src/env.ts";
 import { startRunner } from "../server/src/jobs/runner.ts";
 import { createResponseGates } from "./response-gates.ts";
+import { createServiceIsolationFixture } from "./service-isolation-fixture.ts";
 const directory = await mkdtemp(join(tmpdir(), "eastwind-native-"));
 const executable =
   process.env.GODOT_BIN ??
@@ -22,6 +23,9 @@ const { app, ctx } = await createApp(
 );
 const stop = startRunner(ctx);
 let responseGates: Awaited<ReturnType<typeof createResponseGates>> | undefined;
+let serviceIsolation:
+  | Awaited<ReturnType<typeof createServiceIsolationFixture>>
+  | undefined;
 const windowsData = join(directory, "windows-appdata");
 if (process.platform === "win32") await mkdir(windowsData, { recursive: true });
 function run(
@@ -48,12 +52,12 @@ function run(
     });
     let output = "";
     const timeout = setTimeout(() => child.kill(), 150000);
-    child.stdout.on("data", (v: Buffer) => {
+    const append = (v: Buffer) => {
       output += v.toString();
-    });
-    child.stderr.on("data", (v: Buffer) => {
-      output += v.toString();
-    });
+      if (/SCRIPT ERROR|Parse Error|ERROR:/.test(output)) child.kill();
+    };
+    child.stdout.on("data", append);
+    child.stderr.on("data", append);
     child.on("error", reject);
     child.on("exit", (code) => {
       clearTimeout(timeout);
@@ -71,6 +75,10 @@ try {
     throw new Error("Missing test listener");
   const url = "http://127.0.0.1:" + address.port;
   responseGates = await createResponseGates(app);
+  serviceIsolation = await createServiceIsolationFixture(
+    { app, ctx },
+    join(directory, "secondary-server"),
+  );
   await run([
     "--headless",
     "--path",
@@ -83,10 +91,12 @@ try {
     "world/campus_smoke.gd",
     "world/tiles_smoke.gd",
     "events/event_smoke.gd",
+    "recruitment/config_smoke.gd",
     "study/recorder_smoke.gd",
     "study/review_cache_smoke.gd",
     "tests/network_smoke.gd",
     "tests/session_privacy_smoke.gd",
+    "tests/storage_scope_smoke.gd",
     "tests/e2e.gd",
     "tests/ui_smoke.gd",
   ];
@@ -111,6 +121,9 @@ try {
       {
         EASTWIND_TEST_URL: url,
         EASTWIND_RESPONSE_GATES_URL: responseGates.url,
+        EASTWIND_SCOPE_SECONDARY_URL: serviceIsolation.url,
+        EASTWIND_SCOPE_USER: serviceIsolation.username,
+        EASTWIND_SCOPE_PASSWORD: serviceIsolation.password,
         EASTWIND_SCREENSHOT_DIR: resolve(".local/validation/ui"),
       },
     );
@@ -120,6 +133,7 @@ try {
       : "Native Godot checks and end-to-end flow passed",
   );
 } finally {
+  await serviceIsolation?.close();
   await responseGates?.close();
   await stop();
   await app.close();

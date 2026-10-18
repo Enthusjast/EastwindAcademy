@@ -8,6 +8,9 @@ export async function createResponseGates(
   app: Awaited<ReturnType<typeof createApp>>["app"],
 ) {
   const held = new Map<string, Set<() => void>>();
+  const disconnected = new Set<string>();
+  const paused = new Set<string>();
+  const counts = new Map<string, number>();
   const waiters = new Map<
     string,
     { count: number; response: ServerResponse }[]
@@ -19,12 +22,21 @@ export async function createResponseGates(
   const server = createServer((request, response) => {
     void (async () => {
       const url = new URL(request.url ?? "/", "http://127.0.0.1");
-      const control = /^\/__gates\/(ready|release)\/([a-zA-Z0-9_-]+)$/.exec(
-        url.pathname,
-      );
+      const control =
+        /^\/__gates\/(ready|release|connect|disconnect|hold|count)\/([a-zA-Z0-9_-]+)$/.exec(
+          url.pathname,
+        );
       if (control) {
         const name = control[2]!;
+        if (["connect", "disconnect", "hold", "count"].includes(control[1]!)) {
+          if (control[1] === "disconnect") disconnected.add(name);
+          if (control[1] === "connect") disconnected.delete(name);
+          if (control[1] === "hold") paused.add(name);
+          reply(response, { count: counts.get(name) ?? 0 });
+          return;
+        }
         if (control[1] === "release") {
+          paused.delete(name);
           const gates = [...(held.get(name) ?? [])];
           for (const release of gates) release();
           reply(response, { count: gates.length });
@@ -43,7 +55,7 @@ export async function createResponseGates(
         }
         return;
       }
-      const route = /^\/(hold|hold-all)\/([a-zA-Z0-9_-]+)(\/.*)$/.exec(
+      const route = /^\/(hold|hold-all|scope)\/([a-zA-Z0-9_-]+)(\/.*)$/.exec(
         url.pathname,
       );
       if (!route) {
@@ -51,6 +63,11 @@ export async function createResponseGates(
         reply(response, { error: "Unknown test gate" });
         return;
       }
+      if (route[1] === "scope" && disconnected.has(route[2]!)) {
+        response.destroy();
+        return;
+      }
+      counts.set(route[2]!, (counts.get(route[2]!) ?? 0) + 1);
       const chunks: Buffer[] = [];
       let size = 0;
       for await (const chunk of request) {
@@ -65,7 +82,11 @@ export async function createResponseGates(
         headers: request.headers,
         ...(payload.length ? { payload } : {}),
       });
-      if (route[1] === "hold-all" || request.method === "GET") {
+      if (
+        route[1] === "hold-all" ||
+        (request.method === "GET" &&
+          (route[1] === "hold" || paused.has(route[2]!)))
+      ) {
         await new Promise<void>((resolve) => {
           const name = route[2]!;
           const gates = held.get(name) ?? new Set<() => void>();

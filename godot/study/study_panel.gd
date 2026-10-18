@@ -18,7 +18,12 @@ var _answers_box: VBoxContainer
 var _generation := 0
 var _offline_review := false
 var _review_user_id := ""
-const REVIEW_CACHE_VERSION := 1
+var _review_scope := ""
+var _panel_root: WeakRef
+var _panel_api: WeakRef
+var _panel_session := ""
+var _panel_scope := ""
+const REVIEW_CACHE_VERSION := 2
 const REVIEW_CACHE_LIMIT := 120
 
 func _init(owner) -> void:
@@ -39,14 +44,14 @@ func open(selected_course_id: String) -> void:
 	_answers_box = VBoxContainer.new()
 	panel.add_child(_answers_box)
 	var response: Dictionary = await host.api.call_api("paper", {}, {"courseId": course_id})
-	if not is_instance_valid(panel) or panel.is_queued_for_deletion() or generation != _generation:
+	if not _generation_active(generation):
 		return
 	if not response.ok or response.get("offline", false):
 		if not response.ok:
 			host.label(response.error, panel)
 		_start_offline_review(panel)
 		return
-	host.label("每日同课程仅首次通过发50星石、编队每人20经验。游戏GPA与真实教务成绩无关。", panel)
+	host.label(_course_reward_notice(), panel)
 	_paper = response.data
 	_answers.assign([-1, -1, -1, -1, -1])
 	_draw_questions(_paper.questions, _answers_box, false)
@@ -70,6 +75,7 @@ func _draw_questions(questions: Array, parent: VBoxContainer, show_answers: bool
 
 func _submit() -> void:
 	var generation := _generation
+	if not _generation_active(generation): return
 	if _answers.has(-1):
 		host.notify("请先回答全部5题")
 		return
@@ -77,8 +83,10 @@ func _submit() -> void:
 		_submit_offline()
 		return
 	var submission_user := str(host.api.user_id)
+	var submission_scope := str(host.api.storage_scope())
 	var submission_course := course_id
 	var response: Dictionary = await host.api.call_api("answer", {"operationId": _operation_id(), "paperId": _paper.paperId, "answers": _answers}, {"courseId": course_id})
+	if not _generation_active(generation): return
 	if not response.ok:
 		host.notify(response.error)
 		return
@@ -86,9 +94,9 @@ func _submit() -> void:
 		host.notify("未取得实时服务端结算，请联网后查询操作结果。")
 		return
 	if str(host.api.user_id) == submission_user:
-		if not _save_review_cache(response.data.get("questions", []), submission_course, submission_user):
+		if not _save_review_cache(response.data.get("questions", []), submission_course, submission_user, submission_scope):
 			host.notify("本次联网成绩已保存，但本机复习缓存无法写入。")
-	if generation != _generation or str(host.api.user_id) != submission_user:
+	if not _generation_active(generation) or str(host.api.storage_scope()) != submission_scope:
 		return
 	_generation += 1
 	var result: Dictionary = response.data
@@ -97,7 +105,7 @@ func _submit() -> void:
 	host.label("%s分 · 游戏内课程GPA：%s" % [result.score, str(result.gpa) if result.gpa != null else "待复习"], panel)
 	host.label("首次通过奖励已发放" if result.rewarded else "本次未新增每日奖励", panel)
 	if result.onboardingRewarded:
-		host.label("新手任务完成：获得1000星石。", panel)
+		host.label("新手任务完成：获得%d星石。" % int(host.content.get("rules", {}).get("rewards", {}).get("onboardingStones", 1000)), panel)
 	_draw_questions(result.questions, panel, true)
 	host.button("继续练习同一份今日题", panel, func(): open(course_id))
 	await host.refresh_save()
@@ -105,6 +113,7 @@ func _submit() -> void:
 func _open_mistakes() -> void:
 	var generation := _generation
 	var response: Dictionary = await host.api.call_api("mistakes", {}, {"courseId": course_id})
+	if not _generation_active(generation): return
 	if not response.ok:
 		host.notify(response.error)
 		return
@@ -151,11 +160,13 @@ func open_minutes(selected_course_id: String = "physics") -> void:
 
 func _sample() -> void:
 	var generation := _generation
+	if not _generation_active(generation): return
 	var response: Dictionary = await host.api.call_api("aiSample", {"operationId": _operation_id(), "courseId": course_id})
 	await _handle_job_response(response, generation)
 
 func _manual() -> void:
 	var generation := _generation
+	if not _generation_active(generation): return
 	if not is_instance_valid(_editor) or _editor.text.length() < 20:
 		host.notify("请粘贴至少20字的转写")
 		return
@@ -163,7 +174,7 @@ func _manual() -> void:
 	await _handle_job_response(response, generation)
 
 func _handle_job_response(response: Dictionary, generation: int = -1) -> void:
-	if generation != -1 and generation != _generation:
+	if not _generation_active(_generation if generation == -1 else generation):
 		return
 	if not response.ok:
 		host.notify(response.error)
@@ -173,11 +184,13 @@ func _handle_job_response(response: Dictionary, generation: int = -1) -> void:
 
 func _refresh_jobs() -> void:
 	var generation := _generation
+	if not _generation_active(generation): return
 	var response: Dictionary = await host.api.call_api("aiJobs")
+	if not _generation_active(generation): return
 	if not response.ok:
 		host.notify(response.error)
 		return
-	if generation != _generation or not is_instance_valid(_job_list):
+	if not _generation_active(generation) or not is_instance_valid(_job_list):
 		return
 	for child in _job_list.get_children():
 		child.queue_free()
@@ -191,6 +204,7 @@ func _refresh_jobs() -> void:
 		host.button("%s · %s · %s" % [_status_name(job.status), _source_name(job.source), job.provider], _job_list, func(): await _show_job(job, from_cache))
 
 func _show_job(job: Dictionary, from_cache: bool = false) -> void:
+	if _panel_root != null and not _generation_active(_generation): return
 	_generation += 1
 	var generation := _generation
 	_stop_record()
@@ -215,6 +229,7 @@ func _show_job(job: Dictionary, from_cache: bool = false) -> void:
 			panel.add_child(edit)
 			editors.append(edit)
 		host.button("确认转写并生成", panel, func():
+			if not _generation_active(generation): return
 			var segments: Array = job.segments.duplicate(true)
 			for i in range(segments.size()):
 				segments[i].text = editors[i].text
@@ -224,22 +239,28 @@ func _show_job(job: Dictionary, from_cache: bool = false) -> void:
 		_display_minutes(job, panel, from_cache)
 		if not from_cache:
 			host.button("重新生成纪要（复用已确认转写）", panel, func():
+				if not _generation_active(generation): return
 				var response: Dictionary = await host.api.call_api("aiRetry", {"operationId": _operation_id()}, {"jobId": job.jobId})
 				await _handle_job_response(response, generation))
 	elif (job.status == "failed" or job.status == "cancelled") and not from_cache:
 		host.button("重试可恢复阶段", panel, func():
+			if not _generation_active(generation): return
 			var response: Dictionary = await host.api.call_api("aiRetry", {"operationId": _operation_id()}, {"jobId": job.jobId})
 			await _handle_job_response(response, generation))
 	if job.status != "succeeded" and not from_cache:
 		host.button("取消任务", panel, func():
+			if not _generation_active(generation): return
 			var response: Dictionary = await host.api.call_api("aiCancel", {}, {"jobId": job.jobId})
 			await _handle_job_response(response, generation))
 	host.button("刷新任务进度", panel, func():
+		if not _generation_active(generation): return
 		var response: Dictionary = await host.api.call_api("aiJob", {}, {"jobId": job.jobId})
 		await _handle_job_response(response, generation))
 	if not from_cache:
 		host.button("删除任务、纪要和录音", panel, func():
+			if not _generation_active(generation): return
 			var response: Dictionary = await host.api.call_api("aiDelete", {}, {"jobId": job.jobId})
+			if not _generation_active(generation): return
 			if response.ok:
 				host.notify("私有纪要及派生文件已删除")
 				open_minutes(course_id)
@@ -250,6 +271,7 @@ func _show_job(job: Dictionary, from_cache: bool = false) -> void:
 		await host.refresh_save()
 
 func _display_minutes(job: Dictionary, parent: VBoxContainer, from_cache: bool = false) -> void:
+	var generation := _generation
 	var minutes: Dictionary = job.minutes
 	host.label(minutes.title, parent)
 	for category in ["keyPoints", "concepts", "examples", "review"]:
@@ -277,13 +299,16 @@ func _display_minutes(job: Dictionary, parent: VBoxContainer, from_cache: bool =
 		reason.placeholder_text = "错误原因与更正依据"
 		parent.add_child(reason)
 		host.button("报告选中题目的错误", parent, func():
+			if not _generation_active(generation): return
 			if reason.text.strip_edges().is_empty():
 				host.notify("请说明错误原因")
 				return
 			var response: Dictionary = await host.api.call_api("aiReport", {"questionId": minutes.questions[question.selected].questionId, "reason": reason.text}, {"jobId": job.jobId})
+			if not _generation_active(generation): return
 			host.notify("错误报告已保存" if response.ok else response.error))
 
 func _edit_minutes(job: Dictionary) -> void:
+	if not _generation_active(_generation): return
 	_generation += 1
 	var generation := _generation
 	var panel: VBoxContainer = host.open_panel("编辑课堂纪要")
@@ -310,6 +335,7 @@ func _edit_minutes(job: Dictionary) -> void:
 	uncertain.custom_minimum_size = Vector2(0, 100)
 	panel.add_child(uncertain)
 	host.button("保存修改", panel, func():
+		if not _generation_active(generation): return
 		if title.text.strip_edges().is_empty():
 			host.notify("标题不能为空")
 			return
@@ -325,6 +351,8 @@ func _edit_minutes(job: Dictionary) -> void:
 	host.button("返回纪要", panel, func(): await _show_job(job))
 
 func _export_minutes(job: Dictionary) -> void:
+	var generation := _generation
+	if not _generation_active(generation): return
 	var dialog := FileDialog.new()
 	dialog.file_mode = FileDialog.FILE_MODE_SAVE_FILE
 	dialog.access = FileDialog.ACCESS_FILESYSTEM
@@ -332,6 +360,9 @@ func _export_minutes(job: Dictionary) -> void:
 	dialog.current_file = "课堂纪要.txt"
 	host.add_child(dialog)
 	dialog.file_selected.connect(func(path: String):
+		if not _generation_active(generation):
+			dialog.queue_free()
+			return
 		var file := FileAccess.open(path, FileAccess.WRITE)
 		if file == null:
 			host.notify("无法写入文件")
@@ -350,12 +381,17 @@ func _export_minutes(job: Dictionary) -> void:
 	dialog.popup_centered(Vector2i(800, 500))
 
 func _choose_audio() -> void:
+	var generation := _generation
+	if not _generation_active(generation): return
 	var dialog := FileDialog.new()
 	dialog.file_mode = FileDialog.FILE_MODE_OPEN_FILE
 	dialog.access = FileDialog.ACCESS_FILESYSTEM
 	dialog.filters = PackedStringArray(["*.wav,*.mp3,*.m4a,*.mp4,*.flac,*.ogg,*.webm ; 音频（服务端复核格式与时长）"])
 	host.add_child(dialog)
 	dialog.file_selected.connect(func(path: String):
+		if not _generation_active(generation):
+			dialog.queue_free()
+			return
 		var error := _audio_preflight(path)
 		if not error.is_empty():
 			host.notify(error)
@@ -369,6 +405,7 @@ func _choose_audio() -> void:
 	dialog.popup_centered(Vector2i(800, 500))
 
 func _record() -> void:
+	if not _generation_active(_generation): return
 	if is_instance_valid(_recorder) and _recorder.active:
 		return
 	if is_instance_valid(_recorder):
@@ -432,6 +469,7 @@ func _stop_preview() -> void:
 
 func _upload() -> void:
 	var generation := _generation
+	if not _generation_active(generation): return
 	_stop_record()
 	_stop_preview()
 	if _audio_path.is_empty():
@@ -457,9 +495,38 @@ func _operation_id() -> String:
 	return "%s-%s-%s-%s-%s" % [s.substr(0, 8), s.substr(8, 4), s.substr(12, 4), s.substr(16, 4), s.substr(20, 12)]
 
 func _watch_panel(panel: VBoxContainer, generation: int) -> void:
+	var next_scope := str(host.api.storage_scope())
+	if not _panel_scope.is_empty() and _panel_scope != next_scope:
+		_stop_record()
+		_stop_preview()
+		_audio_path = ""
+		_job = {}
+	_panel_root = weakref(panel)
+	_panel_api = weakref(host.api)
+	_panel_session = str(host.api.session_key())
+	_panel_scope = next_scope
 	panel.tree_exiting.connect(func():
 		if _generation == generation:
 			_generation += 1)
+
+func _generation_active(generation: int) -> bool:
+	if generation != _generation or not is_instance_valid(host) or host.is_queued_for_deletion() or not is_instance_valid(host.api) or _panel_api == null or _panel_api.get_ref() != host.api:
+		return false
+	if _panel_root == null or _panel_session != str(host.api.session_key()) or _panel_scope != str(host.api.storage_scope()):
+		return false
+	var ancestor: Node = _panel_root.get_ref()
+	if not is_instance_valid(ancestor): return false
+	while is_instance_valid(ancestor):
+		if ancestor.is_queued_for_deletion(): return false
+		ancestor = ancestor.get_parent()
+	return true
+
+func _course_reward_notice() -> String:
+	var rewards: Dictionary = host.content.get("rules", {}).get("rewards", {})
+	var limit := clampi(int(rewards.get("courseDailyLimit", 3)), 0, 3)
+	if limit == 0:
+		return "当天课程奖励关闭，仍可练习并查看解析。游戏GPA与真实教务成绩无关。"
+	return "每课每日首次通过可领%d星石、编队每人%d经验；每天最多领取%d门课程奖励。游戏GPA与真实教务成绩无关。" % [int(rewards.get("courseStones", 50)), int(rewards.get("courseXp", 20)), limit]
 
 func _audio_preflight(path: String) -> String:
 	var extension := path.get_extension().to_lower()
@@ -496,10 +563,10 @@ func _input_name(source: String) -> String:
 func _status_name(status: String) -> String:
 	return {"waiting": "等待处理", "uploading": "上传中", "transcribing": "转写中", "awaiting_confirmation": "等待确认转写", "generating": "生成中", "succeeded": "已完成", "failed": "失败，可重试", "cancelled": "已取消"}.get(status, status)
 
-func _review_cache_path(user_id: String, selected_course_id: String) -> String:
-	if user_id.is_empty() or selected_course_id.is_empty():
-		return ""
-	return "user://study_review/%s_%s.json" % [user_id.sha256_text(), selected_course_id.sha256_text()]
+func _review_cache_path(user_id: String, selected_course_id: String, expected_scope: String = "") -> String:
+	if user_id.is_empty() or selected_course_id.is_empty(): return ""
+	var scope := str(host.api.storage_scope(user_id)) if expected_scope.is_empty() else expected_scope
+	return "user://study_review/v2/%s/%s.json" % [scope, selected_course_id.sha256_text()]
 
 func _valid_integer(value: Variant, minimum: int, maximum: int) -> bool:
 	return (value is int or value is float) and is_finite(float(value)) and float(value) == floorf(float(value)) and value >= minimum and value <= maximum
@@ -538,7 +605,10 @@ func _valid_review_questions(value: Variant, minimum: int = 5) -> bool:
 func _load_review_cache(user_id: String, selected_course_id: String) -> Dictionary:
 	var path := _review_cache_path(user_id, selected_course_id)
 	if path.is_empty() or not FileAccess.file_exists(path):
-		return {"ok": false, "error": "本机没有此账号的已学题缓存；请联网完成一次答题后再复习。"}
+		var legacy_path := "user://study_review/%s_%s.json" % [user_id.sha256_text(),selected_course_id.sha256_text()]
+		if FileAccess.file_exists(legacy_path):
+			return {"ok":false,"error":"旧版复习缓存缺少服务地址归属，已原样保留待核对，不自动迁移；请在当前服务重新学习。"}
+		return {"ok": false, "error": "本机没有当前服务与账号的已学题缓存；请联网完成一次答题后再复习。"}
 	var file := FileAccess.open(path, FileAccess.READ)
 	if file == null or file.get_length() > 2 * 1024 * 1024:
 		return {"ok": false, "error": "本机复习缓存无法读取。"}
@@ -548,12 +618,13 @@ func _load_review_cache(user_id: String, selected_course_id: String) -> Dictiona
 	if parse_result != OK:
 		return {"ok": false, "error": "本机复习缓存已损坏，无法使用；请联网答题后更新。"}
 	var data: Variant = parser.data
-	if not data is Dictionary or data.get("schemaVersion") != REVIEW_CACHE_VERSION or data.get("userId") != user_id or data.get("courseId") != selected_course_id or not _valid_review_questions(data.get("questions")):
+	if not data is Dictionary or data.get("schemaVersion") != REVIEW_CACHE_VERSION or data.get("scope") != str(host.api.storage_scope(user_id)) or data.get("userId") != user_id or data.get("courseId") != selected_course_id or not _valid_review_questions(data.get("questions")):
 		return {"ok": false, "error": "本机复习缓存已损坏或不属于此账号，无法使用；请联网答题后更新。"}
 	return {"ok": true, "questions": data.questions, "error": ""}
 
-func _save_review_cache(questions: Array, selected_course_id: String, expected_user_id: String) -> bool:
-	if expected_user_id.is_empty() or str(host.api.user_id) != expected_user_id or not _valid_review_questions(questions) or questions.size() != 5:
+func _save_review_cache(questions: Array, selected_course_id: String, expected_user_id: String, expected_scope: String = "") -> bool:
+	if expected_scope.is_empty(): expected_scope = str(host.api.storage_scope(expected_user_id))
+	if expected_user_id.is_empty() or str(host.api.user_id) != expected_user_id or str(host.api.storage_scope()) != expected_scope or not _valid_review_questions(questions) or questions.size() != 5:
 		return false
 	var merged: Array = questions.duplicate(true)
 	var ids: Dictionary = {}
@@ -564,14 +635,14 @@ func _save_review_cache(questions: Array, selected_course_id: String, expected_u
 		for question in old.questions:
 			if not ids.has(question.questionId) and merged.size() < REVIEW_CACHE_LIMIT:
 				merged.append(question)
-	if DirAccess.make_dir_recursive_absolute("user://study_review") != OK:
+	var path := _review_cache_path(expected_user_id, selected_course_id, expected_scope)
+	if DirAccess.make_dir_recursive_absolute(path.get_base_dir()) != OK:
 		return false
-	var path := _review_cache_path(expected_user_id, selected_course_id)
 	var temporary := path + ".tmp"
 	var file := FileAccess.open(temporary, FileAccess.WRITE)
 	if file == null:
 		return false
-	file.store_string(JSON.stringify({"schemaVersion": REVIEW_CACHE_VERSION, "userId": expected_user_id, "courseId": selected_course_id, "questions": merged}))
+	file.store_string(JSON.stringify({"schemaVersion": REVIEW_CACHE_VERSION, "scope": expected_scope, "userId": expected_user_id, "courseId": selected_course_id, "questions": merged}))
 	file.flush()
 	var result := file.get_error()
 	file.close()
@@ -583,6 +654,7 @@ func _save_review_cache(questions: Array, selected_course_id: String, expected_u
 func _start_offline_review(parent: VBoxContainer) -> void:
 	_offline_review = true
 	_review_user_id = str(host.api.user_id)
+	_review_scope = str(host.api.storage_scope())
 	host.label("离线复习，不发奖、不修改云端成绩。仅使用此账号已经学过并保存在本机的题目。", parent)
 	var cache := _load_review_cache(_review_user_id, course_id)
 	if not cache.ok:
@@ -598,14 +670,15 @@ func _start_offline_review(parent: VBoxContainer) -> void:
 	host.button("重试联网课程", parent, func(): open(course_id))
 
 func _open_offline_only() -> void:
+	if _panel_root != null and not _generation_active(_generation): return
 	_generation += 1
 	var panel: VBoxContainer = host.open_panel("离线复习 · " + _course_name())
 	_watch_panel(panel, _generation)
 	_start_offline_review(panel)
 
 func _submit_offline() -> void:
-	if str(host.api.user_id) != _review_user_id:
-		host.notify("账号已切换，请重新进入课程。")
+	if str(host.api.user_id) != _review_user_id or str(host.api.storage_scope()) != _review_scope:
+		host.notify("账号或服务已切换，请重新进入课程。")
 		return
 	if not _valid_review_questions(_paper.get("questions")):
 		host.notify("本机复习题目不可用，请重新进入课程。")

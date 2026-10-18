@@ -148,7 +148,7 @@ func _run() -> void:
 	await process_frame
 	if not _check(battle.active and not battle.busy and int(battle.state.turn) == 1, "Closing attack changed combat progress or locked actions"): return
 	# Changed server content must also change UI labels and the balance gate.
-	host.content.rules.gacha = {"price": 7, "probabilities": {"gold": .4, "purple": .1, "blue": .5}, "purplePity": 2, "goldPity": 3}
+	host.content.rules.gacha.merge({"price": 7, "probabilities": {"gold": .4, "purple": .1, "blue": .5}, "purplePity": 2, "goldPity": 3}, true)
 	host.save_data.balance = 14
 	await gacha.open()
 	if not _check("7星石" in gacha.draw_buttons[0].text and not gacha.draw_buttons[0].disabled and gacha.draw_buttons[1].disabled, "Recruitment UI ignored configured price in labels or balance gate"): return

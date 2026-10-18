@@ -3,6 +3,11 @@ const StudyPanel = preload("res://study/study_panel.gd")
 
 class FakeApi extends RefCounted:
 	var user_id := ""
+	var base_url := "http://127.0.0.1:8787"
+	var token := "test-token"
+	func storage_scope(owner: Variant = null) -> String:
+		return (base_url.trim_suffix("/") + "\n" + (user_id if owner == null else str(owner))).sha256_text()
+	func session_key() -> String: return (storage_scope() + "\n" + token).sha256_text()
 	var offline := true
 	var calls: Array[String] = []
 	var response: Dictionary = {"ok": false, "error": "模拟断网"}
@@ -12,6 +17,7 @@ class FakeApi extends RefCounted:
 
 class FakeHost extends Node:
 	var api = FakeApi.new()
+	var content: Dictionary = {}
 	var current: VBoxContainer
 	var texts: Array[String] = []
 	var buttons: Array[String] = []
@@ -70,7 +76,14 @@ func _run() -> void:
 	var alice_path: String = study._review_cache_path(alice, "calculus")
 	var bob_path: String = study._review_cache_path(bob, "calculus")
 	var valid := FileAccess.get_file_as_string(alice_path)
+	var first_scope: String = owner.api.storage_scope()
+	owner.api.base_url += "/second-service"
+	assert(not study._load_review_cache(alice,"calculus").ok)
+	assert(not study._save_review_cache(questions,"calculus",alice,first_scope))
+	assert(FileAccess.get_file_as_string(alice_path) == valid)
+	owner.api.base_url = "http://127.0.0.1:8787"
 	# Even copying another user's cache into this account's path cannot expose it.
+	DirAccess.make_dir_recursive_absolute(bob_path.get_base_dir())
 	var file := FileAccess.open(bob_path, FileAccess.WRITE)
 	file.store_string(valid)
 	file.close()
@@ -151,7 +164,7 @@ func _run() -> void:
 	owner.api.user_id = bob
 	await study._submit()
 	assert(owner.api.calls.size() == calls_before)
-	assert(owner.notices.back().contains("账号已切换"))
+	assert(owner.notices.is_empty(),"old-panel submit should not change the next account UI")
 	owner.api.user_id = alice
 	var job := {"jobId": "cached-job", "source": "sample", "inputSource": "sample", "status": "succeeded", "provider": "示例", "error": null, "segments": [], "minutes": {"title": "已缓存纪要", "keyPoints": [], "concepts": [], "examples": [], "review": [], "uncertain": [], "questions": []}}
 	await study._show_job(job, true)

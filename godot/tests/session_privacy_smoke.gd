@@ -183,6 +183,7 @@ func _run() -> void:
 	if not check(not results.service.ok and results.service.get("code", "") == "SESSION_CHANGED", "service switch accepted old save"): return
 
 	var params := {"jobId":job.data.jobId}
+	api.base_url = gate_url + "/scope/deletion"
 	var detail: Dictionary = await api.call_api("aiJob", {}, params)
 	var listing: Dictionary = await api.call_api("aiJobs")
 	if not check(detail.ok and listing.ok, "private cache fixture failed"): return
@@ -191,7 +192,7 @@ func _run() -> void:
 	if not check(FileAccess.file_exists(detail_path) and FileAccess.file_exists(list_path), "private cache fixture was not stored"): return
 
 	# Deletion fences reads already captured before its commit and drops both caches.
-	api.base_url = gate_url + "/hold/deletion"
+	await _control("hold", "deletion")
 	_request_later("aiJob", results, "old_detail", params)
 	_request_later("aiJobs", results, "old_list")
 	await _control("ready", "deletion", 2)
@@ -203,20 +204,21 @@ func _run() -> void:
 	await _wait_result(results, "old_detail"); await _wait_result(results, "old_list")
 	if not check(not results.old_detail.ok and results.old_detail.get("code", "") == "CACHE_CHANGED" and not results.old_list.ok, "late read restored deleted private content"): return
 	if not check(not FileAccess.file_exists(detail_path) and not FileAccess.file_exists(list_path), "late read rewrote deleted disk caches"): return
-	api.base_url = "http://127.0.0.1:9"
+	await _control("disconnect", "deletion")
 	var offline: Dictionary = await api.call_api("aiJob", {}, params)
 	if not check(not offline.ok, "offline cache resurrected deleted minutes"): return
 
 	# Raw multipart uploads have their own async path and must retain the original owner.
 	api.base_url = gate_url + "/hold-all/upload"
 	var upload_id: String = api.new_operation_id()
+	var upload_scope: String = api.storage_scope()
 	_upload_later(_create_wav(), upload_id, results)
 	await _control("ready", "upload")
 	if failed: return
 	api.token = account_b.data.accessToken; api.user_id = account_b.data.userId
 	await _control("release", "upload"); await _wait_result(results, "upload")
 	if not check(not results.upload.ok and results.upload.get("code", "") == "SESSION_CHANGED", "old upload result was accepted by the next account"): return
-	if not check(api.pending.has(upload_id) and api.pending[upload_id].userId == account_a.data.userId, "upload recovery metadata moved to the next account"): return
+	if not check(api.pending.has(api._pending_key(upload_id,upload_scope)) and api.pending[api._pending_key(upload_id,upload_scope)].userId == account_a.data.userId, "upload recovery metadata moved to the next account"): return
 	api.base_url = direct_url
 	var b_jobs: Dictionary = await api.call_api("aiJobs")
 	if not check(b_jobs.ok and b_jobs.data.jobs.is_empty(), "uploaded audio leaked across accounts"): return
