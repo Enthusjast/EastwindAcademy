@@ -8,8 +8,10 @@ const EventPanel = preload("res://events/event_panel.gd")
 const BattlePanel = preload("res://combat/battle_panel.gd")
 const GachaPanel = preload("res://recruitment/gacha_panel.gd")
 const PosterCard = preload("res://characters/poster_card.gd")
+const Music = preload("res://scripts/music.gd")
 var api: Node
 var assets: Node
+var music: Node
 var content: Dictionary = {}
 var save_data: Dictionary = {}
 var reduced_motion := false
@@ -42,6 +44,9 @@ func _ready() -> void:
 	add_child(api)
 	api.network_changed.connect(func(value: bool): notify("当前离线：只可无奖励复习，余额与进度来自上次同步。" if value else "已恢复连接；可查询未完成操作。"))
 	settings.load("user://settings.cfg")
+	music = Music.new()
+	add_child(music)
+	music.set_muted(not bool(settings.get_value("audio","music_enabled",true)))
 	reduced_motion = bool(settings.get_value("audio", "reduced_motion", false))
 	AudioServer.set_bus_volume_db(0, linear_to_db(float(settings.get_value("audio", "volume", 0.65))))
 	_setup_inputs()
@@ -106,6 +111,7 @@ func button(text: String, parent: Node, callback: Callable) -> Button:
 	return item
 
 func _login() -> void:
+	if is_instance_valid(music): music.stop()
 	api.base_url = str(settings.get_value("network", "url", api.base_url))
 	for child in hud.get_children():
 		child.queue_free()
@@ -191,6 +197,7 @@ func _enter_campus() -> void:
 	combat = BattlePanel.new(self)
 	recruitment = GachaPanel.new(self)
 	_build_hud()
+	music.begin_session(api,assets,content.audio.music)
 	save_timer = Timer.new()
 	save_timer.wait_time = 2.0
 	save_timer.timeout.connect(_save_position)
@@ -281,8 +288,9 @@ func notify(text: String) -> void:
 	else:
 		print(text)
 
-func open_panel(title: String) -> VBoxContainer:
-	close_panel()
+func open_panel(title: String, background_mode: String = "campus") -> VBoxContainer:
+	close_panel(false)
+	if is_instance_valid(music): music.set_mode(background_mode)
 	if is_instance_valid(map):
 		map.paused = true
 	overlay = PanelContainer.new()
@@ -314,7 +322,8 @@ func open_panel(title: String) -> VBoxContainer:
 	scroll.add_child(panel_body)
 	return panel_body
 
-func close_panel() -> void:
+func close_panel(restore_music: bool = true) -> void:
+	if restore_music and is_instance_valid(music): music.set_mode("campus")
 	if is_instance_valid(overlay):
 		overlay.queue_free()
 	overlay = null
@@ -477,6 +486,15 @@ func _journal() -> void:
 
 func _settings() -> void:
 	var box := open_panel("设置")
+	var music_enabled := CheckBox.new()
+	music_enabled.text = "背景音乐"
+	music_enabled.button_pressed = not music.muted
+	box.add_child(music_enabled)
+	music_enabled.toggled.connect(func(value: bool):
+		music.set_muted(not value)
+		settings.set_value("audio","music_enabled",value)
+		settings.save("user://settings.cfg"))
+	label(("开发原创配乐 · 听感待确认。" if bool(music.config.get("temporary",true)) else "已配置背景配乐。") + "校歌使用单独配置的音源。",box)
 	label("总音量", box)
 	var volume := HSlider.new()
 	volume.min_value = 0
@@ -534,6 +552,7 @@ func _logout() -> void:
 	await api.call_api("logout")
 	if api.session_key() != leaving_session: return
 	if study != null: study.dispose()
+	if is_instance_valid(music): music.stop()
 	api.token = ""
 	api.user_id = ""
 	if is_instance_valid(map):

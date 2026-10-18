@@ -1,0 +1,23 @@
+{
+  "author": "EastwindAcademy original development composition",
+  "usage": "Review candidate; not formally accepted",
+  "temporary": true,
+  "tracks": {
+    "campus-theme.wav": {
+      "sha256": "7223aa8fe69e654135b9616b31f9534fdcc68b3a0c5676b3ccef95870c57e423",
+      "sampleRate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "beats": 16,
+      "bpm": 96
+    },
+    "battle-theme.wav": {
+      "sha256": "c0a9f2b744694541d0dcd7e18190a153550ff98ae627a6eb926ca37928067b2a",
+      "sampleRate": 22050,
+      "channels": 1,
+      "bits": 16,
+      "beats": 16,
+      "bpm": 126
+    }
+  }
+}

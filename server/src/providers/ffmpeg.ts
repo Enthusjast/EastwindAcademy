@@ -53,7 +53,7 @@ export async function runProcess(
   });
 }
 export async function probeAudio(
-  env: Env,
+  env: Pick<Env, "FFPROBE_PATH">,
   source: string,
   signal?: AbortSignal,
 ): Promise<{ duration: number; format: string; codec: string }> {

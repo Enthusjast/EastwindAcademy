@@ -13,6 +13,7 @@ var _prepared_audio: Dictionary = {}
 var _preparing_audio := false
 var _audio_generation := 0
 var _audio_buttons: Array[Button] = []
+var recorder_factory: Callable
 var _preview: AudioStreamPlayer
 var _editor: TextEdit
 var _record_label: Label
@@ -413,8 +414,12 @@ func _record() -> void:
 	var recording_scope: String = host.api.storage_scope()
 	var recording_session: String = host.api.session_key()
 	var recording_generation := _generation
-	_recorder = Recorder.new()
+	_recorder = recorder_factory.call() if OS.has_feature("editor") and recorder_factory.is_valid() else Recorder.new()
 	host.add_child(_recorder)
+	var recording_id := str(_recorder.get_instance_id())
+	var recording_music := _hold_music(_recorder)
+	_recorder.finished.connect(func(_path: String, _reason: String):
+		if is_instance_valid(recording_music): recording_music.release("audio:"+recording_id) )
 	_recorder.changed.connect(func(seconds: float, peak: float):
 		if _generation_active(recording_generation) and is_instance_valid(_record_label):
 			_record_label.text = "录音 %.1f秒 · 电平 %s%% · 本机保存，尚未上传" % [seconds, roundi(peak * 100)])
@@ -510,6 +515,10 @@ func _listen() -> void:
 	_preview = AudioStreamPlayer.new()
 	_preview.stream = stream
 	host.add_child(_preview)
+	_hold_music(_preview)
+	var preview: AudioStreamPlayer = _preview
+	preview.finished.connect(func():
+		if _preview == preview: _stop_preview())
 	_preview.play()
 
 func _stop_preview() -> void:
@@ -741,3 +750,12 @@ func dispose() -> void:
 	_stop_preview()
 	_cancel_audio_preparation(true)
 	if is_instance_valid(_audio_importer): _audio_importer.dispose()
+
+func _hold_music(node: Node) -> Node:
+	if not "music" in host or not is_instance_valid(host.music): return null
+	var controller: Node = host.music
+	var reason := "audio:" + str(node.get_instance_id())
+	controller.suspend(reason)
+	node.tree_exiting.connect(func():
+		if is_instance_valid(controller): controller.release(reason))
+	return controller

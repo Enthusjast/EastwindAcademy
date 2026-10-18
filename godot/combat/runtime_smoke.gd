@@ -14,7 +14,7 @@ class SmokeHost extends Control:
 	var content: Dictionary = {}
 	var reduced_motion = false
 	var overlay: ScrollContainer
-	func open_panel(title: String) -> VBoxContainer:
+	func open_panel(title: String, _background_mode: String = "campus") -> VBoxContainer:
 		close_panel()
 		overlay = ScrollContainer.new()
 		overlay.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)

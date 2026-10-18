@@ -41,7 +41,7 @@ class Host extends Control:
 	var overlay: Control
 	var notices: Array[String] = []
 	var refresh_count = 0
-	func open_panel(title: String) -> VBoxContainer:
+	func open_panel(title: String, _background_mode: String = "campus") -> VBoxContainer:
 		close_panel()
 		overlay = Control.new()
 		add_child(overlay)

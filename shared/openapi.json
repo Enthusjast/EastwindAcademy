@@ -1066,11 +1066,69 @@
                         },
                         "status": {
                           "type": "string"
+                        },
+                        "music": {
+                          "type": "object",
+                          "properties": {
+                            "campus": {
+                              "anyOf": [
+                                {
+                                  "anyOf": [
+                                    {
+                                      "type": "string",
+                                      "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_-]{0,79}$"
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^res:\\/\\/assets\\/audio\\/[A-Za-z0-9_/-]+\\.(wav|ogg|mp3)$"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "null"
+                                }
+                              ]
+                            },
+                            "battle": {
+                              "anyOf": [
+                                {
+                                  "anyOf": [
+                                    {
+                                      "type": "string",
+                                      "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_-]{0,79}$"
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^res:\\/\\/assets\\/audio\\/[A-Za-z0-9_/-]+\\.(wav|ogg|mp3)$"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "null"
+                                }
+                              ]
+                            },
+                            "volume": {
+                              "type": "number",
+                              "minimum": 0,
+                              "maximum": 1
+                            },
+                            "temporary": {
+                              "type": "boolean"
+                            }
+                          },
+                          "required": [
+                            "campus",
+                            "battle",
+                            "volume",
+                            "temporary"
+                          ]
                         }
                       },
                       "required": [
                         "schoolSong",
-                        "status"
+                        "status",
+                        "music"
                       ]
                     },
                     "temporary": {

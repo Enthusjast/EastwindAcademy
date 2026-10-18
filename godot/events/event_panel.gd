@@ -22,6 +22,7 @@ var dialogue_label: Label
 var dialogue_tween: Tween
 var closed_model_time := 0.0
 var definition: Dictionary = {}
+var _music_lease: Dictionary = {}
 var generation := 0
 var dialogue_index := 0
 var first_visit := false
@@ -116,6 +117,8 @@ func open(next_event_id: String) -> void:
 	state = {}
 	root = host.open_panel(str(definition.get("title", "校园奇遇")))
 	root.tree_exiting.connect(_panel_exiting.bind(root))
+	_music_lease = {}
+	_hold_background_music()
 	host.label("正在读取探索进度…", root)
 	var identity := _identity()
 	busy = true
@@ -236,6 +239,7 @@ func _song_path() -> String:
 	return "" if song == null else str(song)
 
 func _render_tunnel() -> void:
+	_hold_background_music()
 	var title = host.label(_step_text(0), root)
 	if not host.reduced_motion:
 		title.modulate.a = 0.0
@@ -323,6 +327,7 @@ func _play_song(path: String) -> void:
 	var player := AudioStreamPlayer.new()
 	audio = player
 	song_player = player
+	if not _music_lease.is_empty(): _music_lease.player = player
 	player.stream = stream
 	player.volume_db = linear_to_db(maxf(0.001, audio_volume))
 	host.add_child(player)
@@ -573,3 +578,17 @@ func _panel_exiting(exiting_root: VBoxContainer) -> void:
 		await _complete()
 	elif _kind() == "experiment":
 		await _save_pause()
+
+func _hold_background_music() -> void:
+	if _kind() != "audio" or not "music" in host or not is_instance_valid(host.music) or not _music_lease.is_empty(): return
+	var controller: Node = host.music
+	var reason := "event:" + str(root.get_instance_id())
+	var lease := {"player":null}
+	_music_lease = lease
+	controller.suspend(reason)
+	root.tree_exiting.connect(func():
+		var fading: Variant = lease.player
+		if is_instance_valid(fading):
+			fading.tree_exiting.connect(func():
+				if is_instance_valid(controller): controller.release(reason))
+		elif is_instance_valid(controller): controller.release(reason))

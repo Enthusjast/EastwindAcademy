@@ -30,6 +30,7 @@ async function main() {
     input,
     definition.characters,
     definition.map,
+    definition.audio,
   );
   const hash = createHash("sha256")
     .update(JSON.stringify(manifest))

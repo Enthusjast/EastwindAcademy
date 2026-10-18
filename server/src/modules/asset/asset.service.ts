@@ -48,7 +48,15 @@ export async function publish(
   let m = manifestSchema.parse(body.manifest);
   const root = resolve(ctx.env.DATA_DIR, "assets", m.version);
   try {
-    m = await validateBundle(root, m, ctx.content.characters, ctx.content.map);
+    m = await validateBundle(
+      root,
+      m,
+      ctx.content.characters,
+      ctx.content.map,
+      ctx.content.audio,
+      ctx.env.FFPROBE_PATH,
+      ctx.env.FFMPEG_PATH,
+    );
   } catch (error) {
     throw new AppError(
       "INVALID_ASSET_BUNDLE",

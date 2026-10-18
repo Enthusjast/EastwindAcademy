@@ -15,6 +15,10 @@ func _run() -> void:
 		push_error("Player package contains audio import test")
 		quit(1)
 		return
+	if ResourceLoader.exists("res://tests/music_smoke.gd") or FileAccess.file_exists("res://tests/music_smoke.gd"):
+		push_error("Player package contains music test")
+		quit(1)
+		return
 	var packed := load("res://scenes/main.tscn") as PackedScene
 	if packed == null:
 		push_error("Player main scene missing")

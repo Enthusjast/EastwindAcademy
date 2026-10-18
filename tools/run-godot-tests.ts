@@ -93,6 +93,7 @@ try {
     "world/tiles_smoke.gd",
     "events/event_smoke.gd",
     "recruitment/config_smoke.gd",
+    "tests/music_smoke.gd",
     "study/recorder_smoke.gd",
     "study/import_smoke.gd",
     "study/review_cache_smoke.gd",

@@ -421,7 +421,30 @@ export const contentSchema = z
         onboardingStones: z.int().nonnegative(),
       }),
     }),
-    audio: z.object({ schoolSong: z.string().nullable(), status: z.string() }),
+    audio: z.object({
+      schoolSong: z.string().nullable(),
+      status: z.string(),
+      music: z.object({
+        campus: z
+          .union([
+            id,
+            z
+              .string()
+              .regex(/^res:\/\/assets\/audio\/[A-Za-z0-9_/-]+\.(wav|ogg|mp3)$/),
+          ])
+          .nullable(),
+        battle: z
+          .union([
+            id,
+            z
+              .string()
+              .regex(/^res:\/\/assets\/audio\/[A-Za-z0-9_/-]+\.(wav|ogg|mp3)$/),
+          ])
+          .nullable(),
+        volume: z.number().min(0).max(1),
+        temporary: z.boolean(),
+      }),
+    }),
     temporary: z.boolean(),
   })
   .superRefine((c, ctx) => {

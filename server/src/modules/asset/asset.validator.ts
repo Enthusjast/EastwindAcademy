@@ -2,8 +2,9 @@ import { createHash } from "node:crypto";
 import { readFile, realpath, stat } from "node:fs/promises";
 import { resolve, sep, extname } from "node:path";
 import sharp from "sharp";
+import { probeAudio, runProcess } from "../../providers/ffmpeg.ts";
 import { manifestSchema, animationNames, tileCells } from "@eastwind/shared";
-import type { Manifest, MapDefinition } from "@eastwind/shared";
+import type { Manifest, MapDefinition, GameContent } from "@eastwind/shared";
 const expectedFrames: Record<string, number> = {
   idle: 4,
   walk: 6,
@@ -19,6 +20,9 @@ export async function validateBundle(
   input: unknown,
   characters: { characterId: string; spriteId: string; posterId: string }[],
   map?: MapDefinition,
+  audio?: GameContent["audio"],
+  ffprobePath = process.env.FFPROBE_PATH ?? "ffprobe",
+  ffmpegPath = process.env.FFMPEG_PATH ?? "ffmpeg",
 ): Promise<Manifest> {
   const manifest = manifestSchema.parse(input);
   const root = await realpath(rootDirectory);
@@ -52,6 +56,29 @@ export async function validateBundle(
         )
       )
         fail("invalid audio signature");
+      try {
+        await probeAudio({ FFPROBE_PATH: ffprobePath }, file);
+        await runProcess(ffmpegPath, [
+          "-nostdin",
+          "-v",
+          "error",
+          "-xerror",
+          "-protocol_whitelist",
+          "file,pipe",
+          "-i",
+          file,
+          "-map",
+          "0:a:0",
+          "-vn",
+          "-f",
+          "null",
+          "-",
+        ]);
+      } catch {
+        fail(
+          "audio tools must fully decode a supported track of at most 30 minutes",
+        );
+      }
     } else {
       const image = sharp(bytes, { limitInputPixels: 4096 * 4096 });
       const metadata = await image.metadata();
@@ -167,6 +194,17 @@ export async function validateBundle(
         throw new Error(
           `map layer ${layer.layerId}: tile ${index} outside atlas ${layer.assetId}`,
         );
+  }
+  for (const reference of audio
+    ? [audio.schoolSong, audio.music.campus, audio.music.battle]
+    : []) {
+    if (reference === null || reference.startsWith("res://")) continue;
+    if (
+      !manifest.assets.some(
+        (asset) => asset.assetId === reference && asset.type === "audio",
+      )
+    )
+      throw new Error("missing audio asset " + reference);
   }
   return manifest;
 }

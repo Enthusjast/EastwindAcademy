@@ -34,7 +34,7 @@ func open() -> void:
 	automatic = false
 	active = true
 	if requests.pending.is_empty(): busy = false
-	box = host.open_panel("恶龙挑战 · 三人小队")
+	box = host.open_panel("恶龙挑战 · 三人小队","battle")
 	var opening_session: String = host.api.session_key()
 	var opening_panel: VBoxContainer = box
 	box.tree_exiting.connect(func():

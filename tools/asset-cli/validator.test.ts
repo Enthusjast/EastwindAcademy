@@ -159,3 +159,88 @@ it("rejects non-grid PNGs, missing map references and out-of-range tile indices 
     await rm(root, { recursive: true, force: true });
   }
 });
+
+it("requires configured music/school-song IDs to remain audio resources when publishing", async () => {
+  const root = await mkdtemp(join(tmpdir(), "eastwind-music-assets-"));
+  try {
+    const content = loadContent();
+    const bytes = Buffer.alloc(44 + 32000);
+    bytes.write("RIFF");
+    bytes.writeUInt32LE(bytes.length - 8, 4);
+    bytes.write("WAVEfmt ", 8);
+    bytes.writeUInt32LE(16, 16);
+    bytes.writeUInt16LE(1, 20);
+    bytes.writeUInt16LE(1, 22);
+    bytes.writeUInt32LE(16000, 24);
+    bytes.writeUInt32LE(32000, 28);
+    bytes.writeUInt16LE(2, 32);
+    bytes.writeUInt16LE(16, 34);
+    bytes.write("data", 36);
+    bytes.writeUInt32LE(32000, 40);
+    await writeFile(join(root, "music.wav"), bytes);
+    const manifest = {
+      schemaVersion: 1,
+      version: "1.0.0",
+      assets: [
+        {
+          assetId: "campus_music",
+          version: "1.0.0",
+          type: "audio",
+          path: "music.wav",
+          author: "Original synthetic fixture",
+          license: "Temporary test tone",
+          temporary: true,
+        },
+      ],
+    };
+    content.audio.music.campus = "campus_music";
+    expect(
+      (
+        await validateBundle(
+          root,
+          manifest,
+          content.characters,
+          content.map,
+          content.audio,
+        )
+      ).assets[0]!.sha256,
+    ).toMatch(/^[a-f0-9]{64}$/);
+    content.audio.music.battle = "missing_music";
+    await expect(
+      validateBundle(
+        root,
+        manifest,
+        content.characters,
+        content.map,
+        content.audio,
+      ),
+    ).rejects.toThrow("missing audio asset missing_music");
+    await writeFile(
+      join(root, "music.wav"),
+      Buffer.from("RIFF0000WAVEbroken but correctly prefixed"),
+    );
+    await expect(
+      validateBundle(
+        root,
+        manifest,
+        content.characters,
+        content.map,
+        content.audio,
+      ),
+    ).rejects.toThrow("fully decode");
+    await writeFile(join(root, "music.wav"), bytes);
+    content.audio.music.battle = null;
+    content.audio.schoolSong = "missing_song";
+    await expect(
+      validateBundle(
+        root,
+        manifest,
+        content.characters,
+        content.map,
+        content.audio,
+      ),
+    ).rejects.toThrow("missing audio asset missing_song");
+  } finally {
+    await rm(root, { recursive: true, force: true });
+  }
+});

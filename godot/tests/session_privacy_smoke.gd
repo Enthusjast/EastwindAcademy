@@ -226,5 +226,7 @@ func _run() -> void:
 	if failed: return
 	api.queue_free()
 	await process_frame; await process_frame
+	# Give the independent mixer thread time to retire the stopped background loop.
+	await create_timer(0.2).timeout
 	print("SESSION_PRIVACY_SMOKE PASS: gated real HTTP responses, account/token/service switch, upload ownership, deletion cache fencing and main-scene session state")
 	quit(0)

@@ -275,7 +275,13 @@
   ],
   "audio": {
     "schoolSong": null,
-    "status": "校歌音源待配置"
+    "status": "校歌音源待配置",
+    "music": {
+      "campus": "res://assets/audio/campus-theme.wav",
+      "battle": "res://assets/audio/battle-theme.wav",
+      "volume": 0.18,
+      "temporary": true
+    }
   },
   "temporary": true,
   "rules": {
