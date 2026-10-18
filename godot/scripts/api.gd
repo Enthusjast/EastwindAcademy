@@ -252,7 +252,7 @@ func recover_pending() -> Array:
 			_forget_pending(str(record.operationId),context.scope)
 	return recovered
 
-func upload_audio(path: String, course_id: String, operation_id: String) -> Dictionary:
+func upload_audio(path: String, course_id: String, operation_id: String, source_sha256: String = "") -> Dictionary:
 	var context := _request_context()
 	if not (str(context.url).begins_with("https://") or str(context.url).begins_with("http://127.0.0.1:") or str(context.url).begins_with("http://localhost:")):
 		return {"ok":false,"error":"远程服务必须使用 HTTPS"}
@@ -263,10 +263,13 @@ func upload_audio(path: String, course_id: String, operation_id: String) -> Dict
 	if not ext in ["wav","mp3","ogg","flac","m4a","mp4","webm"]: return {"ok":false,"error":"不支持该音频格式"}
 	var file_bytes := file.get_buffer(file.get_length())
 	file.close()
-	var digest := HashingContext.new()
-	digest.start(HashingContext.HASH_SHA256)
-	digest.update(file_bytes)
-	var fingerprint := ("upload:" + course_id + digest.finish().hex_encode()).sha256_text()
+	if source_sha256.is_empty():
+		var digest := HashingContext.new()
+		digest.start(HashingContext.HASH_SHA256)
+		digest.update(file_bytes)
+		source_sha256 = digest.finish().hex_encode()
+	if source_sha256.length() != 64 or not source_sha256.is_valid_hex_number(false): return {"ok":false,"error":"音频来源校验失败，请重新选择文件。"}
+	var fingerprint := ("upload:" + course_id + source_sha256.to_lower()).sha256_text()
 	var previous_id := _matching_pending(context,fingerprint)
 	if not previous_id.is_empty():
 		operation_id = previous_id
@@ -298,6 +301,12 @@ func upload_audio(path: String, course_id: String, operation_id: String) -> Dict
 	if not stale.is_empty(): return stale
 	var data: Variant = _parse_json(result[3].get_string_from_utf8())
 	if result[1] != 200:
+		if result[1] == 409 and data is Dictionary and data.get("error",{}).get("code","") == "OPERATION_CONFLICT":
+			# A pre-upgrade raw upload may have committed while the new client prepared WAV.
+			var known := await _recover_known(context,"aiUpload",operation_id)
+			var stale_after_lookup := _stale_request(context,"aiUpload")
+			if not stale_after_lookup.is_empty(): return stale_after_lookup
+			if known.ok: return known
 		if result[1] < 500: _forget_pending(operation_id,context.scope)
 		return {"ok":false,"error":_error_message(data),"status":result[1]}
 	if not ApiContracts.validate_response("aiUpload",data): return {"ok":false,"error":"上传响应格式错误"}

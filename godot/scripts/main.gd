@@ -185,6 +185,7 @@ func _enter_campus() -> void:
 	map.place_entered.connect(_place)
 	map.position_saved.connect(_position_changed)
 	map.update_events(save_data.events)
+	if study != null: study.dispose()
 	study = StudyPanel.new(self)
 	events = EventPanel.new(self)
 	combat = BattlePanel.new(self)
@@ -532,6 +533,7 @@ func _logout() -> void:
 	if api.session_key() != leaving_session: return
 	await api.call_api("logout")
 	if api.session_key() != leaving_session: return
+	if study != null: study.dispose()
 	api.token = ""
 	api.user_id = ""
 	if is_instance_valid(map):

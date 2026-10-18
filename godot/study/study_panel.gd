@@ -1,5 +1,6 @@
 extends RefCounted
 const Recorder = preload("res://study/audio_recorder.gd")
+const AudioImporter = preload("res://study/audio_importer.gd")
 var host
 var course_id := "physics"
 var _paper: Dictionary = {}
@@ -7,6 +8,11 @@ var _answers: Array[int] = []
 var _job: Dictionary = {}
 var _recorder
 var _audio_path := ""
+var _audio_importer: Node
+var _prepared_audio: Dictionary = {}
+var _preparing_audio := false
+var _audio_generation := 0
+var _audio_buttons: Array[Button] = []
 var _preview: AudioStreamPlayer
 var _editor: TextEdit
 var _record_label: Label
@@ -135,7 +141,6 @@ func open_minutes(selected_course_id: String = "physics") -> void:
 	course_id = selected_course_id
 	var panel: VBoxContainer = host.open_panel("课堂纪要 · " + _course_name())
 	_watch_panel(panel, generation)
-	panel.tree_exiting.connect(func(): _stop_record(); _stop_preview())
 	host.label("仅上传你有权使用的录音。录音先保存在本机，试听后主动上传；私有音频默认7天清除，纪要可随时删除。", panel)
 	host.label("服务未配置时可使用手工转写、规则摘录或清楚标注的示例；不会把固定文本当作录音识别。", panel)
 	host.button("示例课程（非录音识别）", panel, _sample)
@@ -149,9 +154,12 @@ func open_minutes(selected_course_id: String = "physics") -> void:
 	host.button("停止并保存录音", panel, _stop_record)
 	host.button("取消录音并删除本机文件", panel, _cancel_record)
 	_record_label = host.label("最长30分钟 / 100MB；录音先保存在本机，主动提交后才上传。", panel)
-	host.button("试听选定音频", panel, _listen)
+	if not _audio_path.is_empty(): _record_label.text = "上次选择：%s。可试听、上传或清除选择。" % _audio_path.get_file()
+	_audio_buttons.clear()
+	_audio_buttons.append(host.button("试听选定音频", panel, _listen))
 	host.button("停止试听", panel, _stop_preview)
-	host.button("主动上传选定音频", panel, _upload)
+	_audio_buttons.append(host.button("主动上传选定音频", panel, _upload))
+	host.button("取消音频准备并清除选择", panel, _clear_audio_selection)
 	_status_label = host.label("", panel)
 	host.button("刷新我的纪要任务", panel, _refresh_jobs)
 	_job_list = VBoxContainer.new()
@@ -386,21 +394,11 @@ func _choose_audio() -> void:
 	var dialog := FileDialog.new()
 	dialog.file_mode = FileDialog.FILE_MODE_OPEN_FILE
 	dialog.access = FileDialog.ACCESS_FILESYSTEM
-	dialog.filters = PackedStringArray(["*.wav,*.mp3,*.m4a,*.mp4,*.flac,*.ogg,*.webm ; 音频（服务端复核格式与时长）"])
+	dialog.filters = PackedStringArray(["*.wav,*.mp3,*.m4a,*.mp4,*.flac,*.ogg,*.webm ; 课堂音频"])
 	host.add_child(dialog)
 	dialog.file_selected.connect(func(path: String):
-		if not _generation_active(generation):
-			dialog.queue_free()
-			return
-		var error := _audio_preflight(path)
-		if not error.is_empty():
-			host.notify(error)
-			dialog.queue_free()
-			return
-		_audio_path = path
-		if is_instance_valid(_record_label):
-			_record_label.text = "已选定：" + path.get_file() + "。尚未上传。"
-		dialog.queue_free())
+		dialog.queue_free()
+		if _generation_active(generation): await _prepare_audio(path))
 	dialog.canceled.connect(dialog.queue_free)
 	dialog.popup_centered(Vector2i(800, 500))
 
@@ -410,14 +408,20 @@ func _record() -> void:
 		return
 	if is_instance_valid(_recorder):
 		_recorder.queue_free()
+	_stop_preview()
+	_cancel_audio_preparation(true)
+	var recording_scope: String = host.api.storage_scope()
+	var recording_session: String = host.api.session_key()
+	var recording_generation := _generation
 	_recorder = Recorder.new()
 	host.add_child(_recorder)
 	_recorder.changed.connect(func(seconds: float, peak: float):
-		if is_instance_valid(_record_label):
+		if _generation_active(recording_generation) and is_instance_valid(_record_label):
 			_record_label.text = "录音 %.1f秒 · 电平 %s%% · 本机保存，尚未上传" % [seconds, roundi(peak * 100)])
 	_recorder.finished.connect(func(path: String, reason: String):
-		_audio_path = path
-		host.notify(reason))
+		if host.api.storage_scope() == recording_scope and host.api.session_key() == recording_session:
+			_audio_path = path
+			if _generation_active(recording_generation): host.notify(reason))
 	var error: String = _recorder.start_recording()
 	if not error.is_empty():
 		host.notify(error)
@@ -428,33 +432,80 @@ func _stop_record() -> void:
 		_recorder.stop_recording()
 
 func _cancel_record() -> void:
+	_stop_preview()
+	_cancel_audio_preparation(true)
 	if is_instance_valid(_recorder):
 		_recorder.cancel_recording()
 	_audio_path = ""
 	host.notify("本机录音已删除")
 
-func _listen() -> void:
+func _set_preparing(value: bool) -> void:
+	_preparing_audio = value
+	for item in _audio_buttons:
+		if is_instance_valid(item): item.disabled = value
+
+func _cancel_audio_preparation(clear_source: bool = false) -> void:
+	_audio_generation += 1
+	if is_instance_valid(_audio_importer): _audio_importer.cancel()
+	_prepared_audio = {}
+	_set_preparing(false)
+	if clear_source: _audio_path = ""
+
+func _clear_audio_selection() -> void:
 	_stop_record()
 	_stop_preview()
+	_cancel_audio_preparation(true)
+	if is_instance_valid(_record_label): _record_label.text = "已清除选择。原始导入文件保持在原位置，尚未上传。"
+
+func _prepare_audio(path: String) -> bool:
+	if not _generation_active(_generation): return false
+	_stop_record()
+	_stop_preview()
+	_cancel_audio_preparation()
+	var error := _audio_preflight(path)
+	if not error.is_empty():
+		_audio_path = ""
+		host.notify(error)
+		return false
+	var generation := _generation
+	var audio_generation := _audio_generation
+	var scope: String = host.api.storage_scope()
+	_audio_path = path
+	if not is_instance_valid(_audio_importer):
+		_audio_importer = AudioImporter.new()
+		host.add_child(_audio_importer)
+		_audio_importer.stage_changed.connect(func(message: String):
+			if _generation_active(_generation) and is_instance_valid(_record_label): _record_label.text = message)
+	_set_preparing(true)
+	var result: Dictionary = await _audio_importer.prepare(path,scope)
+	if audio_generation != _audio_generation or not _generation_active(generation) or scope != host.api.storage_scope(): return false
+	_set_preparing(false)
+	if not result.ok:
+		_audio_path = ""
+		if not result.get("cancelled",false): host.notify(result.error)
+		return false
+	_prepared_audio = result
+	if is_instance_valid(_record_label): _record_label.text = "%s · %.1f秒 · 可试听，尚未上传。" % [path.get_file(),result.duration]
+	return true
+
+func _ensure_prepared_audio() -> bool:
+	if _preparing_audio:
+		host.notify("音频正在本机准备，请稍候或取消。")
+		return false
 	if _audio_path.is_empty():
 		host.notify("请先录音或导入音频")
-		return
-	var extension := _audio_path.get_extension().to_lower()
-	var stream: AudioStream
-	if extension == "wav":
-		stream = AudioStreamWAV.load_from_file(_audio_path)
-	elif extension == "mp3":
-		stream = AudioStreamMP3.load_from_file(_audio_path)
-	elif extension == "ogg":
-		stream = AudioStreamOggVorbis.load_from_file(_audio_path)
-	else:
-		host.notify("此格式可上传，请用系统播放器试听；客户端直接试听支持WAV/MP3/OGG。")
-		return
+		return false
+	if is_instance_valid(_audio_importer) and not _prepared_audio.is_empty() and _audio_importer.is_prepared(_audio_path,host.api.storage_scope()): return true
+	return await _prepare_audio(_audio_path)
+
+func _listen() -> void:
+	if not _generation_active(_generation): return
+	_stop_record()
+	_stop_preview()
+	if not await _ensure_prepared_audio(): return
+	var stream := AudioStreamWAV.load_from_file(str(_prepared_audio.previewPath))
 	if stream == null:
-		host.notify("音频无法解码")
-		return
-	if stream.get_length() > 1800.0:
-		host.notify("音频超过30分钟，请剪辑后导入")
+		host.notify("试听音频不可用，请重新选择文件。")
 		return
 	_preview = AudioStreamPlayer.new()
 	_preview.stream = stream
@@ -472,20 +523,18 @@ func _upload() -> void:
 	if not _generation_active(generation): return
 	_stop_record()
 	_stop_preview()
-	if _audio_path.is_empty():
-		host.notify("请先录音或选择文件")
-		return
-	var error := _audio_preflight(_audio_path)
-	if not error.is_empty():
-		host.notify(error)
-		return
+	if not await _ensure_prepared_audio() or not _generation_active(generation): return
 	if is_instance_valid(_status_label):
 		_status_label.text = "主动上传中，请稍候…"
-	var response: Dictionary = await host.api.upload_audio(_audio_path, course_id, _operation_id())
+	var selected_generation := _audio_generation
+	var response: Dictionary = await host.api.upload_audio(str(_prepared_audio.previewPath), course_id, _operation_id(), str(_prepared_audio.sourceSha256))
+	if response.ok and selected_generation == _audio_generation and _generation_active(generation): _audio_path = ""
 	await _handle_job_response(response, generation)
 
 func _course_name() -> String:
-	return {"physics": "大学物理", "calculus": "高等数学", "programming": "程序设计"}.get(course_id, course_id)
+	for course in host.content.get("courses",[]):
+		if course.courseId == course_id: return str(course.name)
+	return course_id
 
 func _operation_id() -> String:
 	var bytes := Crypto.new().generate_random_bytes(16)
@@ -496,17 +545,19 @@ func _operation_id() -> String:
 
 func _watch_panel(panel: VBoxContainer, generation: int) -> void:
 	var next_scope := str(host.api.storage_scope())
-	if not _panel_scope.is_empty() and _panel_scope != next_scope:
-		_stop_record()
-		_stop_preview()
-		_audio_path = ""
-		_job = {}
+	_stop_record()
+	_stop_preview()
+	_cancel_audio_preparation(not _panel_scope.is_empty() and _panel_scope != next_scope)
+	if not _panel_scope.is_empty() and _panel_scope != next_scope: _job = {}
 	_panel_root = weakref(panel)
 	_panel_api = weakref(host.api)
 	_panel_session = str(host.api.session_key())
 	_panel_scope = next_scope
 	panel.tree_exiting.connect(func():
 		if _generation == generation:
+			_stop_record()
+			_stop_preview()
+			_cancel_audio_preparation()
 			_generation += 1)
 
 func _generation_active(generation: int) -> bool:
@@ -539,19 +590,6 @@ func _audio_preflight(path: String) -> String:
 	file.close()
 	if size == 0 or size > 100 * 1024 * 1024:
 		return "音频大小必须为1字节至100MB"
-	var stream: AudioStream
-	if extension == "wav":
-		stream = AudioStreamWAV.load_from_file(path)
-	elif extension == "mp3":
-		stream = AudioStreamMP3.load_from_file(path)
-	elif extension == "ogg":
-		stream = AudioStreamOggVorbis.load_from_file(path)
-	else:
-		return ""
-	if stream == null:
-		return "音频无法解码，请检查实际格式"
-	if stream.get_length() <= 0.0 or stream.get_length() > 1800.0:
-		return "音频时长必须大于0且不超过30分钟"
 	return ""
 
 func _source_name(source: String) -> String:
@@ -694,3 +732,12 @@ func _submit_offline() -> void:
 	_draw_questions(_paper.questions, panel, true)
 	host.button("再练一次（无奖励）", panel, _open_offline_only)
 	host.button("返回联网课程", panel, func(): open(course_id))
+
+func dispose() -> void:
+	_generation += 1
+	_stop_record()
+	if is_instance_valid(_recorder): _recorder.queue_free()
+	_recorder = null
+	_stop_preview()
+	_cancel_audio_preparation(true)
+	if is_instance_valid(_audio_importer): _audio_importer.dispose()

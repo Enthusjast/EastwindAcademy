@@ -7,6 +7,7 @@ import { loadEnv } from "../server/src/env.ts";
 import { startRunner } from "../server/src/jobs/runner.ts";
 import { createResponseGates } from "./response-gates.ts";
 import { createServiceIsolationFixture } from "./service-isolation-fixture.ts";
+import { createAudioImportFixtures } from "./audio-import-fixtures.ts";
 const directory = await mkdtemp(join(tmpdir(), "eastwind-native-"));
 const executable =
   process.env.GODOT_BIN ??
@@ -93,6 +94,7 @@ try {
     "events/event_smoke.gd",
     "recruitment/config_smoke.gd",
     "study/recorder_smoke.gd",
+    "study/import_smoke.gd",
     "study/review_cache_smoke.gd",
     "tests/network_smoke.gd",
     "tests/session_privacy_smoke.gd",
@@ -105,6 +107,11 @@ try {
     ?.slice(7);
   if (selected && !scripts.includes(selected))
     throw new Error("Unknown native check: " + selected);
+  if (!selected || selected === "study/import_smoke.gd")
+    await createAudioImportFixtures(
+      join(directory, "audio-import-fixtures"),
+      ctx.env.FFMPEG_PATH,
+    );
   for (const script of scripts.filter(
     (value) => !selected || value === selected,
   ))
@@ -125,6 +132,12 @@ try {
         EASTWIND_SCOPE_USER: serviceIsolation.username,
         EASTWIND_SCOPE_PASSWORD: serviceIsolation.password,
         EASTWIND_SCREENSHOT_DIR: resolve(".local/validation/ui"),
+        EASTWIND_IMPORT_FIXTURES: join(directory, "audio-import-fixtures"),
+        EASTWIND_AUDIO_TOOL_DIR:
+          process.env.EASTWIND_AUDIO_TOOL_DIR ??
+          (process.platform === "win32"
+            ? resolve("artifacts/windows/audio-tools")
+            : ""),
       },
     );
   console.log(
