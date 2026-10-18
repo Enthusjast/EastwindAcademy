@@ -1,10 +1,11 @@
 import { spawn } from "node:child_process";
-import { mkdtemp, rm } from "node:fs/promises";
+import { mkdir, mkdtemp, rm } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { join, resolve } from "node:path";
 import { createApp } from "../server/src/app.ts";
 import { loadEnv } from "../server/src/env.ts";
 import { startRunner } from "../server/src/jobs/runner.ts";
+import { createResponseGates } from "./response-gates.ts";
 const directory = await mkdtemp(join(tmpdir(), "eastwind-native-"));
 const executable =
   process.env.GODOT_BIN ??
@@ -20,6 +21,9 @@ const { app, ctx } = await createApp(
   { logger: false },
 );
 const stop = startRunner(ctx);
+let responseGates: Awaited<ReturnType<typeof createResponseGates>> | undefined;
+const windowsData = join(directory, "windows-appdata");
+if (process.platform === "win32") await mkdir(windowsData, { recursive: true });
 function run(
   args: string[],
   extra: Record<string, string> = {},
@@ -30,6 +34,13 @@ function run(
       env: {
         ...process.env,
         XDG_DATA_HOME: join(directory, "godot"),
+        ...(process.platform === "win32"
+          ? {
+              APPDATA: windowsData,
+              LOCALAPPDATA: join(directory, "windows-localappdata"),
+              EASTWIND_REQUIRED_USER_ROOT: windowsData,
+            }
+          : {}),
         EASTWIND_QUESTION_FIXTURE: resolve("content/questions.json"),
         ...extra,
       },
@@ -59,6 +70,7 @@ try {
   if (!address || typeof address === "string")
     throw new Error("Missing test listener");
   const url = "http://127.0.0.1:" + address.port;
+  responseGates = await createResponseGates(app);
   await run([
     "--headless",
     "--path",
@@ -67,15 +79,24 @@ try {
     "--import",
     "--quit",
   ]);
-  for (const script of [
+  const scripts = [
     "world/campus_smoke.gd",
     "events/event_smoke.gd",
     "study/recorder_smoke.gd",
     "study/review_cache_smoke.gd",
     "tests/network_smoke.gd",
+    "tests/session_privacy_smoke.gd",
     "tests/e2e.gd",
     "tests/ui_smoke.gd",
-  ])
+  ];
+  const selected = process.argv
+    .find((value) => value.startsWith("--only="))
+    ?.slice(7);
+  if (selected && !scripts.includes(selected))
+    throw new Error("Unknown native check: " + selected);
+  for (const script of scripts.filter(
+    (value) => !selected || value === selected,
+  ))
     await run(
       [
         ...(script === "tests/ui_smoke.gd" && process.env.GODOT_RENDER_TESTS
@@ -88,11 +109,17 @@ try {
       ],
       {
         EASTWIND_TEST_URL: url,
+        EASTWIND_RESPONSE_GATES_URL: responseGates.url,
         EASTWIND_SCREENSHOT_DIR: resolve(".local/validation/ui"),
       },
     );
-  console.log("Native Godot checks and end-to-end flow passed");
+  console.log(
+    selected
+      ? "Native Godot check passed: " + selected
+      : "Native Godot checks and end-to-end flow passed",
+  );
 } finally {
+  await responseGates?.close();
   await stop();
   await app.close();
   ctx.db.close();

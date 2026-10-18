@@ -26,8 +26,9 @@ var recruitment: RefCounted
 var settings := ConfigFile.new()
 var pending_position := Vector2.ZERO
 var save_timer: Timer
-var _refreshing := false
-var saving_position := false
+var _refreshing_session := ""
+var _saving_position_session := ""
+var _logout_session := ""
 
 func _ready() -> void:
 	focus_mode = Control.FOCUS_ALL
@@ -155,19 +156,25 @@ func _login() -> void:
 	username.grab_focus()
 
 func _enter_campus() -> void:
+	var entering_session: String = api.session_key()
 	await api.recover_pending()
+	if api.session_key() != entering_session: return
 	var response: Dictionary = await api.call_api("save")
+	if api.session_key() != entering_session: return
 	if not response.ok:
 		_login()
 		return
 	save_data = response.data
+	pending_position = Vector2.ZERO
 	var content_result: Dictionary = await api.call_api("content")
+	if api.session_key() != entering_session: return
 	if content_result.ok:
 		content = content_result.data
 	if not is_instance_valid(assets):
 		assets = AssetCache.new(api)
 		add_child(assets)
 	await assets.refresh()
+	if api.session_key() != entering_session: return
 	for child in hud.get_children():
 		child.queue_free()
 	overlay = null
@@ -176,7 +183,6 @@ func _enter_campus() -> void:
 	map.place_entered.connect(_place)
 	map.position_saved.connect(_position_changed)
 	map.update_events(save_data.events)
-	await _load_leader()
 	study = StudyPanel.new(self)
 	events = EventPanel.new(self)
 	combat = BattlePanel.new(self)
@@ -188,6 +194,7 @@ func _enter_campus() -> void:
 	add_child(save_timer)
 	save_timer.start()
 	notify("WASD / 方向键移动 · E 或点击地点交互 · Esc 返回")
+	await _load_leader()
 
 func _hud_style() -> StyleBoxFlat:
 	var style := StyleBoxFlat.new()
@@ -244,11 +251,14 @@ func _update_hud() -> void:
 	team_label.text = "编队：%s    |    %s" % [" / ".join(names), task]
 
 func refresh_save() -> void:
-	if _refreshing:
+	if api.token.is_empty(): return
+	var refreshing_session: String = api.session_key()
+	if _refreshing_session == refreshing_session:
 		return
-	_refreshing = true
+	_refreshing_session = refreshing_session
 	var response: Dictionary = await api.call_api("save")
-	_refreshing = false
+	if _refreshing_session == refreshing_session: _refreshing_session = ""
+	if api.session_key() != refreshing_session: return
 	if response.ok:
 		save_data = response.data
 		_update_hud()
@@ -426,19 +436,26 @@ func _position_changed(value: Vector2) -> void:
 	pending_position = value
 
 func _save_position() -> void:
-	if saving_position or pending_position == Vector2.ZERO or api.token.is_empty():
+	var saving_session: String = api.session_key()
+	if _saving_position_session == saving_session or pending_position == Vector2.ZERO or api.token.is_empty():
 		return
-	saving_position = true
+	_saving_position_session = saving_session
 	var position := pending_position
 	pending_position = Vector2.ZERO
 	var result: Dictionary = await api.call_api("position", {"x":position.x,"y":position.y})
-	saving_position = false
+	if _saving_position_session == saving_session: _saving_position_session = ""
+	if api.session_key() != saving_session: return
 	if not result.ok:
 		pending_position = position
 
 func _logout() -> void:
+	var leaving_session: String = api.session_key()
+	if _logout_session == leaving_session: return
+	_logout_session = leaving_session
 	await _save_position()
+	if api.session_key() != leaving_session: return
 	await api.call_api("logout")
+	if api.session_key() != leaving_session: return
 	api.token = ""
 	api.user_id = ""
 	if is_instance_valid(map):
@@ -446,6 +463,8 @@ func _logout() -> void:
 	if is_instance_valid(save_timer):
 		save_timer.queue_free()
 	save_data = {}
+	pending_position = Vector2.ZERO
+	_logout_session = ""
 	_login()
 
 func _unhandled_input(event: InputEvent) -> void:
@@ -457,9 +476,11 @@ func _load_leader() -> void:
 	if not is_instance_valid(map) or not is_instance_valid(assets) or save_data.get("team", []).is_empty():
 		return
 	var leader: String = save_data.team[0]
+	var loading_session: String = api.session_key()
+	var loading_map: Node2D = map
 	for character in content.characters:
 		if character.characterId == leader:
 			var frames: SpriteFrames = await assets.sprite_frames(character.spriteId)
-			if is_instance_valid(map):
+			if is_instance_valid(map) and map == loading_map and api.session_key() == loading_session:
 				map.set_leader_frames(frames, assets.definition(character.spriteId).get("anchor", {"x":32,"y":64}))
 			return
