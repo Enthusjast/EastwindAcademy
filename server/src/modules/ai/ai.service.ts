@@ -160,7 +160,10 @@ function sampleQuestions(ctx: Context, courseId: string): Question[] {
   return ctx.db
     .all<{
       data_json: string;
-    }>("SELECT data_json FROM questions WHERE course_id=? AND reviewed=1 ORDER BY id LIMIT 5", courseId)
+    }>(
+      "SELECT data_json FROM questions WHERE course_id=? AND reviewed=1 ORDER BY id LIMIT 5",
+      courseId,
+    )
     .map((row) => JSON.parse(row.data_json) as Question);
 }
 export function sample(
@@ -494,6 +497,7 @@ export async function processJob(
           part.path,
           part.offset,
           signal,
+          part.duration,
         );
         results.push(
           ...segments.map((s) => ({

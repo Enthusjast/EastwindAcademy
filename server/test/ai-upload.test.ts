@@ -1,5 +1,7 @@
 import { afterEach, describe, expect, it } from "vitest";
 import { randomUUID } from "node:crypto";
+import { createServer } from "node:http";
+import { ConfiguredASR } from "../src/providers/asr.ts";
 import { readdirSync } from "node:fs";
 import { spawnSync } from "node:child_process";
 import { join } from "node:path";
@@ -19,17 +21,17 @@ afterEach(async () => {
   await f?.close();
   f = undefined;
 });
-function wav() {
-  const b = Buffer.alloc(44 + 48000 * 2 * 2);
+function wav(seconds = 1, rate = 48000, channels = 2) {
+  const b = Buffer.alloc(44 + rate * channels * 2 * seconds);
   b.write("RIFF", 0);
   b.writeUInt32LE(b.length - 8, 4);
   b.write("WAVEfmt ", 8);
   b.writeUInt32LE(16, 16);
   b.writeUInt16LE(1, 20);
-  b.writeUInt16LE(2, 22);
-  b.writeUInt32LE(48000, 24);
-  b.writeUInt32LE(48000 * 4, 28);
-  b.writeUInt16LE(4, 32);
+  b.writeUInt16LE(channels, 22);
+  b.writeUInt32LE(rate, 24);
+  b.writeUInt32LE(rate * channels * 2, 28);
+  b.writeUInt16LE(channels * 2, 32);
   b.writeUInt16LE(16, 34);
   b.write("data", 36);
   b.writeUInt32LE(b.length - 44, 40);
@@ -77,6 +79,70 @@ describe.skipIf(!hasAudioTools)(
       expect(f.db.get<{ n: number }>("SELECT COUNT(*) n FROM jobs")!.n).toBe(0);
       const userDir = join(f.directory, "audio", auth.userId);
       expect(readdirSync(userDir)).toEqual([]);
+    });
+    it("uses real chunk duration for text-only ASR and preserves repetitions across a 120-second boundary", async () => {
+      f = await fixture();
+      const { ctx, app } = f;
+      const auth = await f.register();
+      let calls = 0;
+      const provider = createServer((request, response) => {
+        request.resume();
+        request.once("end", () => {
+          calls++;
+          response.setHeader("content-type", "application/json");
+          response.end(
+            JSON.stringify({
+              text: "本地测试响应：相邻课堂片段中的相同发言。",
+            }),
+          );
+        });
+      });
+      await new Promise<void>((accept, reject) => {
+        provider.once("error", reject);
+        provider.listen(0, "127.0.0.1", accept);
+      });
+      try {
+        const address = provider.address();
+        if (!address || typeof address === "string")
+          throw new Error("No provider fixture listener");
+        ctx.asr = new ConfiguredASR({
+          ...ctx.env,
+          ASR_URL: `http://127.0.0.1:${address.port}/transcriptions`,
+          ASR_KEY: "local-test-only-key",
+          ASR_MODEL: "synthetic-text-replay",
+        });
+        const upload = multipart(wav(121, 16000, 1));
+        const result = await app.inject({
+          method: "POST",
+          url: "/v1/ai/upload",
+          headers: {
+            ...auth.headers,
+            "content-type": `multipart/form-data; boundary=${upload.boundary}`,
+          },
+          payload: upload.payload,
+        });
+        expect(result.statusCode).toBe(200);
+        const job = result.json();
+        claim(ctx, "test-worker");
+        await processJob(ctx, job.jobId, new AbortController().signal);
+        const output = get(ctx, auth.userId, job.jobId);
+        expect(output.status).toBe("awaiting_confirmation");
+        expect(calls).toBe(2);
+        expect(output.segments.map((s) => [s.start, s.end])).toEqual([
+          [0, 120],
+          [120, 121],
+        ]);
+        expect(output.segments.map((s) => s.segmentId)).toEqual([
+          "s_0_0",
+          "s_120_0",
+        ]);
+        expect(output.segments[0]!.text).toBe(output.segments[1]!.text);
+        expect(output.minutes).toBeNull();
+      } finally {
+        await new Promise<void>((accept, reject) =>
+          provider.close((error) => (error ? reject(error) : accept())),
+        );
+      }
     });
     it("streams valid audio, preserves retry stage, transcodes 16k mono and awaits confirmation", async () => {
       f = await fixture();

@@ -23,13 +23,18 @@ export function normalizeSegments(segments: Segment[]): Segment[] {
     .sort((a, b) => a.start - b.start);
 }
 export function mergeSegments(segments: Segment[]): Segment[] {
-  const normalized = normalizeSegments(segments);
-  return normalized.filter(
-    (s, i) =>
-      i === 0 ||
-      s.text !== normalized[i - 1]!.text ||
-      s.start - normalized[i - 1]!.end > 2,
-  );
+  const result: Segment[] = [];
+  for (const segment of normalizeSegments(segments)) {
+    const previous = result.at(-1);
+    if (
+      previous &&
+      segment.text === previous.text &&
+      segment.start < previous.end
+    ) {
+      previous.end = Math.max(previous.end, segment.end);
+    } else result.push(segment);
+  }
+  return result;
 }
 export function confirmSegments(
   original: Segment[],
@@ -120,12 +125,10 @@ export function sampleMinutes(
       },
     ],
     uncertain: ["示例内容已做内部检查，项目方人工教学验收仍待完成。"],
-    questions: questions
-      .slice(0, 5)
-      .map((q, i) => ({
-        ...q,
-        questionId: `sample_${i}`,
-        sources: [segments[i]!.segmentId],
-      })),
+    questions: questions.slice(0, 5).map((q, i) => ({
+      ...q,
+      questionId: `sample_${i}`,
+      sources: [segments[i]!.segmentId],
+    })),
   };
 }

@@ -127,7 +127,7 @@ export async function transcodeAudio(
   source: string,
   outputDirectory: string,
   signal: AbortSignal,
-): Promise<{ path: string; offset: number }[]> {
+): Promise<{ path: string; offset: number; duration: number }[]> {
   await mkdir(outputDirectory, { recursive: true });
   await runProcess(
     env.FFMPEG_PATH,
@@ -155,8 +155,16 @@ export async function transcodeAudio(
     ],
     signal,
   );
-  return (await readdir(outputDirectory))
+  const files = (await readdir(outputDirectory))
     .filter((f) => /^segment_\d{4}\.wav$/.test(f))
-    .sort()
-    .map((f, i) => ({ path: join(outputDirectory, f), offset: i * 120 }));
+    .sort();
+  const parts: { path: string; offset: number; duration: number }[] = [];
+  let offset = 0;
+  for (const file of files) {
+    const path = join(outputDirectory, file);
+    const metadata = await probeAudio(env, path, signal);
+    parts.push({ path, offset, duration: metadata.duration });
+    offset = Number((offset + metadata.duration).toFixed(6));
+  }
+  return parts;
 }

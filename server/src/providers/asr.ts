@@ -1,6 +1,9 @@
+import { z } from "@eastwind/shared";
 import type { Segment } from "@eastwind/shared";
 import type { Env } from "../env.ts";
 import { AppError } from "../db/client.ts";
+import { probeAudio } from "./ffmpeg.ts";
+
 export interface ASRProvider {
   readonly name: string;
   readonly available: boolean;
@@ -8,7 +11,61 @@ export interface ASRProvider {
     file: string,
     offset: number,
     signal: AbortSignal,
+    duration?: number,
   ): Promise<Segment[]>;
+}
+const responseSchema = z.object({
+  text: z.string().max(100000).optional(),
+  segments: z
+    .array(
+      z.object({
+        start: z.number().nonnegative(),
+        end: z.number().nonnegative(),
+        text: z.string().max(100000),
+      }),
+    )
+    .max(10000)
+    .optional(),
+});
+// Untimed text refers to the actual decoded clip, never a fictitious zero-second span.
+export function parseASRResponse(
+  value: unknown,
+  offset: number,
+  duration: number,
+): Segment[] {
+  const parsed = responseSchema.safeParse(value);
+  const invalid = () =>
+    new AppError("ASR_FORMAT", "语音服务响应的文字或片段时间不合法", 502);
+  if (
+    !parsed.success ||
+    !Number.isFinite(offset) ||
+    offset < 0 ||
+    !Number.isFinite(duration) ||
+    duration <= 0
+  )
+    throw invalid();
+  const data = parsed.data;
+  const items = data.segments?.length
+    ? data.segments
+    : [{ start: 0, end: duration, text: data.text ?? "" }];
+  for (const item of items)
+    if (
+      item.end <= item.start ||
+      item.start >= duration ||
+      item.end > duration + 0.1
+    )
+      throw invalid();
+  const result = items
+    .filter((s) => s.text.trim())
+    .map((s, i) => ({
+      segmentId: `s_${Math.round(offset)}_${i}`,
+      start: offset + s.start,
+      end: offset + Math.min(s.end, duration),
+      text: s.text,
+      originalText: s.text,
+    }));
+  if (!result.length) throw invalid();
+  return result;
 }
 export class ConfiguredASR implements ASRProvider {
   readonly name: string;
@@ -23,6 +80,7 @@ export class ConfiguredASR implements ASRProvider {
     file: string,
     offset: number,
     signal: AbortSignal,
+    duration?: number,
   ): Promise<Segment[]> {
     if (!this.available)
       throw new AppError(
@@ -30,6 +88,8 @@ export class ConfiguredASR implements ASRProvider {
         "语音服务待配置；可导入转写文本",
         503,
       );
+    const clipDuration =
+      duration ?? (await probeAudio(this.env, file, signal)).duration;
     const { readFile } = await import("node:fs/promises");
     const form = new FormData();
     form.set("model", this.env.ASR_MODEL);
@@ -54,23 +114,12 @@ export class ConfiguredASR implements ASRProvider {
         `语音服务返回 ${response.status}`,
         502,
       );
-    const data = (await response.json()) as {
-      text?: unknown;
-      segments?: { start: number; end: number; text: string }[];
-    };
-    if (typeof data.text !== "string" && !Array.isArray(data.segments))
-      throw new AppError("ASR_FORMAT", "语音服务响应格式不正确", 502);
-    const items = data.segments ?? [
-      { start: 0, end: 0, text: data.text as string },
-    ];
-    return items
-      .filter((s) => typeof s.text === "string" && s.text.trim())
-      .map((s, i) => ({
-        segmentId: `s_${Math.round(offset)}_${i}`,
-        start: offset + Math.max(0, s.start ?? 0),
-        end: offset + Math.max(s.start ?? 0, s.end ?? 0),
-        text: s.text,
-        originalText: s.text,
-      }));
+    let data: unknown;
+    try {
+      data = await response.json();
+    } catch {
+      throw new AppError("ASR_FORMAT", "语音服务响应不是合法 JSON", 502);
+    }
+    return parseASRResponse(data, offset, clipDuration);
   }
 }

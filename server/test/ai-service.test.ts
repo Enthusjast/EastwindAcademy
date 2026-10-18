@@ -381,7 +381,14 @@ describe("AI truthful modes, confirmation, isolation and recovery", () => {
     expect(() => mergeSegments([s, s])).toThrow();
     expect(
       mergeSegments([s, { ...s, segmentId: "s1", start: 2, end: 3 }]),
+    ).toHaveLength(2);
+    expect(
+      mergeSegments([s, { ...s, segmentId: "overlap", start: 1, end: 3 }]),
     ).toHaveLength(1);
+    expect(
+      mergeSegments([s, { ...s, segmentId: "overlap", start: 1, end: 3 }])[0]!
+        .end,
+    ).toBe(3);
     const summary = ruleSummary("标题", [s]);
     summary.keyPoints[0]!.sources = ["missing"];
     expect(() => validateMinutes(summary, [s])).toThrow(/片段/);
