@@ -7,6 +7,7 @@ const StudyPanel = preload("res://study/study_panel.gd")
 const EventPanel = preload("res://events/event_panel.gd")
 const BattlePanel = preload("res://combat/battle_panel.gd")
 const GachaPanel = preload("res://recruitment/gacha_panel.gd")
+const PosterCard = preload("res://characters/poster_card.gd")
 var api: Node
 var assets: Node
 var content: Dictionary = {}
@@ -391,6 +392,7 @@ func _characters() -> void:
 			elif not on:
 				selected.erase(c.characterId))
 		label("生命 %d / 攻击 %d / 防御 %d / 经验 %d / 碎片 %d" % [c.hp,c.attack,c.defense,c.xp,c.fragments], row)
+		button("角色详情", row, func(): _character_details(str(c.characterId)))
 		button("升星", row, func():
 			var result: Dictionary = await api.call_api("star", {"operationId":api.new_operation_id(),"characterId":c.characterId})
 			if result.ok:
@@ -405,7 +407,58 @@ func _characters() -> void:
 			close_panel()
 		else:
 			notify(result.error))
-	label("角色美术与海报为开发临时资源，正式画质待验收。", box)
+	label("角色详情显示海报与资源状态；临时素材不计正式画质验收。", box)
+
+func _character_details(character_id: String) -> void:
+	var owned: Dictionary = {}
+	var definition: Dictionary = {}
+	for character in save_data.get("characters", []):
+		if character.characterId == character_id: owned = character
+	for character in content.get("characters", []):
+		if character.characterId == character_id: definition = character
+	if owned.is_empty() or definition.is_empty(): return
+	var box := open_panel(str(owned.name) + " · 角色详情")
+	var row := HBoxContainer.new()
+	box.add_child(row)
+	var card := PosterCard.new()
+	card.name = "CharacterPoster"
+	card.character_name = str(owned.name)
+	card.quality = str(owned.quality)
+	row.add_child(card)
+	card.custom_minimum_size = Vector2(272,408)
+	var details := VBoxContainer.new()
+	details.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	row.add_child(details)
+	var qualities := {"blue":"蓝色","purple":"紫色","gold":"金色"}
+	label("%s伙伴 · Lv.%d · %d星" % [qualities.get(str(owned.quality),str(owned.quality)),owned.level,owned.stars], details)
+	label("生命 %d · 攻击 %d · 防御 %d" % [owned.hp,owned.attack,owned.defense], details)
+	label("累计经验 %d / 1080 · 碎片 %d" % [owned.xp,owned.fragments], details)
+	label("每级成长：生命+%d、攻击+%d、防御+%d。星级对成长后的生命和攻击分别增加5%%，最多3星。" % [definition.growth.hp,definition.growth.attack,definition.growth.defense], details)
+	for skill in content.skills:
+		if skill.skillId != definition.skillId: continue
+		label("主动技能 · 冷却%d次自身行动" % int(skill.cooldown), details)
+		for effect in skill.effects:
+			match str(effect.type):
+				"damage": label("造成%s倍攻击伤害。" % str(effect.multiplier), details)
+				"shield": label("每名存活队友获得%d护盾；不叠加，至施法者下次行动开始。" % int(effect.amount), details)
+				"heal": label("为生命比例最低的存活队友恢复%d生命，不超过上限。" % int(effect.amount), details)
+	label("海报与招募揭晓共用资源；临时展示卡或临时海报会明确标记。", box)
+	button("返回角色与编队", box, _characters)
+	_load_character_poster(card, str(definition.posterId))
+
+func _load_character_poster(card: Control, poster_id: String) -> void:
+	if not is_instance_valid(assets): return
+	var loading_session: String = api.session_key()
+	var metadata: Dictionary = assets.definition(poster_id).duplicate(true)
+	var texture: Texture2D = await assets.get_texture(poster_id)
+	if texture == null or api.session_key() != loading_session or not is_instance_valid(card): return
+	var ancestor: Node = card
+	while is_instance_valid(ancestor):
+		if ancestor.is_queued_for_deletion(): return
+		ancestor = ancestor.get_parent()
+	card.poster_texture = texture
+	card.temporary = bool(metadata.get("temporary", true))
+	card.queue_redraw()
 
 func _journal() -> void:
 	var box := open_panel("探索日志与游戏成绩")

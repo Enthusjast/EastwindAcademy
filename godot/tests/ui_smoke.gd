@@ -2,6 +2,14 @@ extends SceneTree
 var host
 var failed := false
 
+class DelayedPosterAssets extends Node:
+	signal finished(texture: Texture2D)
+	var requested := false
+	func definition(_id: String) -> Dictionary: return {"type":"poster","temporary":true}
+	func get_texture(_id: String) -> Texture2D:
+		requested = true
+		return await finished
+
 func _initialize() -> void:
 	call_deferred("_run")
 
@@ -54,6 +62,43 @@ func _run() -> void:
 	if not host.map.paused:
 		_fail("panel did not pause movement"); return
 	await _capture("characters")
+	var original_assets: Node = host.assets
+	var delayed := DelayedPosterAssets.new()
+	host.add_child(delayed)
+	host.assets = delayed
+	var character_id := str(host.save_data.characters[0].characterId)
+	var position_before: Vector2 = host.map.player.position
+	host._character_details(character_id)
+	var card: Control = host.panel_body.find_child("CharacterPoster",true,false)
+	if card == null or not delayed.requested or card.poster_texture != null:
+		_fail("character detail did not open the shared poster component with async loading"); return
+	var picture := Image.create(64,96,false,Image.FORMAT_RGBA8)
+	picture.fill(Color("355782"))
+	var texture := ImageTexture.create_from_image(picture)
+	delayed.finished.emit(texture)
+	await process_frame
+	if card.poster_texture != texture or not card.temporary or not host.map.paused or host.map.player.position != position_before:
+		_fail("character poster response or map pause/position mismatch"); return
+	await _capture("character-details")
+	host._character_details(character_id)
+	card = host.panel_body.find_child("CharacterPoster",true,false)
+	host.close_panel()
+	delayed.finished.emit(texture)
+	# queue_free has not run yet; the queued panel must already reject the response.
+	if card.poster_texture != null:
+		_fail("closed character detail accepted a late poster response"); return
+	await process_frame
+	host._character_details(character_id)
+	card = host.panel_body.find_child("CharacterPoster",true,false)
+	var old_token := str(host.api.token)
+	host.api.token = "replacement-detail-session"
+	delayed.finished.emit(texture)
+	if card.poster_texture != null:
+		_fail("different session accepted an old poster response"); return
+	host.api.token = old_token
+	host.close_panel()
+	host.assets = original_assets
+	delayed.queue_free()
 	host.close_panel()
 	if host.map.paused:
 		_fail("closing panel did not restore movement"); return
@@ -72,5 +117,5 @@ func _run() -> void:
 	host.queue_free()
 	await process_frame
 	await process_frame
-	print("UI_SMOKE PASS: actual main scene login, map, panels, movement pause and logout")
+	print("UI_SMOKE PASS: actual main scene login, map, panels, shared character poster, late-response guards, movement pause and logout")
 	quit(0)
