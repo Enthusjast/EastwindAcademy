@@ -37,8 +37,10 @@ Linux 可将 `deploy/eastwind.service` 安装到 systemd，修改 Node 和部署
 安装开源 NSIS 后执行：
 
 ```powershell
-./deploy/build-windows.ps1 -Godot 'C:\tools\Godot.exe' -Makensis 'C:\tools\makensis.exe'
+./deploy/build-windows.ps1 -Godot 'C:\tools\Godot.exe' -Makensis 'C:\tools\makensis.exe' -AudioTools 'C:\tools\eastwind-audio-tools'
 ```
+
+本机音频工具的源码构建、校验与目录说明见 [AUDIO_IMPORT.md](AUDIO_IMPORT.md)。构建前必须准备包含程序、对应源码和许可的完整audio-tools目录；Windows玩家包与安装器均随附该目录。
 
 产出 `artifacts/windows/EastwindAcademy.exe`、ZIP与安装EXE。完成验证并提交后可执行 `python3 tools/package-release.py` 统一生成源码ZIP、服务端运行ZIP、玩家ZIP、SHA256SUMS与构建元数据；sourceDirty应为false。服务端运行ZIP解压后执行 `pnpm install --prod --frozen-lockfile`，配置server/.env，再执行 `pnpm migrate`、`pnpm start`；该ZIP的命令已改为运行dist，不需要TypeScript编译。开发、测试和素材CLI使用完整源码ZIP。玩家包排除 dev、tests、smoke 与资产CLI，运行时只把校验过的图片/音频当数据加载。默认连接本地后端；公开服务部署后应在设置里配置实际HTTPS地址。目前没有公共演示服务。
 

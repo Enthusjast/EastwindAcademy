@@ -1,5 +1,14 @@
 Eastwind Academy third-party notices
 
+FFmpeg 9.0.2 local audio tools - LGPL-2.1-or-later
+Copyright (c) the FFmpeg developers. https://ffmpeg.org/
+Standalone ffmpeg.exe and ffprobe.exe use the minimal offline build recorded in
+audio-tools/build-manifest.json and BUILD.txt. Original corresponding source,
+release signature and public key are in audio-tools/source/. The LGPL text is
+audio-tools/COPYING.LGPLv2.1; source licensing is in FFmpeg-LICENSE.md, and the
+cross-toolchain notices and runtime exception are in TOOLCHAIN-NOTICES.txt.
+No FFmpeg source patches are used. This component is not linked into Godot.
+
 Godot 4.7 - MIT License
 https://godotengine.org/license/
 

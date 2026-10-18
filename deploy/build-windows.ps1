@@ -1,10 +1,13 @@
-param([Parameter(Mandatory=$true)][string]$Godot,[Parameter(Mandatory=$true)][string]$Makensis)
+param([Parameter(Mandatory=$true)][string]$Godot,[Parameter(Mandatory=$true)][string]$Makensis,[string]$AudioTools)
 $ErrorActionPreference = 'Stop'
 $root = Split-Path $PSScriptRoot
 Set-Location $root
 pnpm verify
 if ($LASTEXITCODE -ne 0) { throw 'Backend verification failed' }
 New-Item artifacts/windows -ItemType Directory -Force | Out-Null
+if (-not $AudioTools) { $AudioTools = Join-Path $root 'artifacts\windows\audio-tools' }
+node tools/stage-audio-tools.ts $AudioTools (Join-Path $root 'artifacts\windows\audio-tools')
+if ($LASTEXITCODE -ne 0) { throw 'Pinned audio tools or corresponding sources are missing/invalid' }
 & $Godot --headless --path godot --editor --import --quit
 if ($LASTEXITCODE -ne 0) { throw 'Godot import failed' }
 & $Godot --headless --path godot --export-release 'Windows Desktop' ../artifacts/windows/EastwindAcademy.exe

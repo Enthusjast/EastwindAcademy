@@ -40,7 +40,8 @@ for folder in ['server/dist', 'shared/dist', 'content', 'deploy', 'docs']:
 readme = 'Server runtime: Node24 + pnpm12.3.4 + ffmpeg/ffprobe. Run pnpm install --prod --frozen-lockfile, copy server/.env.example to server/.env, configure production variables, then pnpm migrate and pnpm start. See docs/DEPLOYMENT.md. Development, tests, and asset CLI use the separate complete source archive. No credentials or user data are included.\n'
 files.append(('README-server.txt', ROOT / 'README.md'))
 write_zip(prefix + '-server.zip', files, {'package.json': json.dumps(root_package, ensure_ascii=False, indent=2) + '\n', 'server/package.json': json.dumps(server_package, ensure_ascii=False, indent=2) + '\n', 'README-server.txt': readme})
-write_zip(prefix + '-windows.zip', [(path.name, path) for path in sorted((OUT / 'windows').iterdir()) if path.is_file()])
+subprocess.run(['node', str(ROOT / 'tools/stage-audio-tools.ts'), str(OUT / 'windows/audio-tools'), str(OUT / 'windows/audio-tools')], cwd=ROOT, check=True)
+write_zip(prefix + '-windows.zip', [(path.relative_to(OUT / 'windows').as_posix(), path) for path in sorted((OUT / 'windows').rglob('*')) if path.is_file()])
 tracked = subprocess.check_output(['git', 'ls-files', '-z'], cwd=ROOT).decode().split('\0')
 write_zip(prefix + '-source.zip', [(name, ROOT / name) for name in tracked if name and (ROOT / name).is_file()])
 commit = subprocess.check_output(['git', 'rev-parse', 'HEAD'], cwd=ROOT).decode().strip()
