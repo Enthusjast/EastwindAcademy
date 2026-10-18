@@ -9,6 +9,12 @@ Godot Engine v4.7.stable.official.5b4e0cb0f - https://godotengine.org
 [  83% ] first_scan_filesystem | 正在启动文件扫描……
 [ DONE ] first_scan_filesystem
 
+[   0% ] update_scripts_classes | Started 正在注册全局类…… (3 steps)
+[   0% ] update_scripts_classes |
+[  25% ] update_scripts_classes |
+[  50% ] update_scripts_classes |
+[ DONE ] update_scripts_classes
+
 [   0% ] loading_editor_layout | Started 正在加载编辑器 (5 steps)
 [   0% ] loading_editor_layout | 正在加载编辑器布局……
 [  16% ] loading_editor_layout | 正在加载停靠面板……
@@ -29,6 +35,9 @@ GACHA_BATTLE_CONFIG_OK: enabled pool, exact multipliers, fragment snapshots/lega
 Godot Engine v4.7.stable.official.5b4e0cb0f - https://godotengine.org
 
 RECORDER_SMOKE_PASS: 8/16/44.1/48kHz chunks -> 16kHz mono 16bit WAV
+Godot Engine v4.7.stable.official.5b4e0cb0f - https://godotengine.org
+
+AUDIO_IMPORT_SMOKE PASS: seven formats plus Opus/unknown-duration WebM, Chinese paths, local PCM preview, strict limits, active cancellation, scope replacement, explicit upload and raw-to-WAV UUID recovery; synthetic fixtures only
 Godot Engine v4.7.stable.official.5b4e0cb0f - https://godotengine.org
 
 REVIEW_CACHE_SMOKE_PASS: validated account-isolated cache, offline paper fallback, local-only scoring, cached minutes

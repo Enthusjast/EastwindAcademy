@@ -1,0 +1,25 @@
+{
+  "version": "9.0.2",
+  "sourceSha256": "8c3850283eb25fa026482078a04051e0be17347b09ef81a0849bec15a96e002e",
+  "signingKeyFingerprint": "FCF986EA15E6E293A5644F10B4322F04D67658D8",
+  "tools": {
+    "ffmpeg.exe": {
+      "sha256": "a7a21a6f1ddf424840a3f675cc9b0f159393460ef1ba58c77f360adbef0af812",
+      "bytes": 2812928
+    },
+    "ffprobe.exe": {
+      "sha256": "a6014dcaa42345341da223945f621c8abfb7925deb5e50851b893a4afc453c1f",
+      "bytes": 2600960
+    }
+  },
+  "runtimeDlls": [
+    "bcrypt.dll",
+    "KERNEL32.dll",
+    "msvcrt.dll",
+    "SHELL32.dll"
+  ],
+  "networkProtocols": false,
+  "sourceAndLicensesIncluded": true,
+  "fixtures": "synthetic only",
+  "formalHardwareAcceptance": "pending"
+}

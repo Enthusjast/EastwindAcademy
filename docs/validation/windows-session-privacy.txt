@@ -6,4 +6,8 @@ Godot Engine v4.7.stable.official.5b4e0cb0f - https://godotengine.org
 
 STORAGE_SCOPE_SMOKE PASS: two real databases with the same account ID, independent caches/UUIDs, relogin recovery, late-404 fence and preserved legacy files
 
-WINDOWS_CURRENT_PACKAGE PASS: actual exported player pack, native Windows HTTP, two isolated databases, scoped caches/UUIDs and late responses; temporary user directories only
+Godot Engine v4.7.stable.official.5b4e0cb0f - https://godotengine.org
+
+AUDIO_IMPORT_SMOKE PASS: seven formats plus Opus/unknown-duration WebM, Chinese paths, local PCM preview, strict limits, active cancellation, scope replacement, explicit upload and raw-to-WAV UUID recovery; synthetic fixtures only
+
+WINDOWS_CURRENT_PACKAGE PASS: actual exported player pack, native Windows HTTP, two isolated databases, scoped caches/UUIDs, local audio preparation and late responses; temporary user directories only

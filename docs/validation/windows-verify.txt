@@ -1,8 +1,8 @@
 v24.20.0
 Scope: all 3 workspace projects
-✓ Lockfile passes supply-chain policies (verified 15h ago)
+✓ Lockfile passes supply-chain policies (verified 16h ago)
 Lockfile is up to date, resolution step is skipped
-Done in 55ms using pnpm v12.3.4
+Done in 48ms using pnpm v12.3.4
 SQLite package has no local build output; using packaged binary
 $ pnpm typecheck && pnpm codegen:check && pnpm test && pnpm build && pnpm check:server
 $ pnpm build:shared && pnpm --filter @eastwind/server typecheck && tsc -p tools/tsconfig.json --noEmit
@@ -19,54 +19,48 @@ $ tsc -p tsconfig.json
 
  RUN  v5.0.5 C:/Users/CJX/AppData/Local/Temp/EastwindAcademy-verify-20261018/final-prebuilt
 
- ✓ server/test/ai-upload.test.ts (3 tests) 1384ms
+ ✓ server/test/ai-upload.test.ts (3 tests) 1198ms
    ✓ real multipart/ffprobe/ffmpeg with injected model adapters (3)
-     ✓ rejects disguised containers and invalid audio, removes incomplete upload files 493ms
-     ✓ uses real chunk duration for text-only ASR and preserves repetitions across a 120-second boundary 421ms
-     ✓ streams valid audio, preserves retry stage, transcodes 16k mono and awaits confirmation 467ms
- ✓ server/test/integration/content-update.test.ts (1 test) 998ms
-   ✓ publishes new sprite/poster bytes and reloads name/skill configuration without changing ownership or old results 997ms
- ✓ server/test/integration/privacy.test.ts (1 test) 323ms
-   ✓ redacts credentials and classroom text in actual pino output 321ms
- ✓ server/test/integration/economy-config.test.ts (4 tests) 480ms
-   ✓ gates rewards using the experiment attached to the course building, including new event IDs 323ms
- ✓ server/test/gacha-http.test.ts (6 tests) 545ms
-   ✓ battle/recruitment HTTP integration (6)
-     ✓ concurrent replay of one UUID produces one debit, identical results and one history entry 343ms
- ✓ server/test/integration/paper-version.test.ts (2 tests) 219ms
- ✓ server/test/integration/core.test.ts (3 tests) 442ms
-   ✓ HTTP account and persistent core (3)
-     ✓ runs real migrations, reports capabilities, rejects invalid credentials, and revokes old devices 350ms
- ✓ server/test/event-service.test.ts (2 tests) 385ms
+     ✓ rejects disguised containers and invalid audio, removes incomplete upload files 400ms
+     ✓ uses real chunk duration for text-only ASR and preserves repetitions across a 120-second boundary 370ms
+     ✓ streams valid audio, preserves retry stage, transcodes 16k mono and awaits confirmation 426ms
+ ✓ server/test/integration/content-update.test.ts (1 test) 926ms
+   ✓ publishes new sprite/poster bytes and reloads name/skill configuration without changing ownership or old results 925ms
+ ✓ server/test/gacha-http.test.ts (6 tests) 427ms
+ ✓ server/test/integration/economy-config.test.ts (4 tests) 421ms
+ ✓ server/test/integration/core.test.ts (3 tests) 381ms
+ ✓ server/test/event-service.test.ts (2 tests) 377ms
    ✓ campus event HTTP and persistence (2)
-     ✓ isolates progress and makes duplicate first visits and experiment completion idempotent 321ms
- ✓ server/test/integration/assets.test.ts (1 test) 357ms
-   ✓ publishes, fetches and rolls back immutable assets while preserving player ownership 356ms
- ✓ server/test/integration/world-content.test.ts (2 tests) 354ms
- ✓ server/test/event-config.test.ts (5 tests) 333ms
- ✓ server/test/integration/content.test.ts (1 test) 304ms
-   ✓ validates configurable rules and rejects removing a character owned by existing saves 303ms
- ✓ server/test/contract/http.test.ts (1 test) 302ms
-   ✓ validates actual HTTP responses against generated OpenAPI schemas 301ms
- ✓ server/test/integration/leases.test.ts (1 test) 297ms
- ✓ server/test/ai-service.test.ts (10 tests) 107ms
- ✓ tools/asset-cli/validator.test.ts (2 tests) 72ms
+     ✓ isolates progress and makes duplicate first visits and experiment completion idempotent 312ms
+ ✓ server/test/integration/assets.test.ts (1 test) 334ms
+   ✓ publishes, fetches and rolls back immutable assets while preserving player ownership 333ms
+ ✓ server/test/integration/world-content.test.ts (2 tests) 330ms
+ ✓ server/test/event-config.test.ts (5 tests) 329ms
+ ✓ server/test/integration/privacy.test.ts (1 test) 275ms
+ ✓ server/test/integration/content.test.ts (1 test) 312ms
+   ✓ validates configurable rules and rejects removing a character owned by existing saves 311ms
+ ✓ server/test/contract/http.test.ts (1 test) 288ms
+ ✓ server/test/integration/leases.test.ts (1 test) 272ms
+ ✓ server/test/integration/paper-version.test.ts (2 tests) 179ms
+ ✓ server/test/ai-service.test.ts (10 tests) 109ms
  ✓ server/test/study-service.test.ts (6 tests) 92ms
- ✓ server/test/battle-service.test.ts (5 tests) 77ms
- ✓ server/test/gacha-service.test.ts (6 tests) 69ms
+ ✓ server/test/battle-service.test.ts (5 tests) 73ms
+ ✓ tools/asset-cli/validator.test.ts (2 tests) 84ms
+ ✓ server/test/gacha-service.test.ts (6 tests) 63ms
  ✓ server/test/battle-rules.test.ts (9 tests) 11ms
- ✓ server/test/event-rules.test.ts (3 tests) 10ms
+ ✓ server/test/event-rules.test.ts (3 tests) 7ms
  ✓ server/test/unit/core.test.ts (5 tests) 9ms
- ✓ server/test/unit/asr-response.test.ts (5 tests) 8ms
  ✓ server/test/gacha-rules.test.ts (11 tests) 5ms
+ ✓ tools/audio-tools.test.ts (1 test) 64ms
+ ✓ server/test/unit/asr-response.test.ts (5 tests) 8ms
 
- Test Files  24 passed (24)
-      Tests  95 passed (95)
-   Start at  17:47:57
-   Duration  20.99s (import 57%, tests 40%, transform 2%, worker 1%)
+ Test Files  25 passed (25)
+      Tests  96 passed (96)
+   Start at  18:34:04
+   Duration  19.43s (import 58%, tests 40%, transform 1%, worker 1%)
 
-    Isolate  24 workers spawned · ~129ms startup each (spawn + environment, per file)
-             at least ~2.97s faster with isolate: false — reuses workers across files instead of one per file
+    Isolate  25 workers spawned · ~122ms startup each (spawn + environment, per file)
+             at least ~2.93s faster with isolate: false — reuses workers across files instead of one per file
 
 $ pnpm build:shared && pnpm --filter @eastwind/server build
 $ pnpm --filter @eastwind/shared build
