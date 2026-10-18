@@ -1,8 +1,10 @@
-import type { EventProgress } from "@eastwind/shared";
+import {
+  eventDefinitionSchema,
+  type EventDefinition,
+  type EventProgress,
+} from "@eastwind/shared";
 import { AppError } from "../../db/client.ts";
 
-export const EVENT_IDS = ["tunnel", "youth", "pendulum"] as const;
-export const YOUTH_DIALOGUE = "你也听说了那个投蓝手的故事? 这里有很多传奇.";
 export const LENGTHS = [0.4, 0.6, 0.8] as const;
 export const GRAVITY = 9.8;
 export const DEMO_SPEED = 4;
@@ -34,7 +36,7 @@ export const EXPERIMENT_QUESTIONS = [
 ] as const;
 
 export interface EventCommand {
-  action: "start" | "complete" | "record" | "answer" | "pause";
+  action: "start" | "next" | "complete" | "record" | "answer" | "pause";
   length?: number;
   modelTime?: number;
   question?: number;
@@ -63,11 +65,41 @@ export interface ExperimentData {
 export function period(length: number): number {
   return 2 * Math.PI * Math.sqrt(length / GRAVITY);
 }
-export function initialEvent(eventId: string): EventProgress {
-  if (!EVENT_IDS.includes(eventId as (typeof EVENT_IDS)[number]))
-    throw new AppError("NOT_FOUND", "校园事件不存在", 404);
+/** Definitions are injected; the rules never load content or access persistence. */
+export function eventDefinition(
+  eventId: string,
+  definitions: readonly EventDefinition[],
+  previous?: EventProgress,
+): EventDefinition {
+  const saved = eventDefinitionSchema.safeParse(previous?.data.definition);
+  if (saved.success && saved.data.eventId === eventId) return saved.data;
+  const configured = definitions.find((event) => event.eventId === eventId);
+  if (!configured) throw new AppError("NOT_FOUND", "校园事件不存在", 404);
+  const definition = structuredClone(configured);
+  // Pre-configuration saves stored the single dialogue inline. Keep that original
+  // conversation and its completion position when upgrading the legacy save.
+  if (
+    previous &&
+    typeof previous.data.dialogue === "string" &&
+    definition.kind === "dialogue"
+  ) {
+    definition.steps = [
+      {
+        stepId: "legacy_dialogue",
+        action: "dialogue",
+        text: previous.data.dialogue,
+      },
+    ];
+  }
+  return definition;
+}
+export function initialEvent(
+  eventId: string,
+  definitions: readonly EventDefinition[],
+): EventProgress {
+  const definition = eventDefinition(eventId, definitions);
   const data: EventProgress["data"] =
-    eventId === "pendulum"
+    definition.kind === "experiment"
       ? {
           gravity: GRAVITY,
           angleDegrees: 5,
@@ -81,10 +113,18 @@ export function initialEvent(eventId: string): EventProgress {
           answers: [false, false, false],
           feedback: null,
         }
-      : eventId === "youth"
-        ? { dialogue: YOUTH_DIALOGUE }
-        : { title: "永恒的东风", audioStatus: "校歌音源待配置" };
+      : {};
+  data.definition = definition;
   return { eventId, status: "undiscovered", step: 0, data };
+}
+/** Upgrade old JSON in memory without resetting status, measurements or grades. */
+export function restoreEvent(
+  previous: EventProgress,
+  definitions: readonly EventDefinition[],
+): EventProgress {
+  const state = structuredClone(previous);
+  state.data.definition = eventDefinition(state.eventId, definitions, state);
+  return state;
 }
 function conflict(message: string): never {
   throw new AppError("EVENT_STEP_REQUIRED", message, 409);
@@ -122,24 +162,36 @@ export function advanceEvent(
   previous: EventProgress,
   command: EventCommand,
   now: number,
+  definitions: readonly EventDefinition[],
 ): EventProgress {
-  initialEvent(previous.eventId); // Reject unknown IDs before reading persisted state.
-  const state: EventProgress = structuredClone(previous);
+  const state = restoreEvent(previous, definitions);
+  const definition = eventDefinition(state.eventId, definitions, state);
   if (state.status === "completed") return state; // Review never changes the original result.
   if (command.action === "start" && state.status === "undiscovered") {
     state.status = "in_progress";
     state.step = 1;
   }
   if (state.status !== "in_progress") conflict("请先开始校园事件");
-  if (state.eventId !== "pendulum") {
-    if (command.action === "complete") {
+  if (definition.kind !== "experiment") {
+    if (command.action === "next" && definition.kind === "dialogue") {
+      if (state.step >= definition.steps.length)
+        conflict("已到最后一段，请关闭并保存");
+      state.step += 1;
+    } else if (command.action === "complete") {
+      if (
+        definition.kind === "dialogue" &&
+        state.step < definition.steps.length
+      )
+        conflict("请先阅读全部剧情段落");
       state.status = "completed";
-      state.step = 2;
+      state.step = definition.steps.length + 1;
       state.data.completedAt = now;
+      state.data.completionFlag = definition.completionFlag;
     } else if (command.action !== "start" && command.action !== "pause")
       conflict("该校园事件不支持此操作");
     return state;
   }
+  if (command.action === "next") conflict("实验步骤由测量和答题推进");
   const data = experimentData(state);
   if (command.action === "start") {
     if (command.length !== undefined) {
@@ -213,6 +265,7 @@ export function advanceEvent(
     data.running = false;
     data.startedAt = null;
     state.data.completedAt = now;
+    state.data.completionFlag = definition.completionFlag;
   }
   return state;
 }

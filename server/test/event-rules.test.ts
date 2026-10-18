@@ -1,40 +1,53 @@
 import { describe, expect, it } from "vitest";
+import { readFileSync } from "node:fs";
+import { contentSchema } from "@eastwind/shared";
+const definitions = contentSchema.parse(
+  JSON.parse(
+    readFileSync(new URL("../../content/game.json", import.meta.url), "utf8"),
+  ),
+).events;
 import {
   advanceEvent,
   initialEvent,
   period,
   LENGTHS,
   EXPERIMENT_QUESTIONS,
-  YOUTH_DIALOGUE,
   type EventCommand,
   type ExperimentData,
 } from "../src/modules/event/event.rules.ts";
 
 describe("campus event state machine", () => {
   it("discovers only configured events and preserves the exact youth dialogue", () => {
-    expect(() => initialEvent("unknown")).toThrow("校园事件不存在");
-    expect(initialEvent("youth").data.dialogue).toBe(
-      "你也听说了那个投蓝手的故事? 这里有很多传奇.",
+    expect(() => initialEvent("unknown", definitions)).toThrow(
+      "校园事件不存在",
     );
-    expect(YOUTH_DIALOGUE).toBe(initialEvent("youth").data.dialogue);
+    expect(
+      (
+        initialEvent("youth", definitions).data.definition as {
+          steps: { text: string }[];
+        }
+      ).steps[0]!.text,
+    ).toBe("你也听说了那个投蓝手的故事? 这里有很多传奇.");
     for (const eventId of ["tunnel", "youth"]) {
-      let state = initialEvent(eventId);
+      let state = initialEvent(eventId, definitions);
       expect(state.status).toBe("undiscovered");
-      expect(() => advanceEvent(state, { action: "complete" }, 0)).toThrow(
-        "请先开始",
-      );
-      state = advanceEvent(state, { action: "start" }, 0);
+      expect(() =>
+        advanceEvent(state, { action: "complete" }, 0, definitions),
+      ).toThrow("请先开始");
+      state = advanceEvent(state, { action: "start" }, 0, definitions);
       expect(state.status).toBe("in_progress");
-      state = advanceEvent(state, { action: "complete" }, 100);
+      state = advanceEvent(state, { action: "complete" }, 100, definitions);
       expect(state.status).toBe("completed");
-      expect(advanceEvent(state, { action: "start" }, 200)).toEqual(state);
+      expect(
+        advanceEvent(state, { action: "start" }, 200, definitions),
+      ).toEqual(state);
     }
   });
 
   it("requires actual configured length selection and ten periods on the shared 4x model", () => {
-    let state = initialEvent("pendulum");
+    let state = initialEvent("pendulum", definitions);
     const send = (command: EventCommand, now = 0) => {
-      state = advanceEvent(state, command, now);
+      state = advanceEvent(state, command, now, definitions);
     };
     send({ action: "start" });
     expect(() => send({ action: "complete" })).toThrow("三组数据");
@@ -69,10 +82,15 @@ describe("campus event state machine", () => {
   });
 
   it("accepts corrections, fixes GPA at 3.3, and never mutates a completed review", () => {
-    let state = advanceEvent(initialEvent("pendulum"), { action: "start" }, 0);
+    let state = advanceEvent(
+      initialEvent("pendulum", definitions),
+      { action: "start" },
+      0,
+      definitions,
+    );
     let now = 0;
     const send = (command: EventCommand) => {
-      state = advanceEvent(state, command, now);
+      state = advanceEvent(state, command, now, definitions);
     };
     expect(() => send({ action: "answer", question: 0, answer: 0 })).toThrow(
       "三组",

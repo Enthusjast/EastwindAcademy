@@ -2,6 +2,8 @@ import type { EventProgress } from "@eastwind/shared";
 import type { Context } from "../../context.ts";
 import {
   initialEvent,
+  restoreEvent,
+  eventDefinition,
   advanceEvent,
   type EventCommand,
 } from "./event.rules.ts";
@@ -11,7 +13,6 @@ export function getEvent(
   userId: string,
   eventId: string,
 ): EventProgress {
-  const initial = initialEvent(eventId);
   const row = ctx.db.get<{
     status: EventProgress["status"];
     step: number;
@@ -22,13 +23,16 @@ export function getEvent(
     eventId,
   );
   return row
-    ? {
-        eventId,
-        status: row.status,
-        step: row.step,
-        data: JSON.parse(row.data_json),
-      }
-    : initial;
+    ? restoreEvent(
+        {
+          eventId,
+          status: row.status,
+          step: row.step,
+          data: JSON.parse(row.data_json),
+        },
+        ctx.content.events,
+      )
+    : initialEvent(eventId, ctx.content.events);
 }
 export function advance(
   ctx: Context,
@@ -44,7 +48,12 @@ export function advance(
     ctx.clock,
     () => {
       const previous = getEvent(ctx, userId, eventId);
-      const next = advanceEvent(previous, body, ctx.clock.now());
+      const next = advanceEvent(
+        previous,
+        body,
+        ctx.clock.now(),
+        ctx.content.events,
+      );
       ctx.db.run(
         "INSERT INTO events(user_id,event_id,status,step,data_json) VALUES(?,?,?,?,?) ON CONFLICT(user_id,event_id) DO UPDATE SET status=excluded.status,step=excluded.step,data_json=excluded.data_json",
         userId,
@@ -53,7 +62,11 @@ export function advance(
         next.step,
         JSON.stringify(next.data),
       );
-      if (eventId === "pendulum" && next.status === "completed")
+      if (
+        previous.status !== "completed" &&
+        next.status === "completed" &&
+        eventDefinition(eventId, ctx.content.events, next).kind === "experiment"
+      )
         ctx.db.run(
           "INSERT INTO experiments(user_id,event_id,gpa,completed_at) VALUES(?,?,3.3,?) ON CONFLICT(user_id,event_id) DO NOTHING",
           userId,
