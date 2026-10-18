@@ -13,7 +13,7 @@ describe("HTTP account and persistent core", () => {
       const health = await f.app.inject("/healthz");
       expect(health.statusCode).toBe(200);
       expect(health.json()).toMatchObject({
-        migrationVersion: 2,
+        migrationVersion: 3,
         providers: { asr: false, llm: false },
       });
       const a = await f.register();
@@ -155,7 +155,7 @@ describe("HTTP account and persistent core", () => {
       expect(
         restored.get("SELECT balance FROM saves WHERE user_id=?", "test"),
       ).toEqual({ balance: 777 });
-      expect(restored.migrationVersion).toBe(2);
+      expect(restored.migrationVersion).toBe(3);
       expect(restored.raw.pragma("integrity_check", { simple: true })).toBe(
         "ok",
       );

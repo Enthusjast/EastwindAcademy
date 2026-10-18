@@ -20,6 +20,7 @@ interface Paper {
   course_id: string;
   day: string;
   question_ids_json: string;
+  questions_json: string | null;
   best_score: number;
   rewarded: number;
 }
@@ -36,7 +37,7 @@ export function seedQuestions(ctx: Context) {
       if (!ctx.content.courses.some((c) => c.courseId === q.courseId))
         throw new Error("Unknown question course");
       ctx.db.run(
-        "INSERT INTO questions VALUES(?,?,?,?) ON CONFLICT(id) DO UPDATE SET data_json=excluded.data_json,reviewed=excluded.reviewed",
+        "INSERT INTO questions VALUES(?,?,?,?) ON CONFLICT(id) DO UPDATE SET course_id=excluded.course_id,data_json=excluded.data_json,reviewed=excluded.reviewed",
         q.questionId,
         q.courseId,
         JSON.stringify(q),
@@ -46,7 +47,24 @@ export function seedQuestions(ctx: Context) {
   });
 }
 function questionsFor(ctx: Context, p: Paper): Question[] {
-  return (JSON.parse(p.question_ids_json) as string[]).map(
+  const questions: unknown = p.questions_json
+    ? JSON.parse(p.questions_json)
+    : null;
+  const checked = questionSchema.array().length(5).safeParse(questions);
+  const ids = JSON.parse(p.question_ids_json) as string[];
+  if (
+    !checked.success ||
+    checked.data.some((question, index) => question.questionId !== ids[index])
+  )
+    throw new AppError(
+      "PAPER_SNAPSHOT_INVALID",
+      "试卷版本记录不可用，请联系服务管理员。",
+      409,
+    );
+  return questions as Question[];
+}
+function currentQuestions(ctx: Context, ids: string[]): Question[] {
+  return ids.map(
     (id) =>
       JSON.parse(
         requireRow(
@@ -108,11 +126,12 @@ export function paper(ctx: Context, userId: string, courseId: string) {
         course_id: courseId,
         day: date,
         question_ids_json: JSON.stringify(ids),
+        questions_json: JSON.stringify(currentQuestions(ctx, ids)),
         best_score: 0,
         rewarded: 0,
       };
       ctx.db.run(
-        "INSERT INTO papers VALUES(?,?,?,?,?,?,?)",
+        "INSERT INTO papers(id,user_id,course_id,day,question_ids_json,best_score,rewarded,questions_json) VALUES(?,?,?,?,?,?,?,?)",
         p.id,
         userId,
         courseId,
@@ -120,6 +139,7 @@ export function paper(ctx: Context, userId: string, courseId: string) {
         p.question_ids_json,
         0,
         0,
+        p.questions_json,
       );
       for (const id of ids)
         ctx.db.run(
@@ -199,10 +219,12 @@ export function answer(
       questions.forEach((q, i) => {
         if (q.answer !== body.answers[i])
           ctx.db.run(
-            "INSERT INTO mistakes VALUES(?,?,?) ON CONFLICT(user_id,question_id) DO UPDATE SET created_at=excluded.created_at",
+            "INSERT INTO mistakes(user_id,question_id,created_at,course_id,question_json) VALUES(?,?,?,?,?) ON CONFLICT(user_id,question_id) DO UPDATE SET created_at=excluded.created_at,course_id=excluded.course_id,question_json=excluded.question_json",
             userId,
             q.questionId,
             ctx.clock.now(),
+            courseId,
+            JSON.stringify(q),
           );
       });
       let rewarded = false;
@@ -268,12 +290,12 @@ export function mistakes(ctx: Context, userId: string, courseId: string) {
   return {
     questions: ctx.db
       .all<{
-        data_json: string;
+        question_json: string;
       }>(
-        "SELECT q.data_json FROM mistakes m JOIN questions q ON q.id=m.question_id WHERE m.user_id=? AND q.course_id=? ORDER BY m.created_at DESC,q.id",
+        "SELECT question_json FROM mistakes WHERE user_id=? AND course_id=? ORDER BY created_at DESC,question_id",
         userId,
         courseId,
       )
-      .map((q) => JSON.parse(q.data_json) as Question),
+      .map((q) => JSON.parse(q.question_json) as Question),
   };
 }

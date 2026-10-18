@@ -60,7 +60,7 @@ try {
     } catch {}
     await new Promise((r) => setTimeout(r, 50));
   }
-  if (!health || health.version !== VERSION || health.migrationVersion !== 2)
+  if (!health || health.version !== VERSION || health.migrationVersion !== 3)
     throw new Error("Health check failed: " + errorOutput);
   console.log(JSON.stringify({ entrypoint: target, status: "PASS", health }));
 } finally {
