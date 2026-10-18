@@ -72,7 +72,7 @@ export function courses(ctx: Context, userId: string) {
       return {
         ...c,
         source: "sample" as const,
-        todayCompleted: !!p?.rewarded,
+        todayCompleted: (p?.best_score ?? 0) >= 60,
         bestScore: p?.best_score ?? 0,
         gpa: courseGpa(p?.best_score ?? 0),
         minutesReady: !!ctx.db.get(
@@ -143,7 +143,7 @@ export function answer(
   courseId: string,
   body: { operationId: string; paperId: string; answers: number[] },
 ) {
-  ensureCourse(ctx, courseId);
+  const course = ensureCourse(ctx, courseId);
   return ctx.db.operation(
     userId,
     body.operationId,
@@ -165,17 +165,24 @@ export function answer(
           "试卷日期已过，请领取今日试卷",
           409,
         );
+      const building = ctx.content.places.find(
+        (place) => place.placeId === course.buildingId,
+      );
+      const prerequisite = ctx.content.events.find(
+        (event) =>
+          event.eventId === building?.eventId && event.kind === "experiment",
+      );
       if (
-        courseId === "physics" &&
+        prerequisite &&
         !ctx.db.get(
           "SELECT 1 FROM experiments WHERE user_id=? AND event_id=?",
           userId,
-          "pendulum",
+          prerequisite.eventId,
         )
       )
         throw new AppError(
           "EXPERIMENT_REQUIRED",
-          "请先完成第一教学楼单摆实验",
+          "请先完成课程建筑关联的实验：" + prerequisite.title,
           409,
         );
       const questions = questionsFor(ctx, p);
@@ -199,7 +206,16 @@ export function answer(
           );
       });
       let rewarded = false;
-      if (score >= 60 && !p.rewarded) {
+      const rewardedToday = ctx.db.get<{ n: number }>(
+        "SELECT COUNT(*) n FROM papers WHERE user_id=? AND day=? AND rewarded=1",
+        userId,
+        p.day,
+      )!.n;
+      if (
+        score >= 60 &&
+        !p.rewarded &&
+        rewardedToday < ctx.content.rules.rewards.courseDailyLimit
+      ) {
         rewarded = ctx.db.credit(
           userId,
           ctx.content.rules.rewards.courseStones,
@@ -221,7 +237,8 @@ export function answer(
             ctx.content.rules.rewards.courseXp,
           );
         }
-        ctx.db.run("UPDATE papers SET rewarded=1 WHERE id=?", p.id);
+        if (rewarded)
+          ctx.db.run("UPDATE papers SET rewarded=1 WHERE id=?", p.id);
       }
       ctx.db.run(
         "UPDATE papers SET best_score=MAX(best_score,?) WHERE id=?",
@@ -252,7 +269,11 @@ export function mistakes(ctx: Context, userId: string, courseId: string) {
     questions: ctx.db
       .all<{
         data_json: string;
-      }>("SELECT q.data_json FROM mistakes m JOIN questions q ON q.id=m.question_id WHERE m.user_id=? AND q.course_id=? ORDER BY m.created_at DESC,q.id", userId, courseId)
+      }>(
+        "SELECT q.data_json FROM mistakes m JOIN questions q ON q.id=m.question_id WHERE m.user_id=? AND q.course_id=? ORDER BY m.created_at DESC,q.id",
+        userId,
+        courseId,
+      )
       .map((q) => JSON.parse(q.data_json) as Question),
   };
 }

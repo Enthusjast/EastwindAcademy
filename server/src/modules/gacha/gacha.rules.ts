@@ -11,12 +11,25 @@ export const BASE_PROBABILITIES = {
   blue: 0.8,
 } as const;
 export interface GachaConfig {
+  poolId: string;
+  characterIds: string[];
+  duplicateFragments: number;
   price: number;
   probabilities: { gold: number; purple: number; blue: number };
   purplePity: number;
   goldPity: number;
 }
 export const DEFAULT_GACHA_CONFIG: GachaConfig = {
+  poolId: "permanent",
+  characterIds: [
+    "notekeeper",
+    "swordsman",
+    "assistant",
+    "researcher",
+    "observer",
+    "eastwind",
+  ],
+  duplicateFragments: 1,
   price: COST,
   probabilities: BASE_PROBABILITIES,
   purplePity: 10,
@@ -42,7 +55,9 @@ export function drawOne(
           value < config.probabilities.gold + config.probabilities.purple
         ? "purple"
         : "blue";
-  const candidates = pool.filter((c) => c.quality === quality);
+  const candidates = pool.filter(
+    (c) => c.quality === quality && config.characterIds.includes(c.characterId),
+  );
   if (!candidates.length) throw new Error(`Empty ${quality} recruitment pool`);
   const character = candidates[Math.floor(roll(rng) * candidates.length)]!;
   return {

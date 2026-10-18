@@ -871,6 +871,24 @@
                         "gacha": {
                           "type": "object",
                           "properties": {
+                            "poolId": {
+                              "type": "string",
+                              "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_-]{0,79}$"
+                            },
+                            "characterIds": {
+                              "minItems": 1,
+                              "maxItems": 200,
+                              "type": "array",
+                              "items": {
+                                "type": "string",
+                                "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_-]{0,79}$"
+                              }
+                            },
+                            "duplicateFragments": {
+                              "type": "integer",
+                              "minimum": 1,
+                              "maximum": 100
+                            },
                             "price": {
                               "type": "integer",
                               "exclusiveMinimum": 0,
@@ -913,6 +931,9 @@
                             }
                           },
                           "required": [
+                            "poolId",
+                            "characterIds",
+                            "duplicateFragments",
                             "price",
                             "probabilities",
                             "purplePity",
@@ -981,6 +1002,16 @@
                         "rewards": {
                           "type": "object",
                           "properties": {
+                            "courseDailyLimit": {
+                              "type": "integer",
+                              "minimum": 0,
+                              "maximum": 3
+                            },
+                            "dragonDailyLimit": {
+                              "type": "integer",
+                              "minimum": 0,
+                              "maximum": 1
+                            },
                             "courseStones": {
                               "type": "integer",
                               "minimum": 0,
@@ -1008,6 +1039,8 @@
                             }
                           },
                           "required": [
+                            "courseDailyLimit",
+                            "dragonDailyLimit",
                             "courseStones",
                             "courseXp",
                             "dragonStones",
@@ -8117,6 +8150,10 @@
                       "format": "uuid",
                       "pattern": "^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-8][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}|00000000-0000-0000-0000-000000000000|ffffffff-ffff-ffff-ffff-ffffffffffff)$"
                     },
+                    "poolId": {
+                      "type": "string",
+                      "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_-]{0,79}$"
+                    },
                     "balance": {
                       "type": "integer",
                       "minimum": 0,
@@ -8148,6 +8185,11 @@
                           "fragments": {
                             "type": "integer",
                             "minimum": -9007199254740991,
+                            "maximum": 9007199254740991
+                          },
+                          "fragmentGain": {
+                            "type": "integer",
+                            "minimum": 0,
                             "maximum": 9007199254740991
                           },
                           "index": {
@@ -8259,6 +8301,10 @@
                             "format": "uuid",
                             "pattern": "^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-8][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}|00000000-0000-0000-0000-000000000000|ffffffff-ffff-ffff-ffff-ffffffffffff)$"
                           },
+                          "poolId": {
+                            "type": "string",
+                            "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_-]{0,79}$"
+                          },
                           "balance": {
                             "type": "integer",
                             "minimum": 0,
@@ -8290,6 +8336,11 @@
                                 "fragments": {
                                   "type": "integer",
                                   "minimum": -9007199254740991,
+                                  "maximum": 9007199254740991
+                                },
+                                "fragmentGain": {
+                                  "type": "integer",
+                                  "minimum": 0,
                                   "maximum": 9007199254740991
                                 },
                                 "index": {

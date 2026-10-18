@@ -280,6 +280,16 @@
   "temporary": true,
   "rules": {
     "gacha": {
+      "poolId": "permanent",
+      "characterIds": [
+        "notekeeper",
+        "swordsman",
+        "assistant",
+        "researcher",
+        "observer",
+        "eastwind"
+      ],
+      "duplicateFragments": 1,
       "price": 100,
       "probabilities": {
         "gold": 0.02,
@@ -302,6 +312,8 @@
       }
     },
     "rewards": {
+      "courseDailyLimit": 3,
+      "dragonDailyLimit": 1,
       "courseStones": 50,
       "courseXp": 20,
       "dragonStones": 50,

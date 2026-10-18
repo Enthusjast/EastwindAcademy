@@ -77,6 +77,7 @@ describe("transactional recruitment", () => {
   });
   it("rolls back all state when a later draw fails, allowing the same request to recover", () => {
     const f = setup();
+    f.ctx.content.rules.gacha.duplicateFragments = 5;
     let calls = 0;
     f.ctx.rng = {
       next() {
@@ -120,6 +121,7 @@ describe("transactional recruitment", () => {
   it("loads recruitment price, probability and guarantee changes from content without code changes", () => {
     const f = setup(100);
     f.ctx.content.rules.gacha = {
+      ...f.ctx.content.rules.gacha,
       price: 7,
       probabilities: { gold: 0.4, purple: 0.1, blue: 0.5 },
       purplePity: 2,
@@ -148,5 +150,24 @@ describe("transactional recruitment", () => {
       recruit(f.ctx, f.userId, { operationId: randomUUID(), count: 1 })
         .results[0]!.quality,
     ).toBe("gold");
+  });
+  it("records actual configured duplicate gains, preserves full-star XP, and replays the committed configuration", () => {
+    const f = setup();
+    f.ctx.content.rules.gacha.duplicateFragments = 4;
+    f.db.run("UPDATE player_characters SET xp=321,stars=3,fragments=6 WHERE user_id=? AND character_id=?", f.userId, "notekeeper");
+    const request = { operationId: randomUUID(), count: 1 as const };
+    const committed = recruit(f.ctx, f.userId, request);
+    expect(committed.poolId).toBe("permanent");
+    expect(committed.results[0]).toMatchObject({ characterId: "notekeeper", duplicate: true, fragmentGain: 4, fragments: 10 });
+    const owned = f.db.all("SELECT * FROM player_characters WHERE user_id=? ORDER BY character_id", f.userId);
+    f.ctx.content.rules.gacha.duplicateFragments = 99;
+    f.ctx.rng = { next() { throw new Error("committed results must not reroll"); } };
+    expect(recruit(f.ctx, f.userId, request)).toEqual(committed);
+    expect(history(f.ctx, f.userId).history).toEqual([committed]);
+    expect(f.db.all("SELECT * FROM player_characters WHERE user_id=? ORDER BY character_id", f.userId)).toEqual(owned);
+    expect(f.db.get("SELECT xp,stars,fragments FROM player_characters WHERE user_id=? AND character_id=?", f.userId, "notekeeper")).toEqual({ xp: 321, stars: 3, fragments: 10 });
+    f.ctx.rng = sequenceRng([.01, 0]);
+    expect(recruit(f.ctx, f.userId, { operationId: randomUUID(), count: 1 }).results[0]).toMatchObject({ duplicate: false, fragmentGain: 0, fragments: 0 });
+    expect(recruit(f.ctx, f.userId, { operationId: randomUUID(), count: 1 }).results[0]).toMatchObject({ duplicate: true, fragmentGain: 99, fragments: 99 });
   });
 });

@@ -31,6 +31,21 @@ export function seed(db: DB, content: Content) {
         throw new Error(
           "Cannot remove an event still referenced by a save: " + row.event_id,
         );
+    const courseIds = db.all<{ course_id: string }>(
+      "SELECT course_id FROM papers UNION SELECT course_id FROM jobs",
+    );
+    for (const row of courseIds)
+      if (!content.courses.some((course) => course.courseId === row.course_id))
+        throw new Error(
+          "Cannot remove a course still referenced by a save: " + row.course_id,
+        );
+    const pools = db.all<{ pool_id: string }>(
+      "SELECT DISTINCT COALESCE(json_extract(result_json,'$.poolId'),'permanent') pool_id FROM gacha_history",
+    );
+    if (pools.some((pool) => pool.pool_id !== content.rules.gacha.poolId))
+      throw new Error(
+        "Cannot replace a recruitment pool ID still referenced by history and pity",
+      );
     for (const c of content.characters)
       db.run(
         "INSERT INTO character_definitions VALUES(?,?) ON CONFLICT(id) DO UPDATE SET data_json=excluded.data_json",

@@ -44,9 +44,11 @@ export function recruit(
           userId,
           c.characterId,
         );
+        const fragmentGain = owned ? config.duplicateFragments : 0;
         if (owned)
           ctx.db.run(
-            "UPDATE player_characters SET fragments=fragments+1 WHERE user_id=? AND character_id=?",
+            "UPDATE player_characters SET fragments=fragments+? WHERE user_id=? AND character_id=?",
+            fragmentGain,
             userId,
             c.characterId,
           );
@@ -61,7 +63,8 @@ export function recruit(
           name: c.name,
           quality: c.quality,
           duplicate: !!owned,
-          fragments: owned ? owned.fragments + 1 : 0,
+          fragments: owned ? owned.fragments + fragmentGain : 0,
+          fragmentGain,
           index: i + 1,
         });
       }
@@ -79,6 +82,7 @@ export function recruit(
       ).balance;
       const result: DrawResult = {
         operationId: body.operationId,
+        poolId: config.poolId,
         balance,
         results,
         pity,

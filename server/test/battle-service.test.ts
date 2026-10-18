@@ -149,4 +149,30 @@ describe("battle durable service", () => {
         .map((c) => c.xp),
     ).toEqual([9, 9, 9]);
   });
+  it("dragon daily limit zero disables both currencies and XP; enabling it preserves replay and first-win uniqueness", () => {
+    const f = setup();
+    f.ctx.content.rules.dragons.standard.hp = 1;
+    f.ctx.content.rules.rewards.dragonDailyLimit = 0;
+    const start = () => startBattle(f.ctx, f.userId, { operationId: randomUUID(), difficulty: "standard" });
+    const disabledBattle = start();
+    const disabledAction = { operationId: randomUUID(), action: "auto" as const };
+    f.db.raw.exec("CREATE TRIGGER forbid_disabled_xp BEFORE UPDATE OF xp ON player_characters BEGIN SELECT RAISE(ABORT,'XP must not update while rewards are disabled'); END");
+    const disabledResult = battleAction(f.ctx, f.userId, disabledBattle.battleId, disabledAction);
+    expect(disabledResult).toMatchObject({ status: "won", rewarded: false });
+    expect(f.db.get("SELECT balance FROM saves")).toEqual({ balance: 2000 });
+    expect(f.db.all("SELECT xp FROM player_characters")).toEqual([{ xp: 0 }, { xp: 0 }, { xp: 0 }]);
+    expect(f.db.all("SELECT * FROM ledger")).toHaveLength(0);
+    f.db.raw.exec("DROP TRIGGER forbid_disabled_xp");
+    f.ctx.content.rules.rewards.dragonDailyLimit = 1;
+    // A completed operation stays unchanged even when its former reward setting changes.
+    expect(battleAction(f.ctx, f.userId, disabledBattle.battleId, disabledAction)).toEqual(disabledResult);
+    expect(win(f, start()).rewarded).toBe(true);
+    expect(win(f, start()).rewarded).toBe(false);
+    expect(f.db.get("SELECT balance FROM saves")).toEqual({ balance: 2050 });
+    expect(f.db.all("SELECT xp FROM player_characters")).toEqual([{ xp: 20 }, { xp: 20 }, { xp: 20 }]);
+    expect(f.db.all("SELECT * FROM ledger")).toHaveLength(1);
+    f.ctx.content.rules.rewards.dragonDailyLimit = 0;
+    expect(win(f, start()).rewarded).toBe(false);
+    expect(f.db.all("SELECT * FROM ledger")).toHaveLength(1);
+  });
 });

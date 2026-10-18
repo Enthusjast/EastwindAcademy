@@ -14,7 +14,7 @@ export function grantOnboarding(ctx: Context, userId: string): boolean {
     "completed",
   );
   const passed = ctx.db.get(
-    "SELECT 1 FROM papers WHERE user_id=? AND rewarded=1",
+    "SELECT 1 FROM papers WHERE user_id=? AND best_score>=60 LIMIT 1",
     userId,
   );
   if (!guide || !passed) return false;

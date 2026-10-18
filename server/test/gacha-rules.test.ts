@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { loadContent } from "../src/db/seed.ts";
 import { sequenceRng } from "../src/providers/rng.ts";
-import { drawOne } from "../src/modules/gacha/gacha.rules.ts";
+import { drawOne, DEFAULT_GACHA_CONFIG } from "../src/modules/gacha/gacha.rules.ts";
 const pool = loadContent().characters;
 describe("recruitment probabilities and guarantees", () => {
   it.each([
@@ -55,6 +55,7 @@ describe("recruitment probabilities and guarantees", () => {
   });
   it("uses injected probability thresholds and guarantee intervals", () => {
     const config = {
+      ...DEFAULT_GACHA_CONFIG,
       price: 7,
       probabilities: { gold: 0.4, purple: 0.1, blue: 0.5 },
       purplePity: 3,
@@ -76,5 +77,15 @@ describe("recruitment probabilities and guarantees", () => {
       drawOne({ purple: 2, gold: 4 }, pool, sequenceRng([0.99, 0]), config)
         .character.quality,
     ).toBe("gold");
+  });
+  it("draws only enabled members, with equal intervals within the enabled quality", () => {
+    const config = {
+      ...DEFAULT_GACHA_CONFIG,
+      characterIds: DEFAULT_GACHA_CONFIG.characterIds.filter((id) => id !== "observer"),
+    };
+    expect(drawOne({ purple: 0, gold: 0 }, pool, sequenceRng([.1, .999]), config).character.characterId).toBe("researcher");
+    config.characterIds.push("observer");
+    expect(drawOne({ purple: 0, gold: 0 }, pool, sequenceRng([.1, .499]), config).character.characterId).toBe("researcher");
+    expect(drawOne({ purple: 0, gold: 0 }, pool, sequenceRng([.1, .5]), config).character.characterId).toBe("observer");
   });
 });

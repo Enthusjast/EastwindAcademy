@@ -103,7 +103,11 @@ export function battleAction(
           throw new AppError("INVALID_BATTLE_ACTION", error.message, 409);
         throw error;
       }
-      if (state.status === "won" && state.difficulty === "standard") {
+      if (
+        state.status === "won" &&
+        state.difficulty === "standard" &&
+        ctx.content.rules.rewards.dragonDailyLimit > 0
+      ) {
         const rewardKey = `battle:${userId}:${beijingDay(ctx.clock.now())}`;
         state.rewarded = ctx.db.credit(
           userId,

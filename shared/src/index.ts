@@ -197,10 +197,12 @@ export const drawSchema = z.object({
   quality,
   duplicate: z.boolean(),
   fragments: z.int(),
+  fragmentGain: z.int().nonnegative().optional(),
   index: z.int(),
 });
 export const drawResult = z.object({
   operationId,
+  poolId: id.optional(),
   balance: z.int().nonnegative(),
   results: z.array(drawSchema),
   pity: z.object({ purple: z.int(), gold: z.int() }),
@@ -380,6 +382,9 @@ export const contentSchema = z
       .min(7),
     rules: z.object({
       gacha: z.object({
+        poolId: id,
+        characterIds: z.array(id).min(1).max(200),
+        duplicateFragments: z.int().min(1).max(100),
         price: z.int().positive(),
         probabilities: z
           .object({
@@ -407,6 +412,8 @@ export const contentSchema = z
         }),
       }),
       rewards: z.object({
+        courseDailyLimit: z.int().min(0).max(3),
+        dragonDailyLimit: z.int().min(0).max(1),
         courseStones: z.int().nonnegative(),
         courseXp: z.int().nonnegative(),
         dragonStones: z.int().nonnegative(),
@@ -438,6 +445,41 @@ export const contentSchema = z
       c.places.map((v) => v.placeId),
       "placeId",
     );
+    unique(c.rules.gacha.characterIds, "gacha characterId");
+    for (const characterId of c.rules.gacha.characterIds)
+      if (
+        !c.characters.some((character) => character.characterId === characterId)
+      )
+        ctx.addIssue({
+          code: "custom",
+          message: "unknown pool character " + characterId,
+        });
+    for (const quality of ["blue", "purple", "gold"])
+      if (
+        !c.characters.some(
+          (character) =>
+            character.quality === quality &&
+            c.rules.gacha.characterIds.includes(character.characterId),
+        )
+      )
+        ctx.addIssue({
+          code: "custom",
+          message: "empty recruitment quality " + quality,
+        });
+    const starters = c.characters
+      .filter((character) => character.quality === "blue")
+      .slice(0, 3);
+    if (
+      starters.length !== 3 ||
+      starters.some(
+        (character) =>
+          !c.rules.gacha.characterIds.includes(character.characterId),
+      )
+    )
+      ctx.addIssue({
+        code: "custom",
+        message: "three blue starters must remain recruitable",
+      });
     for (const character of c.characters)
       if (!c.skills.some((s) => s.skillId === character.skillId))
         ctx.addIssue({
@@ -508,6 +550,39 @@ export const contentSchema = z
           message: "place requires an event " + place.placeId,
         });
       if (
+        place.kind === "course" &&
+        (!place.courseId ||
+          !c.courses.some(
+            (course) =>
+              course.courseId === place.courseId &&
+              course.buildingId === place.placeId,
+          ))
+      )
+        ctx.addIssue({
+          code: "custom",
+          message: "course place requires matching course " + place.placeId,
+        });
+      if (place.kind !== "course" && place.courseId)
+        ctx.addIssue({
+          code: "custom",
+          message: "course reference on non-course place " + place.placeId,
+        });
+      if (place.eventId) {
+        const kind = c.events.find(
+          (event) => event.eventId === place.eventId,
+        )?.kind;
+        const supported = {
+          course: "experiment",
+          tunnel: "audio",
+          dialogue: "dialogue",
+        }[place.kind as "course" | "tunnel" | "dialogue"];
+        if (!supported || kind !== supported)
+          ctx.addIssue({
+            code: "custom",
+            message: "unsupported event entry kind " + place.placeId,
+          });
+      }
+      if (
         !isWorldPositionWalkable(c.map, c.places, {
           x: place.entranceX,
           y: place.entranceY,
@@ -531,6 +606,20 @@ export const contentSchema = z
         ctx.addIssue({
           code: "custom",
           message: "missing entrance region " + place.placeId,
+        });
+    }
+    for (const course of c.courses) {
+      const building = c.places.find(
+        (place) => place.placeId === course.buildingId,
+      );
+      if (
+        !building ||
+        building.kind !== "course" ||
+        building.courseId !== course.courseId
+      )
+        ctx.addIssue({
+          code: "custom",
+          message: "course building mismatch " + course.courseId,
         });
     }
     for (const e of c.events) {
