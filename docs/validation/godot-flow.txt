@@ -9,6 +9,11 @@ Godot Engine v4.7.stable.official.5b4e0cb0f - https://godotengine.org
 [  83% ] first_scan_filesystem | 正在启动文件扫描……
 [ DONE ] first_scan_filesystem
 
+[   0% ] update_scripts_classes | Started 正在注册全局类…… (2 steps)
+[   0% ] update_scripts_classes |
+[  33% ] update_scripts_classes |
+[ DONE ] update_scripts_classes
+
 [   0% ] loading_editor_layout | Started 正在加载编辑器 (5 steps)
 [   0% ] loading_editor_layout | 正在加载编辑器布局……
 [  16% ] loading_editor_layout | 正在加载停靠面板……
@@ -19,7 +24,10 @@ Godot Engine v4.7.stable.official.5b4e0cb0f - https://godotengine.org
 CAMPUS_SMOKE PASS · map reachability, physics collision, movement pause, shared pendulum model
 Godot Engine v4.7.stable.official.5b4e0cb0f - https://godotengine.org
 
-EVENT_SMOKE PASS · fixture UI lifecycle, exact dialogue, absent audio, pause save, review isolation, UUID retry
+TILES_SMOKE PASS · decoded PNG, native cells, collision, atomic replacement, rollback and session guards
+Godot Engine v4.7.stable.official.5b4e0cb0f - https://godotengine.org
+
+EVENT_SMOKE PASS · configured dialogue, fixed experiment review, UUID retry, first autoplay, active replay, failures, exit, async panel/session isolation; tone and output are test fixtures
 Godot Engine v4.7.stable.official.5b4e0cb0f - https://godotengine.org
 
 RECORDER_SMOKE_PASS: 8/16/44.1/48kHz chunks -> 16kHz mono 16bit WAV

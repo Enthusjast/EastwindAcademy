@@ -1,0 +1,105 @@
+Godot Engine v4.7.stable.official.5b4e0cb0f - https://godotengine.org
+
+[   0% ] first_scan_filesystem | Started 项目初始化 (5 steps)
+[   0% ] first_scan_filesystem | 正在扫描文件结构……
+[  16% ] first_scan_filesystem | 正在加载全局类名……
+[  33% ] first_scan_filesystem | 正在校验 GDExtension……
+[  50% ] first_scan_filesystem | 正在创建自动加载脚本……
+[  66% ] first_scan_filesystem | 正在初始化插件……
+[  83% ] first_scan_filesystem | 正在启动文件扫描……
+[ DONE ] first_scan_filesystem
+
+[   0% ] update_scripts_classes | Started 正在注册全局类…… (28 steps)
+[   0% ] update_scripts_classes |
+[   3% ] update_scripts_classes |
+[   6% ] update_scripts_classes |
+[  10% ] update_scripts_classes |
+[  13% ] update_scripts_classes |
+[  17% ] update_scripts_classes |
+[  20% ] update_scripts_classes |
+[  24% ] update_scripts_classes |
+[  27% ] update_scripts_classes |
+[  31% ] update_scripts_classes |
+[  34% ] update_scripts_classes | ApiContracts
+[  37% ] update_scripts_classes |
+[  41% ] update_scripts_classes |
+[  44% ] update_scripts_classes |
+[  48% ] update_scripts_classes |
+[  51% ] update_scripts_classes |
+[  55% ] update_scripts_classes |
+[  58% ] update_scripts_classes |
+[  62% ] update_scripts_classes |
+[  65% ] update_scripts_classes |
+[  68% ] update_scripts_classes |
+[  72% ] update_scripts_classes |
+[  75% ] update_scripts_classes |
+[  79% ] update_scripts_classes |
+[  82% ] update_scripts_classes |
+[  86% ] update_scripts_classes |
+[  89% ] update_scripts_classes |
+[  93% ] update_scripts_classes |
+[ DONE ] update_scripts_classes
+
+[   0% ] _update_scan_actions | Started 正在扫描动作…… (2 steps)
+[   0% ] _update_scan_actions | font.ttc
+[  33% ] _update_scan_actions | icon.svg
+[ DONE ] _update_scan_actions
+
+[   0% ] reimport | Started 正在导入或重新导入资产 (2 steps)
+[   0% ] reimport | 正在准备重新导入文件……
+[  33% ] reimport | 正在准备重新导入文件……
+[   0% ] reimport | 正在执行重新导入的前置操作……
+[   0% ] reimport | font.ttc
+[  33% ] reimport | icon.svg
+[  66% ] reimport | 正在结束资产导入……
+[ DONE ] reimport
+
+[   0% ] reimport | Started 正在导入或重新导入资产 (2 steps)
+[   0% ] reimport | 正在执行重新导入的后置操作……
+[ DONE ] reimport
+
+[   0% ] loading_editor_layout | Started 正在加载编辑器 (5 steps)
+[   0% ] loading_editor_layout | 正在加载编辑器布局……
+[  16% ] loading_editor_layout | 正在加载停靠面板……
+[ DONE ] loading_editor_layout
+
+Godot Engine v4.7.stable.official.5b4e0cb0f - https://godotengine.org
+
+CAMPUS_SMOKE PASS · map reachability, physics collision, movement pause, shared pendulum model
+Godot Engine v4.7.stable.official.5b4e0cb0f - https://godotengine.org
+
+TILES_SMOKE PASS · decoded PNG, native cells, collision, atomic replacement, rollback and session guards
+Godot Engine v4.7.stable.official.5b4e0cb0f - https://godotengine.org
+
+EVENT_SMOKE PASS · configured dialogue, fixed experiment review, UUID retry, first autoplay, active replay, failures, exit, async panel/session isolation; tone and output are test fixtures
+Godot Engine v4.7.stable.official.5b4e0cb0f - https://godotengine.org
+
+RECORDER_SMOKE_PASS: 8/16/44.1/48kHz chunks -> 16kHz mono 16bit WAV
+Godot Engine v4.7.stable.official.5b4e0cb0f - https://godotengine.org
+
+REVIEW_CACHE_SMOKE_PASS: validated account-isolated cache, offline paper fallback, local-only scoring, cached minutes
+Godot Engine v4.7.stable.official.5b4e0cb0f - https://godotengine.org
+
+NETWORK_SMOKE PASS: operation recovery, offline cache, account isolation and deletion tombstone
+Godot Engine v4.7.stable.official.5b4e0cb0f - https://godotengine.org
+
+SESSION_PRIVACY_SMOKE PASS: gated real HTTP responses, account/token/service switch, upload ownership, deletion cache fencing and main-scene session state
+Godot Engine v4.7.stable.official.5b4e0cb0f - https://godotengine.org
+
+[E2E] account registered; initial save verified
+[E2E] native campus instantiated; seven entrances reachable and building collision active
+[E2E] sample transcript confirmed; real worker generated labelled minutes and five questions
+[E2E] daily learning passed; same-operation reward retry is idempotent
+[E2E] standard dragon won with initial blue squad in 27 actions
+[E2E] Feixi recruitment succeeded; ten-pull retry preserved results
+[E2E] explicit tunnel skip and exact youth dialogue persisted (audio remains unverified)
+[E2E] pendulum L=0.4 m measured ten cycles in 12.693951251881 model seconds (4x demonstration)
+[E2E] pendulum L=0.6 m measured ten cycles in 15.5468516934362 model seconds (4x demonstration)
+[E2E] pendulum L=0.8 m measured ten cycles in 17.9519580205131 model seconds (4x demonstration)
+[E2E] three pendulum measurements and corrected fixed questions completed; GPA 3.3 persisted
+GODOT_HTTP_E2E PASS: native campus + actual HTTP/worker sample minutes + daily learning + standard battle + Feixi recruitment + three events + logout/login persistence
+[E2E] Limits: sample content only; real ASR/LLM, song playback, human visual QA and Windows device acceptance were not run.
+Godot Engine v4.7.stable.official.5b4e0cb0f - https://godotengine.org
+
+UI_SMOKE PASS: actual main scene login, map, panels, movement pause and logout
+Native Godot checks and end-to-end flow passed

@@ -1,5 +1,10 @@
 Godot Engine v4.7.stable.official.5b4e0cb0f - https://godotengine.org
 
+PLAYER_PACKAGE PASS: standalone main scene loads; developer/test entries excluded
+{"label":"Windows actual player pack exclusions and boot","exitCode":0,"isolatedUserDirectory":true}
+Godot Engine v4.7.stable.official.5b4e0cb0f - https://godotengine.org
 
-{"exitCode":0,"signal":null}
-WINDOWS_CURRENT_PORTABLE PASS: current exported executable starts with isolated userdata; existing installation untouched
+TILES_SMOKE PASS · decoded PNG, native cells, collision, atomic replacement, rollback and session guards
+{"label":"Windows actual player pack tile regression","exitCode":0,"isolatedUserDirectory":true}
+Godot Engine v4.7.stable.official.5b4e0cb0f - https://godotengine.org
+{"label":"Windows standalone exported EXE","exitCode":0,"isolatedUserDirectory":true}

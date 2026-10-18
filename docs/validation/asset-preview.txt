@@ -1,3 +1,3 @@
 Godot Engine v4.7.stable.official.5b4e0cb0f - https://godotengine.org
 
-ASSET_PREVIEW_SMOKE PASS: actual frame preview and confirmation guard; automated fixture only
+ASSET_PREVIEW_SMOKE PASS: actual 32px tile frames, sprite actions and confirmation guard; automated temporary fixture only
