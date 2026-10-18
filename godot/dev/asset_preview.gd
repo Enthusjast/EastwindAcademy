@@ -45,7 +45,7 @@ func _ready() -> void:
 		if asset.type in ["sprite", "dragon"]:
 			required[asset.assetId] = asset.animations.keys()
 		else:
-			required[asset.assetId] = ["audio" if asset.type == "audio" else "poster"]
+			required[asset.assetId] = ["audio" if asset.type == "audio" else ("tiles" if asset.type == "tile" else "poster")]
 	actions = OptionButton.new()
 	box.add_child(actions)
 	var area := Control.new()
@@ -107,6 +107,9 @@ func _load_asset(index: int) -> void:
 	if asset.has("anchor"):
 		sprite.offset = -Vector2(float(asset.anchor.x),float(asset.anchor.y))
 		sprite.scale = Vector2.ONE * (4.0 if asset.type == "sprite" else 1.8)
+	elif asset.type == "tile":
+		sprite.scale = Vector2(4,4)
+		sprite.offset = Vector2(-16,-32)
 	else:
 		var display_scale := minf(400.0 / image.get_width(),380.0 / image.get_height())
 		sprite.scale = Vector2.ONE * display_scale
@@ -127,6 +130,16 @@ func _load_asset(index: int) -> void:
 				atlas.region = Rect2(frame.x, frame.y, frame.width, frame.height)
 				frames.add_frame(action, atlas)
 			actions.add_item(action)
+	elif asset.type == "tile":
+		frames.add_animation("tiles")
+		frames.set_animation_speed("tiles", 2)
+		for y in range(image.get_height() / 32):
+			for x in range(image.get_width() / 32):
+				var tile := AtlasTexture.new()
+				tile.atlas = texture
+				tile.region = Rect2(x*32,y*32,32,32)
+				frames.add_frame("tiles",tile)
+		actions.add_item("tiles")
 	else:
 		frames.add_animation("poster")
 		frames.add_frame("poster", texture)

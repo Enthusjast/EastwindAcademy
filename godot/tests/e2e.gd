@@ -184,7 +184,7 @@ func _run() -> void:
 	if failed:
 		return
 	var youth := await request("eventAdvance", operation({"action": "start"}), {"eventId": "youth"})
-	if failed or not check(youth.data.dialogue == YOUTH_TEXT, "NPC dialogue preserves the exact required wording and punctuation"):
+	if failed or not check(youth.get("data", {}).get("definition", {}).get("steps", [])[0].get("text", "") == YOUTH_TEXT, "configured NPC dialogue preserves the exact required wording and punctuation"):
 		return
 	youth = await request("eventAdvance", operation({"action": "complete"}), {"eventId": "youth"})
 	if failed or not check(youth.status == "completed", "closing NPC dialogue persists its exploration log"):

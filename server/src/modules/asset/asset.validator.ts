@@ -2,8 +2,8 @@ import { createHash } from "node:crypto";
 import { readFile, realpath, stat } from "node:fs/promises";
 import { resolve, sep, extname } from "node:path";
 import sharp from "sharp";
-import { manifestSchema, animationNames } from "@eastwind/shared";
-import type { Manifest } from "@eastwind/shared";
+import { manifestSchema, animationNames, tileCells } from "@eastwind/shared";
+import type { Manifest, MapDefinition } from "@eastwind/shared";
 const expectedFrames: Record<string, number> = {
   idle: 4,
   walk: 6,
@@ -18,6 +18,7 @@ export async function validateBundle(
   rootDirectory: string,
   input: unknown,
   characters: { characterId: string; spriteId: string; posterId: string }[],
+  map?: MapDefinition,
 ): Promise<Manifest> {
   const manifest = manifestSchema.parse(input);
   const root = await realpath(rootDirectory);
@@ -81,6 +82,11 @@ export async function validateBundle(
       if (metadata.width !== asset.width || metadata.height !== asset.height)
         fail("declared dimensions differ from decoded image");
       await image.raw().toBuffer();
+      if (
+        asset.type === "tile" &&
+        (metadata.width % 32 || metadata.height % 32)
+      )
+        fail("tile atlas dimensions must be multiples of 32");
       if (asset.type === "sprite" || asset.type === "dragon") {
         const fw = asset.type === "sprite" ? 64 : 192;
         if (
@@ -147,6 +153,20 @@ export async function validateBundle(
     const hash = createHash("sha256").update(bytes).digest("hex");
     if (asset.sha256 && asset.sha256 !== hash) fail("hash differs from file");
     asset.sha256 = hash;
+  }
+  for (const layer of map?.layers ?? []) {
+    if (layer.kind !== "tiles" || layer.assetId === null) continue;
+    const asset = manifest.assets.find((a) => a.assetId === layer.assetId);
+    if (!asset || asset.type !== "tile")
+      throw new Error(
+        `map layer ${layer.layerId}: missing tile asset ${layer.assetId}`,
+      );
+    const count = (asset.width! / 32) * (asset.height! / 32);
+    for (const index of tileCells(layer).values())
+      if (index >= count)
+        throw new Error(
+          `map layer ${layer.layerId}: tile ${index} outside atlas ${layer.assetId}`,
+        );
   }
   return manifest;
 }

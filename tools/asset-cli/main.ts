@@ -3,7 +3,7 @@ import { resolve, join } from "node:path";
 import { createHash } from "node:crypto";
 import { spawn } from "node:child_process";
 import { validateBundle } from "../../server/src/modules/asset/asset.validator.ts";
-import { manifestSchema } from "@eastwind/shared";
+import { contentSchema, manifestSchema } from "@eastwind/shared";
 const [command, folder, ...args] = process.argv.slice(2);
 async function main() {
   if (
@@ -16,11 +16,21 @@ async function main() {
       "Usage: pnpm assets <validate|stage|preview|publish|rollback> <bundle> [--data-dir PATH] [--server HTTPS_URL]",
     );
   const root = resolve(folder);
-  const definition = JSON.parse(
-    await readFile(new URL("../../content/game.json", import.meta.url), "utf8"),
+  const definition = contentSchema.parse(
+    JSON.parse(
+      await readFile(
+        new URL("../../content/game.json", import.meta.url),
+        "utf8",
+      ),
+    ),
   );
   const input = JSON.parse(await readFile(join(root, "manifest.json"), "utf8"));
-  const manifest = await validateBundle(root, input, definition.characters);
+  const manifest = await validateBundle(
+    root,
+    input,
+    definition.characters,
+    definition.map,
+  );
   const hash = createHash("sha256")
     .update(JSON.stringify(manifest))
     .digest("hex");

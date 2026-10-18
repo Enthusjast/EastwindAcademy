@@ -48,7 +48,7 @@ export async function publish(
   let m = manifestSchema.parse(body.manifest);
   const root = resolve(ctx.env.DATA_DIR, "assets", m.version);
   try {
-    m = await validateBundle(root, m, ctx.content.characters);
+    m = await validateBundle(root, m, ctx.content.characters, ctx.content.map);
   } catch (error) {
     throw new AppError(
       "INVALID_ASSET_BUNDLE",

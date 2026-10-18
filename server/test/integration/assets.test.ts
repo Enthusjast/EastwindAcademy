@@ -8,6 +8,8 @@ import { validateBundle } from "../../src/modules/asset/asset.validator.ts";
 it("publishes, fetches and rolls back immutable assets while preserving player ownership", async () => {
   const f = await fixture();
   try {
+    for (const layer of f.ctx.content.map.layers)
+      if (layer.kind === "tiles") layer.assetId = "campus_tiles";
     const a = await f.register();
     const before = (
       await f.app.inject({ url: "/v1/save", headers: a.headers })
@@ -29,12 +31,36 @@ it("publishes, fetches and rolls back immutable assets while preserving player o
           .png()
           .toBuffer(),
       );
+      await writeFile(
+        join(root, "tiles.png"),
+        await sharp({
+          create: {
+            width: 160,
+            height: 32,
+            channels: 4,
+            background: { r: red, g: 60, b: 90, alpha: 1 },
+          },
+        })
+          .png()
+          .toBuffer(),
+      );
       const manifest = await validateBundle(
         root,
         {
           schemaVersion: 1,
           version,
           assets: [
+            {
+              assetId: "campus_tiles",
+              version,
+              type: "tile",
+              path: "tiles.png",
+              width: 160,
+              height: 32,
+              author: "Automated fixture",
+              license: "Original temporary test image",
+              temporary: true,
+            },
             {
               assetId: "notekeeper_poster",
               characterId: "notekeeper",
@@ -50,6 +76,7 @@ it("publishes, fetches and rolls back immutable assets while preserving player o
           ],
         },
         f.ctx.content.characters,
+        f.ctx.content.map,
       );
       const hash = createHash("sha256")
         .update(JSON.stringify(manifest))
@@ -119,6 +146,21 @@ it("publishes, fetches and rolls back immutable assets while preserving player o
     ).json();
     expect(after.characters).toEqual(before.characters);
     expect(after.team).toEqual(before.team);
+    expect(after.position).toEqual(before.position);
+    expect(after.events).toEqual(before.events);
+    const absent = structuredClone(second);
+    absent.manifest.assets = absent.manifest.assets.filter(
+      (asset) => asset.type !== "tile",
+    );
+    const missing = await f.app.inject({
+      method: "POST",
+      url: "/v1/admin/assets",
+      headers: admin,
+      payload: absent,
+    });
+    expect(missing.statusCode).toBe(422);
+    expect(missing.json().error.message).toContain("missing tile asset");
+    expect((await f.app.inject("/v1/assets")).json().version).toBe("1.0.0");
     const bad = structuredClone(first);
     bad.manifest.assets[0]!.author = "changed";
     bad.previewReceipt = createHash("sha256")

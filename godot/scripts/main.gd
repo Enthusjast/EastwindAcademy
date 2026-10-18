@@ -19,6 +19,7 @@ var panel_body: VBoxContainer
 var balance_label: Label
 var toast: Label
 var team_label: Label
+var art_label: Label
 var study: RefCounted
 var events: RefCounted
 var combat: RefCounted
@@ -194,6 +195,7 @@ func _enter_campus() -> void:
 	add_child(save_timer)
 	save_timer.start()
 	notify("WASD / 方向键移动 · E 或点击地点交互 · Esc 返回")
+	_load_map_assets()
 	await _load_leader()
 
 func _hud_style() -> StyleBoxFlat:
@@ -230,7 +232,9 @@ func _build_hud() -> void:
 	hud.add_child(bottom)
 	var b := VBoxContainer.new()
 	bottom.add_child(b)
-	label("简化示意地图 · 临时程序美术 · 不作真实导航", b)
+	art_label = label(map.art_notice(), b)
+	map.tile_art_changed.connect(func():
+		if is_instance_valid(art_label) and is_instance_valid(map): art_label.text = map.art_notice())
 	toast = label("", b)
 
 func _update_hud() -> void:
@@ -244,10 +248,11 @@ func _update_hud() -> void:
 				names.append("%s Lv.%d" % [c.name, c.level])
 	var task := "探索校园，挑战恶龙"
 	if not save_data.onboarding:
-		task = "新手任务：阅读一份示例纪要并通过一次课程答题（奖励1000星石）"
+		task = "新手任务：阅读一份示例纪要并通过一次课程答题（奖励%d星石）" % int(content.rules.rewards.onboardingStones)
 	for event in save_data.events:
-		if event.eventId == "pendulum" and event.status == "in_progress":
-			task = "第一教学楼：继续未完成的单摆实验"
+		var definition := _event_definition(str(event.eventId))
+		if definition.get("kind", "") == "experiment" and event.status == "in_progress":
+			task = str(definition.title) + "：继续未完成的实验"
 	team_label.text = "编队：%s    |    %s" % [" / ".join(names), task]
 
 func refresh_save() -> void:
@@ -318,25 +323,41 @@ func close_panel() -> void:
 func _place(place: Dictionary) -> void:
 	match place.kind:
 		"course":
-			if place.get("eventId", "") == "pendulum":
+			var event_id := str(place.get("eventId", ""))
+			var definition := _event_definition(event_id)
+			if not event_id.is_empty():
 				var completed := false
 				for event in save_data.events:
-					if event.eventId == "pendulum" and event.status == "completed":
+					if event.eventId == event_id and event.status == "completed":
 						completed = true
 				if not completed:
-					events.open("pendulum")
+					events.open(event_id)
 					return
-			if place.get("eventId", "") == "pendulum":
-				var choices := open_panel("第一教学楼")
-				label("实验已完成。选择日常课程或无奖励实验复习。", choices)
-				button("大学物理 · 每日课程", choices, func(): study.open("physics"))
-				button("单摆实验 · 复习", choices, func(): events.open("pendulum"))
+			if not definition.is_empty():
+				var choices := open_panel(str(place.get("name", definition.title)))
+				label("事件已完成。选择日常课程或无奖励回顾。", choices)
+				button("每日课程", choices, func(): study.open(place.courseId))
+				button(str(definition.title) + " · 回顾", choices, func(): events.open(event_id))
 			else:
 				study.open(place.courseId)
 		"gacha": recruitment.open()
-		"tunnel": events.open("tunnel")
-		"dialogue": events.open("youth")
+		"tunnel", "dialogue": events.open(str(place.eventId))
 		"battle": combat.open()
+
+func _event_definition(event_id: String) -> Dictionary:
+	for progress in save_data.get("events", []):
+		if progress.eventId == event_id and progress.get("data", {}).get("definition", {}) is Dictionary and not progress.get("data", {}).get("definition", {}).is_empty():
+			return progress.data.definition
+	for definition in content.get("events", []):
+		if definition.eventId == event_id: return definition
+	return {}
+
+func _course_place(course_id: String) -> void:
+	for place in content.places:
+		if place.get("courseId", "") == course_id:
+			_place(place)
+			return
+	study.open(course_id)
 
 func _courses() -> void:
 	var box := open_panel("学习课程")
@@ -348,12 +369,10 @@ func _courses() -> void:
 		label(response.error, box)
 		return
 	for course in response.data.courses:
-		button("%s  ·  %s  ·  游戏成绩 %s" % [course.name, "今日已通过" if course.todayCompleted else "待学习", str(course.gpa) if course.gpa != null else "待复习"], box, func():
-			if course.courseId == "physics":
-				_place({"kind":"course", "eventId":"pendulum", "courseId":"physics"})
-			else:
-				study.open(course.courseId))
-	button("单摆实验复习 / 继续", box, func(): events.open("pendulum"))
+		button("%s  ·  %s  ·  游戏成绩 %s" % [course.name, "今日已通过" if course.todayCompleted else "待学习", str(course.gpa) if course.gpa != null else "待复习"], box, func(): _course_place(str(course.courseId)))
+	for definition in content.get("events", []):
+		if definition.kind == "experiment":
+			button(str(definition.title) + " · 复习 / 继续", box, func(): events.open(str(definition.eventId)))
 
 func _characters() -> void:
 	var box := open_panel("角色与编队")
@@ -392,7 +411,11 @@ func _journal() -> void:
 	var box := open_panel("探索日志与游戏成绩")
 	label("此处均为游戏记录，不代表学校课程成绩。", box)
 	for event in save_data.events:
-		button("%s · %s" % [event.eventId, event.status], box, func(): events.open(event.eventId))
+		var definition := _event_definition(str(event.eventId))
+		if definition.is_empty():
+			label("%s · %s" % ["入门引导" if event.eventId == "minutes_guide" else event.eventId, event.status], box)
+		else:
+			button("%s · %s" % [definition.title, event.status], box, func(): events.open(event.eventId))
 	button("查询断线前的操作", box, func():
 		var recovered: Array = await api.recover_pending()
 		notify("已找到 %d 个已提交操作。" % recovered.size())
@@ -484,3 +507,15 @@ func _load_leader() -> void:
 			if is_instance_valid(map) and map == loading_map and api.session_key() == loading_session:
 				map.set_leader_frames(frames, assets.definition(character.spriteId).get("anchor", {"x":32,"y":64}))
 			return
+
+func _load_map_assets() -> void:
+	if not is_instance_valid(map) or not is_instance_valid(assets): return
+	var loading_session: String = api.session_key()
+	var loading_map: Node2D = map
+	for layer in content.map.layers:
+		if layer.kind != "tiles" or layer.assetId == null: continue
+		var metadata: Dictionary = assets.definition(str(layer.assetId)).duplicate(true)
+		var texture: Texture2D = await assets.get_texture(str(layer.assetId))
+		if api.session_key() != loading_session or not is_instance_valid(loading_map) or loading_map != map: return
+		if not loading_map.apply_tile_layer(str(layer.layerId), texture, metadata):
+			notify("地图素材暂不可用，使用临时示意图。可恢复连接后重新登录加载。")

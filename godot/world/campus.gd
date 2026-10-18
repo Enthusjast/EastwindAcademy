@@ -1,8 +1,9 @@
 extends Node2D
-## Temporary program-drawn campus: 64 x 48 tiles at 32 px, schematic layout.
-## Five semantic layers remain separate so approved tiles can replace the drawings.
+## Configuration owns tiles, collision geometry, entrances and first-visit triggers.
+## PNG atlases are decoded at runtime; program art remains the explicit fallback.
 signal place_entered(place: Dictionary)
 signal position_saved(position: Vector2)
+signal tile_art_changed
 
 const TILE := 32
 const GRID := Vector2i(64, 48)
@@ -20,6 +21,14 @@ var save_elapsed := 0.0
 var nearest: Dictionary = {}
 var hint: Label
 var map_font: Font
+var definition: Dictionary = {}
+var tile_layers: Dictionary = {}
+var layer_definitions: Dictionary = {}
+var layer_cells: Dictionary = {}
+var loaded_art: Dictionary = {}
+var collision_rects: Array[Rect2] = []
+var event_rects: Dictionary = {}
+var interaction_radius := 88.0
 
 class PaintLayer extends Node2D:
 	var campus: Node2D
@@ -55,7 +64,7 @@ class PlayerActor extends CharacterBody2D:
 	func draw_ellipse_shadow() -> void:
 		draw_circle(Vector2(0, 2), 11, Color(0.1, 0.2, 0.12, 0.3))
 
-func _init(map_content: Dictionary = {}, position_on_map: Vector2 = Vector2(1024, 1184)) -> void:
+func _init(map_content: Dictionary = {}, position_on_map: Vector2 = Vector2.INF) -> void:
 	content = map_content
 	spawn = position_on_map
 
@@ -63,17 +72,41 @@ func _ready() -> void:
 	places = content.get("places", [])
 	map_font = load("res://assets/font.ttc") if ResourceLoader.exists("res://assets/font.ttc") else ThemeDB.fallback_font
 	_configure_input()
-	for kind in ["Ground", "Buildings", "Decorations"]:
-		var layer := PaintLayer.new()
-		layer.name = kind
-		layer.campus = self
-		layer.kind = kind
-		add_child(layer)
+	definition = content.get("map", {})
+	for spec in definition.get("layers", []):
+		if spec.kind == "tiles":
+			var layer := TileMapLayer.new()
+			layer.name = str(spec.layerId).capitalize()
+			layer.texture_filter = CanvasItem.TEXTURE_FILTER_NEAREST
+			add_child(layer)
+			tile_layers[spec.layerId] = layer
+			layer_definitions[spec.layerId] = spec
+			layer_cells[spec.layerId] = _tile_cells(spec)
+			var fallback := PaintLayer.new()
+			fallback.name = "Fallback"
+			fallback.campus = self
+			fallback.kind = spec.layerId
+			layer.add_child(fallback)
+		elif spec.kind == "collision":
+			for rect in spec.regions:
+				collision_rects.append(_rect(rect))
+		elif spec.kind == "events":
+			interaction_radius = float(spec.interactionRadius)
+			for rect in spec.regions:
+				event_rects[rect.placeId] = _rect(rect)
+	var labels := PaintLayer.new()
+	labels.name = "Labels"
+	labels.campus = self
+	labels.kind = "labels"
+	labels.z_index = 1
+	add_child(labels)
 	var collisions := Node2D.new()
 	collisions.name = "Collisions"
 	add_child(collisions)
 	for place in places:
-		_add_collision(collisions, Rect2(float(place.x), float(place.y), float(place.width), float(place.height)))
+		collision_rects.append(_rect(place))
+	for rect in collision_rects:
+		_add_collision(collisions, rect)
 	_add_collision(collisions, Rect2(-32, -32, 2112, 32))
 	_add_collision(collisions, Rect2(-32, 1536, 2112, 32))
 	_add_collision(collisions, Rect2(-32, 0, 32, 1536))
@@ -81,21 +114,23 @@ func _ready() -> void:
 	var regions := Node2D.new()
 	regions.name = "EventRegions"
 	add_child(regions)
-	for place in places:
+	for place_id in event_rects:
+		var rect: Rect2 = event_rects[place_id]
 		var region := Area2D.new()
-		region.name = str(place.placeId)
-		region.position = Vector2(float(place.entranceX), float(place.entranceY))
+		region.name = place_id
+		region.position = rect.get_center()
 		region.collision_layer = 0
 		region.collision_mask = 1
 		var shape := CollisionShape2D.new()
-		var circle := CircleShape2D.new()
-		circle.radius = 72
-		shape.shape = circle
+		var box := RectangleShape2D.new()
+		box.size = rect.size
+		shape.shape = box
 		region.add_child(shape)
 		regions.add_child(region)
 	player = PlayerActor.new()
 	player.name = "Player"
-	player.position = spawn if is_walkable(spawn) else Vector2(1024, 1184)
+	var configured_spawn: Dictionary = definition.get("spawn", {"x":1024,"y":1184})
+	player.position = spawn if is_walkable(spawn) else Vector2(float(configured_spawn.x), float(configured_spawn.y))
 	player.collision_layer = 1
 	player.collision_mask = 1
 	var player_shape := CollisionShape2D.new()
@@ -155,10 +190,10 @@ func _physics_process(delta: float) -> void:
 		hint.text = ""
 		return
 	nearest = {}
-	var distance := 88.0
+	var distance := interaction_radius
 	for place in places:
 		var candidate := player.position.distance_to(Vector2(float(place.entranceX), float(place.entranceY)))
-		if candidate < distance:
+		if candidate < distance and event_rects.get(str(place.placeId), Rect2()).has_point(player.position):
 			distance = candidate
 			nearest = place
 	if nearest.is_empty():
@@ -166,9 +201,11 @@ func _physics_process(delta: float) -> void:
 		return
 	hint.text = "E / 点击 · " + str(nearest.name)
 	var event_id: String = str(nearest.get("eventId", ""))
-	if not event_id.is_empty() and distance < 60 and not auto_fired.has(event_id) and event_states.get(event_id, "undiscovered") != "completed":
-		auto_fired[event_id] = true
-		_enter(nearest)
+	for event in content.get("events", []):
+		if event.eventId == event_id and event.trigger.mode == "first_enter" and distance < float(event.trigger.radius) and not auto_fired.has(event_id) and event_states.get(event_id, "undiscovered") != "completed":
+			auto_fired[event_id] = true
+			_enter(nearest)
+			break
 
 func _unhandled_input(event: InputEvent) -> void:
 	if paused or nearest.is_empty():
@@ -193,12 +230,80 @@ func flush_position() -> void:
 		position_saved.emit(last_saved)
 
 func is_walkable(point: Vector2) -> bool:
-	if point.x < 12 or point.y < 12 or point.x > MAP_SIZE.x - 12 or point.y > MAP_SIZE.y - 12:
+	if not point.is_finite() or point.x < 10 or point.y < 10 or point.x > MAP_SIZE.x - 10 or point.y > MAP_SIZE.y - 10:
 		return false
-	for place in places:
-		if Rect2(float(place.x) - 10, float(place.y) - 10, float(place.width) + 20, float(place.height) + 20).has_point(point):
+	for rectangle in collision_rects:
+		if rectangle.grow(10).has_point(point):
 			return false
 	return true
+
+func _rect(spec: Dictionary) -> Rect2:
+	return Rect2(float(spec.x), float(spec.y), float(spec.width), float(spec.height))
+
+func _tile_cells(spec: Dictionary) -> Dictionary:
+	var cells: Dictionary = {}
+	if int(spec.fill) >= 0:
+		for y in range(GRID.y):
+			for x in range(GRID.x):
+				cells[Vector2i(x,y)] = int(spec.fill)
+	for stamp in spec.stamps:
+		for y in range(int(stamp.y), int(stamp.y + stamp.height)):
+			for x in range(int(stamp.x), int(stamp.x + stamp.width)):
+				_set_tile(cells, Vector2i(x,y), int(stamp.tile))
+	for cell in spec.cells:
+		_set_tile(cells, Vector2i(int(cell.x),int(cell.y)), int(cell.tile))
+	return cells
+
+func _set_tile(cells: Dictionary, point: Vector2i, tile: int) -> void:
+	if tile < 0:
+		cells.erase(point)
+	else:
+		cells[point] = tile
+
+func apply_tile_layer(layer_id: String, texture: Texture2D, asset: Dictionary) -> bool:
+	# Validate the entire atlas before replacing any visible cells. No imported scripts/resources.
+	if not tile_layers.has(layer_id) or texture == null or asset.get("type", "") != "tile":
+		return false
+	var spec: Dictionary = layer_definitions[layer_id]
+	if spec.get("assetId") == null or str(spec.assetId) != str(asset.get("assetId", "")):
+		return false
+	var width := texture.get_width()
+	var height := texture.get_height()
+	if width < TILE or height < TILE or width > 4096 or height > 4096 or width % TILE != 0 or height % TILE != 0 or width != int(asset.get("width",0)) or height != int(asset.get("height",0)):
+		return false
+	var columns := width / TILE
+	var count := columns * (height / TILE)
+	var cells: Dictionary = layer_cells[layer_id]
+	var used: Dictionary = {}
+	for value in cells.values():
+		var index := int(value)
+		if index < 0 or index >= count:
+			return false
+		used[index] = true
+	var tiles := TileSet.new()
+	tiles.tile_size = Vector2i(TILE,TILE)
+	var atlas := TileSetAtlasSource.new()
+	atlas.texture = texture
+	atlas.texture_region_size = Vector2i(TILE,TILE)
+	for index in used:
+		atlas.create_tile(Vector2i(int(index) % int(columns), int(index) / int(columns)))
+	tiles.add_source(atlas,0)
+	var layer: TileMapLayer = tile_layers[layer_id]
+	layer.clear()
+	layer.tile_set = tiles
+	for point in cells:
+		var index: int = cells[point]
+		layer.set_cell(point, 0, Vector2i(index % int(columns), index / int(columns)))
+	layer.get_node("Fallback").hide()
+	loaded_art[layer_id] = asset.duplicate(true)
+	tile_art_changed.emit()
+	return true
+
+func art_notice() -> String:
+	var temporary := bool(definition.get("temporary", true))
+	for layer_id in tile_layers:
+		temporary = temporary or not loaded_art.has(layer_id) or bool(layer_definitions[layer_id].temporary) or bool(loaded_art.get(layer_id, {}).get("temporary", true))
+	return "简化示意地图 · 临时美术 · 不作真实导航" if temporary else "校园主题地图 · 不作真实导航"
 
 func _add_collision(parent: Node2D, rectangle: Rect2) -> void:
 	var body := StaticBody2D.new()
@@ -212,39 +317,35 @@ func _add_collision(parent: Node2D, rectangle: Rect2) -> void:
 
 func paint_layer(canvas: Node2D, kind: String) -> void:
 	var font := map_font
-	if kind == "Ground":
-		canvas.draw_rect(Rect2(Vector2.ZERO, MAP_SIZE), Color("b4c59b"))
-		for y in range(GRID.y):
-			for x in range(GRID.x):
-				if (x * 7 + y * 11) % 13 == 0:
-					canvas.draw_rect(Rect2(x * TILE + 8, y * TILE + 12, 3, 4), Color("98af85"))
-		for road in [Rect2(64, 448, 1920, 112), Rect2(64, 912, 1920, 176), Rect2(944, 448, 128, 768), Rect2(416, 448, 96, 608), Rect2(1504, 448, 96, 608), Rect2(288, 944, 288, 96), Rect2(832, 1120, 384, 96)]:
-			canvas.draw_rect(road, Color("d8d0b9"))
-	elif kind == "Buildings":
+	if kind == "labels":
 		for place in places:
-			var rect := Rect2(float(place.x), float(place.y), float(place.width), float(place.height))
-			var color := Color("718b86") if place.kind != "battle" else Color("756078")
-			canvas.draw_rect(Rect2(rect.position + Vector2(8, 10), rect.size), Color(0.15, 0.2, 0.14, 0.22))
-			canvas.draw_rect(rect, color)
-			canvas.draw_rect(Rect2(rect.position, Vector2(rect.size.x, 20)), color.darkened(0.25))
-			for wx in range(int(rect.position.x) + 24, int(rect.end.x) - 16, 48):
-				for wy in range(int(rect.position.y) + 40, int(rect.end.y) - 32, 40):
-					canvas.draw_rect(Rect2(wx, wy, 20, 18), Color("c5dfcf"))
-			canvas.draw_rect(Rect2(rect.get_center().x - 14, rect.end.y - 30, 28, 30), Color("334945"))
-			canvas.draw_string(font, rect.position + Vector2(10, -12), str(place.name), HORIZONTAL_ALIGNMENT_LEFT, -1, 19, Color("283a30"))
-	else:
-		for place in places:
+			var rect := _rect(place)
+			canvas.draw_string(font, rect.position + Vector2(10,-12), str(place.name), HORIZONTAL_ALIGNMENT_LEFT,-1,19,Color("283a30"))
 			var entrance := Vector2(float(place.entranceX), float(place.entranceY))
 			canvas.draw_circle(entrance, 16, Color("4c7162"))
-			canvas.draw_string(font, entrance + Vector2(-6, 6), "E", HORIZONTAL_ALIGNMENT_LEFT, -1, 17, Color.WHITE)
-			if place.kind == "dialogue":
-				canvas.draw_rect(Rect2(entrance + Vector2(23, -20), Vector2(16, 22)), Color("946b53"))
-				canvas.draw_rect(Rect2(entrance + Vector2(25, -31), Vector2(12, 12)), Color("edc7a0"))
-		for tree in [Vector2(192, 608), Vector2(704, 320), Vector2(1280, 320), Vector2(1856, 608), Vector2(640, 1136), Vector2(1344, 1168), Vector2(256, 1280)]:
-			canvas.draw_rect(Rect2(tree + Vector2(-5, 0), Vector2(10, 22)), Color("725a43"))
-			canvas.draw_rect(Rect2(tree + Vector2(-22, -30), Vector2(44, 42)), Color("638c68"))
-		canvas.draw_string(font, Vector2(736, 1160), "校园出生点 · WASD / 方向键移动", HORIZONTAL_ALIGNMENT_LEFT, -1, 20, Color("304c3c"))
-		canvas.draw_string(font, Vector2(64, 1456), "临时程序绘图 · 校园主题示意图，不用于真实导航 · 全部地点可从道路抵达", HORIZONTAL_ALIGNMENT_LEFT, -1, 18, Color("3e5846"))
+			canvas.draw_string(font, entrance + Vector2(-6,6), "E", HORIZONTAL_ALIGNMENT_LEFT,-1,17,Color.WHITE)
+		var origin: Dictionary = definition.get("spawn", {"x":1024,"y":1184})
+		canvas.draw_string(font, Vector2(float(origin.x)-280,float(origin.y)-24), "校园出生点 · WASD / 方向键移动", HORIZONTAL_ALIGNMENT_LEFT,-1,20,Color("304c3c"))
+		return
+	var cells: Dictionary = layer_cells.get(kind,{})
+	for point in cells:
+		var rect := Rect2(Vector2(point * TILE), Vector2(TILE,TILE))
+		match int(cells[point]):
+			0:
+				canvas.draw_rect(rect,Color("b4c59b"))
+				if (point.x * 7 + point.y * 11) % 13 == 0:
+					canvas.draw_rect(Rect2(rect.position+Vector2(8,12),Vector2(3,4)),Color("98af85"))
+			1: canvas.draw_rect(rect,Color("d8d0b9"))
+			2:
+				canvas.draw_rect(rect,Color("718b86"))
+				canvas.draw_rect(Rect2(rect.position+Vector2(8,8),Vector2(16,16)),Color("c5dfcf"))
+			3:
+				canvas.draw_rect(Rect2(rect.position+Vector2(13,14),Vector2(6,18)),Color("725a43"))
+				canvas.draw_rect(Rect2(rect.position+Vector2(2,0),Vector2(28,24)),Color("638c68"))
+			4:
+				canvas.draw_rect(Rect2(rect.position+Vector2(8,12),Vector2(16,20)),Color("946b53"))
+				canvas.draw_rect(Rect2(rect.position+Vector2(10,0),Vector2(12,12)),Color("edc7a0"))
+			_: canvas.draw_rect(rect, Color("718b86"))
 
 func set_leader_frames(frames: SpriteFrames, anchor: Dictionary = {"x":32,"y":64}) -> void:
 	if is_instance_valid(player):

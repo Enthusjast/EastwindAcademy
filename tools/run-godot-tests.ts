@@ -81,6 +81,7 @@ try {
   ]);
   const scripts = [
     "world/campus_smoke.gd",
+    "world/tiles_smoke.gd",
     "events/event_smoke.gd",
     "study/recorder_smoke.gd",
     "study/review_cache_smoke.gd",

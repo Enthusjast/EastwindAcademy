@@ -4,6 +4,7 @@ import { tmpdir } from "node:os";
 import { join } from "node:path";
 import sharp from "sharp";
 import { validateBundle } from "../../server/src/modules/asset/asset.validator.ts";
+import { loadContent } from "../../server/src/db/seed.ts";
 it("decodes actual images and rejects spoofing, absent actions, out-of-bounds anchors and frame indices", async () => {
   const root = await mkdtemp(join(tmpdir(), "eastwind-assets-"));
   try {
@@ -86,6 +87,74 @@ it("decodes actual images and rejects spoofing, absent actions, out-of-bounds an
     );
     await writeFile(join(root, "sprite.png"), Buffer.from("<svg/>"));
     await expect(validateBundle(root, manifest, characters)).rejects.toThrow();
+  } finally {
+    await rm(root, { recursive: true, force: true });
+  }
+});
+
+it("rejects non-grid PNGs, missing map references and out-of-range tile indices after decoding", async () => {
+  const root = await mkdtemp(join(tmpdir(), "eastwind-tiles-"));
+  try {
+    const content = loadContent();
+    for (const layer of content.map.layers)
+      if (layer.kind === "tiles") layer.assetId = "campus_tiles";
+    const input = {
+      schemaVersion: 1,
+      version: "1.0.0",
+      assets: [
+        {
+          assetId: "campus_tiles",
+          version: "1.0.0",
+          type: "tile",
+          path: "tiles.png",
+          width: 160,
+          height: 32,
+          author: "Automated fixture",
+          license: "Original test image",
+          temporary: true,
+        },
+      ],
+    };
+    const image = async (width: number, height: number) =>
+      writeFile(
+        join(root, "tiles.png"),
+        await sharp({
+          create: {
+            width,
+            height,
+            channels: 4,
+            background: { r: 10, g: 80, b: 40, alpha: 1 },
+          },
+        })
+          .png()
+          .toBuffer(),
+      );
+    await image(160, 32);
+    expect(
+      (await validateBundle(root, input, content.characters, content.map))
+        .assets[0]!.sha256,
+    ).toMatch(/^[a-f0-9]{64}$/);
+    const missing = structuredClone(content.map);
+    const layer = missing.layers.find((l) => l.kind === "tiles")!;
+    if (layer.kind !== "tiles") throw new Error("missing tile layer");
+    layer.assetId = "missing_atlas";
+    await expect(
+      validateBundle(root, input, content.characters, missing),
+    ).rejects.toThrow("missing tile asset");
+    layer.assetId = "campus_tiles";
+    layer.cells.push({ x: 0, y: 0, tile: 5 });
+    await expect(
+      validateBundle(root, input, content.characters, missing),
+    ).rejects.toThrow("tile 5 outside atlas");
+    await image(159, 32);
+    input.assets[0]!.width = 159;
+    await expect(
+      validateBundle(root, input, content.characters, content.map),
+    ).rejects.toThrow("multiples of 32");
+    await image(160, 32);
+    await expect(
+      validateBundle(root, input, content.characters, content.map),
+    ).rejects.toThrow("declared dimensions");
   } finally {
     await rm(root, { recursive: true, force: true });
   }
