@@ -44,6 +44,8 @@ Linux 可将 `deploy/eastwind.service` 安装到 systemd，修改 Node 和部署
 
 ## 自动检查
 
-`pnpm verify` 覆盖类型、契约同步、Vitest和发布构建。`pnpm test:native` 用独立临时数据目录启动真实HTTP服务和持久队列，运行Godot地图/事件/录音/离线复习/网络恢复/全流程/主场景检查；需 GODOT_BIN（或仓库.local下的开发引擎）。图形截图可用 `xvfb-run -a env GODOT_RENDER_TESTS=1 pnpm test:native`，这是软件渲染检查，不是Windows性能报告。
+`pnpm verify` 覆盖类型、契约同步、Vitest和发布构建。`pnpm test:native` 用独立临时数据目录启动真实HTTP服务和持久队列，运行Godot地图/事件/录音/离线复习/网络恢复/会话交错/全流程/主场景检查；需 GODOT_BIN（或仓库.local下的开发引擎；此处需要支持--script的编辑器二进制）。图形截图可用 `xvfb-run -a env GODOT_RENDER_TESTS=1 pnpm test:native`，这是软件渲染检查，不是Windows性能报告。
 
 `.github/workflows/verify.yml` 提供Linux/Windows后端与Linux原生流程CI；工作流尚未在远程执行，不将其配置存在当作运行成功。
+
+若工作区存在其他未提交改动，不为打包而覆盖或顺带提交它们。可在已验证提交的隔离工作树中放置对应的dist和Windows导出产物，再运行打包脚本，使源码ZIP与gitCommit一致；工作树本身应保持干净。

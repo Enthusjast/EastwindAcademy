@@ -1,0 +1,3 @@
+Previous API regression: expected failure reproduced.
+Diagnostic: SESSION_PRIVACY_SMOKE: old account response was accepted after switching accounts
+The same gated HTTP test passes with the repaired API; see session-privacy.txt.

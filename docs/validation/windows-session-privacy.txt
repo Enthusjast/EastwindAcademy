@@ -1,0 +1,5 @@
+Godot Engine v4.7.stable.official.5b4e0cb0f - https://godotengine.org
+
+SESSION_PRIVACY_SMOKE PASS: gated real HTTP responses, account/token/service switch, upload ownership, deletion cache fencing and main-scene session state
+
+WINDOWS_PRIVACY_PACKAGE PASS: Windows Godot loading exported player pack with isolated userdata and native Windows HTTP backend

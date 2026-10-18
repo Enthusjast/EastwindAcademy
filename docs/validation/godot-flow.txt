@@ -31,6 +31,9 @@ Godot Engine v4.7.stable.official.5b4e0cb0f - https://godotengine.org
 NETWORK_SMOKE PASS: operation recovery, offline cache, account isolation and deletion tombstone
 Godot Engine v4.7.stable.official.5b4e0cb0f - https://godotengine.org
 
+SESSION_PRIVACY_SMOKE PASS: gated real HTTP responses, account/token/service switch, upload ownership, deletion cache fencing and main-scene session state
+Godot Engine v4.7.stable.official.5b4e0cb0f - https://godotengine.org
+
 [E2E] account registered; initial save verified
 [E2E] native campus instantiated; seven entrances reachable and building collision active
 [E2E] sample transcript confirmed; real worker generated labelled minutes and five questions
