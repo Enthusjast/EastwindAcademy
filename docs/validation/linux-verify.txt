@@ -14,17 +14,17 @@ $ tsc -p tsconfig.json
  RUN  v5.0.5 /home/Enthusjast/project/EastwindAcademy
 
 
- Test Files  21 passed (21)
-      Tests  82 passed (82)
-   Start at  14:21:29
-   Duration  8.62s (tests 51%, import 45%, transform 3%, worker 1%)
+ Test Files  24 passed (24)
+      Tests  95 passed (95)
+   Start at  17:47:53
+   Duration  10.25s (tests 53%, import 45%, transform 2%, worker 1%)
 
-    Isolate  21 workers spawned · ~66ms startup each (spawn + environment, per file)
-             at least ~1.31s faster with isolate: false — reuses workers across files instead of one per file
+    Isolate  24 workers spawned · ~65ms startup each (spawn + environment, per file)
+             at least ~1.49s faster with isolate: false — reuses workers across files instead of one per file
 
 $ pnpm build:shared && pnpm --filter @eastwind/server build
 $ pnpm --filter @eastwind/shared build
 $ tsc -p tsconfig.json
 $ tsc -p tsconfig.json && node ../tools/scripts/copy-runtime.ts
 $ node tools/check-server.ts
-{"entrypoint":"server/dist/server.js","status":"PASS","health":{"version":"0.1.0","schemaVersion":1,"migrationVersion":2,"queue":0,"providers":{"asr":false,"llm":false},"database":"better-sqlite3/WAL"}}
+{"entrypoint":"server/dist/server.js","status":"PASS","health":{"version":"0.1.0","schemaVersion":1,"migrationVersion":3,"queue":0,"providers":{"asr":false,"llm":false},"database":"better-sqlite3/WAL"}}

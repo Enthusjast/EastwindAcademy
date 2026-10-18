@@ -2,7 +2,7 @@ extends SceneTree
 func _initialize() -> void:
 	call_deferred("_run")
 func _run() -> void:
-	for path in ["res://dev/asset_preview.tscn", "res://dev/asset_preview.gd", "res://tests/e2e.gd", "res://tests/ui_smoke.gd", "res://tests/session_privacy_smoke.gd", "res://combat/runtime_smoke.gd", "res://study/recorder_smoke.gd", "res://world/campus_smoke.gd", "res://world/tiles_smoke.gd", "res://events/event_smoke.gd", "res://events/fixtures/test_tone.tres"]:
+	for path in ["res://dev/asset_preview.tscn", "res://dev/asset_preview.gd", "res://tests/e2e.gd", "res://tests/ui_smoke.gd", "res://tests/session_privacy_smoke.gd", "res://tests/storage_scope_smoke.gd", "res://tests/network_smoke.gd", "res://study/review_cache_smoke.gd", "res://combat/runtime_smoke.gd", "res://study/recorder_smoke.gd", "res://world/campus_smoke.gd", "res://world/tiles_smoke.gd", "res://events/event_smoke.gd", "res://events/fixtures/test_tone.tres"]:
 		if ResourceLoader.exists(path) or FileAccess.file_exists(path):
 			push_error("Player package contains developer file: " + path)
 			quit(1)

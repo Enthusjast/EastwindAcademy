@@ -1,0 +1,3 @@
+Before fix: changing the question bank changed an already-issued daily paper; the original regression failed at the paper equality assertion.
+After fix: paper/mistake snapshots and a real version-2 database migration passed, followed by the full 95-case suite on Linux and Windows.
+Evidence: server/test/integration/paper-version.test.ts; full suite logs in this directory.
