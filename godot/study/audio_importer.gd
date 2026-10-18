@@ -46,8 +46,10 @@ func prepare(path: String, scope: String) -> Dictionary:
 	var source := ProjectSettings.globalize_path(path)
 	var inspected: Dictionary = await _run(_tool("ffprobe"),PackedStringArray(["-v","error","-protocol_whitelist","file,pipe","-show_entries","format=format_name,duration:stream=codec_type,codec_name,sample_rate,channels","-of","json",source]),generation,60.0)
 	if not inspected.ok: return inspected
-	var parsed: Variant = JSON.parse_string(inspected.output)
-	if not parsed is Dictionary: return {"ok":false,"error":"无法读取音频信息，请检查文件是否完整。"}
+	var parser := JSON.new()
+	var parse_error := parser.parse(inspected.output)
+	var parsed: Variant = parser.data
+	if parse_error != OK or not parsed is Dictionary: return {"ok":false,"error":"无法读取音频信息，请检查文件是否完整。"}
 	var duration := float(parsed.get("format",{}).get("duration",0))
 	# Unknown-duration containers are decoded locally; the bounded WAV below is authoritative.
 	# A small metadata allowance covers codec padding, never extra decoded audio.
@@ -149,6 +151,13 @@ func _run(executable: String, arguments: PackedStringArray, generation: int, tim
 		await get_tree().process_frame
 	stopped = stopped or process.stopped
 	_drain(process,output)
+	if not stopped:
+		# Windows may deliver the last async pipe read after process exit is observed.
+		var quiet_since := Time.get_ticks_msec()
+		var drain_started := quiet_since
+		while Time.get_ticks_msec()-quiet_since < 50 and Time.get_ticks_msec()-drain_started < 250:
+			await get_tree().process_frame
+			if _drain(process,output): quiet_since = Time.get_ticks_msec()
 	process.stdio.close()
 	process.stderr.close()
 	_processes.erase(pid)
@@ -159,12 +168,15 @@ func _run(executable: String, arguments: PackedStringArray, generation: int, tim
 		return {"ok":false,"error":"音频无法解码，请检查实际格式或重新导出。"}
 	return {"ok":true,"output":output.get_string_from_utf8()}
 
-func _drain(process: Dictionary, output: PackedByteArray) -> void:
+func _drain(process: Dictionary, output: PackedByteArray) -> bool:
+	var received := false
 	for channel in ["stdio","stderr"]:
 		for _batch in range(128):
 			var bytes: PackedByteArray = process[channel].get_buffer(16384)
 			if bytes.is_empty(): break
+			received = true
 			if channel == "stdio": output.append_array(bytes)
+	return received
 
 func cancel() -> void:
 	_generation += 1
