@@ -1,0 +1,21 @@
+{
+  "buildCommit": "19cb5d4c38711740f2383322f88e9298e9269056",
+  "status": "host_initialization_failed",
+  "guestTestsExecuted": false,
+  "attempts": [
+    {
+      "configuration": "full readonly-input/offline QA",
+      "launcherPid": 5772,
+      "remotePid": 37520,
+      "error": "Windows Sandbox cannot initialize; System.Exception"
+    },
+    {
+      "configuration": "minimal without mappings or logon command",
+      "launcherPid": 17396,
+      "remotePid": 18688,
+      "error": "same Windows Sandbox initialization error"
+    }
+  ],
+  "source": "owned WindowsSandboxRemoteSession window captures",
+  "hostInstallationModified": false
+}
