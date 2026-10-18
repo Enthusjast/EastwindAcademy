@@ -52,6 +52,8 @@ Linux 可将 `deploy/eastwind.service` 安装到 systemd，修改 Node 和部署
 
 旧版 `pending.json`、按账号命名的请求文件与复习缓存缺少服务归属，因此原样保留，普通读取不会猜测或迁移。客户端数据目录中的 `storage-migration-v2.txt` 说明了新位置。旧待确认请求须先在原服务按UUID核对招募历史或操作结果；核对完成后，备份旧文件并移出客户端数据目录，才开始新的同类操作。云端已提交结果不会因此改变。主动删除纪要时，同时清理新版缓存和该账号旧格式中对应的本地纪要副本。
 
+正式Windows沙盒验收脚本及已确认的宿主启动失败见 [tools/windows-sandbox/README.md](../tools/windows-sandbox/README.md)。来宾测试未执行，仍需可用的独立验收环境。
+
 ## 自动检查
 
 `pnpm verify` 覆盖类型、契约同步、Vitest和发布构建。`pnpm test:native` 用独立临时数据目录启动真实HTTP服务和持久队列，运行Godot地图/瓦片/事件/卡池配置/录音/离线复习/网络恢复/会话交错/双服务隔离/全流程/主场景检查；需 GODOT_BIN（或仓库.local下的开发引擎；此处需要支持--script的编辑器二进制）。图形截图可用 `xvfb-run -a env GODOT_RENDER_TESTS=1 pnpm test:native`，这是软件渲染检查，不是Windows性能报告。

@@ -9,12 +9,6 @@ Godot Engine v4.7.stable.official.5b4e0cb0f - https://godotengine.org
 [  83% ] first_scan_filesystem | 正在启动文件扫描……
 [ DONE ] first_scan_filesystem
 
-[   0% ] update_scripts_classes | Started 正在注册全局类…… (3 steps)
-[   0% ] update_scripts_classes |
-[  25% ] update_scripts_classes |
-[  50% ] update_scripts_classes |
-[ DONE ] update_scripts_classes
-
 [   0% ] loading_editor_layout | Started 正在加载编辑器 (5 steps)
 [   0% ] loading_editor_layout | 正在加载编辑器布局……
 [  16% ] loading_editor_layout | 正在加载停靠面板……
@@ -32,6 +26,9 @@ EVENT_SMOKE PASS · configured dialogue, fixed experiment review, UUID retry, fi
 Godot Engine v4.7.stable.official.5b4e0cb0f - https://godotengine.org
 
 GACHA_BATTLE_CONFIG_OK: enabled pool, exact multipliers, fragment snapshots/legacy, reward disable, service-account resume, stale read/recovery guards
+Godot Engine v4.7.stable.official.5b4e0cb0f - https://godotengine.org
+
+MUSIC_SMOKE PASS: original loops, modes, overlapping owners, zero/mute gain, delayed/session fencing, real main panels, synthetic recorder, PCM preview and isolated school-song fade; device listening not accepted
 Godot Engine v4.7.stable.official.5b4e0cb0f - https://godotengine.org
 
 RECORDER_SMOKE_PASS: 8/16/44.1/48kHz chunks -> 16kHz mono 16bit WAV
