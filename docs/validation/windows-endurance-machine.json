@@ -1,0 +1,30 @@
+{
+    "video":  [
+                  {
+                      "Name":  "IddDesk Device",
+                      "DriverVersion":  "25.0.0.4"
+                  },
+                  {
+                      "Name":  "Zako Display Adapter",
+                      "DriverVersion":  "100.0.17.2"
+                  },
+                  {
+                      "Name":  "Intel(R) Arc(TM) B370 GPU",
+                      "DriverVersion":  "32.0.101.8509"
+                  },
+                  {
+                      "Name":  "Honor Virtual Display Device",
+                      "DriverVersion":  "1.0.23.3"
+                  }
+              ],
+    "osVersion":  "Microsoft Windows NT 10.0.26340.0",
+    "windowDpi":  192,
+    "clientPixels":  [
+                         1280,
+                         720
+                     ],
+    "memoryBytes":  33873752064,
+    "cpu":  [
+                "Intel(R) Core(TM) Ultra 5 338H"
+            ]
+}

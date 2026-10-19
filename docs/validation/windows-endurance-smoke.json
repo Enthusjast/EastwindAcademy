@@ -1,0 +1,38 @@
+{
+  "movementFpsSamples": 12,
+  "configuredClientPixels": [
+    1280,
+    720
+  ],
+  "isolatedUserData": true,
+  "finalSave": {
+    "position": {
+      "x": 1049.66638183594,
+      "y": 1184
+    },
+    "revision": 15,
+    "balance": 0
+  },
+  "checkpointExitCode": 0,
+  "movementMinFps": 59,
+  "embeddedResourcesChanged": false,
+  "providersCalled": false,
+  "persistedPositionSamples": 6,
+  "panelOpens": 20,
+  "originalExeSha256": "F1FBF8312F2F188E7541D6CCA5DEA8CA5D5BF7DE00880844F41A582AD791B06D",
+  "stabilityWallSeconds": 46.1159859,
+  "boundaries": [
+    "local development host; not a clean PC",
+    "temporary art; music muted",
+    "UI Automation enabled; stdout flushing enabled",
+    "cyclic movement and five panels; no hardware recording or suspend",
+    "does not confirm 125%/150% DPI or full manual acceptance"
+  ],
+  "minimizeRestore": true,
+  "movementMeanFps": 59.583333333333336,
+  "playerKind": "standalone release EXE",
+  "movementWallSeconds": 12.0948894,
+  "changedPositionSamples": 5,
+  "status": "PASS",
+  "smoke": true
+}

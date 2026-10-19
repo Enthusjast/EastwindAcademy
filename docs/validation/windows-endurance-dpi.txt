@@ -1,0 +1,1 @@
+{"perMonitorAwarePixels": [1280, 720], "callerDefaultPixels": [640, 360], "pid": 14244, "windowDpi": 192}

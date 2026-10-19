@@ -1,0 +1,77 @@
+Windows standalone player performance and endurance — 2026-10-20
+
+Result: PASS within the scope below. Full formal PLAN acceptance remains pending.
+Tool commit: 9e5bf6d (tools/windows-performance).
+Selected delivery baseline: 75a9a82. Native production code is unchanged by
+these tools and evidence. The tested Windows EXE is byte-identical to the
+workspace delivery EXE; no editor or injected game script was used.
+EXE SHA-256: f1fbf8312f2f188e7541d6cca5dea8ca5d5bf7de00880844f41a582ad791b06d
+
+Recorded host: Windows NT 10.0.26340.0; Intel Core Ultra 5 338H;
+33,873,752,064 bytes RAM. Actual engine renderer: OpenGL 3.3 Compatibility,
+Intel Arc B370 GPU, driver 32.0.101.8509. machine.json retains the installed
+virtual display adapters too; their presence is not a clean-PC claim.
+Native client area: 1280x720. Window DPI: 192 (200%). A separate inspection
+of the running owned window under a per-monitor-aware calling context also
+returned 1280x720; the DPI-unaware caller returned virtualized 640x360.
+This is not evidence for 125% or 150% display scaling.
+
+Command template and prerequisites are in tools/windows-performance/README.md.
+The actual release EXE used --windowed --resolution 1280x720,
+--accessibility always, --print-fps and a private log path. A copied EXE's
+external override.cfg enabled only stdout flushing to collect live engine FPS.
+Its embedded bytes/resources did not change. New isolated settings muted the
+volume/background music. No fixed delta, movie mode, headless rendering or
+accelerated clock was used. V-Sync remained enabled, as recorded by the engine.
+
+The verifier started the actual emitted server with fresh data/database paths,
+production configuration, synthetic admin/account credentials, loopback-only
+HTTP and blank model providers. It did not load .env. Native accessibility
+ValuePattern/InvokePattern drove registration and real visible controls;
+keyboard messages were directed only to that process's game window. A second
+read-only SQLite connection observed only the synthetic account's save.
+No existing installation, user data or global display setting was changed.
+
+Measured movement:
+- 600.028782 actual monotonic seconds, with left/right movement held and reversed
+  every three seconds on a walkable horizontal campus route.
+- 600 engine FPS samples bounded to that interval: mean 59.641666666666666 FPS,
+  minimum sampled FPS 57. This exceeds the PLAN's 50 FPS mean movement target
+  on this recorded host and this temporary-resource build.
+- 266 persisted-position/revision samples, with actual displacement greater than
+  four pixels in 264 of 265 adjacent pairs. No direct position teleport/write
+  was used by the verifier; the server remained the only database writer.
+
+Endurance:
+- The same release process remained interactive for 1800.2282683 seconds from
+  the start of movement, including the 600-second movement phase.
+- After that first phase, it alternated real movement with opening/closing
+  courses, classroom minutes, characters/team, exploration journal and settings.
+  Total panel opens: 376. This is a cyclic UI endurance test, not a claim that
+  every battle, experiment or recruitment path was exercised for thirty minutes.
+- The native window minimized and restored, both states were checked with
+  IsIconic, campus controls returned, and checkpoint close finished with exit 0.
+- Final server save revision 450, position x=1606.99353027344 / y=1184,
+  balance 0. No runtime script/parse/ERROR log entries; player and server stderr
+  were empty. The script completed cleanup of its own processes/temp data.
+
+Independent evidence audit recomputed the FPS count/mean/minimum, position
+changes, monotonic times/revisions, panel count and interval lengths from raw
+files. It checked the selected EXE hash, normalized Windows tool copies against
+commit 9e5bf6d, and matched the independent DPI inspection to the owned PID.
+The earlier labelled smoke run passed 12.0948894 seconds of movement, twenty
+panel opens, minimize/restore and exit zero; it is not counted as the long run.
+
+Evidence files (prefix windows-endurance-): result.json, machine.json,
+movement.json, fps.json, events.jsonl, player.txt, dpi.txt and smoke.json.
+The existing 106 backend tests and fourteen native flow checks cover their
+separately recorded scopes; this change adds tools/evidence, not a new claim
+that those suites were rerun without production code changes.
+
+Remaining boundaries: temporary art; muted audio; explicit accessibility and
+logging instrumentation; an existing development host with virtual display
+adapters, not a clean no-toolchain Windows system. Formal-resource performance
+and full manual play, 125%/150% DPI, microphone permissions/unplug, suspend,
+clean install/upgrade/uninstall, project-owner teaching review and target-host
+HTTPS/service/restore acceptance remain pending. Real model acceptance remains
+deferred by the project owner. No paid services or public deployment occurred.
