@@ -742,6 +742,11 @@ func _submit_offline() -> void:
 	host.button("再练一次（无奖励）", panel, _open_offline_only)
 	host.button("返回联网课程", panel, func(): open(course_id))
 
+func checkpoint_local() -> void:
+	_stop_record()
+	_stop_preview()
+	_cancel_audio_preparation()
+
 func dispose() -> void:
 	_generation += 1
 	_stop_record()

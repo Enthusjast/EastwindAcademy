@@ -1,4 +1,3 @@
-transport-player-content.log
 Godot Engine v4.7.stable.official.5b4e0cb0f - https://godotengine.org
 
 NETWORK_SMOKE PASS: exact service authority and pre-I/O rejection, same-service recovery/offline cache, scoped UUID and deletion tombstone
@@ -9,7 +8,7 @@ UI_SMOKE PASS: actual main scene login, map, panels, shared character poster, se
 
 Godot Engine v4.7.stable.official.5b4e0cb0f - https://godotengine.org
 
-SESSION_PRIVACY_SMOKE PASS: gated real HTTP responses, account/token/service switch, upload ownership, deletion cache fencing and main-scene session state
+SESSION_PRIVACY_SMOKE PASS: gated real HTTP responses, account/token/service switch, upload ownership, deletion cache fencing, newest-position retention and logout save ordering
 
 Godot Engine v4.7.stable.official.5b4e0cb0f - https://godotengine.org
 
@@ -24,22 +23,3 @@ Godot Engine v4.7.stable.official.5b4e0cb0f - https://godotengine.org
 MUSIC_SMOKE PASS: original loops, modes, overlapping owners, zero/mute gain, delayed/session fencing, real main panels, synthetic recorder, PCM preview and isolated school-song fade; device listening not accepted
 
 WINDOWS_CURRENT_PACKAGE PASS: actual exported player pack, native Windows HTTP, two isolated databases, service URL rejection and persisted settings, scoped caches/UUIDs, local audio preparation and late responses; temporary user directories only
-
-transport-player-boot.log
-Godot Engine v4.7.stable.official.5b4e0cb0f - https://godotengine.org
-
-PLAYER_PACKAGE PASS: standalone main scene loads; developer/test entries excluded
-{"label":"Windows actual player pack exclusions and boot","exitCode":0,"isolatedUserDirectory":true}
-Godot Engine v4.7.stable.official.5b4e0cb0f - https://godotengine.org
-
-TILES_SMOKE PASS · decoded PNG, native cells, collision, atomic replacement, rollback and session guards
-{"label":"Windows actual player pack tile regression","exitCode":0,"isolatedUserDirectory":true}
-Godot Engine v4.7.stable.official.5b4e0cb0f - https://godotengine.org
-
-RECORDER_TAIL stop available=12288 expected_samples>=4458 saved=4458 PASS
-RECORDER_TAIL focus_out available=12288 expected_samples>=4458 saved=4458 PASS
-RECORDER_TAIL process available=12288 expected_samples>=4458 saved=4458 PASS
-RECORDER_SMOKE_PASS: 8/16/44.1/48kHz mono PCM; complete buffered tail on stop/focus loss and process; synthetic audio only
-{"label":"Windows actual player pack capture-tail regression","exitCode":0,"isolatedUserDirectory":true}
-Godot Engine v4.7.stable.official.5b4e0cb0f - https://godotengine.org
-{"label":"Windows standalone exported EXE","exitCode":0,"isolatedUserDirectory":true}

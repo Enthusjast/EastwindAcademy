@@ -1,0 +1,70 @@
+Window close checkpoints — 2026-10-20
+
+Scope: PLAN sections 2/4/5/11. Actual Godot 4.7 native main scene,
+local HTTP and isolated SQLite/user directories. Providers remain unconfigured.
+No real classroom recording, microphone or existing installation is used.
+
+Baseline inspection at 7eeb282 showed auto_accept_quit enabled and no window
+close_requested handler. Logout position tests alone did not prove closing
+would flush position or freeze the experiment model clock. This is a source
+inspection finding; no baseline window-close test failure is claimed here.
+
+Implementation:
+- Handle root Window.close_requested with automatic quitting disabled.
+- Stop local capture, finalize the WAV, stop preview and cancel audio preparation
+  before awaiting HTTP. Suspend music and automatic battle; pause campus motion.
+- Freeze the live pendulum clock, settle pending event operations using their
+  original UUID, save the pause, then flush the latest actual map position.
+- Quit only after same-session confirmation. Coalesce repeated close requests.
+- On failure keep the window and credentials; offer Retry save and exit,
+  Return to game, or explicit Direct exit using last confirmed server progress.
+- Cancellation invalidates late exit callbacks and restores map/music controls;
+  experiment and recording remain paused until the player resumes them.
+- Logout checkpoints the running experiment as well as position. Unauthenticated
+  login-screen close skips the old account controller and can exit normally.
+
+Reproduction: node tools/run-godot-tests.ts --only=tests/close_smoke.gd
+Full suite: pnpm test:native (14 scripts; close script runs in three processes).
+Render: xvfb-run -a env GODOT_RENDER_TESTS=1 node tools/run-godot-tests.ts
+        --only=tests/close_smoke.gd
+Windows: set GODOT_BIN to the Windows editor and supply ffmpeg/ffprobe;
+         use the same runner with isolated APPDATA/LOCALAPPDATA paths.
+
+The test emits the actual root Window.close_requested signal. It does not
+click the operating system close button or simulate shutdown/power loss.
+The child actually terminates; a parent verifier independently reads durable
+SQLite state and the finalized synthetic WAV after process exit:
+
+1. save: final position (1094,1152), positive matching paused model time,
+   in-progress experiment with no data records/GPA/reward, retained local WAV.
+   Includes cancellation during held position and event responses, offline
+   save recovery with original pending operation, real server session renewal,
+   experiment logout/re-login and duplicate close notification checks.
+2. force: disconnected service keeps the recovery choices available; explicit
+   Direct exit terminates, previous server position remains, local WAV exists.
+3. login: logout saves the active experiment, then unauthenticated window close
+   terminates despite the old event controller remaining in memory.
+
+Results: final 14-script suites passed on Linux and actual Windows. Each
+platform independently verified all three actual close process exits.
+Current exported Windows PCK passed the same three modes using external
+scripts and native Windows HTTP, followed by existing network/settings,
+session, two-service storage, audio preparation, music, tile and recorder-tail
+regressions. Developer/test entries remain excluded and standalone EXE boots.
+The editor loads the actual exported PCK because the release template ignores
+--script; release-template boot is recorded separately from those tests.
+
+Linux and Windows pnpm verify passed 27 files / 105 tests, generated-contract
+checks, build and independent emitted-server health (migration 3, both model
+providers false). Latest harness changes also passed pnpm typecheck.
+Windows EXE and NSIS installer were rebuilt. No installation was overwritten.
+
+Logs: godot-flow.txt, windows-native-current.txt, windows-close-player.txt,
+windows-service-url-player.txt, player-package.txt, linux-verify.txt,
+windows-verify.txt. Screenshot: ../screenshots/close-recovery.png, inspected
+under Xvfb/Mesa llvmpipe for Chinese text and all three visible action buttons.
+
+Boundaries: synthetic audio validates local finalization only. This does not
+prove microphone permission/unplug/suspend, actual Windows DPI, shutdown,
+power loss, install/upgrade/uninstall, listening quality, sustained FPS,
+formal resources, production deployment or full PLAN acceptance.

@@ -35,8 +35,15 @@ var save_timer: Timer
 var _refreshing_session := ""
 var _saving_position_session := ""
 var _logout_session := ""
+var _exit_dialog: ConfirmationDialog
+var _exit_requested := false
+var _exit_busy := false
+var _exit_generation := 0
+var _exit_map_was_paused := false
 
 func _ready() -> void:
+	get_tree().auto_accept_quit = false
+	get_window().close_requested.connect(_request_close)
 	focus_mode = Control.FOCUS_ALL
 	var version := Engine.get_version_info()
 	if version.major != 4 or version.minor != 7:
@@ -564,6 +571,9 @@ func _logout() -> void:
 	if _logout_session == leaving_session: return
 	_logout_session = leaving_session
 	if is_instance_valid(map): map.paused = true
+	if study != null: study.checkpoint_local()
+	if combat != null: combat.automatic = false
+	var event_confirmed: bool = await events.checkpoint() if events != null else true
 	var position_confirmed := await _flush_position(leaving_session)
 	if api.session_key() != leaving_session: return
 	await api.call_api("logout")
@@ -579,10 +589,84 @@ func _logout() -> void:
 	save_data = {}
 	pending_position = Vector2.ZERO
 	_logout_session = ""
-	if position_confirmed:
+	if not event_confirmed:
+		_login("已退出登录。最近实验进度未确认同步，下次登录以服务端进度为准。")
+	elif position_confirmed:
 		_login()
 	else:
 		_login("已退出登录。最近位置未确认同步，下次登录以服务端位置为准。")
+
+func _request_close() -> void:
+	if _exit_requested:
+		_exit_dialog.popup_centered(Vector2i(720,220))
+		return
+	_exit_requested = true
+	_exit_generation += 1
+	_exit_map_was_paused = is_instance_valid(map) and map.paused
+	if is_instance_valid(map): map.paused = true
+	if is_instance_valid(save_timer): save_timer.stop()
+	if study != null: study.checkpoint_local()
+	if combat != null: combat.automatic = false
+	if is_instance_valid(music): music.suspend("application-exit")
+	if not is_instance_valid(_exit_dialog):
+		_exit_dialog = ConfirmationDialog.new()
+		_exit_dialog.title = "退出东风学园"
+		_exit_dialog.theme = theme
+		_exit_dialog.transient = true
+		_exit_dialog.exclusive = true
+		_exit_dialog.get_label().autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+		_exit_dialog.get_ok_button().text = "重试保存并退出"
+		_exit_dialog.get_cancel_button().text = "返回游戏"
+		_exit_dialog.add_button("直接退出",true,"force_exit")
+		_exit_dialog.canceled.connect(_cancel_close)
+		_exit_dialog.confirmed.connect(_attempt_close)
+		_exit_dialog.custom_action.connect(func(action: String):
+			if action == "force_exit" and _exit_requested: _quit_application())
+		add_child(_exit_dialog)
+	_show_close_progress()
+	_attempt_close()
+
+func _show_close_progress() -> void:
+	_exit_dialog.dialog_text = "正在保存位置和实验进度…\n录音已停止；尚未提交的录音仍保留在本机。直接退出可能丢失未同步进度。"
+	_exit_dialog.get_ok_button().disabled = true
+	_exit_dialog.popup_centered(Vector2i(720,220))
+
+func _attempt_close() -> void:
+	if not _exit_requested or _exit_busy: return
+	_show_close_progress()
+	_exit_busy = true
+	var attempt := _exit_generation
+	var session: String = api.session_key()
+	var event_confirmed := true
+	var position_confirmed := true
+	if not api.token.is_empty():
+		event_confirmed = await events.checkpoint() if events != null else true
+		position_confirmed = await _flush_position(session)
+	_exit_busy = false
+	if attempt != _exit_generation:
+		if _exit_requested: _attempt_close()
+		return
+	if not _exit_requested: return
+	if event_confirmed and position_confirmed and api.session_key() == session:
+		_quit_application()
+	else:
+		_exit_dialog.dialog_text = "进度尚未确认保存。请恢复连接后重试，或返回游戏。\n直接退出将使用最后确认的服务端进度，本机录音不会自动上传。"
+		_exit_dialog.get_ok_button().disabled = false
+		_exit_dialog.popup_centered(Vector2i(720,220))
+
+func _cancel_close() -> void:
+	if not _exit_requested: return
+	_exit_requested = false
+	_exit_generation += 1
+	_exit_dialog.hide()
+	if is_instance_valid(map): map.paused = _exit_map_was_paused
+	if is_instance_valid(save_timer): save_timer.start()
+	if is_instance_valid(music): music.release("application-exit")
+	notify("已返回游戏。实验和录音保持暂停，可主动继续。")
+
+func _quit_application() -> void:
+	if study != null: study.dispose()
+	get_tree().quit()
 
 func _unhandled_input(event: InputEvent) -> void:
 	if event.is_action_pressed("back") and is_instance_valid(overlay):

@@ -1,0 +1,16 @@
+Godot Engine v4.7.stable.official.5b4e0cb0f - https://godotengine.org
+
+CLOSE_SMOKE ARMED: cancel, offline recovery and renewed session checked; waiting for actual process exit and independent server verification
+
+CLOSE_SMOKE PASS: process exited; durable final position and paused model time match, no GPA/reward, local synthetic recording retained
+Godot Engine v4.7.stable.official.5b4e0cb0f - https://godotengine.org
+
+FORCE_CLOSE ARMED: offline save remained unconfirmed; explicit direct-exit action selected
+
+FORCE_CLOSE PASS: explicit exit after offline failure, previous server position retained, local synthetic recording finalized
+Godot Engine v4.7.stable.official.5b4e0cb0f - https://godotengine.org
+
+LOGIN_CLOSE ARMED: logged out after pausing an experiment; closing the unauthenticated login screen
+
+LOGIN_CLOSE PASS: unauthenticated window exited; previous account experiment checkpoint and local recording retained
+WINDOWS_PLAYER_CLOSE PASS: actual exported PCK, native Windows HTTP, three real process exits and post-exit durable-state checks; synthetic local recording only

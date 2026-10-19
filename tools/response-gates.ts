@@ -10,6 +10,7 @@ export async function createResponseGates(
   const held = new Map<string, Set<() => void>>();
   const disconnected = new Set<string>();
   const paused = new Set<string>();
+  const pausedAll = new Set<string>();
   const counts = new Map<string, number>();
   const waiters = new Map<
     string,
@@ -23,20 +24,26 @@ export async function createResponseGates(
     void (async () => {
       const url = new URL(request.url ?? "/", "http://127.0.0.1");
       const control =
-        /^\/__gates\/(ready|release|connect|disconnect|hold|count)\/([a-zA-Z0-9_-]+)$/.exec(
+        /^\/__gates\/(ready|release|connect|disconnect|hold|hold-all|count)\/([a-zA-Z0-9_-]+)$/.exec(
           url.pathname,
         );
       if (control) {
         const name = control[2]!;
-        if (["connect", "disconnect", "hold", "count"].includes(control[1]!)) {
+        if (
+          ["connect", "disconnect", "hold", "hold-all", "count"].includes(
+            control[1]!,
+          )
+        ) {
           if (control[1] === "disconnect") disconnected.add(name);
           if (control[1] === "connect") disconnected.delete(name);
           if (control[1] === "hold") paused.add(name);
+          if (control[1] === "hold-all") pausedAll.add(name);
           reply(response, { count: counts.get(name) ?? 0 });
           return;
         }
         if (control[1] === "release") {
           paused.delete(name);
+          pausedAll.delete(name);
           const gates = [...(held.get(name) ?? [])];
           for (const release of gates) release();
           reply(response, { count: gates.length });
@@ -84,6 +91,7 @@ export async function createResponseGates(
       });
       if (
         route[1] === "hold-all" ||
+        pausedAll.has(route[2]!) ||
         (request.method === "GET" &&
           (route[1] === "hold" || paused.has(route[2]!)))
       ) {

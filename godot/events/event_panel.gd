@@ -14,6 +14,7 @@ var root: VBoxContainer
 var view
 var audio: AudioStreamPlayer
 var busy := false
+var checkpointing := false
 var closed := true
 var review := false
 var pending: Dictionary = {}
@@ -47,8 +48,9 @@ func _same(identity: Dictionary) -> bool:
 	return is_instance_valid(host) and identity.generation == generation and identity.event == event_id and identity.session == _session()
 
 func _active(identity: Dictionary) -> bool:
-	if not _same(identity) or closed or not is_instance_valid(root):
+	if not _same(identity) or closed or checkpointing or not is_instance_valid(root):
 		return false
+	if "_exit_requested" in host and host._exit_requested: return false
 	var ancestor: Node = root
 	while is_instance_valid(ancestor):
 		if ancestor.is_queued_for_deletion():
@@ -448,6 +450,36 @@ func _save_pause() -> void:
 			state.data.running = false
 		elif state.data.get("running", false):
 			await _send({"action": "pause", "modelTime": time})
+
+func checkpoint() -> bool:
+	if event_id.is_empty(): return true
+	if owner_session != _session() or checkpointing: return false
+	var identity := _identity()
+	var model_time := closed_model_time
+	var length := -1.0
+	if is_instance_valid(view):
+		model_time = view.model_time
+		length = view.length
+		view.running = false
+	if is_instance_valid(audio): audio.stream_paused = true
+	checkpointing = true
+	var confirmed := await _checkpoint(identity,model_time,length)
+	checkpointing = false
+	return confirmed
+
+func _checkpoint(identity: Dictionary, model_time: float, length: float) -> bool:
+	while busy and _same(identity):
+		await host.get_tree().process_frame
+	if not _same(identity): return false
+	if not pending.is_empty() and not await _request_pending(): return false
+	if not _same(identity): return false
+	if _kind() == "experiment" and not review and state.get("status","") == "in_progress" and state.data.get("running",false):
+		var time := float(state.data.get("modelTime",0.0))
+		if is_equal_approx(length,float(state.data.get("length",0.4))): time = maxf(time,model_time)
+		return await _send({"action":"pause","modelTime":time})
+	if _kind() == "dialogue" and state.get("status","") == "in_progress" and int(state.get("step",0)) >= definition.steps.size():
+		return await _complete()
+	return _same(identity) and pending.is_empty()
 
 func _record() -> void:
 	var identity := _identity()
