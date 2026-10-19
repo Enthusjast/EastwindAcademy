@@ -3,7 +3,7 @@ import { resolve, join } from "node:path";
 import { createHash } from "node:crypto";
 import { spawn } from "node:child_process";
 import { validateBundle } from "../../server/src/modules/asset/asset.validator.ts";
-import { contentSchema, manifestSchema } from "@eastwind/shared";
+import { contentSchema, manifestSchema, isServiceUrl } from "@eastwind/shared";
 const [command, folder, ...args] = process.argv.slice(2);
 async function main() {
   if (
@@ -115,8 +115,10 @@ async function main() {
   if (!receipt.confirmed || receipt.manifestHash !== hash)
     throw new Error("Preview confirmation missing or out of date");
   const server = get("--server") ?? "http://127.0.0.1:8787";
-  if (!server.startsWith("https://") && !server.startsWith("http://127.0.0.1:"))
-    throw new Error("Remote administrator requests require HTTPS");
+  if (!isServiceUrl(server))
+    throw new Error(
+      "Service URL requires HTTPS or literal loopback HTTP; no credentials, query or fragment",
+    );
   const token = process.env.ADMIN_TOKEN;
   if (!token || token.length < 32) throw new Error("ADMIN_TOKEN required");
   const response = await fetch(server + "/v1/admin/assets", {

@@ -1,4 +1,4 @@
-import { z } from "@eastwind/shared";
+import { z, isServiceUrl } from "@eastwind/shared";
 import { homedir } from "node:os";
 import { join } from "node:path";
 const optionalUrl = z.preprocess(
@@ -6,11 +6,8 @@ const optionalUrl = z.preprocess(
   z
     .url()
     .refine(
-      (v) =>
-        v.startsWith("https://") ||
-        v.startsWith("http://127.0.0.1") ||
-        v.startsWith("http://localhost"),
-      "HTTPS required except loopback",
+      (v) => isServiceUrl(v, true),
+      "HTTPS required except literal loopback; credentials/fragments forbidden",
     )
     .optional(),
 );

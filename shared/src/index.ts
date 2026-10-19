@@ -7,6 +7,7 @@ import {
 } from "./world.ts";
 export { id } from "./primitives.ts";
 export * from "./world.ts";
+export { isServiceUrl } from "./transport.ts";
 export { z };
 export const VERSION = "0.1.0";
 export const SCHEMA_VERSION = 1;

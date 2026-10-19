@@ -1,4 +1,5 @@
 extends Node
+const ServiceUrl = preload("res://scripts/service_url.gd")
 signal network_changed(is_offline: bool)
 const PENDING_FILE := "user://pending-scoped-v2.json"
 const MIGRATION_NOTICE := "旧版缓存及待确认操作缺少服务地址归属，已原样保留，不会自动迁移或重放。请确认原服务地址后，在原服务中按操作编号核对结果；不要把旧余额或成绩导入其他服务。"
@@ -185,8 +186,8 @@ func _recover_known(context: Dictionary, operation: String, operation_id: String
 func call_api(operation: String, body: Dictionary = {}, params: Dictionary = {}) -> Dictionary:
 	var context := _request_context()
 	if not ApiContracts.ENDPOINTS.has(operation): return {"ok":false,"error":"未知接口"}
-	if not (str(context.url).begins_with("https://") or str(context.url).begins_with("http://127.0.0.1:") or str(context.url).begins_with("http://localhost:")):
-		return {"ok":false,"error":"远程服务必须使用 HTTPS"}
+	if not ServiceUrl.allowed(str(context.url)):
+		return {"ok":false,"code":"INVALID_SERVICE_URL","error":"服务地址须使用 HTTPS，或本机 localhost、127.0.0.1、[::1] 的 HTTP；不能包含登录信息、查询参数或片段。"}
 	body = body.duplicate(true)
 	params = params.duplicate(true)
 	var endpoint: Dictionary = ApiContracts.ENDPOINTS[operation]
@@ -254,8 +255,8 @@ func recover_pending() -> Array:
 
 func upload_audio(path: String, course_id: String, operation_id: String, source_sha256: String = "") -> Dictionary:
 	var context := _request_context()
-	if not (str(context.url).begins_with("https://") or str(context.url).begins_with("http://127.0.0.1:") or str(context.url).begins_with("http://localhost:")):
-		return {"ok":false,"error":"远程服务必须使用 HTTPS"}
+	if not ServiceUrl.allowed(str(context.url)):
+		return {"ok":false,"code":"INVALID_SERVICE_URL","error":"服务地址须使用 HTTPS，或本机 localhost、127.0.0.1、[::1] 的 HTTP；不能包含登录信息、查询参数或片段。"}
 	var file := FileAccess.open(path,FileAccess.READ)
 	if file == null: return {"ok":false,"error":"无法打开音频"}
 	if file.get_length() > 100 * 1024 * 1024: return {"ok":false,"error":"音频超过100MB"}

@@ -1,5 +1,7 @@
 extends SceneTree
 const Api = preload("res://scripts/api.gd")
+const AssetCache = preload("res://scripts/asset_cache.gd")
+const ServiceUrl = preload("res://scripts/service_url.gd")
 var api: Node
 var gate_url := ""
 func _initialize() -> void: call_deferred("_run")
@@ -19,6 +21,27 @@ func _run() -> void:
 	api = Api.new()
 	root.add_child(api)
 	await process_frame
+	for address in ["https://api.example.invalid","https://api.example.invalid:9443/campus/v1","HTTPS://Api.Example.Invalid/path","http://localhost","http://LOCALHOST:8787/campus","http://127.0.0.1:8787","http://[::1]:8787/campus"]:
+		if not check(ServiceUrl.allowed(address),"valid service address refused: " + address): return
+	for address in ["http://localhost.example.invalid","http://127.0.0.1.example.invalid:8787","http://localhost@api.example.invalid","http://127.0.0.1:8787@api.example.invalid","http://api.example.invalid","http://127.1:8787","http://0x7f000001:8787","http://[::2]:8787","http://127.0.0.1:0","http://127.0.0.1:65536","https://user:password@api.example.invalid","https://@api.example.invalid","https://api.example.invalid?route=other","https://api.example.invalid#fragment","https://api.example.invalid#","https://api.example.invalid/path\n","https://api.example.invalid\\@localhost","ftp://localhost","https:///"]:
+		if not check(not ServiceUrl.allowed(address),"invalid service address accepted: " + address): return
+	# These calls must return before creating HTTPRequest, touching a file or
+	# persisting an operation UUID. No test address below is actually contacted.
+	var assets := AssetCache.new(api)
+	assets.manifest = {"version":"invalid-target-fixture","assets":[{"assetId":"uncached","path":"fixture.png","sha256":"0".repeat(64)}]}
+	root.add_child(assets)
+	for address in ["http://127.0.0.1:8787@api.example.invalid","https://user:password@api.example.invalid","https://api.example.invalid?route=other"]:
+		api.base_url = address
+		var children := api.get_child_count()
+		var pending_before: String = JSON.stringify(api.pending)
+		var rejected: Dictionary = await api.call_api("aiSample",{"operationId":api.new_operation_id(),"courseId":"physics"})
+		if not check(not rejected.ok and rejected.get("code") == "INVALID_SERVICE_URL","API did not reject bad address before I/O"): return
+		rejected = await api.upload_audio("user://file-does-not-exist.wav","physics",api.new_operation_id())
+		if not check(not rejected.ok and rejected.get("code") == "INVALID_SERVICE_URL","upload read a file before checking its target"): return
+		var bytes: PackedByteArray = await assets.get_bytes("uncached")
+		if not check(bytes.is_empty() and assets.get_child_count() == 0,"asset download used an invalid target"): return
+		if not check(api.get_child_count() == children and JSON.stringify(api.pending) == pending_before and not api.offline,"address rejection changed transport or operation state"): return
+	assets.queue_free()
 	if not check(api._error_message({"error":"Not Found","message":"Wrong endpoint"}) == "Wrong endpoint", "plain HTTP error broke client"): return
 	gate_url = OS.get_environment("EASTWIND_RESPONSE_GATES_URL")
 	var service := gate_url + "/scope/network"
@@ -75,5 +98,5 @@ func _run() -> void:
 	api.queue_free()
 	await process_frame
 	await process_frame
-	print("NETWORK_SMOKE PASS: same-service recovery and offline cache, cross-service/account isolation, scoped UUID and deletion tombstone")
+	print("NETWORK_SMOKE PASS: exact service authority and pre-I/O rejection, same-service recovery/offline cache, scoped UUID and deletion tombstone")
 	quit(0)

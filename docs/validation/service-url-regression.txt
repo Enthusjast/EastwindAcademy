@@ -1,0 +1,59 @@
+Service address authority regression — 2026-10-19
+
+Scope: PLAN section 11, HTTPS transport and development-only loopback HTTP.
+No real provider endpoint, administrator service or classroom audio was used.
+
+Offline loadEnv comparison against c59b670:
+address                                             before   after
+http://localhost.example.invalid/asr                 accepted rejected
+http://127.0.0.1.example.invalid/asr                  accepted rejected
+http://localhost@model.example.invalid/asr            accepted rejected
+http://127.0.0.1:8080@model.example.invalid/asr         accepted rejected
+
+The old prefix comparison confused text at the start of the URL with the
+complete destination hostname. These addresses were validated only; none was
+contacted. This reproduction does not demonstrate an actual data disclosure.
+
+New shared validator parses the URL and compares the literal full HTTP host
+against localhost, 127.0.0.1 and [::1]. HTTPS is allowed. Userinfo, fragments,
+whitespace, backslashes and invalid ports are refused. API roots must not
+contain queries because routes are appended. Full ASR/LLM endpoints can retain
+provider query parameters. Startup errors identify fields without echoing
+configuration values. The Godot validator enforces the same root policy.
+
+Three backend unit tests cover allowed roots, misleading authorities, numeric
+aliases, query/fragment handling and both provider configuration fields.
+
+Native network_smoke.gd checks API and upload rejection before HTTPRequest
+creation, reading a nonexistent upload file or persisting an operation UUID.
+It also verifies an uncached asset cannot start a download to an invalid root.
+Local HTTP recovery, cache isolation and deletion checks still pass.
+ui_smoke.gd opens the actual settings panel, presses Save on an invalid root
+and checks that neither in-memory config, disk config nor the active service
+changes. It then saves a valid root with surrounding spaces/trailing slash
+and reloads settings.cfg to verify normalized persistence.
+
+Both asset CLI publish and rollback commands were run with a staged temporary
+fixture and an explicitly injected fetch adapter. Three rejected roots caused
+exit 1 and zero fetch calls for each command. Literal IPv6 loopback and HTTPS
+roots reached the adapter with the expected /v1/admin/assets path and synthetic
+token. No network was used by this CLI probe; it does not prove an IPv6 handshake.
+
+Linux and actual Windows: pnpm verify passed 27 files / 105 tests, strict types,
+codegen check, emitted build and independent dist health check (migration 3,
+empty queue, ASR/LLM unconfigured). Both full thirteen-script native suites
+passed, including actual local HTTP and the new network/settings assertions.
+
+Windows EXE was exported again. Godot 4.7 editor loaded that actual embedded
+PCK with external network, UI, session, storage, audio import and music scripts;
+all passed. A separate check verified excluded development/test resources,
+native tile replacement, recording-tail capture and standalone EXE boot.
+All Windows checks used isolated temporary user directories. The existing host
+installation was preserved. Published player packs continue to exclude tests.
+
+Supporting logs: linux-verify.txt, windows-verify.txt, godot-flow.txt,
+windows-native-current.txt and windows-service-url-player.txt.
+
+This change validates initial configured targets. Redirect behavior was not
+changed or tested. Formal assets, clean Windows installation/DPI/hardware/
+performance, real models and target HTTPS deployment remain unaccepted.

@@ -104,6 +104,25 @@ func _run() -> void:
 		_fail("closing panel did not restore movement"); return
 	host._settings()
 	await _capture("settings")
+	var service_input := _find(host.panel_body,"LineEdit","") as LineEdit
+	var save_service := _find(host.panel_body,"Button","保存服务地址（重登后生效）") as Button
+	if service_input == null or save_service == null:
+		_fail("service settings controls missing"); return
+	var config_before: String = host.settings.encode_to_text()
+	var existed_before := FileAccess.file_exists("user://settings.cfg")
+	var file_before := FileAccess.get_file_as_bytes("user://settings.cfg") if existed_before else PackedByteArray()
+	var active_service: String = host.api.base_url
+	service_input.text = "http://localhost@api.example.invalid"
+	save_service.pressed.emit()
+	var exists_after := FileAccess.file_exists("user://settings.cfg")
+	var file_after := FileAccess.get_file_as_bytes("user://settings.cfg") if exists_after else PackedByteArray()
+	if host.settings.encode_to_text() != config_before or existed_before != exists_after or file_after != file_before or host.api.base_url != active_service:
+		_fail("invalid service setting changed config or active session"); return
+	service_input.text = "  " + active_service + "/  "
+	save_service.pressed.emit()
+	var saved_config := ConfigFile.new()
+	if saved_config.load("user://settings.cfg") != OK or saved_config.get_value("network","url","") != active_service or host.api.base_url != active_service:
+		_fail("valid service setting was not normalized and persisted"); return
 	host.close_panel()
 	host._place({"kind":"course","eventId":"pendulum","courseId":"physics"})
 	await create_timer(0.4).timeout
@@ -117,5 +136,5 @@ func _run() -> void:
 	host.queue_free()
 	await process_frame
 	await process_frame
-	print("UI_SMOKE PASS: actual main scene login, map, panels, shared character poster, late-response guards, movement pause and logout")
+	print("UI_SMOKE PASS: actual main scene login, map, panels, shared character poster, service settings validation/persistence, late-response guards, movement pause and logout")
 	quit(0)

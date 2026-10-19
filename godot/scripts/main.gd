@@ -1,6 +1,7 @@
 extends Control
 
 const Api = preload("res://scripts/api.gd")
+const ServiceUrl = preload("res://scripts/service_url.gd")
 const AssetCache = preload("res://scripts/asset_cache.gd")
 const Campus = preload("res://world/campus.gd")
 const StudyPanel = preload("res://study/study_panel.gd")
@@ -519,9 +520,13 @@ func _settings() -> void:
 	url.text = api.base_url
 	box.add_child(url)
 	button("保存服务地址（重登后生效）", box, func():
-		settings.set_value("network", "url", url.text.strip_edges().trim_suffix("/"))
+		var target := url.text.strip_edges().trim_suffix("/")
+		if not ServiceUrl.allowed(target):
+			notify("服务地址无效：远程使用 HTTPS，本机可使用回环 HTTP；请移除登录信息、查询参数和片段。")
+			return
+		settings.set_value("network", "url", target)
 		settings.save("user://settings.cfg")
-		if api.token.is_empty(): api.base_url = url.text.strip_edges().trim_suffix("/")
+		if api.token.is_empty(): api.base_url = target
 		notify("服务地址已保存，将在下次登录时使用。"))
 	if not api.token.is_empty():
 		button("退出登录", box, _logout)

@@ -1,4 +1,5 @@
 extends Node
+const ServiceUrl = preload("res://scripts/service_url.gd")
 
 var api: Node
 var manifest: Dictionary = {"assets": []}
@@ -33,11 +34,13 @@ func get_bytes(asset_id: String) -> PackedByteArray:
 		bytes = FileAccess.get_file_as_bytes(path)
 		if _hash(bytes) == hash:
 			return bytes
+	var service := str(api.base_url).strip_edges().trim_suffix("/")
+	if not ServiceUrl.allowed(service): return PackedByteArray()
 	var request := HTTPRequest.new()
 	request.timeout = 30
 	request.body_size_limit = 10 * 1024 * 1024
 	add_child(request)
-	var error := request.request(api.base_url + "/v1/assets/file/" + hash)
+	var error := request.request(service + "/v1/assets/file/" + hash)
 	if error != OK:
 		request.queue_free()
 		return PackedByteArray()
