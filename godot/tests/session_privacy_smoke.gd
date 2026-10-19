@@ -40,6 +40,76 @@ func _request_later(operation: String, results: Dictionary, key: String, params:
 func _upload_later(path: String, id: String, results: Dictionary) -> void:
 	results.upload = await api.upload_audio(path, "calculus", id)
 
+func _logout_later(host: Node, results: Dictionary) -> void:
+	await host._logout()
+	results.logged_out = true
+
+func _position_logout_checks(host: Node, username: String) -> void:
+	host.save_timer.stop()
+	host.map.paused = true
+	api.base_url = gate_url + "/hold-all/position-failure"
+	host.pending_position = Vector2(5,5)
+	host._save_position()
+	await _control("ready","position-failure")
+	if failed: return
+	var latest := Vector2(1088,1152)
+	host.pending_position = latest
+	await _control("release","position-failure")
+	for index in range(200):
+		if host._saving_position_session.is_empty(): break
+		await create_timer(0.01).timeout
+	if not check(host.pending_position == latest,"failed older position replaced the latest unsaved movement"): return
+
+	api.base_url = gate_url + "/hold-all/position-drain"
+	var previous := latest - Vector2(2,0)
+	host.pending_position = previous
+	host._save_position()
+	await _control("ready","position-drain")
+	if failed: return
+	# The last movement is still inside the map's throttle window. Logout must
+	# first collect it, then drain the running save and submit this newer point.
+	host.pending_position = Vector2.ZERO
+	host.map.player.position = latest
+	host.map.last_saved = previous
+	var results := {}
+	_logout_later(host,results)
+	await _control("release","position-drain")
+	await _control("ready","position-drain")
+	if failed: return
+	var helper := Api.new()
+	root.add_child(helper)
+	helper.base_url = direct_url
+	helper.token = api.token
+	helper.user_id = api.user_id
+	var saved: Dictionary = await helper.call_api("save")
+	if not check(saved.ok and Vector2(saved.data.position.x,saved.data.position.y) == latest and not results.has("logged_out") and host.map.paused,"logout revoked the session before the newest position was saved"): return
+	await _control("release","position-drain")
+	await _control("ready","position-drain")
+	if failed: return
+	await _control("release","position-drain")
+	await _wait_result(results,"logged_out")
+	if not check(api.token.is_empty() and host.save_data.is_empty(),"position flush prevented logout from clearing the local session"): return
+	var renewed: Dictionary = await helper.call_api("login",{"username":username,"password":"session-test-password-12345"})
+	if not check(renewed.ok,"post-logout login failed"): return
+	helper.token = renewed.data.accessToken
+	helper.user_id = renewed.data.userId
+	saved = await helper.call_api("save")
+	if not check(saved.ok and Vector2(saved.data.position.x,saved.data.position.y) == latest,"latest position was not restored after re-login"): return
+	await process_frame
+	api.base_url = gate_url + "/scope/position-offline"
+	api.token = renewed.data.accessToken
+	api.user_id = renewed.data.userId
+	host.pending_position = latest
+	await _control("disconnect","position-offline")
+	await host._logout()
+	if not check(api.token.is_empty() and api.user_id.is_empty() and host.save_data.is_empty(),"offline logout kept local credentials while position save failed"): return
+	var warned := false
+	for item in host.hud.find_children("*","Label",true,false):
+		if "最近位置未确认同步" in item.text: warned = true
+	if not check(warned,"offline logout hid the unconfirmed position from the login screen"): return
+	await helper.call_api("logout")
+	helper.queue_free()
+
 func _wait_result(results: Dictionary, key: String) -> void:
 	for index in range(300):
 		if results.has(key): return
@@ -131,6 +201,8 @@ func _root_session_checks(account_a: Dictionary, account_b: Dictionary) -> void:
 	if not check(host.study != null and host.events != null and host.combat != null and host.recruitment != null and is_instance_valid(host.balance_label), "slow leader download left campus interactions uninitialized"): return
 	delayed.finish.emit(null)
 	await process_frame
+	await _position_logout_checks(host,str(account_b.testUsername))
+	if failed: return
 	host.queue_free()
 	await process_frame; await process_frame
 
@@ -228,5 +300,5 @@ func _run() -> void:
 	await process_frame; await process_frame
 	# Give the independent mixer thread time to retire the stopped background loop.
 	await create_timer(0.2).timeout
-	print("SESSION_PRIVACY_SMOKE PASS: gated real HTTP responses, account/token/service switch, upload ownership, deletion cache fencing and main-scene session state")
+	print("SESSION_PRIVACY_SMOKE PASS: gated real HTTP responses, account/token/service switch, upload ownership, deletion cache fencing, newest-position retention and logout save ordering")
 	quit(0)

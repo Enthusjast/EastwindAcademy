@@ -224,8 +224,8 @@ func _enter(place: Dictionary) -> void:
 	flush_position()
 	place_entered.emit(place)
 
-func flush_position() -> void:
-	if is_instance_valid(player) and is_walkable(player.position) and player.position.distance_to(last_saved) >= 4:
+func flush_position(force: bool = false) -> void:
+	if is_instance_valid(player) and is_walkable(player.position) and player.position.distance_to(last_saved) >= (0.001 if force else 4.0):
 		last_saved = player.position
 		position_saved.emit(last_saved)
 

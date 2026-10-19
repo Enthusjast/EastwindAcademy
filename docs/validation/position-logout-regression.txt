@@ -1,0 +1,46 @@
+Position save and logout regression — 2026-10-19
+
+Scope: PLAN sections 2/11, throttled position saves and resume after logout.
+Tests use actual Godot 4.7, the native main scene, local HTTP and isolated
+SQLite/user directories. No real models, microphone or existing installation.
+
+Before (f1b8797 main implementation, new regression):
+ERROR: SESSION_PRIVACY_SMOKE: failed older position replaced the latest unsaved movement
+Godot test process exited 1.
+
+Reproduction: hold the real server rejection for position (5,5), move the
+pending point to valid (1088,1152), then release the rejected response. The
+old implementation restored (5,5) over the newer point. The fix restores a
+failed snapshot only if no newer pending point exists in the same session.
+
+Logout ordering regression holds the acknowledged save for (1086,1152), then
+moves the actual map player two pixels to (1088,1152), below the normal map
+save threshold. Logout collects that final movement, pauses the map, waits
+for the active save, sends the newest point and waits for confirmation before
+sending logout. A separate API node reads the saved position while the session
+is still valid; re-login then reads the same coordinates again.
+
+Offline regression disconnects the local response gate. Position and logout
+requests fail, but the client still clears its in-memory token, account and
+displayed save. The login screen explicitly says that the newest position
+was not confirmed and the next login will use the server position. It does
+not claim that an unreachable server revoked the token.
+
+Existing delayed response tests still verify that changing account, token or
+service cannot restore an old position or clear a newer session.
+
+After: all thirteen native scripts passed on Linux and actual Windows. Windows
+Godot editor also ran the updated session test against the actual exported
+player PCK. Independent EXE boot and package exclusions checks passed.
+Backend source was unchanged; its 27 files / 105 tests and emitted startup
+evidence remain those from f1b8797, rather than being claimed as a fresh run.
+
+Logs: godot-flow.txt, windows-native-current.txt,
+windows-position-logout-player.txt. Player tests use external scripts; the
+exported player still excludes development and test entries.
+
+This change covers logout. A separate live engine probe reported:
+{"mainScriptHandlesNotifications":false,"positionFlushExists":true,"sceneTreeAutoAcceptQuit":true}
+Therefore window-close checkpoints still require implementation and their own
+regression. Logout evidence must not be used to mark application close,
+shutdown, device lifecycle or full PLAN acceptance complete.

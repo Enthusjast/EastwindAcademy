@@ -1,4 +1,5 @@
 extends Control
+signal position_save_finished(session: String)
 
 const Api = preload("res://scripts/api.gd")
 const ServiceUrl = preload("res://scripts/service_url.gd")
@@ -111,7 +112,7 @@ func button(text: String, parent: Node, callback: Callable) -> Button:
 	parent.add_child(item)
 	return item
 
-func _login() -> void:
+func _login(notice: String = "登录凭据仅保留在本次运行内。") -> void:
 	if is_instance_valid(music): music.stop()
 	api.base_url = str(settings.get_value("network", "url", api.base_url))
 	for child in hud.get_children():
@@ -143,7 +144,7 @@ func _login() -> void:
 	password.placeholder_text = "密码（至少10字）"
 	password.secret = true
 	box.add_child(password)
-	var result_label := label("登录凭据仅保留在本次运行内。", box)
+	var result_label := label(notice, box)
 	var actions := HBoxContainer.new()
 	box.add_child(actions)
 	var auth_callback := func(operation: String):
@@ -535,24 +536,35 @@ func _settings() -> void:
 func _position_changed(value: Vector2) -> void:
 	pending_position = value
 
-func _save_position() -> void:
+func _save_position() -> bool:
 	var saving_session: String = api.session_key()
 	if _saving_position_session == saving_session or pending_position == Vector2.ZERO or api.token.is_empty():
-		return
+		return pending_position == Vector2.ZERO and _saving_position_session != saving_session
 	_saving_position_session = saving_session
 	var position := pending_position
 	pending_position = Vector2.ZERO
 	var result: Dictionary = await api.call_api("position", {"x":position.x,"y":position.y})
 	if _saving_position_session == saving_session: _saving_position_session = ""
-	if api.session_key() != saving_session: return
-	if not result.ok:
+	var same_session: bool = api.session_key() == saving_session
+	if same_session and not result.ok and pending_position == Vector2.ZERO:
 		pending_position = position
+	position_save_finished.emit(saving_session)
+	return same_session and result.ok
+
+func _flush_position(session: String) -> bool:
+	if is_instance_valid(map): map.flush_position(true)
+	while _saving_position_session == session and api.session_key() == session:
+		await position_save_finished
+	while api.session_key() == session and pending_position != Vector2.ZERO:
+		if not await _save_position(): return false
+	return api.session_key() == session
 
 func _logout() -> void:
 	var leaving_session: String = api.session_key()
 	if _logout_session == leaving_session: return
 	_logout_session = leaving_session
-	await _save_position()
+	if is_instance_valid(map): map.paused = true
+	var position_confirmed := await _flush_position(leaving_session)
 	if api.session_key() != leaving_session: return
 	await api.call_api("logout")
 	if api.session_key() != leaving_session: return
@@ -567,7 +579,10 @@ func _logout() -> void:
 	save_data = {}
 	pending_position = Vector2.ZERO
 	_logout_session = ""
-	_login()
+	if position_confirmed:
+		_login()
+	else:
+		_login("已退出登录。最近位置未确认同步，下次登录以服务端位置为准。")
 
 func _unhandled_input(event: InputEvent) -> void:
 	if event.is_action_pressed("back") and is_instance_valid(overlay):
