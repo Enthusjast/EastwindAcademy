@@ -22,6 +22,7 @@ import {
   sampleMinutes,
   validateMinutes,
 } from "./ai.rules.ts";
+export const AUDIO_RETENTION_MS = 7 * 86400000;
 interface JobRow {
   id: string;
   user_id: string;
@@ -343,7 +344,11 @@ export function retry(
           "只有失败、已取消或已完成的任务可重试生成",
           409,
         );
-      if (row.stage === "transcribe" && !row.audio_path)
+      if (
+        row.stage === "transcribe" &&
+        (!row.audio_path ||
+          row.created_at <= ctx.clock.now() - AUDIO_RETENTION_MS)
+      )
         throw new AppError("AUDIO_EXPIRED", "音频已清除，请重新上传", 409);
       ctx.db.run(
         "UPDATE jobs SET status='waiting',lease_owner=NULL,lease_expires_at=NULL,error=NULL,updated_at=? WHERE id=?",

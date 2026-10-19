@@ -1,0 +1,64 @@
+Audio retention and shutdown regression — 2026-10-19
+
+Scope: PLAN sections 5/11, seven-day audio retention, derived-file cleanup,
+recoverable background work and shutdown before database closure.
+
+Before: bb4b3b9 runner started with an expired synthetic job whose audio path
+was a directory. A real filesystem ERR_FS_EISDIR rejected the unobserved tick
+promise and terminated Node24.20.0 with exit code 1:
+node:internal/process/promises:394
+    triggerUncaughtException(err, true /* fromPromise */);
+    ^
+
+[SystemError [ERR_FS_EISDIR]: Path is a directory: rm returned EISDIR (is a directory) <isolated-test-directory>/locked-source.wav] {
+  code: 'ERR_FS_EISDIR',
+  info: {
+    code: 'EISDIR',
+    message: 'is a directory',
+    path: '<isolated-test-directory>/locked-source.wav',
+    syscall: 'rm',
+    errno: 21
+  },
+  errno: [Getter/Setter],
+  syscall: [Getter/Setter],
+  path: [Getter/Setter]
+}
+
+Node.js v24.20.0
+
+After: same local reproduction, same actual filesystem obstruction, exit 0:
+{"event":"AUDIO_CLEANUP_FAILED","code":"ERR_FS_EISDIR"}
+{"status":"SURVIVED","healthStatus":200}
+
+The reproduction used an isolated SQLite fixture and app.inject health check;
+it does not claim target-host HTTPS deployment or real audio/model quality.
+The unsafe temporary directory left by the intentional crash was removed.
+
+Five tests in server/test/integration/runner-retention.test.ts:
+1. Real EISDIR preserves the failed reference, lets other files expire, retains
+   minutes, keeps fresh audio, and retries after the injected clock advances.
+2. An explicit I/O gate holds deletion while stop is requested. Stop remains
+   pending until the current deletion and database update finish. Database can
+   then close without a late write.
+3. During gated deletion, transcription retry exactly at seven days is refused
+   with AUDIO_EXPIRED; a recording one millisecond inside the boundary is valid.
+4. A cancelled but still active local test provider retains its original and
+   derived files until its call returns; the next pass cleans them.
+5. One injected cleanup-query SQLITE_BUSY emits only a safe code; the next tick
+   retries rather than waiting an hour or terminating the process.
+
+All rows and filesystem payloads are synthetic. The I/O gates, provider and
+transient database error are explicitly injected tests, not proof of hardware
+failure handling on a production server. No real model calls or microphone use.
+
+Linux and actual Windows: pnpm verify passed 26 files / 102 tests, codegen,
+strict types, emitted build and independent dist startup with migration 3 and
+both providers unconfigured. Both full thirteen-script native suites passed.
+Logs: linux-verify.txt, windows-verify.txt, godot-flow.txt,
+windows-native-current.txt. Existing host installation was not changed.
+
+Implementation keeps failed cleanup references for the next hourly pass,
+excludes worker IDs still in memory even if their DB status is cancelled,
+checks transcription expiry before requeue, and waits for the tick on stop.
+Warnings contain only a bounded machine code and event, never the raw error,
+private filename, transcript or credentials. No database migration was needed.

@@ -14,13 +14,13 @@ $ tsc -p tsconfig.json
  RUN  v5.0.5 /home/Enthusjast/project/EastwindAcademy
 
 
- Test Files  25 passed (25)
-      Tests  97 passed (97)
-   Start at  23:16:53
-   Duration  9.68s (tests 53%, import 44%, transform 2%, worker 1%)
+ Test Files  26 passed (26)
+      Tests  102 passed (102)
+   Start at  23:10:17
+   Duration  13.01s (tests 61%, import 37%, transform 2%, worker 1%)
 
-    Isolate  25 workers spawned · ~60ms startup each (spawn + environment, per file)
-             at least ~1.45s faster with isolate: false — reuses workers across files instead of one per file
+    Isolate  26 workers spawned · ~68ms startup each (spawn + environment, per file)
+             at least ~1.71s faster with isolate: false — reuses workers across files instead of one per file
 
 $ pnpm build:shared && pnpm --filter @eastwind/server build
 $ pnpm --filter @eastwind/shared build

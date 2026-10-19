@@ -1,6 +1,6 @@
 # 开发版测试报告
 
-日期：2026-10-18。此报告区分实现、自动检查和人工验收；不宣布PLAN全部验收通过。
+日期：2026-10-19。此报告区分实现、自动检查和人工验收；不宣布PLAN全部验收通过。
 
 ## 环境与复现
 
@@ -12,7 +12,7 @@
 
 ## 实际结果
 
-Linux与Windows后端均25文件、97项Vitest通过，严格类型、迁移、生成物同步、发布构建通过。`pnpm verify`末尾额外启动独立的`server/dist/server.js`并访问`/healthz`，报告version0.1.0、migrationVersion3、空队列及未配置模型；源码入口也单独启动过。该检查曾发现并修复Fastify ready之后追加关闭钩子的启动错误，避免仅靠app.inject掩盖入口问题。
+Linux与Windows后端均26文件、102项Vitest通过，严格类型、迁移、生成物同步、发布构建通过。`pnpm verify`末尾额外启动独立的`server/dist/server.js`并访问`/healthz`，报告version0.1.0、migrationVersion3、空队列及未配置模型；源码入口也单独启动过。该检查曾发现并修复Fastify ready之后追加关闭钩子的启动错误，避免仅靠app.inject掩盖入口问题。
 
 规则/接口覆盖：伤害、两自身回合冷却、护盾到期、防御、目标轮转、3/6/9群攻、经验与星级、每日奖励、事件状态与两类保底。基础概率关闭保底后单独抽样；同UUID并发抽卡只扣一次、不同UUID余额竞争不为负、事务故障回滚、跨账号查询拒绝。初始三蓝队教学4轮、标准9轮，逐轮记录见`validation/battle-baseline.json`。
 
@@ -59,6 +59,8 @@ Windows本机工具从签名FFmpeg 9.0.2源码构建，散列与官方签名指�
 Windows Sandbox尝试记录在`validation/sandbox-bootstrap.json`及`screenshots/sandbox-initialization-error.png`。仅映射本次只读输入与可写日志，网络/剪贴板/音视频输入关闭；原宿主安装保留。完整验收配置和不含映射/登录命令的最小配置均报Windows沙盒无法初始化/System.Exception，未执行来宾安装或后端测试。对应启动窗口已按本次PID和启动时间清理；未重置Hyper-V/WSL或启用系统组件。`tools/windows-sandbox`提供后续设备可运行的受保护脚本，脚本存在不计通过。
 
 录音尾部回归使用静音总线播放的合成PCM和真实AudioEffectCapture。旧实现面对12288帧捕获缓冲，只写出8192帧对应的2972个16kHz样本，低于应保存的4458个；修复后停止、失去焦点通知和积压处理均保存完整快照，WAV长度/数据头与单次完成信号一致。Linux和Windows十三项原生检查重新通过，当前导出玩家包也通过外部录音回归、开发资源排除及独立EXE启动。未启用麦克风。复现与结果见`validation/recorder-tail-regression.txt`。
+
+2026-10-19补齐音频保留与停服回归：旧版在过期录音路径发生真实EISDIR错误时进程退出1；修复后记录受限错误码、继续处理其他录音，健康检查200。五项测试覆盖失败引用保留及下一周期重试、纪要不删、七天边界、取消但仍执行的任务保护、清理查询瞬时错误恢复，以及受控文件I/O期间停服等待。后两类时序由测试注入控制，不宣称真实磁盘故障或目标机恢复验收。证据见`validation/runner-retention-regression.txt`。
 
 ## 未执行的正式验收
 
