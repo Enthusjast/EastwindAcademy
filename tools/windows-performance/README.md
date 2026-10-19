@@ -12,6 +12,8 @@ powershell -NoProfile -ExecutionPolicy Bypass -File tools/windows-performance/ve
   -OutputDirectory C:\validation\performance-new
 ```
 
+脚本使用带 BOM 的 UTF-8 保存，以便 Windows PowerShell 5.1 正确读取中文控件名；编辑或复制时应保留编码标记。
+
 输出目录必须不存在。首次运行可加 `-Smoke`，用 12 秒移动和 45 秒交互确认自动化、图形环境和实时帧率采集可用；该结果会标明 `smoke: true`，不得计为 10 分钟或 30 分钟验收。
 
 脚本创建独立临时目录，启动实际 `server/dist/server.js`，显式使用新的数据库、仅限回环的监听地址和空模型配置；不加载 `.env`。用户名密码只用于该临时合成账号。玩家通过 Windows UI Automation 填写登录控件并创建账号，定向键盘消息只发送给本次游戏窗口。另一个只读 SQLite 连接核对这个账号保存的位置，拒绝把未发生位移的按键发送当作移动成功。

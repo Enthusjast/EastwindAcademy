@@ -1,4 +1,4 @@
-param(
+﻿param(
  [Parameter(Mandatory=$true)][string]$Player,
  [Parameter(Mandatory=$true)][string]$ServerRoot,
  [Parameter(Mandatory=$true)][string]$Node,
