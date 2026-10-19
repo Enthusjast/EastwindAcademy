@@ -26,6 +26,7 @@ pnpm verify            # 严格类型、契约同步、单元/接口/契约测�
 pnpm build
 pnpm start             # 运行 server/dist/server.js
 pnpm backup /absolute/path/backup.sqlite
+pnpm check:backup      # 用合成账号验证发布程序的在线备份与独立恢复
 ```
 
 ## 工程目录

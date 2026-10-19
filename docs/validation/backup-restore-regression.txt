@@ -1,0 +1,76 @@
+Backup command and emitted-service restore regression — 2026-10-20
+
+Scope: PLAN sections 11/13 and A13, using fresh temporary databases and
+synthetic accounts. No real models, classroom content or existing user data.
+
+Configuration regression:
+The root package backup command was node server/src/db/backup.ts. Unlike
+server dev/start, it did not load server/.env and ran from the repository
+root. Custom database configuration and relative data paths could therefore
+select a different database from the running server.
+
+The new command-level test copies the actual package script into an isolated
+workspace. It supplies a decoy root .env and a server/.env with relative
+DATA_DIR/DATABASE_PATH. A probe in place of the backup module records cwd,
+configuration and the output argument, and writes at the requested Chinese
+absolute path. This isolates dispatch/configuration; it is not SQLite proof.
+The old command failed with root cwd and both configuration values absent.
+The corrected command runs from server with that directory's .env loaded.
+Windows package runners can preserve duplicate path separators; the check
+requires the actual requested file and compares the resolved destination,
+matching the real backup CLI's resolve(output) semantics.
+
+Actual snapshot/restore verification:
+- pnpm check:backup starts the emitted server/dist/server.js with NODE_ENV
+  production, a synthetic admin token, providers explicitly blank, a loopback
+  port and new isolated DATA_DIR/DATABASE_PATH. No local .env file is read.
+- Real HTTP creates two accounts, a completed labelled sample-minutes job,
+  an 80-point daily paper with one mistake, a single draw, changed team and
+  position, completed dialogue, all three real-time 4x pendulum measurements
+  and fixed questions/GPA 3.3, an active battle and a private manual task.
+- While the source API and its WAL remain open, the actual emitted backup
+  command creates a snapshot. A separate read-only native SQLite connection
+  compares all 24 tables and checks integrity and foreign keys. The snapshot
+  equals the full pre-backup state, and the live source remains unchanged.
+- An existing snapshot is rejected without changing its SHA-256. A missing
+  source fails without creating a source database. The verifier never opens
+  a second writable source connection or migrates it.
+- The source then spends another 100 stones and moves. It is stopped before
+  the snapshot is copied into a different restore path and data directory.
+- A second emitted server starts from the copy. All tables match before
+  login; HTTP login succeeds with the same account ID. Balance is restored
+  to 950 rather than the later source's 850. Characters, XP, team, position,
+  grades, mistakes/paper snapshot, pity/history, jobs/minutes and battle state
+  match their saved responses; experiment GPA remains 3.3.
+- Replaying original draw/answer UUIDs returns their original results with
+  no further debit or reward. A fresh same-day answer is not rewarded again;
+  if the test crosses Beijing midnight the expired paper must be rejected.
+  Login revokes the old token; the other account cannot read the private
+  job or operation. The original backup SHA-256 remains unchanged.
+
+Commands: pnpm build; pnpm check:backup.
+The gate is included after the emitted health check in pnpm verify.
+Use pnpm test tools/backup-command.test.ts for the dispatch regression.
+An optional positional runtime root lets the source verifier exercise the
+emitted service, backup entry and native dependency from an independently
+extracted runtime ZIP: node tools/check-backup.ts /absolute/runtime-root.
+Install its production dependencies first with frozen lockfile.
+
+Results: Linux and actual Windows pnpm verify passed 28 files / 106 tests,
+strict types, contract generation, build, emitted health and restore checks.
+An independent production-only ZIP outside the workspace passed the same
+restore check. Its recorded base commit is c6ed439; the server/dist,
+shared/dist and content files were checked byte-for-byte against the current
+verified workspace. No backend runtime source changed in this fix.
+Client production files are unchanged; native/player evidence remains from
+c6ed439, rather than claiming another fourteen-script run for this change.
+
+Logs: backup-command-before.txt, linux-verify.txt, windows-verify.txt,
+backup-runtime.txt. Fixtures and processes are removed after verification.
+
+Boundaries: the source writer is open but the fixture is stable during VACUUM;
+this is not a concurrent-write load, interruption or power-loss experiment.
+SQLite snapshots do not contain audio files; those need a separate backup.
+Windows uses the existing development host, not a clean no-toolchain machine.
+No service is installed or deployed; target-host restore/switch-over, hardware
+acceptance, formal resources and full PLAN completion remain unverified.

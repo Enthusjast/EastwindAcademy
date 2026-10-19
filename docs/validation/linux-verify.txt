@@ -1,4 +1,4 @@
-$ pnpm typecheck && pnpm codegen:check && pnpm test && pnpm build && pnpm check:server
+$ pnpm typecheck && pnpm codegen:check && pnpm test && pnpm build && pnpm check:server && pnpm check:backup
 $ pnpm build:shared && pnpm --filter @eastwind/server typecheck && tsc -p tools/tsconfig.json --noEmit
 $ pnpm --filter @eastwind/shared build
 $ tsc -p tsconfig.json
@@ -14,13 +14,13 @@ $ tsc -p tsconfig.json
  RUN  v5.0.5 /home/Enthusjast/project/EastwindAcademy
 
 
- Test Files  27 passed (27)
-      Tests  105 passed (105)
-   Start at  23:56:21
-   Duration  18.54s (tests 60%, import 38%, transform 2%, worker 1%)
+ Test Files  28 passed (28)
+      Tests  106 passed (106)
+   Start at  00:38:27
+   Duration  21.51s (tests 59%, import 38%, transform 1%, worker 1%)
 
-    Isolate  27 workers spawned · ~100ms startup each (spawn + environment, per file)
-             at least ~2.59s faster with isolate: false — reuses workers across files instead of one per file
+    Isolate  28 workers spawned · ~107ms startup each (spawn + environment, per file)
+             at least ~2.89s faster with isolate: false — reuses workers across files instead of one per file
 
 $ pnpm build:shared && pnpm --filter @eastwind/server build
 $ pnpm --filter @eastwind/shared build
@@ -28,3 +28,6 @@ $ tsc -p tsconfig.json
 $ tsc -p tsconfig.json && node ../tools/scripts/copy-runtime.ts
 $ node tools/check-server.ts
 {"entrypoint":"server/dist/server.js","status":"PASS","health":{"version":"0.1.0","schemaVersion":1,"migrationVersion":3,"queue":0,"providers":{"asr":false,"llm":false},"database":"better-sqlite3/WAL"}}
+$ node tools/check-backup.ts
+{"probe":"live emitted backup","status":"PASS","walPresent":true,"tables":24,"sourceUnchanged":true,"existingSnapshotProtected":true,"missingSourceNotCreated":true}
+{"probe":"restored emitted service","status":"PASS","platform":"linux","migrationVersion":3,"restoredBalance":950,"restoredExperimentGpa":3.3,"fullTablesMatch":true,"accountLogin":true,"privateJobsIsolated":true,"originalOperationsReplay":true,"separateRestoreDatabase":true,"providersCalled":false}

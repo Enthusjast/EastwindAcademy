@@ -1,0 +1,3 @@
+{"artifactCommit": "c6ed439ac9648be5cd6aaea9fd7e85335f0abab3", "runtimeCodeMatchesWorkspace": true, "outsideSourceWorkspace": true}
+{"probe":"live emitted backup","status":"PASS","walPresent":true,"tables":24,"sourceUnchanged":true,"existingSnapshotProtected":true,"missingSourceNotCreated":true}
+{"probe":"restored emitted service","status":"PASS","platform":"linux","migrationVersion":3,"restoredBalance":950,"restoredExperimentGpa":3.3,"fullTablesMatch":true,"accountLogin":true,"privateJobsIsolated":true,"originalOperationsReplay":true,"separateRestoreDatabase":true,"providersCalled":false}

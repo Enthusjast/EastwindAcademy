@@ -18,11 +18,12 @@
     "codegen": "pnpm build:shared && node tools/generate.ts",
     "codegen:check": "pnpm build:shared && node tools/generate.ts --check",
     "assets": "node tools/asset-cli/main.ts",
-    "backup": "node server/src/db/backup.ts",
-    "verify": "pnpm typecheck && pnpm codegen:check && pnpm test && pnpm build && pnpm check:server",
+    "backup": "pnpm --filter @eastwind/server exec node --env-file-if-exists=.env src/db/backup.ts",
+    "verify": "pnpm typecheck && pnpm codegen:check && pnpm test && pnpm build && pnpm check:server && pnpm check:backup",
     "test:native": "pnpm build:shared && node tools/run-godot-tests.ts",
     "format": "prettier --write server/**/*.ts shared/src/**/*.ts tools/**/*.ts *.json *.ts *.yaml content/*.json",
-    "check:server": "node tools/check-server.ts"
+    "check:server": "node tools/check-server.ts",
+    "check:backup": "node tools/check-backup.ts"
   },
   "devDependencies": {
     "@types/node": "24.10.1",

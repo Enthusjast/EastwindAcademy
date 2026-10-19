@@ -28,9 +28,15 @@ Linux 可将 `deploy/eastwind.service` 安装到 systemd，修改 Node 和部署
 
 `pnpm backup /绝对路径/snapshot.sqlite` 以只读连接读取在线源库，用 VACUUM INTO 生成一致快照，并检查副本完整性和迁移版本；拒绝覆盖已有快照。Linux 提供每日 `eastwind-backup.service` / `.timer`，需管理员按实际路径安装后启用。Windows 任务计划可每天运行 `node --env-file=配置 dist/db/backup.js 唯一快照路径`。备份目录与源库分开保存，保留周期由运维方配置，脚本不会擅自删除旧备份。
 
+源码工作区的根备份命令在 `server` 目录运行并加载该目录的 `.env`，与 `pnpm dev` / `pnpm start` 保持一致；相对 `DATA_DIR` / `DATABASE_PATH` 也按同一工作目录解释。服务端运行ZIP中的备份命令同样从 `server` 目录加载 `.env`，运行其dist版本。请为输出快照使用绝对路径。
+
 当前迁移版本为3。003在导入新题库前，为已领每日试卷和历史错题保存数据库中的最后已知版本，并保留原成绩及奖励标志。升级前先保留一致性快照；回退到不支持此表结构的旧程序时，也应恢复对应的数据库备份。
 
-恢复时先停止 API，保留原数据库及 WAL/SHM，复制已校验快照为新的 DATABASE_PATH，在独立目录执行迁移并启动，检查 `/healthz` 与账号角色/余额后切换。不要在服务写入过程中覆盖源文件。音频与派生文件单独备份；数据库快照不包含它们。音频默认7天清理，纪要直到用户删除。Linux真实文件快照恢复已测试，目标部署机仍需复做。
+恢复时先停止 API，保留原数据库及 WAL/SHM，复制已校验快照为新的 DATABASE_PATH，在独立目录执行迁移并启动，检查 `/healthz` 与账号角色/余额后切换。不要在服务写入过程中覆盖源文件。音频与派生文件单独备份；数据库快照不包含它们。音频默认7天清理，纪要直到用户删除。Linux与实际Windows的真实文件快照恢复已测试，目标部署机仍需复做。
+
+`pnpm build` 后可执行 `pnpm check:backup`，复验发布程序的在线备份与恢复；`pnpm verify` 已包含此门禁。它只在新建临时目录中启动 `server/dist/server.js`，通过真实HTTP创建合成账号、学习与实验成绩、招募、战斗和纪要，保持源库WAL打开时运行实际 `dist/db/backup.js`，比较24张表，再从独立副本启动服务并重新登录、重放原操作和检查隐私隔离。已有快照不得覆盖，不存在的源库不得创建。命令显式覆盖数据目录及模型配置，不读取或恢复现有用户数据库；不调用真实模型，也不代表目标部署机已完成现场演练。
+
+完整源码工作区中也可运行 `node tools/check-backup.ts /绝对路径/解压后的服务端运行包`。先在运行包目录执行 `pnpm install --prod --frozen-lockfile`；验证器仍从源码运行，实际服务、备份命令和SQLite依赖均使用指定运行包。Linux与实际Windows的源码工作区已通过发布版恢复门禁，另在Linux验证了独立运行ZIP；证据见 `validation/backup-restore-regression.txt`。
 
 音频到期后由后台任务每小时扫描清理原始文件与转码分段，保留纪要。文件被占用或不可删除时保留数据库引用并在下一轮重试，警告事件为`AUDIO_CLEANUP_FAILED`；日志只包含事件和错误码，不写原文件名或错误正文。应由运维方处理对应目录权限或占用。仍在执行的任务完成退出后才清理；超过7天的录音不能再次开始转写，须重新上传。正常SIGINT/SIGTERM停服等待正在进行的清理和任务结束后再关闭数据库。
 
@@ -60,7 +66,7 @@ Linux 可将 `deploy/eastwind.service` 安装到 systemd，修改 Node 和部署
 
 ## 自动检查
 
-`pnpm verify` 覆盖类型、契约同步、Vitest和发布构建。`pnpm test:native` 用独立临时数据目录启动真实HTTP服务和持久队列，运行Godot地图/瓦片/事件/卡池配置/录音/离线复习/网络恢复/会话交错/双服务隔离/全流程/主场景检查；需 GODOT_BIN（或仓库.local下的开发引擎；此处需要支持--script的编辑器二进制）。图形截图可用 `xvfb-run -a env GODOT_RENDER_TESTS=1 pnpm test:native`，这是软件渲染检查，不是Windows性能报告。
+`pnpm verify` 覆盖类型、契约同步、Vitest、发布构建、独立dist健康检查与真实在线快照恢复。`pnpm test:native` 用独立临时数据目录启动真实HTTP服务和持久队列，运行Godot地图/瓦片/事件/卡池配置/录音/离线复习/网络恢复/会话交错/双服务隔离/全流程/主场景/窗口关闭检查；需 GODOT_BIN（或仓库.local下的开发引擎；此处需要支持--script的编辑器二进制）。图形截图可用 `xvfb-run -a env GODOT_RENDER_TESTS=1 pnpm test:native`，这是软件渲染检查，不是Windows性能报告。
 
 `.github/workflows/verify.yml` 提供Linux/Windows后端与Linux原生流程CI；工作流尚未在远程执行，不将其配置存在当作运行成功。
 
