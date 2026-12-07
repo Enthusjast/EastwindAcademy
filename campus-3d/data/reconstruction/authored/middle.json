@@ -1,0 +1,467 @@
+{
+ "region": "middle",
+ "base": "traced_v1",
+ "coordinate_space": "overview_1280x760",
+ "source": "assets/reconstruction/references/full_middle/official_zoom2.png",
+ "notice": "按已保存的官方斜视图补充可见红砖住宅组团及南侧独立楼；屋顶向地面的垂直偏移与层数仅为外形估计。重复组团只有体量与朝向一致的楼使用clone_of；楼名未知使用外形编号。不是测绘模型。",
+ "replace_ids": [
+  "p10777"
+ ],
+ "buildings": [
+  {
+   "id": "p10777",
+   "label": "中区综合体育馆 · 曲面红屋顶与中央采光顶",
+   "status": "manual_reference_trace",
+   "parts": [
+    {
+     "footprint": [
+      [
+       453,
+       397
+      ],
+      [
+       496,
+       335
+      ],
+      [
+       621,
+       368
+      ],
+      [
+       577,
+       431
+      ]
+     ],
+     "floors": 2,
+     "height_overview": 33,
+     "roof_type": "saddle",
+     "wall_color": "#c9cebf",
+     "roof_color": "#c46143",
+     "trim_color": "#e5e8dd",
+     "window_color": "#3d5869",
+     "facade_style": "sports_arena",
+     "roof_rise_overview": 8
+    }
+   ]
+  },
+  {
+   "id": "middle_red_slab_01",
+   "label": "学生公寓3号楼",
+   "status": "estimated_by_kind_nearest_poi",
+   "parts": [
+    {
+     "footprint": [
+      [
+       437,
+       225
+      ],
+      [
+       452,
+       203
+      ],
+      [
+       530,
+       225
+      ],
+      [
+       516,
+       249
+      ]
+     ],
+     "floors": 11,
+     "wall_color": "#b65d43",
+     "roof_color": "#bcc6bc",
+     "facade_style": "balcony",
+     "window_pitch": 24,
+     "roof_type": "gable"
+    },
+    {
+     "footprint": [
+      [
+       502,
+       241
+      ],
+      [
+       511,
+       229
+      ],
+      [
+       531,
+       235
+      ],
+      [
+       523,
+       249
+      ]
+     ],
+     "floors": 11,
+     "wall_color": "#b65d43",
+     "roof_color": "#bac3b7",
+     "windows": 2,
+     "roof_type": "gable",
+     "facade_style": "balcony"
+    }
+   ]
+  },
+  {
+   "id": "middle_red_slab_02",
+   "label": "中区红砖公寓 M02（楼号待核验）",
+   "clone_of": "middle_red_slab_01",
+   "offset": [
+    116,
+    31
+   ],
+   "status": "estimated_by_kind_nearest_poi"
+  },
+  {
+   "id": "middle_red_slab_03",
+   "label": "学生公寓1号楼",
+   "clone_of": "middle_red_slab_01",
+   "offset": [
+    233,
+    69
+   ],
+   "status": "estimated_by_kind_nearest_poi"
+  },
+  {
+   "id": "middle_red_slab_04",
+   "label": "学生公寓2、4号楼",
+   "status": "estimated_by_kind_nearest_poi",
+   "parts": [
+    {
+     "footprint": [
+      [
+       591,
+       199
+      ],
+      [
+       604,
+       180
+      ],
+      [
+       674,
+       199
+      ],
+      [
+       661,
+       220
+      ]
+     ],
+     "floors": 11,
+     "wall_color": "#be664c",
+     "roof_color": "#c1cabd",
+     "facade_style": "balcony",
+     "window_pitch": 24,
+     "roof_type": "gable"
+    }
+   ]
+  },
+  {
+   "id": "middle_red_slab_05",
+   "label": "中区北排红砖楼 M05（同型楼）",
+   "clone_of": "middle_red_slab_04",
+   "offset": [
+    125,
+    35
+   ],
+   "status": "manual_reference_repeated_type"
+  },
+  {
+   "id": "middle_red_slab_06",
+   "label": "学生公寓5、6号楼",
+   "status": "estimated_by_kind_nearest_poi",
+   "parts": [
+    {
+     "footprint": [
+      [
+       751,
+       178
+      ],
+      [
+       763,
+       159
+      ],
+      [
+       825,
+       177
+      ],
+      [
+       813,
+       198
+      ]
+     ],
+     "floors": 10,
+     "wall_color": "#b9644a",
+     "roof_color": "#c5cbbe",
+     "facade_style": "balcony",
+     "window_pitch": 24,
+     "roof_type": "gable"
+    }
+   ]
+  },
+  {
+   "id": "middle_white_court",
+   "label": "食堂",
+   "status": "estimated_by_kind_nearest_poi",
+   "parts": [
+    {
+     "footprint": [
+      [
+       201,
+       249
+      ],
+      [
+       214,
+       231
+      ],
+      [
+       259,
+       246
+      ],
+      [
+       246,
+       266
+      ]
+     ],
+     "floors": 5,
+     "wall_color": "#c3d2cf",
+     "roof_color": "#c4d3d1",
+     "windows": 6,
+     "roof_feature": "vents"
+    },
+    {
+     "footprint": [
+      [
+       247,
+       265
+      ],
+      [
+       260,
+       246
+      ],
+      [
+       302,
+       237
+      ],
+      [
+       315,
+       248
+      ],
+      [
+       287,
+       260
+      ],
+      [
+       267,
+       273
+      ]
+     ],
+     "floors": 5,
+     "wall_color": "#c3d2cf",
+     "roof_color": "#c4d3d1",
+     "windows": 6
+    },
+    {
+     "footprint": [
+      [
+       209,
+       230
+      ],
+      [
+       221,
+       211
+      ],
+      [
+       239,
+       217
+      ],
+      [
+       230,
+       239
+      ]
+     ],
+     "floors": 4,
+     "wall_color": "#c3d2cf",
+     "roof_color": "#c0ccca",
+     "windows": 3,
+     "roof_feature": "vents"
+    }
+   ]
+  },
+  {
+   "id": "middle_south_office",
+   "label": "能源保障站房",
+   "status": "estimated_by_kind_nearest_poi",
+   "parts": [
+    {
+     "footprint": [
+      [
+       668,
+       370
+      ],
+      [
+       681,
+       350
+      ],
+      [
+       749,
+       369
+      ],
+      [
+       735,
+       389
+      ]
+     ],
+     "floors": 4,
+     "wall_color": "#d5d4bc",
+     "roof_color": "#bdc9be",
+     "window_pitch": 24,
+     "roof_feature": "vents"
+    }
+   ]
+  },
+  {
+   "id": "p10776",
+   "label": "中区西侧训练厅 · 圆鼓采光顶",
+   "status": "manual_reference_trace",
+   "parts": [
+    {
+     "footprint": [
+      [
+       348,
+       374
+      ],
+      [
+       380,
+       315
+      ],
+      [
+       475,
+       342
+      ],
+      [
+       445,
+       400
+      ]
+     ],
+     "floors": 2,
+     "height_overview": 14,
+     "roof_type": "flat",
+     "wall_color": "#d0d5cf",
+     "roof_color": "#c6d0ce",
+     "trim_color": "#e5e8dd",
+     "window_color": "#3d5869",
+     "facade_style": "sports_glass",
+     "roof_feature": "round_drum",
+     "feature_center": [
+      424,
+      352
+     ],
+     "feature_radius": [
+      32,
+      17
+     ],
+     "roof_rise_overview": 7
+    }
+   ]
+  },
+  {
+   "id": "p10778",
+   "label": "中区北侧体育厅 · 锯齿采光屋面",
+   "status": "manual_reference_trace",
+   "parts": [
+    {
+     "footprint": [
+      [
+       512,
+       337
+      ],
+      [
+       533,
+       309
+      ],
+      [
+       643,
+       339
+      ],
+      [
+       623,
+       366
+      ]
+     ],
+     "floors": 2,
+     "height_overview": 27,
+     "roof_type": "sawtooth",
+     "wall_color": "#d0d5cf",
+     "roof_color": "#e0e4dc",
+     "trim_color": "#e5e8dd",
+     "window_color": "#3d5869",
+     "facade_style": "sports_glass",
+     "roof_rise_overview": 4
+    }
+   ]
+  }
+ ],
+ "groves": [
+  {
+   "id": "middle_east_avenue_belt",
+   "boundary": [
+    [
+     770,
+     351
+    ],
+    [
+     802,
+     358
+    ],
+    [
+     853,
+     375
+    ],
+    [
+     842,
+     391
+    ],
+    [
+     783,
+     376
+    ]
+   ],
+   "spacing": 15,
+   "height": 63,
+   "clearance": 3
+  },
+  {
+   "id": "middle_north_belt",
+   "boundary": [
+    [
+     502,
+     165
+    ],
+    [
+     546,
+     165
+    ],
+    [
+     580,
+     182
+    ],
+    [
+     571,
+     195
+    ],
+    [
+     537,
+     183
+    ],
+    [
+     508,
+     178
+    ]
+   ],
+   "spacing": 12,
+   "height": 57,
+   "clearance": 2
+  }
+ ]
+}

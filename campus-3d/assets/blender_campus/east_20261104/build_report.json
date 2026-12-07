@@ -1,0 +1,457 @@
+{
+  "blender": "4.5.14 LTS",
+  "buildings": [
+    {
+      "id": "p10621",
+      "label": "专家楼",
+      "objects": 15,
+      "floors": 2,
+      "file": "assets/blender_campus/east_20261104/p10621.glb"
+    },
+    {
+      "id": "p10622",
+      "label": "教学行政楼",
+      "objects": 10,
+      "floors": 16,
+      "file": "assets/blender_campus/east_20261104/p10622.glb"
+    },
+    {
+      "id": "p10623",
+      "label": "管理科学教学科研楼",
+      "objects": 10,
+      "floors": 15,
+      "file": "assets/blender_campus/east_20261104/p10623.glb"
+    },
+    {
+      "id": "p10624",
+      "label": "第五教学楼",
+      "objects": 20,
+      "floors": 5,
+      "file": "assets/blender_campus/east_20261104/p10624.glb"
+    },
+    {
+      "id": "p10625",
+      "label": "东区科研楼",
+      "objects": 15,
+      "floors": 7,
+      "file": "assets/blender_campus/east_20261104/p10625.glb"
+    },
+    {
+      "id": "p10626",
+      "label": "所系结合专家公寓2",
+      "objects": 10,
+      "floors": 6,
+      "file": "assets/blender_campus/east_20261104/p10626.glb"
+    },
+    {
+      "id": "p10630",
+      "label": "第二教学楼 D205",
+      "objects": 15,
+      "floors": 9,
+      "file": "assets/blender_campus/east_20261104/p10630.glb"
+    },
+    {
+      "id": "p10631",
+      "label": "少年班学院 D204",
+      "objects": 5,
+      "floors": 5,
+      "file": "assets/blender_campus/east_20261104/p10631.glb"
+    },
+    {
+      "id": "p10632",
+      "label": "水上报告厅 D203",
+      "objects": 5,
+      "floors": 1,
+      "file": "assets/blender_campus/east_20261104/p10632.glb"
+    },
+    {
+      "id": "p16877",
+      "label": "教二楼南侧附楼",
+      "objects": 5,
+      "floors": 2,
+      "file": "assets/blender_campus/east_20261104/p16877.glb"
+    },
+    {
+      "id": "p10662",
+      "label": "东区图书馆与办公楼组团",
+      "objects": 30,
+      "floors": 5,
+      "file": "assets/blender_campus/east_20261104/p10662.glb"
+    },
+    {
+      "id": "p17946",
+      "label": "行政楼 D218",
+      "objects": 10,
+      "floors": 3,
+      "file": "assets/blender_campus/east_20261104/p17946.glb"
+    },
+    {
+      "id": "p17947",
+      "label": "校史馆 D219",
+      "objects": 10,
+      "floors": 3,
+      "file": "assets/blender_campus/east_20261104/p17947.glb"
+    },
+    {
+      "id": "p10633",
+      "label": "东区食堂 D208",
+      "objects": 10,
+      "floors": 3,
+      "file": "assets/blender_campus/east_20261104/p10633.glb"
+    },
+    {
+      "id": "p10636",
+      "label": "师生活动中心 D211",
+      "objects": 15,
+      "floors": 6,
+      "file": "assets/blender_campus/east_20261104/p10636.glb"
+    },
+    {
+      "id": "p10637",
+      "label": "服务楼 D213",
+      "objects": 5,
+      "floors": 3,
+      "file": "assets/blender_campus/east_20261104/p10637.glb"
+    },
+    {
+      "id": "p10638",
+      "label": "档案馆 D214",
+      "objects": 5,
+      "floors": 3,
+      "file": "assets/blender_campus/east_20261104/p10638.glb"
+    },
+    {
+      "id": "p10667",
+      "label": "物质科学教研 A 楼",
+      "objects": 10,
+      "floors": 13,
+      "file": "assets/blender_campus/east_20261104/p10667.glb"
+    },
+    {
+      "id": "p10640",
+      "label": "物质科学教研 B 楼",
+      "objects": 10,
+      "floors": 14,
+      "file": "assets/blender_campus/east_20261104/p10640.glb"
+    },
+    {
+      "id": "p17948",
+      "label": "物质科学教研 C 楼",
+      "objects": 10,
+      "floors": 18,
+      "file": "assets/blender_campus/east_20261104/p17948.glb"
+    },
+    {
+      "id": "p10652",
+      "label": "基础科学教学实验中心（18层大楼）",
+      "objects": 10,
+      "floors": 18,
+      "file": "assets/blender_campus/east_20261104/p10652.glb"
+    },
+    {
+      "id": "p10651",
+      "label": "新数学楼 D224",
+      "objects": 5,
+      "floors": 5,
+      "file": "assets/blender_campus/east_20261104/p10651.glb"
+    },
+    {
+      "id": "p17949",
+      "label": "地球和空间科学前沿研究中心",
+      "objects": 15,
+      "floors": 10,
+      "file": "assets/blender_campus/east_20261104/p17949.glb"
+    },
+    {
+      "id": "p10649",
+      "label": "大礼堂 D331",
+      "objects": 5,
+      "floors": 2,
+      "file": "assets/blender_campus/east_20261104/p10649.glb"
+    },
+    {
+      "id": "p10643",
+      "label": "单分子实验楼 D232",
+      "objects": 10,
+      "floors": 5,
+      "file": "assets/blender_campus/east_20261104/p10643.glb"
+    },
+    {
+      "id": "p10642",
+      "label": "计算小楼 D233",
+      "objects": 5,
+      "floors": 3,
+      "file": "assets/blender_campus/east_20261104/p10642.glb"
+    },
+    {
+      "id": "p10644",
+      "label": "近代物理楼 D234",
+      "objects": 10,
+      "floors": 5,
+      "file": "assets/blender_campus/east_20261104/p10644.glb"
+    },
+    {
+      "id": "p10645",
+      "label": "化学实验楼 D347",
+      "objects": 5,
+      "floors": 3,
+      "file": "assets/blender_campus/east_20261104/p10645.glb"
+    },
+    {
+      "id": "p10646",
+      "label": "材料楼 D345",
+      "objects": 5,
+      "floors": 3,
+      "file": "assets/blender_campus/east_20261104/p10646.glb"
+    },
+    {
+      "id": "p10648",
+      "label": "环境与资源楼",
+      "objects": 15,
+      "floors": 10,
+      "file": "assets/blender_campus/east_20261104/p10648.glb"
+    },
+    {
+      "id": "p11862",
+      "label": "化材院行政楼 D336",
+      "objects": 10,
+      "floors": 4,
+      "file": "assets/blender_campus/east_20261104/p11862.glb"
+    },
+    {
+      "id": "p11867",
+      "label": "校医院门诊楼",
+      "objects": 10,
+      "floors": 3,
+      "file": "assets/blender_campus/east_20261104/p11867.glb"
+    },
+    {
+      "id": "p10664",
+      "label": "国际学院 D325",
+      "objects": 10,
+      "floors": 4,
+      "file": "assets/blender_campus/east_20261104/p10664.glb"
+    },
+    {
+      "id": "p10660",
+      "label": "学生服务中心",
+      "objects": 10,
+      "floors": 5,
+      "file": "assets/blender_campus/east_20261104/p10660.glb"
+    },
+    {
+      "id": "p17945",
+      "label": "机械厂平房 D357",
+      "objects": 10,
+      "floors": 5,
+      "file": "assets/blender_campus/east_20261104/p17945.glb"
+    },
+    {
+      "id": "east_visual_west_lab",
+      "label": "西侧橙墙实验楼（外形 E36，名称待复核）",
+      "objects": 10,
+      "floors": 4,
+      "file": "assets/blender_campus/east_20261104/east_visual_west_lab.glb"
+    },
+    {
+      "id": "p10657",
+      "label": "学生公寓320",
+      "objects": 5,
+      "floors": 6,
+      "file": "assets/blender_campus/east_20261104/p10657.glb"
+    },
+    {
+      "id": "p10666",
+      "label": "学生公寓229",
+      "objects": 5,
+      "floors": 4,
+      "file": "assets/blender_campus/east_20261104/p10666.glb"
+    },
+    {
+      "id": "p10670",
+      "label": "学生公寓221",
+      "objects": 5,
+      "floors": 4,
+      "file": "assets/blender_campus/east_20261104/p10670.glb"
+    },
+    {
+      "id": "p10672",
+      "label": "学生公寓366",
+      "objects": 5,
+      "floors": 5,
+      "file": "assets/blender_campus/east_20261104/p10672.glb"
+    },
+    {
+      "id": "p10678",
+      "label": "7号楼",
+      "objects": 5,
+      "floors": 4,
+      "file": "assets/blender_campus/east_20261104/p10678.glb"
+    },
+    {
+      "id": "p10682",
+      "label": "17号楼",
+      "objects": 5,
+      "floors": 4,
+      "file": "assets/blender_campus/east_20261104/p10682.glb"
+    },
+    {
+      "id": "p10683",
+      "label": "12号楼",
+      "objects": 5,
+      "floors": 6,
+      "file": "assets/blender_campus/east_20261104/p10683.glb"
+    },
+    {
+      "id": "p10684",
+      "label": "19号楼",
+      "objects": 5,
+      "floors": 6,
+      "file": "assets/blender_campus/east_20261104/p10684.glb"
+    },
+    {
+      "id": "p10711",
+      "label": "23号楼",
+      "objects": 10,
+      "floors": 6,
+      "file": "assets/blender_campus/east_20261104/p10711.glb"
+    },
+    {
+      "id": "p10710",
+      "label": "24号楼",
+      "objects": 5,
+      "floors": 6,
+      "file": "assets/blender_campus/east_20261104/p10710.glb"
+    },
+    {
+      "id": "p10718",
+      "label": "30号楼",
+      "objects": 5,
+      "floors": 5,
+      "file": "assets/blender_campus/east_20261104/p10718.glb"
+    },
+    {
+      "id": "p10835",
+      "label": "老干部活动中心 D40",
+      "objects": 5,
+      "floors": 3,
+      "file": "assets/blender_campus/east_20261104/p10835.glb"
+    },
+    {
+      "id": "p10834",
+      "label": "41号楼",
+      "objects": 5,
+      "floors": 5,
+      "file": "assets/blender_campus/east_20261104/p10834.glb"
+    },
+    {
+      "id": "p10690",
+      "label": "42号楼",
+      "objects": 5,
+      "floors": 5,
+      "file": "assets/blender_campus/east_20261104/p10690.glb"
+    },
+    {
+      "id": "p13866",
+      "label": "幼儿园35号楼",
+      "objects": 10,
+      "floors": 3,
+      "file": "assets/blender_campus/east_20261104/p13866.glb"
+    },
+    {
+      "id": "p13867",
+      "label": "幼儿园36号楼",
+      "objects": 5,
+      "floors": 2,
+      "file": "assets/blender_campus/east_20261104/p13867.glb"
+    },
+    {
+      "id": "p13869",
+      "label": "幼儿园37号楼 · 独立园舍",
+      "objects": 5,
+      "floors": 3,
+      "file": "assets/blender_campus/east_20261104/p13869.glb"
+    },
+    {
+      "id": "p13870",
+      "label": "幼儿园38号楼",
+      "objects": 5,
+      "floors": 2,
+      "file": "assets/blender_campus/east_20261104/p13870.glb"
+    },
+    {
+      "id": "p13871",
+      "label": "幼儿园39号楼",
+      "objects": 5,
+      "floors": 2,
+      "file": "assets/blender_campus/east_20261104/p13871.glb"
+    },
+    {
+      "id": "p10675",
+      "label": "学生公寓47",
+      "objects": 10,
+      "floors": 6,
+      "file": "assets/blender_campus/east_20261104/p10675.glb"
+    },
+    {
+      "id": "p10708",
+      "label": "67号楼",
+      "objects": 5,
+      "floors": 5,
+      "file": "assets/blender_campus/east_20261104/p10708.glb"
+    },
+    {
+      "id": "p10706",
+      "label": "68号楼",
+      "objects": 5,
+      "floors": 4,
+      "file": "assets/blender_campus/east_20261104/p10706.glb"
+    },
+    {
+      "id": "p10704",
+      "label": "59号楼",
+      "objects": 5,
+      "floors": 6,
+      "file": "assets/blender_campus/east_20261104/p10704.glb"
+    },
+    {
+      "id": "p10722",
+      "label": "78号楼",
+      "objects": 5,
+      "floors": 6,
+      "file": "assets/blender_campus/east_20261104/p10722.glb"
+    },
+    {
+      "id": "p17956",
+      "label": "71号楼",
+      "objects": 5,
+      "floors": 5,
+      "file": "assets/blender_campus/east_20261104/p17956.glb"
+    },
+    {
+      "id": "east_kindergarten_wing",
+      "label": "东区幼儿园东侧小楼（边线待核对）",
+      "objects": 5,
+      "floors": 2,
+      "file": "assets/blender_campus/east_20261104/east_kindergarten_wing.glb"
+    },
+    {
+      "id": "east_kindergarten_wing_b",
+      "label": "东区幼儿园南侧小楼（边线待核对）",
+      "objects": 5,
+      "floors": 2,
+      "file": "assets/blender_campus/east_20261104/east_kindergarten_wing_b.glb"
+    },
+    {
+      "id": "east_sports_annex",
+      "label": "东区操场南侧低层附楼",
+      "objects": 5,
+      "floors": 2,
+      "file": "assets/blender_campus/east_20261104/east_sports_annex.glb"
+    }
+  ],
+  "count": 64,
+  "image_textures": 0,
+  "style": "warm low-resolution pixel art, original geometry",
+  "status": "generated_pending_visual_review"
+}

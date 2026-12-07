@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "coordinate_space": "official overview ground pixels; transformed by each campus reference_projection",
+  "notice": "Gameplay approach points, not surveyed doorways or a real bus timetable. Building geometry is never moved to fit an interaction.",
+  "interaction_radius": 3.5,
+  "station_alighting_offsets_xz": [[-2.65,0.75],[2.65,0.75],[-1.35,1.45],[0,2.25]],
+  "gate_trigger_radius": 1.6,
+  "tunnel_entry": {"auto_depth":2.6,"manual_approach":1.25,"rearm_approach":2.5,"arrival_offset":4.5},
+  "regions": {
+    "east": {
+      "scene": "res://scenes/BlenderEastCampus.tscn",
+      "label": "东校区",
+      "entry_look_toward": [462,502],
+      "station_look_toward": [572,215],
+      "markers": [
+        {"id":"p10620","label":"第一教学楼 · 大学物理","kind":"course","course":"physics","position":[604,223]},
+        {"id":"p10624","label":"第五教学楼 · 程序设计","kind":"course","course":"coding","position":[703,208]},
+        {"id":"p10630","label":"第二教学楼 · 高等数学","kind":"course","course":"math","position":[680,277]},
+        {"id":"p10631","label":"少年班学院 · 传奇故事","kind":"dialogue","position":[642.42,313.26]},
+        {"id":"p10662","label":"图书馆 · 课堂纪要","kind":"notes","position":[506,373]},
+        {"id":"dragon","label":"星轨恶龙试炼","kind":"battle","position":[422,532],"evidence":"fictional_gameplay"},
+        {"id":"bus_east","label":"东区校车站","kind":"bus","position":[495,232]},
+        {"id":"east_middle_tunnel","label":"地下通道 → 中区","kind":"gate","position":[382,212],"arrival_toward":[404,205],"target":"middle","target_gate":"middle_east_tunnel","mode":"tunnel"}
+      ]
+    },
+    "middle": {
+      "scene": "res://scenes/BlenderMiddleCampus.tscn",
+      "label": "中校区",
+      "entry_look_toward": [456,419],
+      "station_look_toward": [550,284],
+      "markers": [
+        {"id":"feixi","label":"肥西路 · 流星招募","kind":"recruit","position":[202,220],"evidence":"fictional_gameplay"},
+        {"id":"bus_middle","label":"中区校车站","kind":"bus","position":[648,319]},
+        {"id":"middle_west_feixi","label":"肥西路 → 西区","kind":"gate","position":[164,186],"arrival_toward":[180,203],"target":"west","target_gate":"west_middle_feixi","mode":"walk"},
+        {"id":"middle_east_tunnel","label":"地下通道 → 东区","kind":"gate","position":[861,372],"arrival_toward":[850,368],"target":"east","target_gate":"east_middle_tunnel","mode":"tunnel"}
+      ]
+    },
+    "west": {
+      "scene": "res://scenes/BlenderWestCampus.tscn",
+      "label": "西校区",
+      "entry_look_toward": [699,366],
+      "station_look_toward": [699,366],
+      "markers": [
+        {"id":"bus_west","label":"西区校车站","kind":"bus","position":[690,300]},
+        {"id":"west_middle_feixi","label":"肥西路 → 中区","kind":"gate","position":[894,480],"arrival_toward":[880,477],"target":"middle","target_gate":"middle_west_feixi","mode":"walk"}
+      ]
+    },
+    "north": {
+      "scene": "res://scenes/BlenderNorthCampus.tscn",
+      "label": "北校区",
+      "entry_look_toward": [418,571],
+      "station_look_toward": [418,571],
+      "markers": [{"id":"bus_north","label":"北区校车站","kind":"bus","position":[339.88,574.68]}]
+    },
+    "south": {
+      "scene": "res://scenes/BlenderSouthCampus.tscn",
+      "label": "南校区",
+      "entry_look_toward": [318,394],
+      "station_look_toward": [318,394],
+      "markers": [{"id":"bus_south","label":"南区校车站","kind":"bus","position":[344,474]}]
+    },
+    "hightech": {
+      "scene": "res://scenes/BlenderHightechCampus.tscn",
+      "label": "高新校区",
+      "entry_look_toward": [314,351],
+      "station_look_toward": [314,351],
+      "markers": [{"id":"bus_hightech","label":"高新校区校车站","kind":"bus","position":[363.24,499.87]}]
+    }
+  }
+}

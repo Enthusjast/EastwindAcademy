@@ -1,0 +1,1795 @@
+{
+  "schema_version": 3,
+  "id": "north_campus",
+  "label": "北区 · 二十五栋独立建筑",
+  "floor_height": 3.2,
+  "parts": [
+    {
+      "id": "p10826__red_white_comprehensive",
+      "building_id": "p10826",
+      "polygon": [
+        [
+          6.5899481773376465,
+          -79.203125
+        ],
+        [
+          6.734200954437256,
+          -69.33191680908203
+        ],
+        [
+          -17.553361892700195,
+          -68.63383483886719
+        ],
+        [
+          -18.0449161529541,
+          -79.00772857666016
+        ]
+      ],
+      "height": 15.999999999999998,
+      "floors": 5,
+      "source_part": 0
+    },
+    {
+      "id": "p10780__ochre_fusion_hall",
+      "building_id": "p10780",
+      "polygon": [
+        [
+          22.297466278076172,
+          -52.399208068847656
+        ],
+        [
+          23.70366668701172,
+          -39.4300537109375
+        ],
+        [
+          -13.252074241638184,
+          -38.76054000854492
+        ],
+        [
+          -14.665164947509766,
+          -50.97684860229492
+        ]
+      ],
+      "height": 9.6,
+      "floors": 3,
+      "source_part": 0
+    },
+    {
+      "id": "north_front_brick__redbrick_front_bar",
+      "building_id": "north_front_brick",
+      "polygon": [
+        [
+          -26.6690731048584,
+          -85.13373565673828
+        ],
+        [
+          -26.177520751953125,
+          -74.75984191894531
+        ],
+        [
+          -63.119476318359375,
+          -75.59602355957031
+        ],
+        [
+          -64.91432189941406,
+          -84.55078125
+        ]
+      ],
+      "height": 19.2,
+      "floors": 6,
+      "source_part": 0
+    },
+    {
+      "id": "north_center_twin__front_ribbon_bar",
+      "building_id": "north_center_twin",
+      "polygon": [
+        [
+          27.028743743896484,
+          -31.057403564453125
+        ],
+        [
+          27.99484634399414,
+          -21.26799774169922
+        ],
+        [
+          -10.711175918579102,
+          -21.60624885559082
+        ],
+        [
+          -11.797638893127441,
+          -31.06131935119629
+        ]
+      ],
+      "height": 22.399999999999995,
+      "floors": 7,
+      "source_part": 0
+    },
+    {
+      "id": "north_center_twin__rear_ribbon_bar",
+      "building_id": "north_center_twin",
+      "polygon": [
+        [
+          27.110979080200195,
+          -14.410567283630371
+        ],
+        [
+          26.79446029663086,
+          -5.460568428039551
+        ],
+        [
+          -11.316649436950684,
+          -6.717644214630127
+        ],
+        [
+          -11.595043182373047,
+          -14.748817443847656
+        ]
+      ],
+      "height": 22.399999999999995,
+      "floors": 7,
+      "source_part": 1
+    },
+    {
+      "id": "north_north_slab__pink_balcony_slab",
+      "building_id": "north_north_slab",
+      "polygon": [
+        [
+          46.00163650512695,
+          74.72090148925781
+        ],
+        [
+          46.02552795410156,
+          84.92643737792969
+        ],
+        [
+          15.4107666015625,
+          84.85739135742188
+        ],
+        [
+          14.791962623596191,
+          75.5706787109375
+        ]
+      ],
+      "height": 28.799999999999994,
+      "floors": 9,
+      "source_part": 0
+    },
+    {
+      "id": "north_north_slab__front_stair_riser",
+      "building_id": "north_north_slab",
+      "polygon": [
+        [
+          36.74122619628906,
+          74.03080749511719
+        ],
+        [
+          36.23222351074219,
+          78.37953186035156
+        ],
+        [
+          32.24332809448242,
+          78.45419311523438
+        ],
+        [
+          32.27777862548828,
+          74.68994903564453
+        ]
+      ],
+      "height": 28.799999999999994,
+      "floors": 9,
+      "source_part": 1
+    },
+    {
+      "id": "north_north_slab02__pink_balcony_slab",
+      "building_id": "north_north_slab02",
+      "polygon": [
+        [
+          30.479713439941406,
+          53.27110290527344
+        ],
+        [
+          30.503604888916016,
+          63.47663879394531
+        ],
+        [
+          -0.11115550994873047,
+          63.4075927734375
+        ],
+        [
+          -0.7299594879150391,
+          54.120880126953125
+        ]
+      ],
+      "height": 28.799999999999994,
+      "floors": 9,
+      "source_part": 0
+    },
+    {
+      "id": "north_north_slab02__front_stair_riser",
+      "building_id": "north_north_slab02",
+      "polygon": [
+        [
+          21.219303131103516,
+          52.58100891113281
+        ],
+        [
+          20.71030044555664,
+          56.92973327636719
+        ],
+        [
+          16.721405029296875,
+          57.00439453125
+        ],
+        [
+          16.755855560302734,
+          53.240150451660156
+        ]
+      ],
+      "height": 28.799999999999994,
+      "floors": 9,
+      "source_part": 1
+    },
+    {
+      "id": "north_cream_slab__cream_window_slab",
+      "building_id": "north_cream_slab",
+      "polygon": [
+        [
+          30.390588760375977,
+          37.37711715698242
+        ],
+        [
+          30.541732788085938,
+          46.4954719543457
+        ],
+        [
+          1.450310468673706,
+          46.597164154052734
+        ],
+        [
+          1.0584484338760376,
+          38.14747619628906
+        ]
+      ],
+      "height": 25.599999999999994,
+      "floors": 8,
+      "source_part": 0
+    },
+    {
+      "id": "north_cream_slab02__cream_window_slab",
+      "building_id": "north_cream_slab02",
+      "polygon": [
+        [
+          29.96794319152832,
+          19.47473907470703
+        ],
+        [
+          30.11908721923828,
+          28.593093872070312
+        ],
+        [
+          1.027665376663208,
+          28.694786071777344
+        ],
+        [
+          0.6358032822608948,
+          20.245098114013672
+        ]
+      ],
+      "height": 25.599999999999994,
+      "floors": 8,
+      "source_part": 0
+    },
+    {
+      "id": "north_east_tower__cream_main_tower",
+      "building_id": "north_east_tower",
+      "polygon": [
+        [
+          56.06367874145508,
+          51.90673065185547
+        ],
+        [
+          56.80973434448242,
+          60.10626220703125
+        ],
+        [
+          46.834049224853516,
+          60.6693229675293
+        ],
+        [
+          45.84038543701172,
+          53.89131164550781
+        ]
+      ],
+      "height": 38.4,
+      "floors": 12,
+      "source_part": 0
+    },
+    {
+      "id": "north_east_tower__cream_side_return",
+      "building_id": "north_east_tower",
+      "polygon": [
+        [
+          60.960330963134766,
+          55.18018341064453
+        ],
+        [
+          61.940223693847656,
+          63.46389389038086
+        ],
+        [
+          57.36330032348633,
+          63.704524993896484
+        ],
+        [
+          56.142696380615234,
+          56.08948516845703
+        ]
+      ],
+      "height": 35.199999999999996,
+      "floors": 11,
+      "source_part": 1
+    },
+    {
+      "id": "north_east_tower02__cream_main_tower",
+      "building_id": "north_east_tower02",
+      "polygon": [
+        [
+          72.09828186035156,
+          55.790863037109375
+        ],
+        [
+          72.84432983398438,
+          63.990394592285156
+        ],
+        [
+          62.868648529052734,
+          64.55345916748047
+        ],
+        [
+          61.87498474121094,
+          57.77544403076172
+        ]
+      ],
+      "height": 38.4,
+      "floors": 12,
+      "source_part": 0
+    },
+    {
+      "id": "north_east_tower02__cream_side_return",
+      "building_id": "north_east_tower02",
+      "polygon": [
+        [
+          76.99493408203125,
+          59.06431579589844
+        ],
+        [
+          77.97482299804688,
+          67.34803009033203
+        ],
+        [
+          73.39790344238281,
+          67.58866119384766
+        ],
+        [
+          72.17729187011719,
+          59.97361755371094
+        ]
+      ],
+      "height": 35.199999999999996,
+      "floors": 11,
+      "source_part": 1
+    },
+    {
+      "id": "north_east_tower03__slender_cream_tower",
+      "building_id": "north_east_tower03",
+      "polygon": [
+        [
+          51.53178024291992,
+          34.41334533691406
+        ],
+        [
+          51.56945037841797,
+          43.11318588256836
+        ],
+        [
+          41.47340774536133,
+          44.010581970214844
+        ],
+        [
+          40.252803802490234,
+          36.39554214477539
+        ]
+      ],
+      "height": 35.199999999999996,
+      "floors": 11,
+      "source_part": 0
+    },
+    {
+      "id": "north_east_tower04__slender_cream_tower",
+      "building_id": "north_east_tower04",
+      "polygon": [
+        [
+          66.51758575439453,
+          37.54225158691406
+        ],
+        [
+          66.55525970458984,
+          46.24209213256836
+        ],
+        [
+          56.4592170715332,
+          47.139488220214844
+        ],
+        [
+          55.23861312866211,
+          39.52444839477539
+        ]
+      ],
+      "height": 35.199999999999996,
+      "floors": 11,
+      "source_part": 0
+    },
+    {
+      "id": "north_east_tower05__slender_cream_tower",
+      "building_id": "north_east_tower05",
+      "polygon": [
+        [
+          49.64091873168945,
+          10.31744384765625
+        ],
+        [
+          49.6785888671875,
+          19.017284393310547
+        ],
+        [
+          39.58254623413086,
+          19.91468048095703
+        ],
+        [
+          38.361942291259766,
+          12.299640655517578
+        ]
+      ],
+      "height": 35.199999999999996,
+      "floors": 11,
+      "source_part": 0
+    },
+    {
+      "id": "north_east_white__white_tall_balcony_wing",
+      "building_id": "north_east_white",
+      "polygon": [
+        [
+          78.10986328125,
+          14.14596939086914
+        ],
+        [
+          78.14064025878906,
+          23.598657608032227
+        ],
+        [
+          65.44490051269531,
+          26.581480026245117
+        ],
+        [
+          65.05992889404297,
+          17.378944396972656
+        ]
+      ],
+      "height": 38.4,
+      "floors": 12,
+      "source_part": 0
+    },
+    {
+      "id": "north_east_white__white_lower_balcony_wing",
+      "building_id": "north_east_white",
+      "polygon": [
+        [
+          86.24246978759766,
+          9.898082733154297
+        ],
+        [
+          86.39360809326172,
+          19.01643943786621
+        ],
+        [
+          77.67298126220703,
+          23.430301666259766
+        ],
+        [
+          77.04039764404297,
+          15.649282455444336
+        ]
+      ],
+      "height": 35.199999999999996,
+      "floors": 11,
+      "source_part": 1
+    },
+    {
+      "id": "north_east_white02__white_tall_balcony_wing",
+      "building_id": "north_east_white02",
+      "polygon": [
+        [
+          67.69775390625,
+          -1.6876497268676758
+        ],
+        [
+          67.72853088378906,
+          7.76503849029541
+        ],
+        [
+          55.03279113769531,
+          10.7478609085083
+        ],
+        [
+          54.64781951904297,
+          1.5453252792358398
+        ]
+      ],
+      "height": 38.4,
+      "floors": 12,
+      "source_part": 0
+    },
+    {
+      "id": "north_east_white02__white_lower_balcony_wing",
+      "building_id": "north_east_white02",
+      "polygon": [
+        [
+          75.83036041259766,
+          -5.9355363845825195
+        ],
+        [
+          75.98149871826172,
+          3.1828203201293945
+        ],
+        [
+          67.26087188720703,
+          7.596682548522949
+        ],
+        [
+          66.62828826904297,
+          -0.18433666229248047
+        ]
+      ],
+      "height": 35.199999999999996,
+      "floors": 11,
+      "source_part": 1
+    },
+    {
+      "id": "north_southeast_small__white_southeast_tower",
+      "building_id": "north_southeast_small",
+      "polygon": [
+        [
+          61.05126953125,
+          -31.64988136291504
+        ],
+        [
+          61.31588363647461,
+          -22.113014221191406
+        ],
+        [
+          49.10847854614258,
+          -21.220378875732422
+        ],
+        [
+          48.00822830200195,
+          -29.169754028320312
+        ]
+      ],
+      "height": 25.599999999999994,
+      "floors": 8,
+      "source_part": 0
+    },
+    {
+      "id": "north_southeast_small02__white_southeast_tower",
+      "building_id": "north_southeast_small02",
+      "polygon": [
+        [
+          48.31096649169922,
+          -36.61405563354492
+        ],
+        [
+          48.57558059692383,
+          -27.077186584472656
+        ],
+        [
+          36.3681755065918,
+          -26.184551239013672
+        ],
+        [
+          35.26792526245117,
+          -34.13392639160156
+        ]
+      ],
+      "height": 25.599999999999994,
+      "floors": 8,
+      "source_part": 0
+    },
+    {
+      "id": "north_southeast_small03__white_southeast_tower",
+      "building_id": "north_southeast_small03",
+      "polygon": [
+        [
+          46.34430694580078,
+          -52.428627014160156
+        ],
+        [
+          46.60892105102539,
+          -42.891761779785156
+        ],
+        [
+          34.40151596069336,
+          -41.999122619628906
+        ],
+        [
+          33.301265716552734,
+          -49.94850158691406
+        ]
+      ],
+      "height": 25.599999999999994,
+      "floors": 8,
+      "source_part": 0
+    },
+    {
+      "id": "north_west_small01__west_short_stepped_house",
+      "building_id": "north_west_small01",
+      "polygon": [
+        [
+          -64.2307357788086,
+          -43.89460372924805
+        ],
+        [
+          -64.06581115722656,
+          -36.281944274902344
+        ],
+        [
+          -74.15496826171875,
+          -36.13739776611328
+        ],
+        [
+          -74.79444122314453,
+          -43.165565490722656
+        ]
+      ],
+      "height": 12.799999999999997,
+      "floors": 4,
+      "source_part": 0
+    },
+    {
+      "id": "north_west_small02__west_long_stepped_house",
+      "building_id": "north_west_small02",
+      "polygon": [
+        [
+          -52.198368072509766,
+          -64.11113739013672
+        ],
+        [
+          -51.57267379760742,
+          -55.5772705078125
+        ],
+        [
+          -72.92013549804688,
+          -55.709068298339844
+        ],
+        [
+          -73.67308044433594,
+          -63.1557502746582
+        ]
+      ],
+      "height": 15.999999999999998,
+      "floors": 5,
+      "source_part": 0
+    },
+    {
+      "id": "north_west_small03__west_low_stepped_house",
+      "building_id": "north_west_small03",
+      "polygon": [
+        [
+          -25.940471649169922,
+          -62.21158218383789
+        ],
+        [
+          -25.668968200683594,
+          -53.42755889892578
+        ],
+        [
+          -45.61344528198242,
+          -53.054283142089844
+        ],
+        [
+          -46.36639404296875,
+          -60.5009651184082
+        ]
+      ],
+      "height": 12.799999999999997,
+      "floors": 4,
+      "source_part": 0
+    },
+    {
+      "id": "north_service01__service_low_wing",
+      "building_id": "north_service01",
+      "polygon": [
+        [
+          51.31585693359375,
+          -6.0744757652282715
+        ],
+        [
+          51.5942497253418,
+          1.956696629524231
+        ],
+        [
+          38.68535232543945,
+          2.596794843673706
+        ],
+        [
+          38.166236877441406,
+          -4.765709400177002
+        ]
+      ],
+      "height": 6.399999999999999,
+      "floors": 2,
+      "source_part": 0
+    },
+    {
+      "id": "north_service01__service_high_wing",
+      "building_id": "north_service01",
+      "polygon": [
+        [
+          62.95591354370117,
+          -9.05967903137207
+        ],
+        [
+          63.461246490478516,
+          -0.1914781928062439
+        ],
+        [
+          49.96432876586914,
+          0.6145969033241272
+        ],
+        [
+          48.98444366455078,
+          -7.669112682342529
+        ]
+      ],
+      "height": 9.6,
+      "floors": 3,
+      "source_part": 1
+    },
+    {
+      "id": "north_west_warehouse__west_mixed_roof_warehouse",
+      "building_id": "north_west_warehouse",
+      "polygon": [
+        [
+          -48.63302230834961,
+          -30.726139068603516
+        ],
+        [
+          -47.56033706665039,
+          -19.765371322631836
+        ],
+        [
+          -56.36687088012695,
+          -18.781414031982422
+        ],
+        [
+          -57.439552307128906,
+          -29.742183685302734
+        ]
+      ],
+      "height": 6.399999999999999,
+      "floors": 2,
+      "source_part": 0
+    },
+    {
+      "id": "north_inner_lowhall__cross_shaped_low_hall",
+      "building_id": "north_inner_lowhall",
+      "polygon": [
+        [
+          -34.51595687866211,
+          -12.652344703674316
+        ],
+        [
+          -30.298513412475586,
+          -12.947149276733398
+        ],
+        [
+          -30.435617446899414,
+          -14.771234512329102
+        ],
+        [
+          -26.792760848999023,
+          -15.10264778137207
+        ],
+        [
+          -26.70128631591797,
+          -13.198614120483398
+        ],
+        [
+          -22.111719131469727,
+          -13.519438743591309
+        ],
+        [
+          -22.027069091796875,
+          -8.413166046142578
+        ],
+        [
+          -26.468446731567383,
+          -8.351988792419434
+        ],
+        [
+          -26.376972198486328,
+          -6.44795560836792
+        ],
+        [
+          -29.812402725219727,
+          -6.4799604415893555
+        ],
+        [
+          -29.949506759643555,
+          -8.304045677185059
+        ],
+        [
+          -34.030757904052734,
+          -8.247828483581543
+        ]
+      ],
+      "height": 9.6,
+      "floors": 3,
+      "source_part": 0,
+      "trace_envelope": [
+        [
+          389.0,
+          385.0
+        ],
+        [
+          403.0,
+          365.0
+        ],
+        [
+          448.0,
+          376.0
+        ],
+        [
+          435.0,
+          400.0
+        ]
+      ]
+    },
+    {
+      "id": "north_inner_lowhall__side_flat_service_wing",
+      "building_id": "north_inner_lowhall",
+      "polygon": [
+        [
+          -15.62528133392334,
+          -10.157073020935059
+        ],
+        [
+          -14.999588966369629,
+          -1.6232081651687622
+        ],
+        [
+          -21.92169761657715,
+          -1.471516728401184
+        ],
+        [
+          -23.021942138671875,
+          -9.420891761779785
+        ]
+      ],
+      "height": 6.399999999999999,
+      "floors": 2,
+      "source_part": 1
+    },
+    {
+      "id": "north_blue_hall__folded_blue_back_roof",
+      "building_id": "north_blue_hall",
+      "polygon": [
+        [
+          -9.174505233764648,
+          2.7398080825805664
+        ],
+        [
+          -9.604493141174316,
+          11.271292686462402
+        ],
+        [
+          -20.395137786865234,
+          11.163304328918457
+        ],
+        [
+          -20.553171157836914,
+          2.7977969646453857
+        ]
+      ],
+      "height": 6.399999999999999,
+      "floors": 2,
+      "source_part": 0
+    },
+    {
+      "id": "north_blue_hall__curved_blue_front_roof",
+      "building_id": "north_blue_hall",
+      "polygon": [
+        [
+          -0.7290533781051636,
+          2.7588558197021484
+        ],
+        [
+          -1.265620470046997,
+          10.118978500366211
+        ],
+        [
+          -9.477241516113281,
+          10.184110641479492
+        ],
+        [
+          -9.181395530700684,
+          3.4926562309265137
+        ]
+      ],
+      "height": 6.399999999999999,
+      "floors": 2,
+      "source_part": 1
+    }
+  ],
+  "buildings": [
+    {
+      "id": "p10826",
+      "label": "北区综合楼",
+      "blend": "art/blender/north_buildings/p10826.blend",
+      "glb": "assets/blender_campus/north_buildings/p10826.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 4,
+      "parts": 1,
+      "features": [
+        "白色主体",
+        "红色竖向窗框",
+        "底层蓝色商业带",
+        "浅灰坡屋顶"
+      ]
+    },
+    {
+      "id": "p10780",
+      "label": "北区融合楼",
+      "blend": "art/blender/north_buildings/p10780.blend",
+      "glb": "assets/blender_campus/north_buildings/p10780.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 4,
+      "parts": 1,
+      "features": [
+        "黄褐竖柱",
+        "三层融合楼",
+        "深灰人字坡屋面",
+        "两端浅灰坡面"
+      ]
+    },
+    {
+      "id": "north_front_brick",
+      "label": "北区南侧红砖楼（外形编号 N01）",
+      "blend": "art/blender/north_buildings/north_front_brick.blend",
+      "glb": "assets/blender_campus/north_buildings/north_front_brick.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 4,
+      "parts": 1,
+      "features": [
+        "连续红砖外墙",
+        "白色窗套与细层间线",
+        "灰色浅坡屋顶"
+      ]
+    },
+    {
+      "id": "north_center_twin",
+      "label": "北区中央双排楼（外形编号 N02）",
+      "blend": "art/blender/north_buildings/north_center_twin.blend",
+      "glb": "assets/blender_campus/north_buildings/north_center_twin.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 10,
+      "parts": 2,
+      "features": [
+        "两排独立平行体量",
+        "白色水平窗带",
+        "深蓝连续窗组",
+        "阶梯屋顶机房"
+      ]
+    },
+    {
+      "id": "north_north_slab",
+      "label": "北区北排住宅 N03（名称待核对）",
+      "blend": "art/blender/north_buildings/north_north_slab.blend",
+      "glb": "assets/blender_campus/north_buildings/north_north_slab.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 8,
+      "parts": 2,
+      "features": [
+        "粉色竖向楼梯墙",
+        "米黄横向阳台",
+        "灰色平顶",
+        "五组屋顶梯间"
+      ]
+    },
+    {
+      "id": "north_north_slab02",
+      "label": "北区北排住宅 N04（同型）",
+      "blend": "art/blender/north_buildings/north_north_slab.blend",
+      "glb": "assets/blender_campus/north_buildings/north_north_slab02.glb",
+      "clone_of": "north_north_slab",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+      "mesh_objects": 8,
+      "parts": 2,
+      "features": []
+    },
+    {
+      "id": "north_cream_slab",
+      "label": "北区中央北侧米色楼 N05（名称待核对）",
+      "blend": "art/blender/north_buildings/north_cream_slab.blend",
+      "glb": "assets/blender_campus/north_buildings/north_cream_slab.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 5,
+      "parts": 1,
+      "features": [
+        "米色板楼",
+        "成组蓝窗",
+        "灰色平顶",
+        "三组明显屋顶梯间"
+      ]
+    },
+    {
+      "id": "north_cream_slab02",
+      "label": "北区中央米色楼 N06（同型）",
+      "blend": "art/blender/north_buildings/north_cream_slab.blend",
+      "glb": "assets/blender_campus/north_buildings/north_cream_slab02.glb",
+      "clone_of": "north_cream_slab",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+      "mesh_objects": 5,
+      "parts": 1,
+      "features": []
+    },
+    {
+      "id": "north_east_tower",
+      "label": "北区东北米色高楼 N07（名称待核对）",
+      "blend": "art/blender/north_buildings/north_east_tower.blend",
+      "glb": "assets/blender_campus/north_buildings/north_east_tower.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 10,
+      "parts": 2,
+      "features": [
+        "主塔与低一层侧翼",
+        "米黄墙面",
+        "凹入阳台与浅色挑檐",
+        "独立屋顶方形梯间"
+      ]
+    },
+    {
+      "id": "north_east_tower02",
+      "label": "北区东北米色高楼 N08（同型）",
+      "blend": "art/blender/north_buildings/north_east_tower.blend",
+      "glb": "assets/blender_campus/north_buildings/north_east_tower02.glb",
+      "clone_of": "north_east_tower",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+      "mesh_objects": 10,
+      "parts": 2,
+      "features": []
+    },
+    {
+      "id": "north_east_tower03",
+      "label": "北区东侧米色高楼 N09（名称待核对）",
+      "blend": "art/blender/north_buildings/north_east_tower03.blend",
+      "glb": "assets/blender_campus/north_buildings/north_east_tower03.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 5,
+      "parts": 1,
+      "features": [
+        "窄米色独立高楼",
+        "楼角蓝窗",
+        "平顶独立机房"
+      ]
+    },
+    {
+      "id": "north_east_tower04",
+      "label": "北区东侧米色高楼 N10（同型）",
+      "blend": "art/blender/north_buildings/north_east_tower03.blend",
+      "glb": "assets/blender_campus/north_buildings/north_east_tower04.glb",
+      "clone_of": "north_east_tower03",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+      "mesh_objects": 5,
+      "parts": 1,
+      "features": []
+    },
+    {
+      "id": "north_east_tower05",
+      "label": "北区东侧米色高楼 N11（同型）",
+      "blend": "art/blender/north_buildings/north_east_tower03.blend",
+      "glb": "assets/blender_campus/north_buildings/north_east_tower05.glb",
+      "clone_of": "north_east_tower03",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+      "mesh_objects": 5,
+      "parts": 1,
+      "features": []
+    },
+    {
+      "id": "north_east_white",
+      "label": "北区东侧浅灰楼 N12（名称待核对）",
+      "blend": "art/blender/north_buildings/north_east_white.blend",
+      "glb": "assets/blender_campus/north_buildings/north_east_white.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 10,
+      "parts": 2,
+      "features": [
+        "浅灰白双翼高低错层",
+        "深蓝横向阳台条带",
+        "白色层间板",
+        "梯间屋顶凹凸"
+      ]
+    },
+    {
+      "id": "north_east_white02",
+      "label": "北区东侧浅灰楼 N13（同型）",
+      "blend": "art/blender/north_buildings/north_east_white.blend",
+      "glb": "assets/blender_campus/north_buildings/north_east_white02.glb",
+      "clone_of": "north_east_white",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+      "mesh_objects": 10,
+      "parts": 2,
+      "features": []
+    },
+    {
+      "id": "north_southeast_small",
+      "label": "北区东南白色独立楼 N14（名称待核对）",
+      "blend": "art/blender/north_buildings/north_southeast_small.blend",
+      "glb": "assets/blender_campus/north_buildings/north_southeast_small.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 5,
+      "parts": 1,
+      "features": [
+        "白色独立板式住宅",
+        "蓝灰凸窗",
+        "外露窄白柱",
+        "屋顶单机房"
+      ]
+    },
+    {
+      "id": "north_southeast_small02",
+      "label": "北区东南白色独立楼 N15（同型）",
+      "blend": "art/blender/north_buildings/north_southeast_small.blend",
+      "glb": "assets/blender_campus/north_buildings/north_southeast_small02.glb",
+      "clone_of": "north_southeast_small",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+      "mesh_objects": 5,
+      "parts": 1,
+      "features": []
+    },
+    {
+      "id": "north_southeast_small03",
+      "label": "北区东南白色独立楼 N16（同型）",
+      "blend": "art/blender/north_buildings/north_southeast_small.blend",
+      "glb": "assets/blender_campus/north_buildings/north_southeast_small03.glb",
+      "clone_of": "north_southeast_small",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+      "mesh_objects": 5,
+      "parts": 1,
+      "features": []
+    },
+    {
+      "id": "north_west_small01",
+      "label": "北区西侧低层楼 N17（名称待核对）",
+      "blend": "art/blender/north_buildings/north_west_small01.blend",
+      "glb": "assets/blender_campus/north_buildings/north_west_small01.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 4,
+      "parts": 1,
+      "features": [
+        "短米色四层楼",
+        "两段凹凸梯间",
+        "浅灰屋面"
+      ]
+    },
+    {
+      "id": "north_west_small02",
+      "label": "北区西侧独立楼 N18（名称待核对）",
+      "blend": "art/blender/north_buildings/north_west_small02.blend",
+      "glb": "assets/blender_campus/north_buildings/north_west_small02.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 4,
+      "parts": 1,
+      "features": [
+        "长米色五层楼",
+        "三段楼梯立面",
+        "灰白屋面与梯间凸出"
+      ]
+    },
+    {
+      "id": "north_west_small03",
+      "label": "北区西侧独立楼 N19（名称待核对）",
+      "blend": "art/blender/north_buildings/north_west_small03.blend",
+      "glb": "assets/blender_campus/north_buildings/north_west_small03.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 4,
+      "parts": 1,
+      "features": [
+        "长米色四层楼",
+        "五组阶梯立面",
+        "屋顶浅灰平顶"
+      ]
+    },
+    {
+      "id": "north_service01",
+      "label": "北区中央低层服务楼 N20（名称待核对）",
+      "blend": "art/blender/north_buildings/north_service01.blend",
+      "glb": "assets/blender_campus/north_buildings/north_service01.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 9,
+      "parts": 2,
+      "features": [
+        "两个错位低层服务翼",
+        "浅灰坡屋顶",
+        "后部白色金属顶设备房"
+      ]
+    },
+    {
+      "id": "north_west_warehouse",
+      "label": "北区西侧蓝顶库房（名称待核对）",
+      "blend": "art/blender/north_buildings/north_west_warehouse.blend",
+      "glb": "assets/blender_campus/north_buildings/north_west_warehouse.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 4,
+      "parts": 1,
+      "features": [
+        "狭长低库房",
+        "两侧不同浅灰和蓝色坡顶",
+        "低矮窄窗"
+      ]
+    },
+    {
+      "id": "north_inner_lowhall",
+      "label": "北区内侧低层服务楼",
+      "blend": "art/blender/north_buildings/north_inner_lowhall.blend",
+      "glb": "assets/blender_campus/north_buildings/north_inner_lowhall.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 9,
+      "parts": 2,
+      "features": [
+        "真实十字低厅",
+        "窄翼与侧附楼",
+        "灰色平顶",
+        "蓝色小附屋"
+      ],
+      "trace_refinement": {
+        "reason": "The official north_04 source clearly shows a cross-shaped low hall; the former quad was an envelope. Recesses refined from visible roof silhouette, without moving the envelope.",
+        "source_part": 0,
+        "envelope_is_collider": false,
+        "trace_envelopes": [
+          [
+            [
+              389.0,
+              385.0
+            ],
+            [
+              403.0,
+              365.0
+            ],
+            [
+              448.0,
+              376.0
+            ],
+            [
+              435.0,
+              400.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "north_blue_hall",
+      "label": "北区北侧折线蓝顶附楼",
+      "blend": "art/blender/north_buildings/north_blue_hall.blend",
+      "glb": "assets/blender_campus/north_buildings/north_blue_hall.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 8,
+      "parts": 2,
+      "features": [
+        "后部折线蓝顶附厅",
+        "前部弯曲蓝顶厅",
+        "灰白不对称女儿墙",
+        "条形高窗"
+      ]
+    }
+  ],
+  "assets": [
+    "assets/blender_campus/north_campus/north_landscape.glb",
+    "assets/blender_campus/north_buildings/p10826.glb",
+    "assets/blender_campus/north_buildings/p10780.glb",
+    "assets/blender_campus/north_buildings/north_front_brick.glb",
+    "assets/blender_campus/north_buildings/north_center_twin.glb",
+    "assets/blender_campus/north_buildings/north_north_slab.glb",
+    "assets/blender_campus/north_buildings/north_north_slab02.glb",
+    "assets/blender_campus/north_buildings/north_cream_slab.glb",
+    "assets/blender_campus/north_buildings/north_cream_slab02.glb",
+    "assets/blender_campus/north_buildings/north_east_tower.glb",
+    "assets/blender_campus/north_buildings/north_east_tower02.glb",
+    "assets/blender_campus/north_buildings/north_east_tower03.glb",
+    "assets/blender_campus/north_buildings/north_east_tower04.glb",
+    "assets/blender_campus/north_buildings/north_east_tower05.glb",
+    "assets/blender_campus/north_buildings/north_east_white.glb",
+    "assets/blender_campus/north_buildings/north_east_white02.glb",
+    "assets/blender_campus/north_buildings/north_southeast_small.glb",
+    "assets/blender_campus/north_buildings/north_southeast_small02.glb",
+    "assets/blender_campus/north_buildings/north_southeast_small03.glb",
+    "assets/blender_campus/north_buildings/north_west_small01.glb",
+    "assets/blender_campus/north_buildings/north_west_small02.glb",
+    "assets/blender_campus/north_buildings/north_west_small03.glb",
+    "assets/blender_campus/north_buildings/north_service01.glb",
+    "assets/blender_campus/north_buildings/north_west_warehouse.glb",
+    "assets/blender_campus/north_buildings/north_inner_lowhall.glb",
+    "assets/blender_campus/north_buildings/north_blue_hall.glb"
+  ],
+  "trees": [
+    [
+      -51.81233596801758,
+      -37.08245849609375,
+      6.2
+    ],
+    [
+      -45.726863861083984,
+      -36.817779541015625,
+      9.8
+    ],
+    [
+      -34.718563079833984,
+      -36.140472412109375,
+      8.1
+    ],
+    [
+      -21.924184799194336,
+      -35.802101135253906,
+      11.0
+    ],
+    [
+      -20.061126708984375,
+      -34.30054473876953,
+      10.3
+    ],
+    [
+      -95.13429260253906,
+      -71.68431854248047,
+      5.802510376853237
+    ],
+    [
+      -91.35958862304688,
+      -64.37721252441406,
+      4.702320988983327
+    ],
+    [
+      -87.58488464355469,
+      -57.070106506347656,
+      4.79335252781716
+    ],
+    [
+      -83.81017303466797,
+      -49.76300048828125,
+      5.867857257612574
+    ],
+    [
+      36.244178771972656,
+      -56.57720947265625,
+      5.2391344165902165
+    ],
+    [
+      52.75697326660156,
+      -37.198551177978516,
+      5.3131662228352265
+    ],
+    [
+      63.765506744384766,
+      -24.27943992614746,
+      5.485842237872283
+    ],
+    [
+      69.269775390625,
+      -17.819881439208984,
+      5.913515880444428
+    ],
+    [
+      74.77404022216797,
+      -11.36032772064209,
+      5.247252983396853
+    ],
+    [
+      80.27830505371094,
+      -4.90077018737793,
+      5.003007500550271
+    ],
+    [
+      85.78257751464844,
+      1.5587873458862305,
+      5.984004267221303
+    ],
+    [
+      91.2868423461914,
+      8.018339157104492,
+      4.718778787408416
+    ],
+    [
+      96.79109954833984,
+      14.477898597717285,
+      5.479003791133289
+    ],
+    [
+      85.85945129394531,
+      35.72462463378906,
+      6.197695854924325
+    ],
+    [
+      81.256591796875,
+      45.20869064331055,
+      5.946029073545074
+    ],
+    [
+      -71.14701843261719,
+      -24.806238174438477,
+      4.625419753068575
+    ],
+    [
+      -67.09564208984375,
+      -31.462488174438477,
+      4.839496760451381
+    ],
+    [
+      -67.66279602050781,
+      -20.054346084594727,
+      4.728336479429046
+    ],
+    [
+      -63.23531723022461,
+      -17.16769790649414,
+      5.260473452135694
+    ],
+    [
+      -62.49848175048828,
+      -28.37310791015625,
+      4.6726875538240815
+    ],
+    [
+      -57.34137725830078,
+      -13.595382690429688,
+      5.30379430453555
+    ],
+    [
+      -47.16325759887695,
+      -16.932781219482422,
+      5.210239051050342
+    ],
+    [
+      -46.081459045410156,
+      -11.807190895080566,
+      5.4249346984741615
+    ],
+    [
+      -44.21116256713867,
+      -1.708506464958191,
+      5.81372264576632
+    ],
+    [
+      -39.07829284667969,
+      -7.422565937042236,
+      5.702308100717491
+    ],
+    [
+      -35.46141052246094,
+      -3.9056613445281982,
+      5.923228138993453
+    ],
+    [
+      -41.339717864990234,
+      -29.972522735595703,
+      4.686711354533657
+    ],
+    [
+      -36.18708801269531,
+      -30.788618087768555,
+      5.17073775265847
+    ],
+    [
+      -35.89230728149414,
+      -22.890186309814453,
+      5.125604923542083
+    ],
+    [
+      -29.78270149230957,
+      -38.91239547729492,
+      5.910656819090179
+    ],
+    [
+      -28.713403701782227,
+      -29.430599212646484,
+      5.192670684138244
+    ],
+    [
+      -29.230514526367188,
+      -23.831287384033203,
+      6.091229336260414
+    ],
+    [
+      -25.52416229248047,
+      -38.73075485229492,
+      5.663450001526979
+    ],
+    [
+      -27.887704849243164,
+      -34.700931549072266,
+      6.010243675456445
+    ],
+    [
+      -25.497650146484375,
+      -22.40150260925293,
+      5.516125659796717
+    ],
+    [
+      -22.814977645874023,
+      -41.88349533081055,
+      5.279073008284236
+    ],
+    [
+      -22.3612060546875,
+      -30.58420753479004,
+      6.161056439613748
+    ],
+    [
+      -22.817405700683594,
+      -26.511554718017578,
+      5.2024265999606465
+    ],
+    [
+      6.89962911605835,
+      -65.34032440185547,
+      4.801859833247389
+    ],
+    [
+      12.37762451171875,
+      -76.80319213867188,
+      5.969564886944518
+    ],
+    [
+      13.1510009765625,
+      -68.26585388183594,
+      5.24827705194935
+    ],
+    [
+      12.86868953704834,
+      -60.80686569213867,
+      4.733404384676963
+    ],
+    [
+      13.030191421508789,
+      -72.9013442993164,
+      5.1197844066958025
+    ],
+    [
+      15.26562786102295,
+      -64.4269790649414,
+      5.296905839158819
+    ],
+    [
+      18.943077087402344,
+      -70.28260040283203,
+      6.01727463117606
+    ],
+    [
+      21.400510787963867,
+      -61.75653076171875,
+      4.907879506768083
+    ],
+    [
+      23.552961349487305,
+      -65.43111419677734,
+      4.703280082868793
+    ],
+    [
+      82.01911926269531,
+      41.4674186706543,
+      5.793722963725925
+    ],
+    [
+      86.37484741210938,
+      30.10898208618164,
+      5.780765685980551
+    ],
+    [
+      85.79014587402344,
+      42.3105583190918,
+      5.441249727772615
+    ],
+    [
+      92.10022735595703,
+      21.67217445373535,
+      5.281415747644424
+    ],
+    [
+      89.41679382324219,
+      26.548723220825195,
+      6.022933604693802
+    ],
+    [
+      89.16401672363281,
+      33.38682556152344,
+      4.9284874168297454
+    ],
+    [
+      94.05022430419922,
+      26.393211364746094,
+      5.9423097944212655
+    ],
+    [
+      98.75653839111328,
+      21.79437255859375,
+      6.130807321872557
+    ]
+  ],
+  "water": [],
+  "bounds": [
+    -111.49845123291016,
+    -96.8575668334961,
+    111.63716888427734,
+    89.53485107421875
+  ],
+  "ground_polygon": [
+    [
+      -106.44330596923828,
+      -96.8575668334961
+    ],
+    [
+      21.039640426635742,
+      -94.39510345458984
+    ],
+    [
+      111.63716888427734,
+      16.39652442932129
+    ],
+    [
+      92.32482147216797,
+      50.23183059692383
+    ],
+    [
+      85.77391052246094,
+      61.09175491333008
+    ],
+    [
+      74.75264739990234,
+      73.3636703491211
+    ],
+    [
+      49.38505935668945,
+      89.53485107421875
+    ],
+    [
+      7.058112144470215,
+      87.5154037475586
+    ],
+    [
+      -8.436246871948242,
+      63.05421829223633
+    ],
+    [
+      -2.215174436569214,
+      36.968971252441406
+    ],
+    [
+      -38.75425720214844,
+      4.931685447692871
+    ],
+    [
+      -85.66777038574219,
+      -34.239376068115234
+    ],
+    [
+      -111.49845123291016,
+      -82.81551361083984
+    ]
+  ],
+  "spawn": [
+    16.43149185180664,
+    -77.92615509033203
+  ],
+  "entrance": [
+    15.348245620727539,
+    -74.91714477539062
+  ],
+  "entrance_label": "北区 · 二十五栋独立建筑",
+  "reference_projection": {
+    "origin": [
+      540.0,
+      380.0
+    ],
+    "unit": 0.2485209596177313,
+    "right": [
+      0.9408873915672302,
+      0.3387194573879242,
+      0.0
+    ],
+    "up": [
+      -0.23689696192741394,
+      0.6580471396446228,
+      0.7147404551506042
+    ]
+  },
+  "source_reference": "assets/reconstruction/references/full_north/official_zoom2.png",
+  "accuracy": "Official oblique illustration interpreted as independent architecture; no surveyed dimensions or hidden-facade guarantee.",
+  "sports_fields": [],
+  "reference_trees": [
+    {
+      "id": "N_ServiceLawn_01",
+      "kind": "broadleaf",
+      "mesh": "RefTree_N_ServiceLawn_01",
+      "area": "north_west_service_parking_lawn_front",
+      "tree_index": 0
+    },
+    {
+      "id": "N_ServiceLawn_02",
+      "kind": "broadleaf",
+      "mesh": "RefTree_N_ServiceLawn_02",
+      "area": "north_west_service_parking_lawn_front",
+      "tree_index": 1
+    },
+    {
+      "id": "N_PavedIsland_01",
+      "kind": "broadleaf",
+      "mesh": "RefTree_N_PavedIsland_01",
+      "area": "north_west_parking_paved_island",
+      "tree_index": 2
+    },
+    {
+      "id": "N_EastParkingTip_01",
+      "kind": "columnar",
+      "mesh": "RefTree_N_EastParkingTip_01",
+      "area": "north_service_east_parking_bed_tip",
+      "tree_index": 3
+    },
+    {
+      "id": "N_EastParkingTip_02",
+      "kind": "columnar",
+      "mesh": "RefTree_N_EastParkingTip_02",
+      "area": "north_service_east_parking_bed_tip",
+      "tree_index": 4
+    }
+  ]
+}

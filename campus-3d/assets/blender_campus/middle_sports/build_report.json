@@ -1,0 +1,38 @@
+{
+  "blender_version": "4.5.14 LTS",
+  "buildings": [
+    {
+      "id": "p10777",
+      "label": "中区综合体育馆 · 曲面红屋顶与中央采光顶",
+      "mesh_objects": 4,
+      "blend": "art/blender/middle_sports/p10777.blend",
+      "glb": "assets/blender_campus/middle_sports/p10777.glb",
+      "reference_status": "roof_silhouette_interpreted_back_facades_and_interior_unverified"
+    },
+    {
+      "id": "p10776",
+      "label": "中区西侧训练厅 · 圆鼓采光顶",
+      "mesh_objects": 3,
+      "blend": "art/blender/middle_sports/p10776.blend",
+      "glb": "assets/blender_campus/middle_sports/p10776.glb",
+      "reference_status": "roof_silhouette_interpreted_back_facades_and_interior_unverified"
+    },
+    {
+      "id": "p10778",
+      "label": "中区北侧体育厅 · 锯齿采光屋面",
+      "mesh_objects": 2,
+      "blend": "art/blender/middle_sports/p10778.blend",
+      "glb": "assets/blender_campus/middle_sports/p10778.glb",
+      "reference_status": "roof_silhouette_interpreted_back_facades_and_interior_unverified"
+    }
+  ],
+  "image_textures": 0,
+  "all_mesh_objects": 10,
+  "status": "exported_pending_godot_visual_review",
+  "generated_sources": {
+    "art/blender/middle_sports/p10777.blend": "8dee58a89acd8c74078ce7a42c3b2e10e4295501b8d1ceccd80bcfa7f0a09973",
+    "art/blender/middle_sports/p10776.blend": "3befd0c804eaa23a1807abf54cb521a1d67b0dcee28bcae898df4ff87e37af83",
+    "art/blender/middle_sports/p10778.blend": "6f640bd7a6e8ba2a5bf8da41d3a5d4865548ef7f4f2485cdb51a0907eb08b1fe",
+    "art/blender/middle_sports/middle_sports_group.blend": "68d6f61a7389d58bc3acca957f3dbf017212d6f09b3c6a3f4524586e72f766f4"
+  }
+}

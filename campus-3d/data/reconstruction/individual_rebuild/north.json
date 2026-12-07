@@ -1,0 +1,951 @@
+{
+ "schema_version": 1,
+ "region": "north",
+ "coordinate_space": "overview_1280x760",
+ "source_revision": "b8754a2",
+ "policy": "每栋独特楼体独立场景；只允许已声明的同型住宅/宿舍复用；不做自动挪楼、缩楼或以POI类型补盒子。",
+ "buildings": [
+  {
+   "id": "p10826",
+   "label": "北区综合楼",
+   "wall_color": "#cbc9bc",
+   "parts": [
+    {
+     "floors": 5,
+     "footprint": [
+      [
+       364,
+       572
+      ],
+      [
+       380,
+       545
+      ],
+      [
+       471,
+       570
+      ],
+      [
+       457,
+       596
+      ]
+     ],
+     "window_pitch": 24
+    }
+   ],
+   "asset_kind": "unique",
+   "source_reference": "res://assets/reconstruction/references/full_north/official_zoom2.png",
+   "geometry_revision": "b8754a2",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "p10780",
+   "label": "北区融合楼",
+   "wall_color": "#cbbb94",
+   "parts": [
+    {
+     "floors": 3,
+     "roof_color": "#5b6968",
+     "roof_type": "gable",
+     "footprint": [
+      [
+       415,
+       501
+      ],
+      [
+       437,
+       470
+      ],
+      [
+       576,
+       507
+      ],
+      [
+       553,
+       540
+      ]
+     ]
+    }
+   ],
+   "asset_kind": "unique",
+   "source_reference": "res://assets/reconstruction/references/full_north/official_zoom2.png",
+   "geometry_revision": "b8754a2",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "north_front_brick",
+   "label": "北区南侧红砖楼（外形编号 N01）",
+   "wall_color": "#b97052",
+   "parts": [
+    {
+     "floors": 6,
+     "footprint": [
+      [
+       179,
+       542
+      ],
+      [
+       198,
+       520
+      ],
+      [
+       339,
+       553
+      ],
+      [
+       323,
+       580
+      ]
+     ]
+    }
+   ],
+   "asset_kind": "unique",
+   "source_reference": "res://assets/reconstruction/references/full_north/official_zoom2.png",
+   "geometry_revision": "b8754a2",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "north_center_twin",
+   "label": "北区中央双排楼（外形编号 N02）",
+   "wall_color": "#c4c9bb",
+   "parts": [
+    {
+     "floors": 7,
+     "footprint": [
+      [
+       453,
+       451
+      ],
+      [
+       470,
+       427
+      ],
+      [
+       617,
+       463
+      ],
+      [
+       600,
+       488
+      ]
+     ]
+    },
+    {
+     "floors": 7,
+     "footprint": [
+      [
+       476,
+       408
+      ],
+      [
+       488,
+       387
+      ],
+      [
+       634,
+       420
+      ],
+      [
+       623,
+       444
+      ]
+     ]
+    }
+   ],
+   "asset_kind": "unique",
+   "source_reference": "res://assets/reconstruction/references/full_north/official_zoom2.png",
+   "geometry_revision": "b8754a2",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "north_north_slab",
+   "label": "北区北排住宅 N03（名称待核对）",
+   "status": "manual_reference_trace",
+   "parts": [
+    {
+     "footprint": [
+      [
+       699,
+       194
+      ],
+      [
+       714,
+       170
+      ],
+      [
+       830,
+       199
+      ],
+      [
+       816,
+       226
+      ]
+     ],
+     "floors": 9,
+     "wall_color": "#b88583",
+     "roof_color": "#cbd2c5",
+     "facade_style": "balcony",
+     "window_pitch": 24,
+     "roof_type": "gable"
+    },
+    {
+     "footprint": [
+      [
+       764,
+       213
+      ],
+      [
+       769,
+       203
+      ],
+      [
+       784,
+       207
+      ],
+      [
+       780,
+       219
+      ]
+     ],
+     "floors": 9,
+     "wall_color": "#b88583",
+     "roof_color": "#cbd2c5",
+     "windows": 1,
+     "roof_type": "hip",
+     "facade_style": "balcony"
+    }
+   ],
+   "asset_kind": "dormitory",
+   "source_reference": "res://assets/reconstruction/references/full_north/official_zoom2.png",
+   "geometry_revision": "b8754a2",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "north_north_slab02",
+   "label": "北区北排住宅 N04（同型）",
+   "clone_of": "north_north_slab",
+   "offset": [
+    -88,
+    42
+   ],
+   "asset_kind": "dormitory",
+   "reuse_kind": "dormitory",
+   "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+   "source_reference": "res://assets/reconstruction/references/full_north/official_zoom2.png",
+   "geometry_revision": "b8754a2",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "north_cream_slab",
+   "label": "北区中央北侧米色楼 N05（名称待核对）",
+   "status": "manual_reference_trace",
+   "parts": [
+    {
+     "footprint": [
+      [
+       596,
+       280
+      ],
+      [
+       609,
+       258
+      ],
+      [
+       719,
+       286
+      ],
+      [
+       706,
+       310
+      ]
+     ],
+     "floors": 8,
+     "wall_color": "#cfc8a2",
+     "roof_color": "#c7cbb5",
+     "window_pitch": 24,
+     "roof_feature": "vents"
+    }
+   ],
+   "asset_kind": "dormitory",
+   "source_reference": "res://assets/reconstruction/references/full_north/official_zoom2.png",
+   "geometry_revision": "b8754a2",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "north_cream_slab02",
+   "label": "北区中央米色楼 N06（同型）",
+   "clone_of": "north_cream_slab",
+   "offset": [
+    -26,
+    47
+   ],
+   "asset_kind": "dormitory",
+   "reuse_kind": "dormitory",
+   "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+   "source_reference": "res://assets/reconstruction/references/full_north/official_zoom2.png",
+   "geometry_revision": "b8754a2",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "north_east_tower",
+   "label": "北区东北米色高楼 N07（名称待核对）",
+   "status": "manual_reference_trace",
+   "parts": [
+    {
+     "footprint": [
+      [
+       787,
+       281
+      ],
+      [
+       800,
+       264
+      ],
+      [
+       837,
+       275
+      ],
+      [
+       823,
+       296
+      ]
+     ],
+     "floors": 12,
+     "wall_color": "#d1cba5",
+     "roof_color": "#d8d7bb",
+     "windows": 4,
+     "roof_feature": "vents"
+    },
+    {
+     "footprint": [
+      [
+       829,
+       285
+      ],
+      [
+       844,
+       266
+      ],
+      [
+       861,
+       271
+      ],
+      [
+       846,
+       292
+      ]
+     ],
+     "floors": 11,
+     "wall_color": "#d1cba5",
+     "roof_color": "#d8d7bb",
+     "windows": 2,
+     "roof_feature": "vents"
+    }
+   ],
+   "asset_kind": "dormitory",
+   "source_reference": "res://assets/reconstruction/references/full_north/official_zoom2.png",
+   "geometry_revision": "b8754a2",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "north_east_tower02",
+   "label": "北区东北米色高楼 N08（同型）",
+   "clone_of": "north_east_tower",
+   "offset": [
+    66,
+    5
+   ],
+   "asset_kind": "dormitory",
+   "reuse_kind": "dormitory",
+   "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+   "source_reference": "res://assets/reconstruction/references/full_north/official_zoom2.png",
+   "geometry_revision": "b8754a2",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "north_east_tower03",
+   "label": "北区东侧米色高楼 N09（名称待核对）",
+   "status": "manual_reference_trace",
+   "parts": [
+    {
+     "footprint": [
+      [
+       742,
+       322
+      ],
+      [
+       757,
+       303
+      ],
+      [
+       794,
+       315
+      ],
+      [
+       782,
+       338
+      ]
+     ],
+     "floors": 11,
+     "wall_color": "#d3ccab",
+     "roof_color": "#d9d9bd",
+     "windows": 4,
+     "roof_feature": "vents"
+    }
+   ],
+   "asset_kind": "dormitory",
+   "source_reference": "res://assets/reconstruction/references/full_north/official_zoom2.png",
+   "geometry_revision": "b8754a2",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "north_east_tower04",
+   "label": "北区东侧米色高楼 N10（同型）",
+   "clone_of": "north_east_tower03",
+   "offset": [
+    61,
+    6
+   ],
+   "asset_kind": "dormitory",
+   "reuse_kind": "dormitory",
+   "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+   "source_reference": "res://assets/reconstruction/references/full_north/official_zoom2.png",
+   "geometry_revision": "b8754a2",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "north_east_tower05",
+   "label": "北区东侧米色高楼 N11（同型）",
+   "clone_of": "north_east_tower03",
+   "offset": [
+    -40,
+    62
+   ],
+   "asset_kind": "dormitory",
+   "reuse_kind": "dormitory",
+   "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+   "source_reference": "res://assets/reconstruction/references/full_north/official_zoom2.png",
+   "geometry_revision": "b8754a2",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "north_east_white",
+   "label": "北区东侧浅灰楼 N12（名称待核对）",
+   "status": "manual_reference_trace",
+   "parts": [
+    {
+     "footprint": [
+      [
+       810,
+       396
+      ],
+      [
+       824,
+       372
+      ],
+      [
+       868,
+       392
+      ],
+      [
+       855,
+       417
+      ]
+     ],
+     "floors": 12,
+     "wall_color": "#cad7d4",
+     "roof_color": "#cbd8d0",
+     "facade_style": "balcony",
+     "window_pitch": 23,
+     "roof_feature": "vents"
+    },
+    {
+     "footprint": [
+      [
+       853,
+       412
+      ],
+      [
+       866,
+       392
+      ],
+      [
+       893,
+       412
+      ],
+      [
+       880,
+       436
+      ]
+     ],
+     "floors": 11,
+     "wall_color": "#cad7d4",
+     "roof_color": "#cbd8d0",
+     "facade_style": "balcony",
+     "windows": 3,
+     "roof_feature": "vents"
+    }
+   ],
+   "asset_kind": "dormitory",
+   "source_reference": "res://assets/reconstruction/references/full_north/official_zoom2.png",
+   "geometry_revision": "b8754a2",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "north_east_white02",
+   "label": "北区东侧浅灰楼 N13（同型）",
+   "clone_of": "north_east_white",
+   "offset": [
+    -61,
+    32
+   ],
+   "asset_kind": "dormitory",
+   "reuse_kind": "dormitory",
+   "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+   "source_reference": "res://assets/reconstruction/references/full_north/official_zoom2.png",
+   "geometry_revision": "b8754a2",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "north_southeast_small",
+   "label": "北区东南白色独立楼 N14（名称待核对）",
+   "status": "manual_reference_trace",
+   "parts": [
+    {
+     "footprint": [
+      [
+       682,
+       503
+      ],
+      [
+       697,
+       483
+      ],
+      [
+       742,
+       497
+      ],
+      [
+       728,
+       522
+      ]
+     ],
+     "floors": 8,
+     "wall_color": "#d0d9cf",
+     "roof_color": "#c5d0c9",
+     "windows": 5,
+     "roof_feature": "vents"
+    }
+   ],
+   "asset_kind": "dormitory",
+   "source_reference": "res://assets/reconstruction/references/full_north/official_zoom2.png",
+   "geometry_revision": "b8754a2",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "north_southeast_small02",
+   "label": "北区东南白色独立楼 N15（同型）",
+   "clone_of": "north_southeast_small",
+   "offset": [
+    -55,
+    1
+   ],
+   "asset_kind": "dormitory",
+   "reuse_kind": "dormitory",
+   "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+   "source_reference": "res://assets/reconstruction/references/full_north/official_zoom2.png",
+   "geometry_revision": "b8754a2",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "north_southeast_small03",
+   "label": "北区东南白色独立楼 N16（同型）",
+   "clone_of": "north_southeast_small",
+   "offset": [
+    -84,
+    41
+   ],
+   "asset_kind": "dormitory",
+   "reuse_kind": "dormitory",
+   "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+   "source_reference": "res://assets/reconstruction/references/full_north/official_zoom2.png",
+   "geometry_revision": "b8754a2",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "north_west_small01",
+   "label": "北区西侧低层楼 N17（名称待核对）",
+   "status": "manual_reference_trace",
+   "parts": [
+    {
+     "footprint": [
+      [
+       198,
+       423
+      ],
+      [
+       210,
+       405
+      ],
+      [
+       248,
+       415
+      ],
+      [
+       237,
+       435
+      ]
+     ],
+     "floors": 4,
+     "wall_color": "#c9bba1",
+     "roof_color": "#d0d2bb",
+     "windows": 4,
+     "roof_feature": "vents"
+    }
+   ],
+   "asset_kind": "unique",
+   "source_reference": "res://assets/reconstruction/references/full_north/official_zoom2.png",
+   "geometry_revision": "b8754a2",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "north_west_small02",
+   "label": "北区西侧独立楼 N18（名称待核对）",
+   "status": "manual_reference_trace",
+   "parts": [
+    {
+     "footprint": [
+      [
+       175,
+       477
+      ],
+      [
+       188,
+       458
+      ],
+      [
+       269,
+       478
+      ],
+      [
+       255,
+       500
+      ]
+     ],
+     "floors": 5,
+     "wall_color": "#c6b596",
+     "roof_color": "#ccd1bd",
+     "window_pitch": 24,
+     "roof_feature": "vents"
+    }
+   ],
+   "asset_kind": "unique",
+   "source_reference": "res://assets/reconstruction/references/full_north/official_zoom2.png",
+   "geometry_revision": "b8754a2",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "north_west_small03",
+   "label": "北区西侧独立楼 N19（名称待核对）",
+   "status": "manual_reference_trace",
+   "parts": [
+    {
+     "footprint": [
+      [
+       282,
+       496
+      ],
+      [
+       295,
+       477
+      ],
+      [
+       370,
+       497
+      ],
+      [
+       357,
+       520
+      ]
+     ],
+     "floors": 4,
+     "wall_color": "#c8bc9c",
+     "roof_color": "#cbd1bb",
+     "window_pitch": 24,
+     "roof_feature": "vents"
+    }
+   ],
+   "asset_kind": "unique",
+   "source_reference": "res://assets/reconstruction/references/full_north/official_zoom2.png",
+   "geometry_revision": "b8754a2",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "north_service01",
+   "label": "北区中央低层服务楼 N20（名称待核对）",
+   "status": "manual_reference_trace",
+   "parts": [
+    {
+     "footprint": [
+      [
+       678,
+       429
+      ],
+      [
+       690,
+       410
+      ],
+      [
+       738,
+       424
+      ],
+      [
+       726,
+       445
+      ]
+     ],
+     "floors": 2,
+     "wall_color": "#c6bea3",
+     "roof_color": "#b0ba9f",
+     "windows": 6
+    },
+    {
+     "footprint": [
+      [
+       715,
+       447
+      ],
+      [
+       730,
+       426
+      ],
+      [
+       780,
+       441
+      ],
+      [
+       766,
+       464
+      ]
+     ],
+     "floors": 3,
+     "wall_color": "#c6bea3",
+     "roof_color": "#b9c3ad",
+     "window_pitch": 24
+    }
+   ],
+   "asset_kind": "unique",
+   "source_reference": "res://assets/reconstruction/references/full_north/official_zoom2.png",
+   "geometry_revision": "b8754a2",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "north_west_warehouse",
+   "label": "北区西侧蓝顶库房（名称待核对）",
+   "status": "manual_reference_trace",
+   "parts": [
+    {
+     "footprint": [
+      [
+       282,
+       404
+      ],
+      [
+       301,
+       376
+      ],
+      [
+       333,
+       387
+      ],
+      [
+       314,
+       415
+      ]
+     ],
+     "floors": 2,
+     "wall_color": "#bfc3ac",
+     "roof_color": "#4d8391",
+     "roof_type": "gable",
+     "windows": 3
+    }
+   ],
+   "asset_kind": "unique",
+   "source_reference": "res://assets/reconstruction/references/full_north/official_zoom2.png",
+   "geometry_revision": "b8754a2",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "north_inner_lowhall",
+   "label": "北区内侧低层服务楼",
+   "status": "manual_reference_trace",
+   "parts": [
+    {
+     "footprint": [
+      [
+       389,
+       385
+      ],
+      [
+       403,
+       365
+      ],
+      [
+       448,
+       376
+      ],
+      [
+       435,
+       400
+      ]
+     ],
+     "floors": 3,
+     "wall_color": "#bdc2ab",
+     "roof_color": "#b8c5b5",
+     "windows": 5
+    },
+    {
+     "footprint": [
+      [
+       440,
+       383
+      ],
+      [
+       455,
+       363
+      ],
+      [
+       481,
+       370
+      ],
+      [
+       467,
+       392
+      ]
+     ],
+     "floors": 2,
+     "wall_color": "#bdc2ab",
+     "roof_color": "#4e8998",
+     "windows": 3
+    }
+   ],
+   "asset_kind": "unique",
+   "source_reference": "res://assets/reconstruction/references/full_north/official_zoom2.png",
+   "geometry_revision": "b8754a2",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "north_blue_hall",
+   "label": "北区北侧折线蓝顶附楼",
+   "status": "manual_reference_trace",
+   "parts": [
+    {
+     "footprint": [
+      [
+       466,
+       353
+      ],
+      [
+       478,
+       331
+      ],
+      [
+       519,
+       341
+      ],
+      [
+       509,
+       364
+      ]
+     ],
+     "floors": 2,
+     "wall_color": "#bec5ae",
+     "roof_color": "#44869a",
+     "windows": 5
+    },
+    {
+     "footprint": [
+      [
+       510,
+       362
+      ],
+      [
+       518,
+       344
+      ],
+      [
+       549,
+       352
+      ],
+      [
+       541,
+       372
+      ]
+     ],
+     "floors": 2,
+     "wall_color": "#bec5ae",
+     "roof_color": "#44869a",
+     "windows": 4
+    }
+   ],
+   "asset_kind": "unique",
+   "source_reference": "res://assets/reconstruction/references/full_north/official_zoom2.png",
+   "geometry_revision": "b8754a2",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  }
+ ],
+ "review_notes": [
+  "已恢复参考轮廓；细部立面及全部楼名尚未完成现场核验。",
+  "灰色未绘制建筑与遮挡背立面不从POI猜测补造。"
+ ]
+}

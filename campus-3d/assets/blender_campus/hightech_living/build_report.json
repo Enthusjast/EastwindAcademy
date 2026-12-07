@@ -1,0 +1,119 @@
+{
+  "blender_version": "4.5.14 LTS",
+  "buildings": [
+    {
+      "id": "p18007",
+      "label": "一期食堂",
+      "mesh_objects": 5,
+      "floors": 2,
+      "blend": "art/blender/hightech_living/p18007.blend",
+      "glb": "assets/blender_campus/hightech_living/p18007.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reference_status": "visible_silhouette_traced_hidden_facades_interpreted"
+    },
+    {
+      "id": "p18003",
+      "label": "9-7号学生公寓",
+      "mesh_objects": 5,
+      "floors": 20,
+      "blend": "art/blender/hightech_living/p18003.blend",
+      "glb": "assets/blender_campus/hightech_living/p18003.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reference_status": "visible_silhouette_traced_hidden_facades_interpreted"
+    },
+    {
+      "id": "p18004",
+      "label": "9-8号学生公寓",
+      "mesh_objects": 5,
+      "floors": 20,
+      "blend": "art/blender/hightech_living/p18003.blend",
+      "glb": "assets/blender_campus/hightech_living/p18004.glb",
+      "clone_of": "p18003",
+      "reuse_kind": "dormitory",
+      "reference_status": "visible_silhouette_traced_hidden_facades_interpreted"
+    },
+    {
+      "id": "p18002",
+      "label": "9-6号学生公寓",
+      "mesh_objects": 5,
+      "floors": 16,
+      "blend": "art/blender/hightech_living/p18002.blend",
+      "glb": "assets/blender_campus/hightech_living/p18002.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reference_status": "visible_silhouette_traced_hidden_facades_interpreted"
+    },
+    {
+      "id": "p18001",
+      "label": "9-5号学生公寓",
+      "mesh_objects": 5,
+      "floors": 16,
+      "blend": "art/blender/hightech_living/p18001.blend",
+      "glb": "assets/blender_campus/hightech_living/p18001.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reference_status": "visible_silhouette_traced_hidden_facades_interpreted"
+    },
+    {
+      "id": "p18000",
+      "label": "9-4号学生公寓",
+      "mesh_objects": 5,
+      "floors": 16,
+      "blend": "art/blender/hightech_living/p18000.blend",
+      "glb": "assets/blender_campus/hightech_living/p18000.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reference_status": "visible_silhouette_traced_hidden_facades_interpreted"
+    },
+    {
+      "id": "p18009",
+      "label": "9-3号学生公寓",
+      "mesh_objects": 5,
+      "floors": 12,
+      "blend": "art/blender/hightech_living/p18009.blend",
+      "glb": "assets/blender_campus/hightech_living/p18009.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reference_status": "visible_silhouette_traced_hidden_facades_interpreted"
+    },
+    {
+      "id": "p18008",
+      "label": "9-2号学生公寓",
+      "mesh_objects": 5,
+      "floors": 12,
+      "blend": "art/blender/hightech_living/p18009.blend",
+      "glb": "assets/blender_campus/hightech_living/p18008.glb",
+      "clone_of": "p18009",
+      "reuse_kind": "dormitory",
+      "reference_status": "visible_silhouette_traced_hidden_facades_interpreted"
+    },
+    {
+      "id": "p17999",
+      "label": "9-1号学生公寓",
+      "mesh_objects": 5,
+      "floors": 12,
+      "blend": "art/blender/hightech_living/p18009.blend",
+      "glb": "assets/blender_campus/hightech_living/p17999.glb",
+      "clone_of": "p18009",
+      "reuse_kind": "dormitory",
+      "reference_status": "visible_silhouette_traced_hidden_facades_interpreted"
+    }
+  ],
+  "all_mesh_objects": 71,
+  "unique_buildings": 6,
+  "residential_copies": 3,
+  "image_textures": 0,
+  "generated_sources": {
+    "art/blender/hightech_living/p18007.blend": "19eac1d11169c313446d39ea614a5f1e3354a15d1b44c4d8f3df56673474e7d5",
+    "art/blender/hightech_living/p18003.blend": "f8946a210b166451db19803cf0ac29afecaffeac829ee4aeb68a28583d3c68a4",
+    "art/blender/hightech_living/p18002.blend": "17ab70923dc1d00e06ae6c9609db78a5c731525e40fe5b6a61f96c4310fdb776",
+    "art/blender/hightech_living/p18001.blend": "357ec8c3097e324c60a5634fcb7cba4975a28d71cff20f556bb24e99ec7e76b5",
+    "art/blender/hightech_living/p18000.blend": "369c7ef3c7401cad74531e622d63b6f4eefa1ffef0bce53c0bfb56a339774294",
+    "art/blender/hightech_living/p18009.blend": "97a622222165989d55f1a0d5bb11b17ede74f6b349c24a110a932d6a2b8fe9e9",
+    "art/blender/hightech_living/hightech_living_group.blend": "a6b234dc1a0fc63bd845360129f01029560ca39aeafcb2d7806ed1c77c855f7e"
+  },
+  "authoring": "data\\blender_models\\hightech_living_authored.json",
+  "status": "exported_pending_same_camera_godot_review"
+}

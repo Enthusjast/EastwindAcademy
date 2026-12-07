@@ -1,0 +1,12 @@
+{
+  "schema_version":1,
+  "height_source":18,
+  "pixel_step":0.5,
+  "walk_cycle_distance":36,
+  "run_cycle_distance":48,
+  "acceleration":850,
+  "deceleration":1100,
+  "palette":{"outline":"#354640","hair":"#51463a","skin":"#dbb288","jacket":"#d0c6a5","jacket_shadow":"#a39d7e","trousers":"#526653","shoes":"#3b4944","backpack":"#a76f4c","highlight":"#e8ddbb"},
+  "notice":"Native articulated pixel character. Feet are at y=0, height18 source units. Optional hand-drawn overworld sheets can replace it without changing movement/collision or scale.",
+  "custom_sheet":{"path":"","columns":6,"rows":8,"frame_height":32,"frame_width":24,"foot_y":31,"directions":["down","down_right","right","up_right","up","up_left","left","down_left"]}
+}

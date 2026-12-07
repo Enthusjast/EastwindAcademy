@@ -1,0 +1,28 @@
+{
+  "image_textures": 0,
+  "all_mesh_objects": 70,
+  "generated_sources": {
+    "art/blender/middle_campus/middle_landscape.blend": "934c2998590c52415991fe7cfc2b50ebcc95b380d42d3b8df8f61d12e039cd5e"
+  },
+  "campus_building_instances": 14,
+  "campus_unique_buildings": 11,
+  "assembled_assets": [
+    "assets/blender_campus/middle_campus/middle_landscape.glb",
+    "assets/blender_campus/middle_academic/p10756.glb",
+    "assets/blender_campus/middle_academic/middle_north_hall.glb",
+    "assets/blender_campus/middle_academic/middle_red_slab_01.glb",
+    "assets/blender_campus/middle_academic/middle_red_slab_02.glb",
+    "assets/blender_campus/middle_academic/middle_red_slab_03.glb",
+    "assets/blender_campus/middle_academic/middle_red_slab_04.glb",
+    "assets/blender_campus/middle_academic/middle_red_slab_05.glb",
+    "assets/blender_campus/middle_academic/middle_red_slab_06.glb",
+    "assets/blender_campus/middle_academic/middle_white_court.glb",
+    "assets/blender_campus/middle_academic/middle_south_office.glb",
+    "assets/blender_campus/middle_academic/middle_east_pavilion.glb",
+    "assets/blender_campus/middle_sports/p10777.glb",
+    "assets/blender_campus/middle_sports/p10776.glb",
+    "assets/blender_campus/middle_sports/p10778.glb"
+  ],
+  "trees": 67,
+  "status": "pending_visual_and_runtime_review"
+}

@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "inspiration": "Warm rural pixel-art language inspired by Stardew Valley; original campus geometry and art, no copied game assets",
+  "rendering": "live_orthographic_3d_low_resolution_nearest",
+  "viewport": [
+    640,
+    400
+  ],
+  "display": [
+    1280,
+    800
+  ],
+  "camera_position": [
+    90,
+    260,
+    250
+  ],
+  "overview_focus": [
+    11.306539535522461,
+    0,
+    4.993590831756592
+  ],
+  "overview_size": 465.23123640439303,
+  "walking_size": 28,
+  "character_height": 1.7,
+  "door_height": 2.4,
+  "building_floor_height": 3.2,
+  "sun_energy": 0.42,
+  "ambient_energy": 0.32,
+  "tone_steps": 14,
+  "status": "Independent building inventory assembled; reference-based model review",
+  "camera_distance": 1100,
+  "camera_far": 2400
+}

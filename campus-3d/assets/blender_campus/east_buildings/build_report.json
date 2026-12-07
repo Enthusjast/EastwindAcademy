@@ -1,0 +1,1470 @@
+{
+  "blender_version": "4.5.14 LTS",
+  "buildings": [
+    {
+      "id": "p10620",
+      "label": "第一教学楼 D201",
+      "blend": "art/blender/east_buildings/p10620.blend",
+      "glb": "assets/blender_campus/east_buildings/p10620.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 22,
+      "parts": 7,
+      "features": [
+        "复用已验收一教七分件原生网格",
+        "地面平面仿射配准",
+        "竖向层高保持3.2"
+      ]
+    },
+    {
+      "id": "p10621",
+      "label": "专家楼",
+      "blend": "art/blender/east_buildings/p10621.blend",
+      "glb": "assets/blender_campus/east_buildings/p10621.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 12,
+      "parts": 3,
+      "features": [
+        "分体橙色专家楼",
+        "灰色坡屋顶",
+        "中部玻璃入口"
+      ]
+    },
+    {
+      "id": "p10622",
+      "label": "教学行政楼",
+      "blend": "art/blender/east_buildings/p10622.blend",
+      "glb": "assets/blender_campus/east_buildings/p10622.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 9,
+      "parts": 2,
+      "features": [
+        "橙灰双色高层",
+        "白色顶部框带",
+        "底层门厅与侧裙房"
+      ]
+    },
+    {
+      "id": "p10623",
+      "label": "管理科学教学科研楼",
+      "blend": "art/blender/east_buildings/p10623.blend",
+      "glb": "assets/blender_campus/east_buildings/p10623.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 9,
+      "parts": 2,
+      "features": [
+        "科研双塔中的灰橙分区塔楼",
+        "顶层白色窗带"
+      ]
+    },
+    {
+      "id": "p10624",
+      "label": "第五教学楼",
+      "blend": "art/blender/east_buildings/p10624.blend",
+      "glb": "assets/blender_campus/east_buildings/p10624.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 16,
+      "parts": 4,
+      "features": [
+        "三段独立灰坡屋顶",
+        "白蓝横向窗带",
+        "连接低翼"
+      ]
+    },
+    {
+      "id": "p10625",
+      "label": "东区科研楼",
+      "blend": "art/blender/east_buildings/p10625.blend",
+      "glb": "assets/blender_campus/east_buildings/p10625.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 13,
+      "parts": 3,
+      "features": [
+        "灰白横带科研楼",
+        "竖向玻璃楼梯",
+        "低高翼连接"
+      ]
+    },
+    {
+      "id": "p10626",
+      "label": "所系结合专家公寓2",
+      "blend": "art/blender/east_buildings/p10626.blend",
+      "glb": "assets/blender_campus/east_buildings/p10626.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 8,
+      "parts": 2,
+      "features": [
+        "橙色长窗带公寓",
+        "白色竖向柱",
+        "真实分段灰坡顶"
+      ]
+    },
+    {
+      "id": "p10627",
+      "label": "所系结合专家公寓1",
+      "blend": "art/blender/east_buildings/p10626.blend",
+      "glb": "assets/blender_campus/east_buildings/p10627.glb",
+      "clone_of": "p10626",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+      "mesh_objects": 8,
+      "parts": 2,
+      "features": []
+    },
+    {
+      "id": "p10630",
+      "label": "第二教学楼 D205",
+      "blend": "art/blender/east_buildings/p10630.blend",
+      "glb": "assets/blender_campus/east_buildings/p10630.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 12,
+      "parts": 3,
+      "features": [
+        "教二白橙主立面",
+        "中心白钢架屋顶亭",
+        "橙色端厅"
+      ]
+    },
+    {
+      "id": "p10631",
+      "label": "少年班学院 D204",
+      "blend": "art/blender/east_buildings/p10631.blend",
+      "glb": "assets/blender_campus/east_buildings/p10631.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 5,
+      "parts": 1,
+      "features": [
+        "少年班白色凹窗格",
+        "橙色端墙",
+        "平屋顶"
+      ]
+    },
+    {
+      "id": "p10632",
+      "label": "水上报告厅 D203",
+      "blend": "art/blender/east_buildings/p10632.blend",
+      "glb": "assets/blender_campus/east_buildings/p10632.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 5,
+      "parts": 1,
+      "features": [
+        "水上低厅",
+        "浅灰平缓屋面",
+        "真实白色钢架"
+      ]
+    },
+    {
+      "id": "p16877",
+      "label": "教二楼南侧附楼",
+      "blend": "art/blender/east_buildings/p16877.blend",
+      "glb": "assets/blender_campus/east_buildings/p16877.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 4,
+      "parts": 1,
+      "features": [
+        "教二南侧折线附楼",
+        "橙色低入口端墙",
+        "玻璃门厅"
+      ]
+    },
+    {
+      "id": "p10662",
+      "label": "东区图书馆与办公楼组团",
+      "blend": "art/blender/east_buildings/p10662.blend",
+      "glb": "assets/blender_campus/east_buildings/p10662.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 26,
+      "parts": 6,
+      "features": [
+        "橙色图书馆组团",
+        "前侧两座大窗格厅",
+        "中部门厅与独立翼"
+      ]
+    },
+    {
+      "id": "p17946",
+      "label": "行政楼 D218",
+      "blend": "art/blender/east_buildings/p17946.blend",
+      "glb": "assets/blender_campus/east_buildings/p17946.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 9,
+      "parts": 2,
+      "features": [
+        "红瓦行政长楼",
+        "中央白色立柱门廊",
+        "三角山墙"
+      ]
+    },
+    {
+      "id": "p17947",
+      "label": "校史馆 D219",
+      "blend": "art/blender/east_buildings/p17947.blend",
+      "glb": "assets/blender_campus/east_buildings/p17947.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 9,
+      "parts": 2,
+      "features": [
+        "红瓦校史馆",
+        "中央凸厅",
+        "传统白色窗框"
+      ]
+    },
+    {
+      "id": "p10633",
+      "label": "东区食堂 D208",
+      "blend": "art/blender/east_buildings/p10633.blend",
+      "glb": "assets/blender_campus/east_buildings/p10633.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 8,
+      "parts": 2,
+      "features": [
+        "浅灰平顶食堂",
+        "橙色入口厅",
+        "蓝色雨棚与屋顶设备"
+      ]
+    },
+    {
+      "id": "p10636",
+      "label": "师生活动中心 D211",
+      "blend": "art/blender/east_buildings/p10636.blend",
+      "glb": "assets/blender_campus/east_buildings/p10636.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 13,
+      "parts": 3,
+      "features": [
+        "活动中心错层体量",
+        "蓝色露台连廊",
+        "集中屋顶设备"
+      ]
+    },
+    {
+      "id": "p10637",
+      "label": "服务楼 D213",
+      "blend": "art/blender/east_buildings/p10637.blend",
+      "glb": "assets/blender_campus/east_buildings/p10637.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 4,
+      "parts": 1,
+      "features": [
+        "狭长低层服务楼",
+        "白框小窗",
+        "低坡浅灰屋顶"
+      ]
+    },
+    {
+      "id": "p10638",
+      "label": "档案馆 D214",
+      "blend": "art/blender/east_buildings/p10638.blend",
+      "glb": "assets/blender_campus/east_buildings/p10638.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 4,
+      "parts": 1,
+      "features": [
+        "档案馆黑色横窗带",
+        "白色横梁和侧端窗"
+      ]
+    },
+    {
+      "id": "p10667",
+      "label": "物质科学教研 A 楼",
+      "blend": "art/blender/east_buildings/p10667.blend",
+      "glb": "assets/blender_campus/east_buildings/p10667.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 10,
+      "parts": 2,
+      "features": [
+        "灰色物质A楼",
+        "白色端部几何格栅",
+        "屋顶钢架"
+      ]
+    },
+    {
+      "id": "p10640",
+      "label": "物质科学教研 B 楼",
+      "blend": "art/blender/east_buildings/p10640.blend",
+      "glb": "assets/blender_campus/east_buildings/p10640.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 10,
+      "parts": 2,
+      "features": [
+        "独立B塔和低核心",
+        "白格栅与灰色竖窗",
+        "屋顶框架"
+      ]
+    },
+    {
+      "id": "p17948",
+      "label": "物质科学教研 C 楼",
+      "blend": "art/blender/east_buildings/p17948.blend",
+      "glb": "assets/blender_campus/east_buildings/p17948.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 10,
+      "parts": 2,
+      "features": [
+        "最高C塔",
+        "深灰幕墙与白格栅",
+        "屋顶连排框架"
+      ]
+    },
+    {
+      "id": "p10652",
+      "label": "基础科学教学实验中心（18层大楼）",
+      "blend": "art/blender/east_buildings/p10652.blend",
+      "glb": "assets/blender_campus/east_buildings/p10652.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 9,
+      "parts": 4,
+      "features": [
+        "基础实验高楼密集灰窗",
+        "顶层阶梯设备房",
+        "白色雷达球与低裙房"
+      ]
+    },
+    {
+      "id": "p10651",
+      "label": "新数学楼 D224",
+      "blend": "art/blender/east_buildings/p10651.blend",
+      "glb": "assets/blender_campus/east_buildings/p10651.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 5,
+      "parts": 1,
+      "features": [
+        "新数学楼窄条高窗",
+        "浅色顶部设备层"
+      ]
+    },
+    {
+      "id": "p17949",
+      "label": "地球和空间科学前沿研究中心",
+      "blend": "art/blender/east_buildings/p17949.blend",
+      "glb": "assets/blender_campus/east_buildings/p17949.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 14,
+      "parts": 3,
+      "features": [
+        "地空蓝色玻璃主塔",
+        "橙色低裙房",
+        "屋顶白色球天线"
+      ]
+    },
+    {
+      "id": "p10649",
+      "label": "大礼堂 D331",
+      "blend": "art/blender/east_buildings/p10649.blend",
+      "glb": "assets/blender_campus/east_buildings/p10649.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 4,
+      "parts": 1,
+      "features": [
+        "大礼堂大跨度低屋顶",
+        "侧向折线端厅",
+        "底层成排入口"
+      ]
+    },
+    {
+      "id": "p10643",
+      "label": "单分子实验楼 D232",
+      "blend": "art/blender/east_buildings/p10643.blend",
+      "glb": "assets/blender_campus/east_buildings/p10643.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 8,
+      "parts": 2,
+      "features": [
+        "单分子实验白色长楼",
+        "蓝灰窗格",
+        "低连接翼"
+      ]
+    },
+    {
+      "id": "p10642",
+      "label": "计算小楼 D233",
+      "blend": "art/blender/east_buildings/p10642.blend",
+      "glb": "assets/blender_campus/east_buildings/p10642.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 4,
+      "parts": 1,
+      "features": [
+        "计算小楼方窗",
+        "浅灰平顶"
+      ]
+    },
+    {
+      "id": "p10644",
+      "label": "近代物理楼 D234",
+      "blend": "art/blender/east_buildings/p10644.blend",
+      "glb": "assets/blender_campus/east_buildings/p10644.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 9,
+      "parts": 4,
+      "features": [
+        "近代物理白色长楼",
+        "端部蓝玻璃楼梯",
+        "屋顶成排通风井"
+      ]
+    },
+    {
+      "id": "p10645",
+      "label": "化学实验楼 D347",
+      "blend": "art/blender/east_buildings/p10645.blend",
+      "glb": "assets/blender_campus/east_buildings/p10645.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 4,
+      "parts": 1,
+      "features": [
+        "化学实验楼石色外墙",
+        "大方窗"
+      ]
+    },
+    {
+      "id": "p10646",
+      "label": "材料楼 D345",
+      "blend": "art/blender/east_buildings/p10646.blend",
+      "glb": "assets/blender_campus/east_buildings/p10646.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 5,
+      "parts": 1,
+      "features": [
+        "材料小楼",
+        "平屋顶与白色竖向楼梯"
+      ]
+    },
+    {
+      "id": "p10648",
+      "label": "环境与资源楼",
+      "blend": "art/blender/east_buildings/p10648.blend",
+      "glb": "assets/blender_campus/east_buildings/p10648.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 14,
+      "parts": 3,
+      "features": [
+        "环境资源三段灰色楼",
+        "真实高低转折",
+        "栏杆设备与竖向白端墙"
+      ]
+    },
+    {
+      "id": "p11862",
+      "label": "化材院行政楼 D336",
+      "blend": "art/blender/east_buildings/p11862.blend",
+      "glb": "assets/blender_campus/east_buildings/p11862.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 8,
+      "parts": 2,
+      "features": [
+        "化材行政独立双翼",
+        "屋顶白框护栏"
+      ]
+    },
+    {
+      "id": "p11867",
+      "label": "校医院门诊楼",
+      "blend": "art/blender/east_buildings/p11867.blend",
+      "glb": "assets/blender_campus/east_buildings/p11867.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 10,
+      "parts": 2,
+      "features": [
+        "校医院白色玻璃门诊",
+        "屋顶天窗和格栅"
+      ]
+    },
+    {
+      "id": "p10664",
+      "label": "国际学院 D325",
+      "blend": "art/blender/east_buildings/p10664.blend",
+      "glb": "assets/blender_campus/east_buildings/p10664.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 9,
+      "parts": 2,
+      "features": [
+        "国际学院橙色端框",
+        "深色横窗带",
+        "开放屋顶庭院"
+      ]
+    },
+    {
+      "id": "p10660",
+      "label": "学生服务中心",
+      "blend": "art/blender/east_buildings/p10660.blend",
+      "glb": "assets/blender_campus/east_buildings/p10660.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 9,
+      "parts": 2,
+      "features": [
+        "学生服务中心水平窄窗",
+        "独立侧厅和高楼梯"
+      ]
+    },
+    {
+      "id": "p17945",
+      "label": "机械厂平房 D357",
+      "blend": "art/blender/east_buildings/p17945.blend",
+      "glb": "assets/blender_campus/east_buildings/p17945.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 8,
+      "parts": 2,
+      "features": [
+        "机械工房双长翼",
+        "竖向橙色窗间柱",
+        "灰色平屋顶"
+      ]
+    },
+    {
+      "id": "east_visual_west_lab",
+      "label": "西侧橙墙实验楼（外形 E36，名称待复核）",
+      "blend": "art/blender/east_buildings/east_visual_west_lab.blend",
+      "glb": "assets/blender_campus/east_buildings/east_visual_west_lab.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 10,
+      "parts": 2,
+      "features": [
+        "西侧橙墙实验楼",
+        "多重设备房和烟囱"
+      ]
+    },
+    {
+      "id": "p10657",
+      "label": "学生公寓320",
+      "blend": "art/blender/east_buildings/p10657.blend",
+      "glb": "assets/blender_campus/east_buildings/p10657.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 4,
+      "parts": 1,
+      "features": [
+        "长条六层公寓原型",
+        "双向成排窗格",
+        "低矮浅灰屋顶"
+      ]
+    },
+    {
+      "id": "p10656",
+      "label": "学生公寓321",
+      "blend": "art/blender/east_buildings/p10657.blend",
+      "glb": "assets/blender_campus/east_buildings/p10656.glb",
+      "clone_of": "p10657",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+      "mesh_objects": 4,
+      "parts": 1,
+      "features": []
+    },
+    {
+      "id": "p10655",
+      "label": "学生公寓322",
+      "blend": "art/blender/east_buildings/p10657.blend",
+      "glb": "assets/blender_campus/east_buildings/p10655.glb",
+      "clone_of": "p10657",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+      "mesh_objects": 4,
+      "parts": 1,
+      "features": []
+    },
+    {
+      "id": "p10654",
+      "label": "学生公寓323",
+      "blend": "art/blender/east_buildings/p10657.blend",
+      "glb": "assets/blender_campus/east_buildings/p10654.glb",
+      "clone_of": "p10657",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+      "mesh_objects": 4,
+      "parts": 1,
+      "features": []
+    },
+    {
+      "id": "p10666",
+      "label": "学生公寓229",
+      "blend": "art/blender/east_buildings/p10666.blend",
+      "glb": "assets/blender_campus/east_buildings/p10666.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 4,
+      "parts": 1,
+      "features": [
+        "砖色229住宅原型",
+        "浅色底层",
+        "灰色平顶"
+      ]
+    },
+    {
+      "id": "p10665",
+      "label": "学生公寓230",
+      "blend": "art/blender/east_buildings/p10666.blend",
+      "glb": "assets/blender_campus/east_buildings/p10665.glb",
+      "clone_of": "p10666",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+      "mesh_objects": 4,
+      "parts": 1,
+      "features": []
+    },
+    {
+      "id": "p10670",
+      "label": "学生公寓221",
+      "blend": "art/blender/east_buildings/p10670.blend",
+      "glb": "assets/blender_campus/east_buildings/p10670.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 5,
+      "parts": 1,
+      "features": [
+        "221砖色公寓",
+        "中部白色楼梯间与凸机房"
+      ]
+    },
+    {
+      "id": "p10672",
+      "label": "学生公寓366",
+      "blend": "art/blender/east_buildings/p10672.blend",
+      "glb": "assets/blender_campus/east_buildings/p10672.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 5,
+      "parts": 1,
+      "features": [
+        "366白灰宿舍原型",
+        "两端楼梯机房",
+        "浅色窗框"
+      ]
+    },
+    {
+      "id": "p10671",
+      "label": "学生公寓367",
+      "blend": "art/blender/east_buildings/p10672.blend",
+      "glb": "assets/blender_campus/east_buildings/p10671.glb",
+      "clone_of": "p10672",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+      "mesh_objects": 5,
+      "parts": 1,
+      "features": []
+    },
+    {
+      "id": "p10678",
+      "label": "7号楼",
+      "blend": "art/blender/east_buildings/p10678.blend",
+      "glb": "assets/blender_campus/east_buildings/p10678.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 4,
+      "parts": 1,
+      "features": [
+        "7号住宅原型",
+        "深色阳台凹槽",
+        "实心侧墙"
+      ]
+    },
+    {
+      "id": "p10679",
+      "label": "15号楼",
+      "blend": "art/blender/east_buildings/p10678.blend",
+      "glb": "assets/blender_campus/east_buildings/p10679.glb",
+      "clone_of": "p10678",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+      "mesh_objects": 4,
+      "parts": 1,
+      "features": []
+    },
+    {
+      "id": "p10680",
+      "label": "8号楼",
+      "blend": "art/blender/east_buildings/p10678.blend",
+      "glb": "assets/blender_campus/east_buildings/p10680.glb",
+      "clone_of": "p10678",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+      "mesh_objects": 4,
+      "parts": 1,
+      "features": []
+    },
+    {
+      "id": "p10682",
+      "label": "17号楼",
+      "blend": "art/blender/east_buildings/p10682.blend",
+      "glb": "assets/blender_campus/east_buildings/p10682.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 4,
+      "parts": 1,
+      "features": [
+        "17号独立住宅",
+        "中间双排玻璃阳台",
+        "两端浅墙"
+      ]
+    },
+    {
+      "id": "p10683",
+      "label": "12号楼",
+      "blend": "art/blender/east_buildings/p10683.blend",
+      "glb": "assets/blender_campus/east_buildings/p10683.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 5,
+      "parts": 1,
+      "features": [
+        "12号粉灰住宅原型",
+        "一排独立楼梯屋面盒",
+        "竖向粉色墙带"
+      ]
+    },
+    {
+      "id": "p10685",
+      "label": "13号楼",
+      "blend": "art/blender/east_buildings/p10683.blend",
+      "glb": "assets/blender_campus/east_buildings/p10685.glb",
+      "clone_of": "p10683",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+      "mesh_objects": 5,
+      "parts": 1,
+      "features": []
+    },
+    {
+      "id": "p10687",
+      "label": "14号楼",
+      "blend": "art/blender/east_buildings/p10683.blend",
+      "glb": "assets/blender_campus/east_buildings/p10687.glb",
+      "clone_of": "p10683",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+      "mesh_objects": 5,
+      "parts": 1,
+      "features": []
+    },
+    {
+      "id": "p10684",
+      "label": "19号楼",
+      "blend": "art/blender/east_buildings/p10684.blend",
+      "glb": "assets/blender_campus/east_buildings/p10684.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 5,
+      "parts": 1,
+      "features": [
+        "19号独立粉灰住宅原型",
+        "楼梯盒与白色阳台"
+      ]
+    },
+    {
+      "id": "p10686",
+      "label": "20号楼",
+      "blend": "art/blender/east_buildings/p10684.blend",
+      "glb": "assets/blender_campus/east_buildings/p10686.glb",
+      "clone_of": "p10684",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+      "mesh_objects": 5,
+      "parts": 1,
+      "features": []
+    },
+    {
+      "id": "p10688",
+      "label": "21号楼",
+      "blend": "art/blender/east_buildings/p10684.blend",
+      "glb": "assets/blender_campus/east_buildings/p10688.glb",
+      "clone_of": "p10684",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+      "mesh_objects": 5,
+      "parts": 1,
+      "features": []
+    },
+    {
+      "id": "p10711",
+      "label": "23号楼",
+      "blend": "art/blender/east_buildings/p10711.blend",
+      "glb": "assets/blender_campus/east_buildings/p10711.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 8,
+      "parts": 2,
+      "features": [
+        "23号住宅独立原型",
+        "白墙深凹阳台",
+        "侧附楼"
+      ]
+    },
+    {
+      "id": "p10710",
+      "label": "24号楼",
+      "blend": "art/blender/east_buildings/p10710.blend",
+      "glb": "assets/blender_campus/east_buildings/p10710.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 5,
+      "parts": 1,
+      "features": [
+        "24号窄住宅原型",
+        "白色楼梯与窗带"
+      ]
+    },
+    {
+      "id": "p10712",
+      "label": "27号楼",
+      "blend": "art/blender/east_buildings/p10711.blend",
+      "glb": "assets/blender_campus/east_buildings/p10712.glb",
+      "clone_of": "p10711",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+      "mesh_objects": 8,
+      "parts": 2,
+      "features": []
+    },
+    {
+      "id": "p10713",
+      "label": "25号楼",
+      "blend": "art/blender/east_buildings/p10710.blend",
+      "glb": "assets/blender_campus/east_buildings/p10713.glb",
+      "clone_of": "p10710",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+      "mesh_objects": 5,
+      "parts": 1,
+      "features": []
+    },
+    {
+      "id": "p10715",
+      "label": "28号楼",
+      "blend": "art/blender/east_buildings/p10711.blend",
+      "glb": "assets/blender_campus/east_buildings/p10715.glb",
+      "clone_of": "p10711",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+      "mesh_objects": 8,
+      "parts": 2,
+      "features": []
+    },
+    {
+      "id": "p10714",
+      "label": "26号楼",
+      "blend": "art/blender/east_buildings/p10710.blend",
+      "glb": "assets/blender_campus/east_buildings/p10714.glb",
+      "clone_of": "p10710",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+      "mesh_objects": 5,
+      "parts": 1,
+      "features": []
+    },
+    {
+      "id": "p10717",
+      "label": "29号楼",
+      "blend": "art/blender/east_buildings/p10711.blend",
+      "glb": "assets/blender_campus/east_buildings/p10717.glb",
+      "clone_of": "p10711",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+      "mesh_objects": 8,
+      "parts": 2,
+      "features": []
+    },
+    {
+      "id": "p10716",
+      "label": "33号楼",
+      "blend": "art/blender/east_buildings/p10710.blend",
+      "glb": "assets/blender_campus/east_buildings/p10716.glb",
+      "clone_of": "p10710",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+      "mesh_objects": 5,
+      "parts": 1,
+      "features": []
+    },
+    {
+      "id": "p10718",
+      "label": "30号楼",
+      "blend": "art/blender/east_buildings/p10718.blend",
+      "glb": "assets/blender_campus/east_buildings/p10718.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 4,
+      "parts": 1,
+      "features": [
+        "30号金褐住宅",
+        "深色坡屋顶",
+        "前侧连续阳台"
+      ]
+    },
+    {
+      "id": "p10719",
+      "label": "34号楼",
+      "blend": "art/blender/east_buildings/p10710.blend",
+      "glb": "assets/blender_campus/east_buildings/p10719.glb",
+      "clone_of": "p10710",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+      "mesh_objects": 5,
+      "parts": 1,
+      "features": []
+    },
+    {
+      "id": "p10835",
+      "label": "老干部活动中心 D40",
+      "blend": "art/blender/east_buildings/p10835.blend",
+      "glb": "assets/blender_campus/east_buildings/p10835.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 4,
+      "parts": 1,
+      "features": [
+        "老干部中心低楼",
+        "浅灰低坡屋顶"
+      ]
+    },
+    {
+      "id": "p10834",
+      "label": "41号楼",
+      "blend": "art/blender/east_buildings/p10834.blend",
+      "glb": "assets/blender_campus/east_buildings/p10834.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 4,
+      "parts": 1,
+      "features": [
+        "41号独立住宅",
+        "中间深阳台",
+        "两端实墙"
+      ]
+    },
+    {
+      "id": "p10690",
+      "label": "42号楼",
+      "blend": "art/blender/east_buildings/p10690.blend",
+      "glb": "assets/blender_campus/east_buildings/p10690.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 4,
+      "parts": 1,
+      "features": [
+        "42号原型折线阳台",
+        "白灰宽楼梯窗",
+        "灰色屋顶"
+      ]
+    },
+    {
+      "id": "p10691",
+      "label": "44号楼",
+      "blend": "art/blender/east_buildings/p10690.blend",
+      "glb": "assets/blender_campus/east_buildings/p10691.glb",
+      "clone_of": "p10690",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+      "mesh_objects": 4,
+      "parts": 1,
+      "features": []
+    },
+    {
+      "id": "p10692",
+      "label": "45号楼",
+      "blend": "art/blender/east_buildings/p10690.blend",
+      "glb": "assets/blender_campus/east_buildings/p10692.glb",
+      "clone_of": "p10690",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+      "mesh_objects": 4,
+      "parts": 1,
+      "features": []
+    },
+    {
+      "id": "p13866",
+      "label": "幼儿园35号楼",
+      "blend": "art/blender/east_buildings/p13866.blend",
+      "glb": "assets/blender_campus/east_buildings/p13866.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 9,
+      "parts": 2,
+      "features": [
+        "35号幼儿园蓝色立面",
+        "蓝色屋顶侧塔",
+        "独立低附翼"
+      ]
+    },
+    {
+      "id": "p13867",
+      "label": "幼儿园36号楼",
+      "blend": "art/blender/east_buildings/p13867.blend",
+      "glb": "assets/blender_campus/east_buildings/p13867.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 4,
+      "parts": 1,
+      "features": [
+        "36号蓝色幼儿园",
+        "粉色窗套"
+      ]
+    },
+    {
+      "id": "p13869",
+      "label": "幼儿园37号楼 · 独立园舍",
+      "blend": "art/blender/east_buildings/p13869.blend",
+      "glb": "assets/blender_campus/east_buildings/p13869.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 4,
+      "parts": 1,
+      "features": [
+        "37号独立灰白园舍",
+        "端部粉色立墙"
+      ]
+    },
+    {
+      "id": "p13870",
+      "label": "幼儿园38号楼",
+      "blend": "art/blender/east_buildings/p13870.blend",
+      "glb": "assets/blender_campus/east_buildings/p13870.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 4,
+      "parts": 1,
+      "features": [
+        "38号独立蓝灰幼儿园",
+        "粉色窗套"
+      ]
+    },
+    {
+      "id": "p13871",
+      "label": "幼儿园39号楼",
+      "blend": "art/blender/east_buildings/p13871.blend",
+      "glb": "assets/blender_campus/east_buildings/p13871.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 4,
+      "parts": 1,
+      "features": [
+        "39号独立园舍",
+        "平顶与粉色窗套"
+      ]
+    },
+    {
+      "id": "p10675",
+      "label": "学生公寓47",
+      "blend": "art/blender/east_buildings/p10675.blend",
+      "glb": "assets/blender_campus/east_buildings/p10675.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 8,
+      "parts": 2,
+      "features": [
+        "47号独立红白住宅",
+        "水平阳台与低翼"
+      ]
+    },
+    {
+      "id": "p10708",
+      "label": "67号楼",
+      "blend": "art/blender/east_buildings/p10708.blend",
+      "glb": "assets/blender_campus/east_buildings/p10708.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 4,
+      "parts": 1,
+      "features": [
+        "67号独立住宅",
+        "成组凸窗塔"
+      ]
+    },
+    {
+      "id": "p10706",
+      "label": "68号楼",
+      "blend": "art/blender/east_buildings/p10706.blend",
+      "glb": "assets/blender_campus/east_buildings/p10706.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 4,
+      "parts": 1,
+      "features": [
+        "68号住宅原型",
+        "中部高楼梯窗带"
+      ]
+    },
+    {
+      "id": "p10707",
+      "label": "69号楼",
+      "blend": "art/blender/east_buildings/p10706.blend",
+      "glb": "assets/blender_campus/east_buildings/p10707.glb",
+      "clone_of": "p10706",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+      "mesh_objects": 4,
+      "parts": 1,
+      "features": []
+    },
+    {
+      "id": "p10704",
+      "label": "59号楼",
+      "blend": "art/blender/east_buildings/p10704.blend",
+      "glb": "assets/blender_campus/east_buildings/p10704.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 4,
+      "parts": 1,
+      "features": [
+        "59号住宅原型",
+        "重复白色凸阳台与实墙"
+      ]
+    },
+    {
+      "id": "p10705",
+      "label": "60号楼",
+      "blend": "art/blender/east_buildings/p10704.blend",
+      "glb": "assets/blender_campus/east_buildings/p10705.glb",
+      "clone_of": "p10704",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+      "mesh_objects": 4,
+      "parts": 1,
+      "features": []
+    },
+    {
+      "id": "p10709",
+      "label": "61号楼",
+      "blend": "art/blender/east_buildings/p10704.blend",
+      "glb": "assets/blender_campus/east_buildings/p10709.glb",
+      "clone_of": "p10704",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+      "mesh_objects": 4,
+      "parts": 1,
+      "features": []
+    },
+    {
+      "id": "p10722",
+      "label": "78号楼",
+      "blend": "art/blender/east_buildings/p10722.blend",
+      "glb": "assets/blender_campus/east_buildings/p10722.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 4,
+      "parts": 1,
+      "features": [
+        "78号红坡顶住宅原型",
+        "白色凸阳台",
+        "多段屋顶老虎窗"
+      ]
+    },
+    {
+      "id": "p10725",
+      "label": "79号楼",
+      "blend": "art/blender/east_buildings/p10722.blend",
+      "glb": "assets/blender_campus/east_buildings/p10725.glb",
+      "clone_of": "p10722",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+      "mesh_objects": 4,
+      "parts": 1,
+      "features": []
+    },
+    {
+      "id": "p10728",
+      "label": "80号楼",
+      "blend": "art/blender/east_buildings/p10722.blend",
+      "glb": "assets/blender_campus/east_buildings/p10728.glb",
+      "clone_of": "p10722",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+      "mesh_objects": 4,
+      "parts": 1,
+      "features": []
+    },
+    {
+      "id": "p17956",
+      "label": "71号楼",
+      "blend": "art/blender/east_buildings/p17956.blend",
+      "glb": "assets/blender_campus/east_buildings/p17956.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 4,
+      "parts": 1,
+      "features": [
+        "71号独立住宅原型",
+        "蓝灰连续楼梯窗",
+        "浅灰平屋顶"
+      ]
+    },
+    {
+      "id": "p17955",
+      "label": "72号楼",
+      "blend": "art/blender/east_buildings/p17956.blend",
+      "glb": "assets/blender_campus/east_buildings/p17955.glb",
+      "clone_of": "p17956",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+      "mesh_objects": 4,
+      "parts": 1,
+      "features": []
+    },
+    {
+      "id": "p17954",
+      "label": "73号楼",
+      "blend": "art/blender/east_buildings/p17956.blend",
+      "glb": "assets/blender_campus/east_buildings/p17954.glb",
+      "clone_of": "p17956",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+      "mesh_objects": 4,
+      "parts": 1,
+      "features": []
+    },
+    {
+      "id": "p17953",
+      "label": "74号楼",
+      "blend": "art/blender/east_buildings/p17956.blend",
+      "glb": "assets/blender_campus/east_buildings/p17953.glb",
+      "clone_of": "p17956",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+      "mesh_objects": 4,
+      "parts": 1,
+      "features": []
+    },
+    {
+      "id": "p17952",
+      "label": "75号楼",
+      "blend": "art/blender/east_buildings/p17956.blend",
+      "glb": "assets/blender_campus/east_buildings/p17952.glb",
+      "clone_of": "p17956",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+      "mesh_objects": 4,
+      "parts": 1,
+      "features": []
+    },
+    {
+      "id": "east_kindergarten_wing",
+      "label": "东区幼儿园东侧小楼（边线待核对）",
+      "blend": "art/blender/east_buildings/east_kindergarten_wing.blend",
+      "glb": "assets/blender_campus/east_buildings/east_kindergarten_wing.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 4,
+      "parts": 1,
+      "features": [
+        "幼儿园独立东侧低翼",
+        "保留原有待核对轮廓"
+      ]
+    },
+    {
+      "id": "east_kindergarten_wing_b",
+      "label": "东区幼儿园南侧小楼（边线待核对）",
+      "blend": "art/blender/east_buildings/east_kindergarten_wing_b.blend",
+      "glb": "assets/blender_campus/east_buildings/east_kindergarten_wing_b.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 4,
+      "parts": 1,
+      "features": [
+        "幼儿园南侧独立低翼",
+        "保留原有待核对轮廓"
+      ]
+    },
+    {
+      "id": "east_sports_annex",
+      "label": "东区操场南侧低层附楼",
+      "blend": "art/blender/east_buildings/east_sports_annex.blend",
+      "glb": "assets/blender_campus/east_buildings/east_sports_annex.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 4,
+      "parts": 1,
+      "features": [
+        "操场南侧低层附楼",
+        "灰色平顶和红色封边"
+      ]
+    }
+  ],
+  "unique_buildings": 65,
+  "residential_copies": 30,
+  "all_mesh_objects": 623,
+  "vertices": 1440496,
+  "faces": 360143,
+  "parts": 150,
+  "image_textures": 0,
+  "generated_sources": {
+    "art/blender/east_buildings/p10620.blend": "e921d9c042b912587f02b82e377cd9b610b191079a2a833af5836df53a6842df",
+    "art/blender/east_buildings/p10621.blend": "d48cf38cd6dfb7cfd0145a1b082575fb61c09a7ec6286ef0bfaa6f9e5d50d9d9",
+    "art/blender/east_buildings/p10622.blend": "83245fd3c52762b1d2a582d3e835372fe1950082cf8520708b1020150be86d34",
+    "art/blender/east_buildings/p10623.blend": "f9559e4bb1936dbd86fffd71e595c1c18b13b73119c148ed688b8590938ebedb",
+    "art/blender/east_buildings/p10624.blend": "6fcec3af680bda21641b2e3bd1b768fdeed1a2749aedbcf71c1e0588f5a31388",
+    "art/blender/east_buildings/p10625.blend": "69e11edc8b429f86841dd119082c985c6fa105b0d6979272b594b7bcdd64e332",
+    "art/blender/east_buildings/p10626.blend": "16bc9f1c93392a53ea8073d3b1a53081ff97022fa78fcc390995ff0263e62ed3",
+    "art/blender/east_buildings/p10630.blend": "c42121a7a73907d4388b3b342155941ddfb028863b4608774101b5ac1432c60f",
+    "art/blender/east_buildings/p10631.blend": "7bd630eeca8e06567368a4b72e7f9e6b066efe36cdd372cd53188622cac0dbc6",
+    "art/blender/east_buildings/p10632.blend": "db796bd607c3e2a0258fd2b1d613e541c8159a57af361f5709a22bc28525b16b",
+    "art/blender/east_buildings/p16877.blend": "baa7a8efc18a39563afe0c57c37e2f6c7df60d1276ab23d276ff6779df782acc",
+    "art/blender/east_buildings/p10662.blend": "f34e9d5f03f8e5bbdb37b0be3950b64c6aed264916d748e376838a5f2972933a",
+    "art/blender/east_buildings/p17946.blend": "efd7aa8ba864d01fee00bb2f1db3e6ff1655001ca5de8523509e161e5448b093",
+    "art/blender/east_buildings/p17947.blend": "2e4aec28d8f20b7d5bfb651ac74b3a3768c15ab791a5fe7b3b82db85592d32e3",
+    "art/blender/east_buildings/p10633.blend": "f9f5ffdf5cfa2f1f226775629d65ac8857995cb3e6b79d6f715a44cb89bf41de",
+    "art/blender/east_buildings/p10636.blend": "ad41f060c611a1ce01ef56d58a687a40dd5cd991803b7cd032e449ff060bc0b8",
+    "art/blender/east_buildings/p10637.blend": "8ebcfcc3251d036befb5ca284b2e0465139714d57ddfc5eec5754b0c4813790c",
+    "art/blender/east_buildings/p10638.blend": "94554d7ec94bb6ee4b75e23afd0485221b4ec0b90af3d018d305fecb6366fe57",
+    "art/blender/east_buildings/p10667.blend": "b77a339a9085a87009280e7277971fd468608d011332ba52e6e2c8139fb85973",
+    "art/blender/east_buildings/p10640.blend": "c63c37953259d6b91f149f8837881d6784b07bd19aed26af9f177a9541371996",
+    "art/blender/east_buildings/p17948.blend": "aa9766df952b54672f0494e019d9ddc34099282fb4c9b472559bd73bd5d94ef5",
+    "art/blender/east_buildings/p10652.blend": "6e7c3d270ae5d727d98c15c8fd2e25369bc40c4597836a511d1fcbac3280149a",
+    "art/blender/east_buildings/p10651.blend": "9a23ceb26b9ddafc5364bccde65ff985f50c4803e846723cdd4175ddaa96a916",
+    "art/blender/east_buildings/p17949.blend": "2d36b6831864c90d1754ac78ebcf9bd236abef0b185646eb97c1e0788c30179f",
+    "art/blender/east_buildings/p10649.blend": "1dfa90a44f24673633ec554f1a3e1d54db36e0f0ec83eecfcd1a4aa529b23b3d",
+    "art/blender/east_buildings/p10643.blend": "ca12c11029c1e3d575ebdf8ea5b388200bfba059f5b4b984b7b005e50ffc6d85",
+    "art/blender/east_buildings/p10642.blend": "e2ed4dd6cc783f161c339ebd171b14e737ce788df6485ee938a3ea76e1d67254",
+    "art/blender/east_buildings/p10644.blend": "ad8a0a1e5be9f48d68295fd5b61a4ea7a690ec8974fe9220874a747cbb428195",
+    "art/blender/east_buildings/p10645.blend": "be896a5869772ca52d51f5a2ef33a1189f8aee740dcb6c42c8b5237e02922a3b",
+    "art/blender/east_buildings/p10646.blend": "38330c498d95a17667c4cd6bd58e5da0dd8326f4b5e35858e83e084c0d2889af",
+    "art/blender/east_buildings/p10648.blend": "fc1647ed4eb6fae726a38f2dc39657188c7a925c274d962b209a33deeeeb34f1",
+    "art/blender/east_buildings/p11862.blend": "27bb85fa550eb9519c54f64f442cd3adda616a88b022e9c3f9d9a5fd761d3f67",
+    "art/blender/east_buildings/p11867.blend": "0ee7926923896c337c59280f13986f9c32ba253b4170f1b788beb78ad5177fd3",
+    "art/blender/east_buildings/p10664.blend": "8e083d9899f0ff0976dbb2098c7dc5e5da639b8e2bc07f02be7b98825896dcaf",
+    "art/blender/east_buildings/p10660.blend": "f3fd16261db851b601d9c0481211102f42105f2aa6fbe69410c7da9bd4048476",
+    "art/blender/east_buildings/p17945.blend": "355b7ad800a0f135c9ebd21a14c190e0a0e87f6692022f73a7679428a8c36d95",
+    "art/blender/east_buildings/east_visual_west_lab.blend": "2d43c274c33465cd03874f37661c283dd9db3af08a140a4d269c745f6d2c0253",
+    "art/blender/east_buildings/p10657.blend": "e4241fc0e8bee68a496411b3666d13c40750380888d885f5ca1ce920b4658be1",
+    "art/blender/east_buildings/p10666.blend": "2ba790e982c21a8ffa9197c824e4955fab5830c11e2830f7e7cab2ee943ae96b",
+    "art/blender/east_buildings/p10670.blend": "c33e0d682e36c09fb8ebcf193d5b25b8233243b000e131ac06a594c2966da9e0",
+    "art/blender/east_buildings/p10672.blend": "5bb97709c04b2eb930cbce7e64c0c0272fa8f9df4fcd12946ca6da00dc9d3971",
+    "art/blender/east_buildings/p10678.blend": "f1fb2280ed5e68c05f3b3262f36a47147c54643a932bf54d5dd19de2ef631a9b",
+    "art/blender/east_buildings/p10682.blend": "8aeeb2c4d830c9c1d5f4533cb3d924faf0b88b4812b5f3a0d974c41c6ff082b2",
+    "art/blender/east_buildings/p10683.blend": "10bf13d0b02757e4cefda1db6cbd13f80d612634d9cd35a444a04df6081193b6",
+    "art/blender/east_buildings/p10684.blend": "3915dea909cec3e06fa0b5794c29fd61439cd8b0a0c1d527dd746dcba46b6408",
+    "art/blender/east_buildings/p10711.blend": "17774c75a274228e9d53d036615ec3e8587e105bc55f50e145eb899ea04efb81",
+    "art/blender/east_buildings/p10710.blend": "ee60d551c72554187e02e18884bbd960e909db981fa04aeb6653d0cd3a342233",
+    "art/blender/east_buildings/p10718.blend": "1d7b51fe41a690312fbb68beddbaa3ba4965f5a2b8dfa461bbce56144778e125",
+    "art/blender/east_buildings/p10835.blend": "02080a501b33498372852bef4f461979ba2450155db67d2682d8d33239ac6458",
+    "art/blender/east_buildings/p10834.blend": "3f700832d2e0f605e51b67989a18259040cc721c7c844e35892a77080692b688",
+    "art/blender/east_buildings/p10690.blend": "6b4471638a22b99d1603195c0ab4a1329bfc425ac000e214680ca19b4dd12a9e",
+    "art/blender/east_buildings/p13866.blend": "659fea4837400cb31155f38adbd833509a270a7a2b496114832b8fc68a48708c",
+    "art/blender/east_buildings/p13867.blend": "589be9144e94436926c1a8369fd965aca5230bc92bf5592684b826c6a7f42b6a",
+    "art/blender/east_buildings/p13869.blend": "741279b690b627499ac4cb02a73dd7d82af39fbcf1a3b325c34245f182c5556e",
+    "art/blender/east_buildings/p13870.blend": "101fddeeb3dc251253d42e9a59e1a7810bf881b4ba201af835e28eba36cbf718",
+    "art/blender/east_buildings/p13871.blend": "9e21d874a25358e4747c9abf233d9dc59ac4fa3e54fb72c1b0ad6fef86be490f",
+    "art/blender/east_buildings/p10675.blend": "12f26abda04ebb82766c25a757fe6ae7b75c1c8e459ef10dedb10a573308f17f",
+    "art/blender/east_buildings/p10708.blend": "3328a43718c6898fee6d78807d18ce3c2d1d74ce42c58260b912dc42e91f4a5f",
+    "art/blender/east_buildings/p10706.blend": "a0cce1aea58afb6e77193912c11cd873a2de0513736064905825896ebd47e615",
+    "art/blender/east_buildings/p10704.blend": "5fbd8a08f7618f1e408d00be4cf58517ed56badd969a0e90f55c369cc22463e4",
+    "art/blender/east_buildings/p10722.blend": "8184c86e381d826145be0c636565ace1d9e901df58ce6dd268a88165f9ae1e21",
+    "art/blender/east_buildings/p17956.blend": "e5f62f521327d99ec13bbc8ad8c1c50fbbe8b8e69c7b5a779e62df00fcb66d74",
+    "art/blender/east_buildings/east_kindergarten_wing.blend": "7bd4fa7b058e25b05dd501dc36a181d9010b44cfb9061e547ba73cd70f8ccc4d",
+    "art/blender/east_buildings/east_kindergarten_wing_b.blend": "e0117c293ed8421f8c1143686522b7a0a76c7829410f5ec9be7168167c0dc125",
+    "art/blender/east_buildings/east_sports_annex.blend": "d12f282b3c3d1e3977a1e469ebfee402dbdcb3e15408a56269e2ee85ecc2777e",
+    "art/blender/east_buildings/east_buildings_group.blend": "502af9d69f592ed17b8425dd31b3df6d0014f7c009e9302c706cf4d9107b025f"
+  },
+  "authoring": "data/blender_models/east_buildings_authored.json",
+  "dependencies": {
+    "art/blender/d201/d201_pixel_courtyard.blend": "1ac2dcd6f9521d6f1b0f1182ff99d23139b946a574867b614bafa3c333d09752"
+  },
+  "known_limits": [
+    "背立面不可见，依照同栋建筑可见窗格延续，未宣称实测一致。",
+    "原有住宅clone声明保留；例如320组、229/230、47号连接翼存在细节差异，尚未逐个变体细化。",
+    "D201复用已验原生模型，XY仿射匹配三个官方描摹锚点，竖向9.6不缩放；翼端与不规则主楼尚有轮廓差异。",
+    "行政双塔实际灰橙分区和立面细节以斜视图解释，未逐窗核对。",
+    "未通过单一斜视图判定室内结构；屋顶庭院为高层开孔而非底层可通行洞口。",
+    "附楼和幼儿园待核对的原描摹轮廓已保留；未用挪移/缩楼消除相交。",
+    "当前是建筑批次，不包含道路/水体/绿化，待root统一接入Godot并进行同视角检查。",
+    "本轮实际对照已修：专家楼两翼由旧两层改为参考三层；物质三塔屋顶核心开槽；活动中心采光井；历史门廊柱。其余复杂顶层、门厅曲线与每扇窗仍需细化。"
+  ],
+  "status": "actual_blender_exports_pending_godot_visual_review"
+}

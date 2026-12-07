@@ -1,0 +1,48 @@
+{
+  "schema_version":1,
+  "source_reference":"assets/reconstruction/references/full_hightech/official_zoom2.png",
+  "boundary":[[27,374],[266,104],[1023,365],[704,650]],
+  "review_rect":[-10,95,1045,675],
+  "paths":[
+    {"id":"west_perimeter","width":7,"points":[[41,370],[161,234],[266,118]]},
+    {"id":"north_perimeter","width":7,"points":[[266,118],[484,194],[738,282],[996,371]]},
+    {"id":"east_perimeter","width":7,"points":[[996,371],[903,466],[810,547],[704,636]]},
+    {"id":"south_perimeter","width":7,"points":[[704,636],[480,547],[294,473],[260,462],[246,457],[216,446],[186,434],[166,426],[143,416],[41,370]]},
+    {"id":"central_crossing","width":6,"points":[[330,424],[375,436],[376,447],[417,453],[440,438],[532,457],[550,467],[575,486],[615,512],[637,507],[730,540],[770,550],[780,572]]},
+    {"id":"academic_north_link","width":6,"points":[[525,208],[530,245],[548,270]]},
+    {"id":"academic_east_link","width":6,"points":[[792,301],[781,332],[762,348],[736,374],[727,401],[768,425],[820,445],[856,468],[897,466],[931,439],[944,424]]},
+    {"id":"library_east_approach","width":5,"points":[[548,270],[565,301],[582,335],[600,357],[611,376]]},
+    {"id":"south_academic_approach","width":5,"points":[[405,456],[390,480],[381,506]]},
+    {"id":"bridge_central_west_approach","width":2.2,"points":[[362,360],[358,356]]},
+    {"id":"library_lake_walk","width":2.2,"points":[[417,373],[426,382],[426,407],[426,432],[417,453]]},
+    {"id":"north_bridge_west_approach","width":2.4,"points":[[484,194],[477,232],[480,251]]},
+    {"id":"north_bridge_east_approach","width":2.4,"points":[[512,260],[535,261],[530,245]]},
+    {"id":"east_bridge_west_approach","width":2.2,"points":[[590,413],[580,424],[575,446],[550,467]]},
+    {"id":"east_bridge_east_approach","width":2.2,"points":[[621,424],[639,437],[637,465],[615,480],[575,486]]}
+  ],
+  "courts":[
+    {"id":"LivingSouthBasketball","kind":"basketball","points":[[181.69,399.40],[234.53,420.97],[218.70,435.61],[164.86,414.64]],
+     "painted_quads":[[[181.89,400.98],[193.36,405.93],[179.31,418.00],[168.03,412.85]],[[194.95,406.52],[206.82,411.47],[192.57,423.34],[180.90,418.79]],[[208.41,412.06],[219.49,416.81],[205.83,428.49],[194.16,423.74]],[[221.27,417.41],[232.95,421.96],[218.30,434.03],[207.42,429.48]]]},
+    {"id":"LivingSouthTennis","kind":"tennis","points":[[236.31,420.97],[266.59,432.84],[247.20,451.25],[213.75,440.17]],
+     "painted_quads":[[[236.11,425.92],[245.02,429.48],[231.17,441.75],[221.47,438.19]],[[251.95,432.65],[261.25,436.01],[247.40,448.28],[237.90,444.92]]]}
+  ],
+  "court_reference_note":"Source: official_zoom2.png, original 5632 x 3840 artwork, geometry expressed in the existing 760-high uniform overview coordinates. Four side-by-side blue basketball pitches, two painted green tennis rectangles on a separate clay-coloured pad. Rails/sports hardware are game geometry, not survey dimensions. Only solid equipment collides; players can enter from the grass. No building has been shifted.",
+  "bridges":[
+    {"id":"central_lake_footbridge","points":[[358,356],[417,373]],"width":2.2},
+    {"id":"north_stream_bridge","points":[[480,251],[512,260]],"width":3},
+    {"id":"east_stream_bridge","points":[[590,413],[621,424]],"width":2.5}
+  ],
+  "track":{"center":[303,198.4],"axis_points":[[225,192],[269,142]],"radius":25,"half_straight":27,"lanes":8,"lane_width":0.86,"notice":"Two parallel straights with equal-radius tangent semicircles in physical ground space; proportions are interpreted from the oblique drawing, not a certified 400 metre survey."},
+  "tree_rows":[[[55,368],[261,143]],[[284,145],[980,386]],[[979,397],[704,620]],[[687,620],[64,376]],[[398,465],[747,585]]],
+  "tree_spacing":10,
+  "groves":[
+    [[327,275],[365,278],[369,308],[345,330],[315,337],[309,319]],
+    [[441,244],[480,249],[476,272],[461,287],[431,282]],
+    [[423,379],[448,389],[444,419],[421,425]],
+    [[541,450],[584,440],[624,453],[606,477],[577,483]],
+    [[636,365],[666,378],[660,420],[633,443],[613,435],[626,407]],
+    [[822,426],[888,448],[833,501],[775,482]]
+  ],
+  "spawn_overview":[291,438],
+  "entrance_overview":[290,433.5]
+}

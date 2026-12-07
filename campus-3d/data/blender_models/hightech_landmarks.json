@@ -1,0 +1,344 @@
+{
+  "schema_version": 2,
+  "id": "hightech_landmarks",
+  "label": "高新体育馆、图书楼及看台",
+  "floor_height": 3.2,
+  "parts": [
+    {
+      "id": "p18006_front_podium",
+      "building_id": "p18006",
+      "polygon": [
+        [
+          74.21969604492188,
+          110.35294342041016
+        ],
+        [
+          78.01683044433594,
+          137.78759765625
+        ],
+        [
+          27.035730361938477,
+          142.24363708496094
+        ],
+        [
+          21.87380027770996,
+          116.48995208740234
+        ]
+      ],
+      "height": 9.2,
+      "floors": 3
+    },
+    {
+      "id": "p18006_main_hall",
+      "building_id": "p18006",
+      "polygon": [
+        [
+          83.78254699707031,
+          134.43247985839844
+        ],
+        [
+          90.5365219116211,
+          170.53469848632812
+        ],
+        [
+          35.50066375732422,
+          175.7033233642578
+        ],
+        [
+          27.36206817626953,
+          143.44728088378906
+        ]
+      ],
+      "height": 15.34,
+      "floors": 5
+    },
+    {
+      "id": "p17996_tower_west",
+      "building_id": "p17996",
+      "polygon": [
+        [
+          131.71957397460938,
+          20.26519775390625
+        ],
+        [
+          134.23117065429688,
+          40.72014617919922
+        ],
+        [
+          124.4305191040039,
+          42.622676849365234
+        ],
+        [
+          120.90027618408203,
+          22.88717269897461
+        ]
+      ],
+      "height": 52.15,
+      "floors": 13
+    },
+    {
+      "id": "p17996_tower_south",
+      "building_id": "p17996",
+      "polygon": [
+        [
+          168.19259643554688,
+          16.01702117919922
+        ],
+        [
+          169.68556213378906,
+          37.19141387939453
+        ],
+        [
+          133.55868530273438,
+          40.478050231933594
+        ],
+        [
+          131.04708862304688,
+          20.023101806640625
+        ]
+      ],
+      "height": 52.15,
+      "floors": 13
+    },
+    {
+      "id": "p17996_tower_east",
+      "building_id": "p17996",
+      "polygon": [
+        [
+          181.35569763183594,
+          15.324973106384277
+        ],
+        [
+          182.2646942138672,
+          63.44297790527344
+        ],
+        [
+          171.1190643310547,
+          64.86132049560547
+        ],
+        [
+          169.68556213378906,
+          37.19141387939453
+        ],
+        [
+          168.5189208984375,
+          17.22065544128418
+        ]
+      ],
+      "height": 52.15,
+      "floors": 13
+    },
+    {
+      "id": "p17996_tower_north",
+      "building_id": "p17996",
+      "polygon": [
+        [
+          137.5936279296875,
+          41.930625915527344
+        ],
+        [
+          138.8197021484375,
+          55.405860900878906
+        ],
+        [
+          170.545654296875,
+          53.793357849121094
+        ],
+        [
+          169.6260986328125,
+          43.68693161010742
+        ],
+        [
+          181.4640350341797,
+          40.34551239013672
+        ],
+        [
+          182.6306610107422,
+          60.31626892089844
+        ],
+        [
+          127.94095611572266,
+          64.52336120605469
+        ],
+        [
+          124.4305191040039,
+          42.622676849365234
+        ]
+      ],
+      "height": 52.15,
+      "floors": 13
+    },
+    {
+      "id": "p17996_podium_front",
+      "building_id": "p17996",
+      "polygon": [
+        [
+          212.49899291992188,
+          -33.2019157409668
+        ],
+        [
+          215.33692932128906,
+          -11.543331146240234
+        ],
+        [
+          152.19154357910156,
+          -4.949509143829346
+        ],
+        [
+          149.3337860107422,
+          -24.442914962768555
+        ]
+      ],
+      "height": 6.14,
+      "floors": 2
+    },
+    {
+      "id": "p17996_podium_west",
+      "building_id": "p17996",
+      "polygon": [
+        [
+          160.80575561523438,
+          -24.657625198364258
+        ],
+        [
+          166.50144958496094,
+          16.49436378479004
+        ],
+        [
+          154.33717346191406,
+          18.632150650024414
+        ],
+        [
+          148.98764038085938,
+          -23.48137664794922
+        ]
+      ],
+      "height": 6.14,
+      "floors": 2
+    },
+    {
+      "id": "p17996_podium_east",
+      "building_id": "p17996",
+      "polygon": [
+        [
+          225.66209411621094,
+          -33.89396286010742
+        ],
+        [
+          232.11880493164062,
+          34.68584442138672
+        ],
+        [
+          221.64566040039062,
+          36.34627914428711
+        ],
+        [
+          215.98960876464844,
+          -9.136056900024414
+        ],
+        [
+          212.49899291992188,
+          -33.2019157409668
+        ]
+      ],
+      "height": 6.14,
+      "floors": 2
+    },
+    {
+      "id": "p17996_podium_north",
+      "building_id": "p17996",
+      "polygon": [
+        [
+          225.26573181152344,
+          9.409503936767578
+        ],
+        [
+          227.14450073242188,
+          25.29201316833496
+        ],
+        [
+          167.38137817382812,
+          30.931137084960938
+        ],
+        [
+          164.48399353027344,
+          15.768078804016113
+        ]
+      ],
+      "height": 6.14,
+      "floors": 2
+    },
+    {
+      "id": "hightech_stadium_stand_stand",
+      "building_id": "hightech_stadium_stand",
+      "polygon": [
+        [
+          -73.38331604003906,
+          129.9881591796875
+        ],
+        [
+          -61.44758987426758,
+          189.6788787841797
+        ],
+        [
+          -69.21095275878906,
+          190.1425323486328
+        ],
+        [
+          -81.49283599853516,
+          131.41336059570312
+        ]
+      ],
+      "height": 5,
+      "floors": 2
+    }
+  ],
+  "buildings": [
+    {
+      "id": "p18006",
+      "label": "高新体育馆",
+      "blend": "art/blender/hightech_landmarks/p18006.blend",
+      "glb": "assets/blender_campus/hightech_landmarks/p18006.glb",
+      "mesh_objects": 3,
+      "clone_of": "",
+      "reference_status": "Orange curved diamond-lattice roof, blue skylight cells, silver clerestory and red podium interpreted from official map; interior and hidden walls unverified."
+    },
+    {
+      "id": "p17996",
+      "label": "图书教育中心",
+      "blend": "art/blender/hightech_landmarks/p17996.blend",
+      "glb": "assets/blender_campus/hightech_landmarks/p17996.glb",
+      "mesh_objects": 4,
+      "clone_of": "",
+      "reference_status": "13 storeys documented by the builder. Horizontal grey louvers, red inner courtyard, rooftop white perimeter trusses and planted podium reconstructed from visible reference. Height follows map silhouette, not measured metres."
+    },
+    {
+      "id": "hightech_stadium_stand",
+      "label": "高新田径场看台",
+      "blend": "art/blender/hightech_landmarks/hightech_stadium_stand.blend",
+      "glb": "assets/blender_campus/hightech_landmarks/hightech_stadium_stand.glb",
+      "mesh_objects": 2,
+      "clone_of": "",
+      "reference_status": "Long stand trace retained; six seating terraces and segmented silver canopy modeled. Hidden support rooms unverified."
+    }
+  ],
+  "reference_projection": {
+    "origin": [
+      270.0,
+      340.0
+    ],
+    "unit": 0.7147404551506042,
+    "right": [
+      0.9408873915672302,
+      0.3387194573879242,
+      0.0
+    ],
+    "up": [
+      -0.23689696192741394,
+      0.6580471396446228,
+      0.7147404551506042
+    ]
+  },
+  "source_reference": "assets/reconstruction/references/full_hightech/official_zoom2.png",
+  "accuracy": "Shared hightech_living inverse projection. Visible footprints are map illustration traces, not surveyed dimensions; physical doors 2.4 and character 1.7 retain one common scale."
+}

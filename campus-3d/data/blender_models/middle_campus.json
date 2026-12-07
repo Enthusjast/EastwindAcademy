@@ -1,0 +1,1772 @@
+{
+  "schema_version": 3,
+  "id": "middle_campus",
+  "label": "中区 · 全部十四栋建筑",
+  "floor_height": 3.2,
+  "parts": [
+    {
+      "id": "p10756__rear_bar",
+      "building_id": "p10756",
+      "source_footprint": [
+        [
+          279,
+          166
+        ],
+        [
+          289,
+          150
+        ],
+        [
+          380,
+          174
+        ],
+        [
+          370,
+          195
+        ]
+      ],
+      "polygon": [
+        [
+          -114.96730041503906,
+          107.15736389160156
+        ],
+        [
+          -115.40520477294922,
+          125.3494644165039
+        ],
+        [
+          -171.32057189941406,
+          126.19107818603516
+        ],
+        [
+          -172.27503967285156,
+          111.86669921875
+        ]
+      ],
+      "floors": 4,
+      "height": 16.45289353130744,
+      "roof": "gable_red",
+      "roof_rise": 2.5743610659512624,
+      "wall": "cream",
+      "facade": "laboratory"
+    },
+    {
+      "id": "p10756__perpendicular_wing",
+      "building_id": "p10756",
+      "source_footprint": [
+        [
+          249,
+          194
+        ],
+        [
+          270,
+          155
+        ],
+        [
+          288,
+          161
+        ],
+        [
+          268,
+          200
+        ]
+      ],
+      "polygon": [
+        [
+          -168.75794982910156,
+          83.42373657226562
+        ],
+        [
+          -168.79833984375,
+          117.4873046875
+        ],
+        [
+          -180.20738220214844,
+          118.62283325195312
+        ],
+        [
+          -180.7080078125,
+          84.364501953125
+        ]
+      ],
+      "floors": 3,
+      "height": 12.339670148480577,
+      "roof": "gable_red",
+      "roof_rise": 2.2525659327073546,
+      "wall": "cream",
+      "facade": "laboratory"
+    },
+    {
+      "id": "p10756__west_wing",
+      "building_id": "p10756",
+      "source_footprint": [
+        [
+          190,
+          171
+        ],
+        [
+          199,
+          157
+        ],
+        [
+          246,
+          168
+        ],
+        [
+          237,
+          189
+        ]
+      ],
+      "polygon": [
+        [
+          -188.59251403808594,
+          85.89507293701172
+        ],
+        [
+          -189.57144165039062,
+          103.89240264892578
+        ],
+        [
+          -218.06214904785156,
+          103.24752044677734
+        ],
+        [
+          -219.03257751464844,
+          90.66500091552734
+        ]
+      ],
+      "floors": 3,
+      "height": 12.339670148480577,
+      "roof": "gable_red",
+      "roof_rise": 2.2525659327073546,
+      "wall": "cream",
+      "facade": "laboratory"
+    },
+    {
+      "id": "middle_north_hall__rear_high_hall",
+      "building_id": "middle_north_hall",
+      "source_footprint": [
+        [
+          402,
+          152
+        ],
+        [
+          410,
+          141
+        ],
+        [
+          487,
+          162
+        ],
+        [
+          479,
+          174
+        ]
+      ],
+      "polygon": [
+        [
+          -61.84518814086914,
+          144.63107299804688
+        ],
+        [
+          -60.85882568359375,
+          155.4717254638672
+        ],
+        [
+          -108.3646240234375,
+          156.7194061279297
+        ],
+        [
+          -109.62946319580078,
+          146.65228271484375
+        ]
+      ],
+      "floors": 3,
+      "height": 12.339670148480577,
+      "roof": "flat",
+      "roof_rise": 0.0,
+      "wall": "orange_brick",
+      "facade": "hall"
+    },
+    {
+      "id": "middle_north_hall__front_low_wing",
+      "building_id": "middle_north_hall",
+      "source_footprint": [
+        [
+          397,
+          162
+        ],
+        [
+          403,
+          152
+        ],
+        [
+          477,
+          173
+        ],
+        [
+          474,
+          182
+        ],
+        [
+          452,
+          176
+        ],
+        [
+          428,
+          170
+        ]
+      ],
+      "polygon": [
+        [
+          -90.55061340332031,
+          137.7923126220703
+        ],
+        [
+          -75.8955078125,
+          137.82534790039062
+        ],
+        [
+          -62.322425842285156,
+          137.46888732910156
+        ],
+        [
+          -63.20568084716797,
+          145.01507568359375
+        ],
+        [
+          -109.08844757080078,
+          146.8470458984375
+        ],
+        [
+          -109.54974365234375,
+          137.9429931640625
+        ]
+      ],
+      "floors": 2,
+      "height": 7.401288064609878,
+      "roof": "flat",
+      "roof_rise": 0.0,
+      "wall": "orange_brick",
+      "facade": "hall"
+    },
+    {
+      "id": "middle_north_hall__east_stair_tower",
+      "building_id": "middle_north_hall",
+      "source_footprint": [
+        [
+          476,
+          167
+        ],
+        [
+          481,
+          158
+        ],
+        [
+          487,
+          162
+        ],
+        [
+          482,
+          174
+        ]
+      ],
+      "polygon": [
+        [
+          -60.2221565246582,
+          145.21536254882812
+        ],
+        [
+          -60.85882568359375,
+          155.4717254638672
+        ],
+        [
+          -65.21878814697266,
+          157.39732360839844
+        ],
+        [
+          -65.41755676269531,
+          149.4615936279297
+        ]
+      ],
+      "floors": 3,
+      "height": 13.676293162866079,
+      "roof": "flat",
+      "roof_rise": 0.0,
+      "wall": "white",
+      "facade": "stair"
+    },
+    {
+      "id": "middle_red_slab_01__main_slab",
+      "building_id": "middle_red_slab_01",
+      "source_footprint": [
+        [
+          437,
+          225
+        ],
+        [
+          452,
+          203
+        ],
+        [
+          530,
+          225
+        ],
+        [
+          516,
+          249
+        ]
+      ],
+      "polygon": [
+        [
+          -20.942066192626953,
+          93.82137298583984
+        ],
+        [
+          -20.051361083984375,
+          115.11317443847656
+        ],
+        [
+          -68.37664794921875,
+          116.93962097167969
+        ],
+        [
+          -70.36531066894531,
+          97.00015258789062
+        ]
+      ],
+      "floors": 11,
+      "height": 45.24545721109545,
+      "roof": "flat",
+      "roof_rise": 0.0,
+      "wall": "red_brick",
+      "facade": "residential"
+    },
+    {
+      "id": "middle_red_slab_01__east_step",
+      "building_id": "middle_red_slab_01",
+      "source_footprint": [
+        [
+          502,
+          241
+        ],
+        [
+          511,
+          229
+        ],
+        [
+          531,
+          235
+        ],
+        [
+          523,
+          249
+        ]
+      ],
+      "polygon": [
+        [
+          -17.154993057250977,
+          95.1847152709961
+        ],
+        [
+          -16.7255859375,
+          107.57247161865234
+        ],
+        [
+          -29.21664810180664,
+          108.31847381591797
+        ],
+        [
+          -30.744020462036133,
+          97.28304290771484
+        ]
+      ],
+      "floors": 11,
+      "height": 45.24545721109545,
+      "roof": "flat",
+      "roof_rise": 0.0,
+      "wall": "red_brick",
+      "facade": "residential"
+    },
+    {
+      "id": "middle_red_slab_02__main_slab",
+      "building_id": "middle_red_slab_02",
+      "source_footprint": [
+        [
+          553,
+          256
+        ],
+        [
+          568,
+          234
+        ],
+        [
+          646,
+          256
+        ],
+        [
+          632,
+          280
+        ]
+      ],
+      "polygon": [
+        [
+          50.44789505004883,
+          92.43403375148773
+        ],
+        [
+          51.338600158691406,
+          113.72583520412445
+        ],
+        [
+          3.0133132934570312,
+          115.55228173732758
+        ],
+        [
+          1.0246505737304688,
+          95.61281335353851
+        ]
+      ],
+      "floors": 11,
+      "height": 45.24545721109545,
+      "roof": "flat",
+      "roof_rise": 0.0,
+      "wall": "red_brick",
+      "facade": "residential"
+    },
+    {
+      "id": "middle_red_slab_02__east_step",
+      "building_id": "middle_red_slab_02",
+      "source_footprint": [
+        [
+          618,
+          272
+        ],
+        [
+          627,
+          260
+        ],
+        [
+          647,
+          266
+        ],
+        [
+          639,
+          280
+        ]
+      ],
+      "polygon": [
+        [
+          54.234968185424805,
+          93.79737603664398
+        ],
+        [
+          54.66437530517578,
+          106.18513238430023
+        ],
+        [
+          42.17331314086914,
+          106.93113458156586
+        ],
+        [
+          40.64594078063965,
+          95.89570367336273
+        ]
+      ],
+      "floors": 11,
+      "height": 45.24545721109545,
+      "roof": "flat",
+      "roof_rise": 0.0,
+      "wall": "red_brick",
+      "facade": "residential"
+    },
+    {
+      "id": "middle_red_slab_03__main_slab",
+      "building_id": "middle_red_slab_03",
+      "source_footprint": [
+        [
+          670,
+          294
+        ],
+        [
+          685,
+          272
+        ],
+        [
+          763,
+          294
+        ],
+        [
+          749,
+          318
+        ]
+      ],
+      "polygon": [
+        [
+          124.32819747924805,
+          85.82663297653198
+        ],
+        [
+          125.21890258789062,
+          107.1184344291687
+        ],
+        [
+          76.89361572265625,
+          108.94488096237183
+        ],
+        [
+          74.90495300292969,
+          89.00541257858276
+        ]
+      ],
+      "floors": 11,
+      "height": 45.24545721109545,
+      "roof": "flat",
+      "roof_rise": 0.0,
+      "wall": "red_brick",
+      "facade": "residential"
+    },
+    {
+      "id": "middle_red_slab_03__east_step",
+      "building_id": "middle_red_slab_03",
+      "source_footprint": [
+        [
+          735,
+          310
+        ],
+        [
+          744,
+          298
+        ],
+        [
+          764,
+          304
+        ],
+        [
+          756,
+          318
+        ]
+      ],
+      "polygon": [
+        [
+          128.11527061462402,
+          87.18997526168823
+        ],
+        [
+          128.544677734375,
+          99.57773160934448
+        ],
+        [
+          116.05361557006836,
+          100.32373380661011
+        ],
+        [
+          114.52624320983887,
+          89.28830289840698
+        ]
+      ],
+      "floors": 11,
+      "height": 45.24545721109545,
+      "roof": "flat",
+      "roof_rise": 0.0,
+      "wall": "red_brick",
+      "facade": "residential"
+    },
+    {
+      "id": "middle_red_slab_04__north_slab",
+      "building_id": "middle_red_slab_04",
+      "source_footprint": [
+        [
+          591,
+          199
+        ],
+        [
+          604,
+          180
+        ],
+        [
+          674,
+          199
+        ],
+        [
+          661,
+          220
+        ]
+      ],
+      "polygon": [
+        [
+          49.428592681884766,
+          144.4949493408203
+        ],
+        [
+          50.61371994018555,
+          163.27133178710938
+        ],
+        [
+          7.451949596405029,
+          164.3352508544922
+        ],
+        [
+          5.7098708152771,
+          147.10594177246094
+        ]
+      ],
+      "floors": 11,
+      "height": 45.24545721109545,
+      "roof": "flat",
+      "roof_rise": 0.0,
+      "wall": "red_light",
+      "facade": "residential"
+    },
+    {
+      "id": "middle_red_slab_05__north_slab",
+      "building_id": "middle_red_slab_05",
+      "source_footprint": [
+        [
+          716,
+          234
+        ],
+        [
+          729,
+          215
+        ],
+        [
+          799,
+          234
+        ],
+        [
+          786,
+          255
+        ]
+      ],
+      "polygon": [
+        [
+          126.80155563354492,
+          141.76629853248596
+        ],
+        [
+          127.9866828918457,
+          160.54268097877502
+        ],
+        [
+          84.82491254806519,
+          161.60660004615784
+        ],
+        [
+          83.08283376693726,
+          144.3772909641266
+        ]
+      ],
+      "floors": 11,
+      "height": 45.24545721109545,
+      "roof": "flat",
+      "roof_rise": 0.0,
+      "wall": "red_light",
+      "facade": "residential"
+    },
+    {
+      "id": "middle_red_slab_06__northeast_slab",
+      "building_id": "middle_red_slab_06",
+      "source_footprint": [
+        [
+          751,
+          178
+        ],
+        [
+          763,
+          159
+        ],
+        [
+          825,
+          177
+        ],
+        [
+          813,
+          198
+        ]
+      ],
+      "polygon": [
+        [
+          125.53565979003906,
+          191.11703491210938
+        ],
+        [
+          126.1797866821289,
+          209.69866943359375
+        ],
+        [
+          87.62456512451172,
+          211.54713439941406
+        ],
+        [
+          86.42350006103516,
+          194.51260375976562
+        ]
+      ],
+      "floors": 10,
+      "height": 41.132233828268596,
+      "roof": "flat",
+      "roof_rise": 0.0,
+      "wall": "red_mid",
+      "facade": "residential"
+    },
+    {
+      "id": "middle_white_court__south_bar",
+      "building_id": "middle_white_court",
+      "source_footprint": [
+        [
+          201,
+          249
+        ],
+        [
+          214,
+          231
+        ],
+        [
+          259,
+          246
+        ],
+        [
+          246,
+          266
+        ]
+      ],
+      "polygon": [
+        [
+          -162.28073120117188,
+          28.084897994995117
+        ],
+        [
+          -160.81712341308594,
+          46.08774185180664
+        ],
+        [
+          -189.33973693847656,
+          48.92656707763672
+        ],
+        [
+          -191.36029052734375,
+          32.47080993652344
+        ]
+      ],
+      "floors": 5,
+      "height": 20.566116914134298,
+      "roof": "gable_gray",
+      "roof_rise": 1.689424449530516,
+      "wall": "white_wall",
+      "facade": "white_court"
+    },
+    {
+      "id": "middle_white_court__angled_east_wing",
+      "building_id": "middle_white_court",
+      "source_footprint": [
+        [
+          247,
+          265
+        ],
+        [
+          260,
+          246
+        ],
+        [
+          302,
+          237
+        ],
+        [
+          315,
+          248
+        ],
+        [
+          287,
+          260
+        ],
+        [
+          267,
+          273
+        ]
+      ],
+      "polygon": [
+        [
+          -148.9701690673828,
+          26.760114669799805
+        ],
+        [
+          -141.77017211914062,
+          40.71148681640625
+        ],
+        [
+          -129.96360778808594,
+          55.447425842285156
+        ],
+        [
+          -140.0599822998047,
+          61.42449951171875
+        ],
+        [
+          -160.276123046875,
+          46.28250503540039
+        ],
+        [
+          -162.0181884765625,
+          29.053213119506836
+        ]
+      ],
+      "floors": 5,
+      "height": 20.566116914134298,
+      "roof": "gable_gray",
+      "roof_rise": 1.7698732328414928,
+      "wall": "white_wall",
+      "facade": "white_court"
+    },
+    {
+      "id": "middle_white_court__north_return",
+      "building_id": "middle_white_court",
+      "source_footprint": [
+        [
+          209,
+          230
+        ],
+        [
+          221,
+          211
+        ],
+        [
+          239,
+          217
+        ],
+        [
+          230,
+          239
+        ]
+      ],
+      "polygon": [
+        [
+          -178.4557647705078,
+          45.85441970825195
+        ],
+        [
+          -179.71315002441406,
+          64.62530517578125
+        ],
+        [
+          -191.1221923828125,
+          65.76083374023438
+        ],
+        [
+          -192.32325744628906,
+          48.72630310058594
+        ]
+      ],
+      "floors": 4,
+      "height": 16.45289353130744,
+      "roof": "gable_gray",
+      "roof_rise": 1.448078099597585,
+      "wall": "white_wall",
+      "facade": "white_court"
+    },
+    {
+      "id": "middle_south_office__office_bar",
+      "building_id": "middle_south_office",
+      "source_footprint": [
+        [
+          668,
+          370
+        ],
+        [
+          681,
+          350
+        ],
+        [
+          749,
+          369
+        ],
+        [
+          735,
+          389
+        ]
+      ],
+      "polygon": [
+        [
+          136.52589416503906,
+          28.178178787231445
+        ],
+        [
+          138.530517578125,
+          46.37579345703125
+        ],
+        [
+          96.45075225830078,
+          47.8292350769043
+        ],
+        [
+          94.98715209960938,
+          29.826385498046875
+        ]
+      ],
+      "floors": 4,
+      "height": 16.45289353130744,
+      "roof": "gable_blue",
+      "roof_rise": 2.1721171493963776,
+      "wall": "office_wall",
+      "facade": "office"
+    },
+    {
+      "id": "middle_east_pavilion__curved_hall",
+      "building_id": "middle_east_pavilion",
+      "source_footprint": [
+        [
+          885,
+          380
+        ],
+        [
+          890,
+          372
+        ],
+        [
+          903,
+          367
+        ],
+        [
+          918,
+          370
+        ],
+        [
+          927,
+          378
+        ],
+        [
+          922,
+          386
+        ],
+        [
+          908,
+          390
+        ],
+        [
+          895,
+          387
+        ]
+      ],
+      "polygon": [
+        [
+          222.53057861328125,
+          60.88745880126953
+        ],
+        [
+          230.39913940429688,
+          61.09874725341797
+        ],
+        [
+          236.859375,
+          66.91962432861328
+        ],
+        [
+          237.33660888671875,
+          74.0818099975586
+        ],
+        [
+          230.2397003173828,
+          78.51730346679688
+        ],
+        [
+          221.28912353515625,
+          77.91648864746094
+        ],
+        [
+          215.64837646484375,
+          71.51683044433594
+        ],
+        [
+          215.171142578125,
+          64.35464477539062
+        ]
+      ],
+      "floors": 1,
+      "height": 5.953209965012294,
+      "roof": "flat",
+      "roof_rise": 0.0,
+      "wall": "glass",
+      "facade": "curtain"
+    },
+    {
+      "id": "p10777",
+      "polygon": [
+        [
+          -13.811180114746094,
+          -32.93354797363281
+        ],
+        [
+          -7.813286781311035,
+          23.40114402770996
+        ],
+        [
+          69.00271606445312,
+          22.219585418701172
+        ],
+        [
+          62.74229049682617,
+          -35.08341598510742
+        ]
+      ],
+      "floors": 2,
+      "height": 26.54809849262239,
+      "building_id": "p10777"
+    },
+    {
+      "id": "p10776",
+      "polygon": [
+        [
+          -77.022216796875,
+          -35.5921745300293
+        ],
+        [
+          -76.14000701904297,
+          16.279478073120117
+        ],
+        [
+          -17.22516632080078,
+          13.896284103393555
+        ],
+        [
+          -17.303831100463867,
+          -36.812294006347656
+        ]
+      ],
+      "floors": 2,
+      "height": 11.262829663536772,
+      "building_id": "p10776"
+    },
+    {
+      "id": "p10778",
+      "polygon": [
+        [
+          1.3998295068740845,
+          24.970272064208984
+        ],
+        [
+          4.963701248168945,
+          50.71959686279297
+        ],
+        [
+          72.8291244506836,
+          48.93722152709961
+        ],
+        [
+          69.52778625488281,
+          24.156204223632812
+        ]
+      ],
+      "floors": 2,
+      "height": 21.721171493963773,
+      "building_id": "p10778"
+    }
+  ],
+  "buildings": [
+    {
+      "id": "p10756",
+      "label": "理化科学实验中心",
+      "blend": "art/blender/middle_academic/p10756.blend",
+      "glb": "assets/blender_campus/middle_academic/p10756.glb",
+      "mesh_objects": 10,
+      "clone_of": null,
+      "reuse_kind": "none",
+      "reuse_evidence": "individually authored; no prototype reuse",
+      "offset_overview": [
+        0,
+        0
+      ],
+      "reference_status": "silhouette_and_roof_interpreted_hidden_facades_unverified"
+    },
+    {
+      "id": "middle_north_hall",
+      "label": "中区北侧阶梯楼（外形编号 M01）",
+      "blend": "art/blender/middle_academic/middle_north_hall.blend",
+      "glb": "assets/blender_campus/middle_academic/middle_north_hall.glb",
+      "mesh_objects": 10,
+      "clone_of": null,
+      "reuse_kind": "none",
+      "reuse_evidence": "individually authored; no prototype reuse",
+      "offset_overview": [
+        0,
+        0
+      ],
+      "reference_status": "silhouette_and_roof_interpreted_hidden_facades_unverified"
+    },
+    {
+      "id": "middle_red_slab_01",
+      "label": "中区红砖楼 M01（名称待核对）",
+      "blend": "art/blender/middle_academic/middle_red_slab_01.blend",
+      "glb": "assets/blender_campus/middle_academic/middle_red_slab_01.glb",
+      "mesh_objects": 5,
+      "clone_of": null,
+      "reuse_kind": "none",
+      "reuse_evidence": "individually authored; no prototype reuse",
+      "offset_overview": [
+        0,
+        0
+      ],
+      "reference_status": "silhouette_and_roof_interpreted_hidden_facades_unverified"
+    },
+    {
+      "id": "middle_red_slab_02",
+      "label": "中区红砖楼 M02（同型楼）",
+      "blend": "art/blender/middle_academic/middle_red_slab_01.blend",
+      "glb": "assets/blender_campus/middle_academic/middle_red_slab_02.glb",
+      "mesh_objects": 5,
+      "clone_of": "middle_red_slab_01",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+      "offset_overview": [
+        116,
+        31
+      ],
+      "reference_status": "silhouette_and_roof_interpreted_hidden_facades_unverified"
+    },
+    {
+      "id": "middle_red_slab_03",
+      "label": "中区红砖楼 M03（同型楼）",
+      "blend": "art/blender/middle_academic/middle_red_slab_01.blend",
+      "glb": "assets/blender_campus/middle_academic/middle_red_slab_03.glb",
+      "mesh_objects": 5,
+      "clone_of": "middle_red_slab_01",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+      "offset_overview": [
+        233,
+        69
+      ],
+      "reference_status": "silhouette_and_roof_interpreted_hidden_facades_unverified"
+    },
+    {
+      "id": "middle_red_slab_04",
+      "label": "中区北排红砖楼 M04（名称待核对）",
+      "blend": "art/blender/middle_academic/middle_red_slab_04.blend",
+      "glb": "assets/blender_campus/middle_academic/middle_red_slab_04.glb",
+      "mesh_objects": 5,
+      "clone_of": null,
+      "reuse_kind": "none",
+      "reuse_evidence": "individually authored; no prototype reuse",
+      "offset_overview": [
+        0,
+        0
+      ],
+      "reference_status": "silhouette_and_roof_interpreted_hidden_facades_unverified"
+    },
+    {
+      "id": "middle_red_slab_05",
+      "label": "中区北排红砖楼 M05（同型楼）",
+      "blend": "art/blender/middle_academic/middle_red_slab_04.blend",
+      "glb": "assets/blender_campus/middle_academic/middle_red_slab_05.glb",
+      "mesh_objects": 5,
+      "clone_of": "middle_red_slab_04",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+      "offset_overview": [
+        125,
+        35
+      ],
+      "reference_status": "silhouette_and_roof_interpreted_hidden_facades_unverified"
+    },
+    {
+      "id": "middle_red_slab_06",
+      "label": "中区东北红砖楼 M06（名称待核对）",
+      "blend": "art/blender/middle_academic/middle_red_slab_06.blend",
+      "glb": "assets/blender_campus/middle_academic/middle_red_slab_06.glb",
+      "mesh_objects": 5,
+      "clone_of": null,
+      "reuse_kind": "none",
+      "reuse_evidence": "individually authored; no prototype reuse",
+      "offset_overview": [
+        0,
+        0
+      ],
+      "reference_status": "silhouette_and_roof_interpreted_hidden_facades_unverified"
+    },
+    {
+      "id": "middle_white_court",
+      "label": "中区西南折线楼 M07（名称待核对）",
+      "blend": "art/blender/middle_academic/middle_white_court.blend",
+      "glb": "assets/blender_campus/middle_academic/middle_white_court.glb",
+      "mesh_objects": 10,
+      "clone_of": null,
+      "reuse_kind": "none",
+      "reuse_evidence": "individually authored; no prototype reuse",
+      "offset_overview": [
+        0,
+        0
+      ],
+      "reference_status": "silhouette_and_roof_interpreted_hidden_facades_unverified"
+    },
+    {
+      "id": "middle_south_office",
+      "label": "中区东南白色独立楼 M08（名称待核对）",
+      "blend": "art/blender/middle_academic/middle_south_office.blend",
+      "glb": "assets/blender_campus/middle_academic/middle_south_office.glb",
+      "mesh_objects": 4,
+      "clone_of": null,
+      "reuse_kind": "none",
+      "reuse_evidence": "individually authored; no prototype reuse",
+      "offset_overview": [
+        0,
+        0
+      ],
+      "reference_status": "silhouette_and_roof_interpreted_hidden_facades_unverified"
+    },
+    {
+      "id": "middle_east_pavilion",
+      "label": "中区东侧圆形小厅（名称待核对）",
+      "blend": "art/blender/middle_academic/middle_east_pavilion.blend",
+      "glb": "assets/blender_campus/middle_academic/middle_east_pavilion.glb",
+      "mesh_objects": 4,
+      "clone_of": null,
+      "reuse_kind": "none",
+      "reuse_evidence": "individually authored; no prototype reuse",
+      "offset_overview": [
+        0,
+        0
+      ],
+      "reference_status": "silhouette_and_roof_interpreted_hidden_facades_unverified"
+    },
+    {
+      "id": "p10777",
+      "label": "中区综合体育馆 · 曲面红屋顶与中央采光顶",
+      "mesh_objects": 4,
+      "blend": "art/blender/middle_sports/p10777.blend",
+      "glb": "assets/blender_campus/middle_sports/p10777.glb",
+      "reference_status": "roof_silhouette_interpreted_back_facades_and_interior_unverified"
+    },
+    {
+      "id": "p10776",
+      "label": "中区西侧训练厅 · 圆鼓采光顶",
+      "mesh_objects": 3,
+      "blend": "art/blender/middle_sports/p10776.blend",
+      "glb": "assets/blender_campus/middle_sports/p10776.glb",
+      "reference_status": "roof_silhouette_interpreted_back_facades_and_interior_unverified"
+    },
+    {
+      "id": "p10778",
+      "label": "中区北侧体育厅 · 锯齿采光屋面",
+      "mesh_objects": 2,
+      "blend": "art/blender/middle_sports/p10778.blend",
+      "glb": "assets/blender_campus/middle_sports/p10778.glb",
+      "reference_status": "roof_silhouette_interpreted_back_facades_and_interior_unverified"
+    }
+  ],
+  "assets": [
+    "assets/blender_campus/middle_campus/middle_landscape.glb",
+    "assets/blender_campus/middle_academic/p10756.glb",
+    "assets/blender_campus/middle_academic/middle_north_hall.glb",
+    "assets/blender_campus/middle_academic/middle_red_slab_01.glb",
+    "assets/blender_campus/middle_academic/middle_red_slab_02.glb",
+    "assets/blender_campus/middle_academic/middle_red_slab_03.glb",
+    "assets/blender_campus/middle_academic/middle_red_slab_04.glb",
+    "assets/blender_campus/middle_academic/middle_red_slab_05.glb",
+    "assets/blender_campus/middle_academic/middle_red_slab_06.glb",
+    "assets/blender_campus/middle_academic/middle_white_court.glb",
+    "assets/blender_campus/middle_academic/middle_south_office.glb",
+    "assets/blender_campus/middle_academic/middle_east_pavilion.glb",
+    "assets/blender_campus/middle_sports/p10777.glb",
+    "assets/blender_campus/middle_sports/p10776.glb",
+    "assets/blender_campus/middle_sports/p10778.glb"
+  ],
+  "trees": [
+    [
+      46.417240142822266,
+      188.84832763671875,
+      6.070874126240904
+    ],
+    [
+      -73.65030670166016,
+      -42.24246597290039,
+      4.877114594260953
+    ],
+    [
+      -69.76533508300781,
+      -42.678855895996094,
+      3.8
+    ],
+    [
+      -200.10093688964844,
+      83.06273651123047,
+      14.7
+    ],
+    [
+      -25.35091209411621,
+      160.39039611816406,
+      6.9
+    ],
+    [
+      -20.756153106689453,
+      153.5686798095703,
+      7.7
+    ],
+    [
+      -8.213432312011719,
+      156.07432556152344,
+      16.8
+    ],
+    [
+      -223.1806640625,
+      72.66451263427734,
+      4.697509632466484
+    ],
+    [
+      -218.1907196044922,
+      67.66046905517578,
+      4.932541092236658
+    ],
+    [
+      -213.20079040527344,
+      62.65641784667969,
+      4.834634300080386
+    ],
+    [
+      -208.2108612060547,
+      57.652374267578125,
+      5.8214898481500414
+    ],
+    [
+      -203.22091674804688,
+      52.648319244384766,
+      4.680212707677476
+    ],
+    [
+      -198.23098754882812,
+      47.64427185058594,
+      4.815431422714817
+    ],
+    [
+      -193.2410430908203,
+      42.640228271484375,
+      4.9247318993359475
+    ],
+    [
+      -178.271240234375,
+      27.628084182739258,
+      5.31424982392796
+    ],
+    [
+      -173.2812957763672,
+      22.624034881591797,
+      5.612750826787988
+    ],
+    [
+      -168.29136657714844,
+      17.6199893951416,
+      5.9080576314941
+    ],
+    [
+      -158.31149291992188,
+      7.611896514892578,
+      5.361285789827489
+    ],
+    [
+      -153.32154846191406,
+      2.6078433990478516,
+      4.570414225014103
+    ],
+    [
+      -148.3316192626953,
+      -2.3962039947509766,
+      5.532303643050734
+    ],
+    [
+      -143.3416748046875,
+      -7.400247573852539,
+      4.528956694389339
+    ],
+    [
+      -138.35174560546875,
+      -12.404294967651367,
+      5.244660711502114
+    ],
+    [
+      -133.36181640625,
+      -17.408340454101562,
+      5.056813626866414
+    ],
+    [
+      -15.643972396850586,
+      -45.40861511230469,
+      4.9026397906852495
+    ],
+    [
+      -8.63778305053711,
+      -45.089874267578125,
+      5.245997753398694
+    ],
+    [
+      -1.6315841674804688,
+      -44.77113342285156,
+      4.933739990127131
+    ],
+    [
+      69.85025024414062,
+      57.49480438232422,
+      5.9252921070372935
+    ],
+    [
+      84.28587341308594,
+      59.269256591796875,
+      4.928923087701925
+    ],
+    [
+      91.50367736816406,
+      60.15647888183594,
+      5.9276981732490714
+    ],
+    [
+      98.72148895263672,
+      61.043701171875,
+      5.694074715606535
+    ],
+    [
+      105.93930053710938,
+      61.93092346191406,
+      4.926282521689338
+    ],
+    [
+      113.15711212158203,
+      62.818153381347656,
+      4.692149589971023
+    ],
+    [
+      120.37492370605469,
+      63.70537567138672,
+      5.330708463373369
+    ],
+    [
+      127.59271240234375,
+      64.59259796142578,
+      5.281513750814104
+    ],
+    [
+      134.810546875,
+      65.47982025146484,
+      4.619875622999665
+    ],
+    [
+      142.02835083007812,
+      66.36705017089844,
+      5.575988258412138
+    ],
+    [
+      185.335205078125,
+      71.69039154052734,
+      5.963405098175683
+    ],
+    [
+      192.55300903320312,
+      72.57762145996094,
+      5.428451308073976
+    ],
+    [
+      199.77081298828125,
+      73.46483612060547,
+      5.7093680853008575
+    ],
+    [
+      206.98863220214844,
+      74.35206604003906,
+      5.291474729003011
+    ],
+    [
+      214.20643615722656,
+      75.23928833007812,
+      4.557323987726897
+    ],
+    [
+      235.85986328125,
+      77.90096282958984,
+      5.888252947871851
+    ],
+    [
+      126.26316833496094,
+      185.7616729736328,
+      4.87171012922958
+    ],
+    [
+      128.22503662109375,
+      178.97825622558594,
+      5.392871593705542
+    ],
+    [
+      130.1868896484375,
+      172.19482421875,
+      5.343615203465345
+    ],
+    [
+      132.1487579345703,
+      165.41139221191406,
+      4.677833345924006
+    ],
+    [
+      134.11062622070312,
+      158.6279754638672,
+      4.969096090647618
+    ],
+    [
+      136.07247924804688,
+      151.84454345703125,
+      4.580416032379921
+    ],
+    [
+      138.0343475341797,
+      145.06112670898438,
+      5.878598650024435
+    ],
+    [
+      139.99620056152344,
+      138.2777099609375,
+      5.597943248592039
+    ],
+    [
+      141.95806884765625,
+      131.49427795410156,
+      4.558993391032495
+    ],
+    [
+      143.91993713378906,
+      124.71085357666016,
+      5.76217307178012
+    ],
+    [
+      145.8817901611328,
+      117.92742919921875,
+      4.939986074670671
+    ],
+    [
+      -44.54734420776367,
+      70.18704986572266,
+      4.628079777478829
+    ],
+    [
+      11.972530364990234,
+      77.90641784667969,
+      4.96491607138672
+    ],
+    [
+      19.03750991821289,
+      78.871337890625,
+      5.9477517397186555
+    ],
+    [
+      26.102497100830078,
+      79.83625793457031,
+      5.742515072621807
+    ],
+    [
+      33.1674919128418,
+      80.80117797851562,
+      5.693473293813842
+    ],
+    [
+      40.23246765136719,
+      81.76609802246094,
+      5.900294793365588
+    ],
+    [
+      47.297454833984375,
+      82.73102569580078,
+      5.68902244533049
+    ],
+    [
+      54.3624382019043,
+      83.6959457397461,
+      5.76597289728734
+    ],
+    [
+      61.427425384521484,
+      84.6608657836914,
+      5.799822252908655
+    ],
+    [
+      68.4924087524414,
+      85.62578582763672,
+      5.253063028230629
+    ],
+    [
+      75.5573959350586,
+      86.59071350097656,
+      4.679338908473968
+    ],
+    [
+      132.07728576660156,
+      94.31007385253906,
+      4.780189609487736
+    ],
+    [
+      139.1422576904297,
+      95.2750015258789,
+      4.814363861110858
+    ],
+    [
+      146.2072296142578,
+      96.23992156982422,
+      5.190634066280738
+    ]
+  ],
+  "bounds": [
+    -246.28184509277344,
+    -58.713966369628906,
+    265.8751525878906,
+    252.28225708007812
+  ],
+  "ground_polygon": [
+    [
+      -116.97725677490234,
+      -58.713966369628906
+    ],
+    [
+      64.26221466064453,
+      -52.885990142822266
+    ],
+    [
+      223.57325744628906,
+      35.92269515991211
+    ],
+    [
+      265.8751525878906,
+      69.5011215209961
+    ],
+    [
+      245.04574584960938,
+      91.71165466308594
+    ],
+    [
+      157.576416015625,
+      100.41738891601562
+    ],
+    [
+      159.51620483398438,
+      185.00027465820312
+    ],
+    [
+      127.96118927001953,
+      252.28225708007812
+    ],
+    [
+      68.616943359375,
+      242.27769470214844
+    ],
+    [
+      -13.3455810546875,
+      183.06207275390625
+    ],
+    [
+      -68.95059204101562,
+      179.64642333984375
+    ],
+    [
+      -172.18043518066406,
+      160.8334197998047
+    ],
+    [
+      -230.26730346679688,
+      132.05796813964844
+    ],
+    [
+      -246.28184509277344,
+      72.9910888671875
+    ]
+  ],
+  "water": [],
+  "spawn": [
+    54.659027099609375,
+    -41.488582611083984
+  ],
+  "entrance": [
+    46.1856803894043,
+    -34.92721176147461
+  ],
+  "entrance_label": "中区综合体育馆",
+  "accuracy": [
+    "官方斜视绘图用于外形参考，不是测绘数据；遮挡立面和楼名仍需核验。",
+    "红砖楼改为参考图中的平屋面、太阳能板和屋顶机房，不沿用旧坡屋顶。",
+    "M01 北侧阶梯楼在原占地范围内细分高低翼及白色侧楼梯间。",
+    "实验中心保留三翼及院落；白色折线楼保留全部三翼和开放转角。",
+    "东侧小厅保留原八点轮廓，替换不符参考的圆顶为浅屋顶、玻璃幕墙和圆形天窗。",
+    "重复宿舍的屋顶小设备仍共享原型；图中个别设备差异及背立面尚未核验。"
+  ],
+  "reference_projection": {
+    "origin": [
+      495.0,
+      365.0
+    ],
+    "unit": 0.575,
+    "right": [
+      0.940887451171875,
+      0.3387194871902466,
+      0.0
+    ],
+    "up": [
+      -0.23689696192741394,
+      0.6580471396446228,
+      0.7147404551506042
+    ]
+  },
+  "source_reference": "assets/reconstruction/references/full_middle/official_zoom2.png",
+  "tunnel_portal": {
+    "region": "middle",
+    "gate": "middle_east_tunnel",
+    "anchor": [
+      199.95907592773438,
+      65.86868286132812
+    ],
+    "outward": [
+      -0.9910472631454468,
+      0.1335115134716034
+    ]
+  },
+  "reference_trees": [
+    {
+      "id": "md_fence_01",
+      "kind": "conifer",
+      "mesh": "RefTree_md_fence_01",
+      "area": "north_fence_lawn",
+      "tree_index": 0
+    },
+    {
+      "id": "md_planter_01",
+      "kind": "broadleaf",
+      "mesh": "RefTree_md_planter_01",
+      "area": "sports_front_planter_west",
+      "tree_index": 1
+    },
+    {
+      "id": "md_planter_02",
+      "kind": "broadleaf",
+      "mesh": "RefTree_md_planter_02",
+      "area": "sports_front_planter_west",
+      "tree_index": 2
+    },
+    {
+      "id": "md_entry_e_01",
+      "kind": "columnar",
+      "mesh": "RefTree_md_entry_e_01",
+      "area": "west_teaching_entry_east_bed",
+      "tree_index": 3
+    },
+    {
+      "id": "md_garden_w_01",
+      "kind": "broadleaf",
+      "mesh": "RefTree_md_garden_w_01",
+      "area": "residential_garden_west_paving_pits",
+      "tree_index": 4
+    },
+    {
+      "id": "md_garden_w_02",
+      "kind": "broadleaf",
+      "mesh": "RefTree_md_garden_w_02",
+      "area": "residential_garden_west_paving_pits",
+      "tree_index": 5
+    },
+    {
+      "id": "md_garden_e_01",
+      "kind": "columnar",
+      "mesh": "RefTree_md_garden_e_01",
+      "area": "residential_garden_east_lawn_trunk",
+      "tree_index": 6
+    }
+  ]
+}

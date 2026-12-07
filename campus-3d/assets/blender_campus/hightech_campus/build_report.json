@@ -1,0 +1,34 @@
+{
+  "image_textures": 0,
+  "all_mesh_objects": 462,
+  "generated_sources": {
+    "art/blender/hightech_campus/hightech_landscape.blend": "e145afaa81cb6dfb3ce608d398c2f6c2ffb1e1f4ea54f92fea126d456334167f"
+  },
+  "campus_building_instances": 20,
+  "campus_unique_buildings": 17,
+  "assembled_assets": [
+    "assets/blender_campus/hightech_campus/hightech_landscape.glb",
+    "assets/blender_campus/hightech_living/p18007.glb",
+    "assets/blender_campus/hightech_living/p18003.glb",
+    "assets/blender_campus/hightech_living/p18004.glb",
+    "assets/blender_campus/hightech_living/p18002.glb",
+    "assets/blender_campus/hightech_living/p18001.glb",
+    "assets/blender_campus/hightech_living/p18000.glb",
+    "assets/blender_campus/hightech_living/p18009.glb",
+    "assets/blender_campus/hightech_living/p18008.glb",
+    "assets/blender_campus/hightech_living/p17999.glb",
+    "assets/blender_campus/hightech_academic/p17994.glb",
+    "assets/blender_campus/hightech_academic/p17995.glb",
+    "assets/blender_campus/hightech_academic/p17993.glb",
+    "assets/blender_campus/hightech_academic/p17992.glb",
+    "assets/blender_campus/hightech_academic/p17991.glb",
+    "assets/blender_campus/hightech_academic/p17990.glb",
+    "assets/blender_campus/hightech_academic/p17997.glb",
+    "assets/blender_campus/hightech_academic/p17998.glb",
+    "assets/blender_campus/hightech_landmarks/p18006.glb",
+    "assets/blender_campus/hightech_landmarks/p17996.glb",
+    "assets/blender_campus/hightech_landmarks/hightech_stadium_stand.glb"
+  ],
+  "trees": 448,
+  "status": "pending_runtime_and_visual_review"
+}

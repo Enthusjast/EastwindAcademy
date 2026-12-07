@@ -1,0 +1,850 @@
+{
+  "schema": 1,
+  "space": "Godot xz feet, yaw radians about +Y",
+  "regions": {
+    "east": {
+      "source_glb": "assets/blender_campus/east_campus/east_landscape.glb",
+      "sha256": "250c0a6891b1044189b5615ae8f5b4fbd190d3004987cf5d764fc15ff3dafe91",
+      "obstacles": [
+        {
+          "kind": "basket_post",
+          "source_node": "east_basketball_north_Editable_Courts_And_Lines",
+          "center": [
+            -188.91502,
+            96.30251
+          ],
+          "size": [
+            0.12,
+            3.1,
+            0.12
+          ],
+          "yaw": -1.5707963,
+          "id": "basket_post_00"
+        },
+        {
+          "kind": "basket_post",
+          "source_node": "east_basketball_north_Editable_Courts_And_Lines",
+          "center": [
+            -185.44925,
+            79.25638
+          ],
+          "size": [
+            0.12,
+            3.1,
+            0.12
+          ],
+          "yaw": -1.5707963,
+          "id": "basket_post_01"
+        },
+        {
+          "kind": "basket_post",
+          "source_node": "east_basketball_north_Editable_Courts_And_Lines",
+          "center": [
+            -176.21472,
+            97.16877
+          ],
+          "size": [
+            0.12,
+            3.1,
+            0.12
+          ],
+          "yaw": -1.5707963,
+          "id": "basket_post_02"
+        },
+        {
+          "kind": "basket_post",
+          "source_node": "east_basketball_north_Editable_Courts_And_Lines",
+          "center": [
+            -172.51607,
+            80.0388
+          ],
+          "size": [
+            0.12,
+            3.1,
+            0.12
+          ],
+          "yaw": -1.5707963,
+          "id": "basket_post_03"
+        },
+        {
+          "kind": "basket_post",
+          "source_node": "east_basketball_south_Editable_Courts_And_Lines",
+          "center": [
+            -166.3952,
+            121.06351
+          ],
+          "size": [
+            0.12,
+            3.1,
+            0.12
+          ],
+          "yaw": -1.5707963,
+          "id": "basket_post_04"
+        },
+        {
+          "kind": "basket_post",
+          "source_node": "east_basketball_south_Editable_Courts_And_Lines",
+          "center": [
+            -163.78912,
+            103.69994
+          ],
+          "size": [
+            0.12,
+            3.1,
+            0.12
+          ],
+          "yaw": -1.5707963,
+          "id": "basket_post_05"
+        },
+        {
+          "kind": "basket_post",
+          "source_node": "east_basketball_south_Editable_Courts_And_Lines",
+          "center": [
+            -154.57928,
+            121.06531
+          ],
+          "size": [
+            0.12,
+            3.1,
+            0.12
+          ],
+          "yaw": -1.5707963,
+          "id": "basket_post_06"
+        },
+        {
+          "kind": "basket_post",
+          "source_node": "east_basketball_south_Editable_Courts_And_Lines",
+          "center": [
+            -152.04855,
+            103.97963
+          ],
+          "size": [
+            0.12,
+            3.1,
+            0.12
+          ],
+          "yaw": -1.5707963,
+          "id": "basket_post_07"
+        },
+        {
+          "kind": "basket_post",
+          "source_node": "east_basketball_south_Editable_Courts_And_Lines",
+          "center": [
+            -142.76337,
+            121.0671
+          ],
+          "size": [
+            0.12,
+            3.1,
+            0.12
+          ],
+          "yaw": -1.5707963,
+          "id": "basket_post_08"
+        },
+        {
+          "kind": "basket_post",
+          "source_node": "east_basketball_south_Editable_Courts_And_Lines",
+          "center": [
+            -140.30798,
+            104.25931
+          ],
+          "size": [
+            0.12,
+            3.1,
+            0.12
+          ],
+          "yaw": -1.5707963,
+          "id": "basket_post_09"
+        },
+        {
+          "kind": "tennis_net",
+          "source_node": "east_north_courts_Editable_Courts_And_Lines",
+          "center": [
+            -5.03472,
+            -279.66078
+          ],
+          "size": [
+            20.09524,
+            1.12,
+            0.09
+          ],
+          "yaw": -0.0240912,
+          "id": "tennis_net_10"
+        },
+        {
+          "kind": "tennis_net",
+          "source_node": "east_north_courts_Editable_Courts_And_Lines",
+          "center": [
+            -2.14027,
+            -294.07207
+          ],
+          "size": [
+            19.70805,
+            1.12,
+            0.09
+          ],
+          "yaw": -0.0107913,
+          "id": "tennis_net_11"
+        },
+        {
+          "kind": "tennis_net",
+          "source_node": "east_north_courts_Editable_Courts_And_Lines",
+          "center": [
+            17.18688,
+            -279.12534
+          ],
+          "size": [
+            20.09523,
+            1.12,
+            0.09
+          ],
+          "yaw": -0.0240897,
+          "id": "tennis_net_12"
+        },
+        {
+          "kind": "tennis_net",
+          "source_node": "east_north_courts_Editable_Courts_And_Lines",
+          "center": [
+            19.65629,
+            -293.83682
+          ],
+          "size": [
+            19.70804,
+            1.12,
+            0.09
+          ],
+          "yaw": -0.0107929,
+          "id": "tennis_net_13"
+        },
+        {
+          "kind": "tennis_net",
+          "source_node": "east_north_courts_Editable_Courts_And_Lines",
+          "center": [
+            39.40847,
+            -278.58989
+          ],
+          "size": [
+            20.09524,
+            1.12,
+            0.09
+          ],
+          "yaw": -0.0240912,
+          "id": "tennis_net_14"
+        },
+        {
+          "kind": "tennis_net",
+          "source_node": "east_north_courts_Editable_Courts_And_Lines",
+          "center": [
+            41.45286,
+            -293.60158
+          ],
+          "size": [
+            19.70805,
+            1.12,
+            0.09
+          ],
+          "yaw": -0.0107913,
+          "id": "tennis_net_15"
+        },
+        {
+          "kind": "tennis_net",
+          "source_node": "east_tennis_Editable_Courts_And_Lines",
+          "center": [
+            -124.8979,
+            100.98976
+          ],
+          "size": [
+            11.28915,
+            1.12,
+            0.09
+          ],
+          "yaw": -0.0502045,
+          "id": "tennis_net_16"
+        },
+        {
+          "kind": "tennis_net",
+          "source_node": "east_tennis_Editable_Courts_And_Lines",
+          "center": [
+            -124.40342,
+            120.41252
+          ],
+          "size": [
+            10.82812,
+            1.12,
+            0.09
+          ],
+          "yaw": -0.0103649,
+          "id": "tennis_net_17"
+        },
+        {
+          "kind": "tennis_net",
+          "source_node": "east_tennis_Editable_Courts_And_Lines",
+          "center": [
+            -112.47283,
+            120.53618
+          ],
+          "size": [
+            10.82812,
+            1.12,
+            0.09
+          ],
+          "yaw": -0.0103656,
+          "id": "tennis_net_18"
+        },
+        {
+          "kind": "tennis_net",
+          "source_node": "east_tennis_Editable_Courts_And_Lines",
+          "center": [
+            -112.47008,
+            101.61421
+          ],
+          "size": [
+            11.28916,
+            1.12,
+            0.09
+          ],
+          "yaw": -0.0502038,
+          "id": "tennis_net_19"
+        }
+      ]
+    },
+    "middle": {
+      "source_glb": "assets/blender_campus/middle_campus/middle_landscape.glb",
+      "sha256": "fb06ced2e1b428942a3d533bfe8f5a4df8e0378be01ce6eeaa2fa057b433edbe",
+      "obstacles": []
+    },
+    "west": {
+      "source_glb": "assets/blender_campus/west_campus/west_landscape.glb",
+      "sha256": "aba7f0815783824914b3f25f16403f635e720745c6e59474d34314e24f2845aa",
+      "obstacles": [
+        {
+          "kind": "basket_post",
+          "source_node": "west_courts_Editable_Courts_And_Lines",
+          "center": [
+            -224.80708,
+            40.6216
+          ],
+          "size": [
+            0.12,
+            3.1,
+            0.12
+          ],
+          "yaw": -1.5707963,
+          "id": "basket_post_00"
+        },
+        {
+          "kind": "basket_post",
+          "source_node": "west_courts_Editable_Courts_And_Lines",
+          "center": [
+            -223.50009,
+            22.08527
+          ],
+          "size": [
+            0.12,
+            3.1,
+            0.12
+          ],
+          "yaw": -1.5707963,
+          "id": "basket_post_01"
+        },
+        {
+          "kind": "basket_post",
+          "source_node": "west_courts_Editable_Courts_And_Lines",
+          "center": [
+            -210.6808,
+            41.07258
+          ],
+          "size": [
+            0.12,
+            3.1,
+            0.12
+          ],
+          "yaw": -1.5707963,
+          "id": "basket_post_02"
+        },
+        {
+          "kind": "basket_post",
+          "source_node": "west_courts_Editable_Courts_And_Lines",
+          "center": [
+            -209.46042,
+            22.29575
+          ],
+          "size": [
+            0.12,
+            3.1,
+            0.12
+          ],
+          "yaw": -1.5707963,
+          "id": "basket_post_03"
+        },
+        {
+          "kind": "basket_post",
+          "source_node": "west_courts_Editable_Courts_And_Lines",
+          "center": [
+            -196.55452,
+            41.52356
+          ],
+          "size": [
+            0.12,
+            3.1,
+            0.12
+          ],
+          "yaw": -1.5707963,
+          "id": "basket_post_04"
+        },
+        {
+          "kind": "basket_post",
+          "source_node": "west_courts_Editable_Courts_And_Lines",
+          "center": [
+            -195.42073,
+            22.50623
+          ],
+          "size": [
+            0.12,
+            3.1,
+            0.12
+          ],
+          "yaw": -1.5707963,
+          "id": "basket_post_05"
+        }
+      ]
+    },
+    "south": {
+      "source_glb": "assets/blender_campus/south_campus/south_landscape.glb",
+      "sha256": "1c4f07b8dcc5c2c467b3af0e15799a9fd5596588226185b63ab57758277c6fe7",
+      "obstacles": [
+        {
+          "kind": "basket_post",
+          "source_node": "south_basketball_east_four_Editable_Courts_And_Lines",
+          "center": [
+            97.34434,
+            1.99498
+          ],
+          "size": [
+            0.12,
+            3.1,
+            0.12
+          ],
+          "yaw": -1.5707963,
+          "id": "basket_post_00"
+        },
+        {
+          "kind": "basket_post",
+          "source_node": "south_basketball_east_four_Editable_Courts_And_Lines",
+          "center": [
+            100.20284,
+            -15.97512
+          ],
+          "size": [
+            0.12,
+            3.1,
+            0.12
+          ],
+          "yaw": -1.5707963,
+          "id": "basket_post_01"
+        },
+        {
+          "kind": "basket_post",
+          "source_node": "south_basketball_east_four_Editable_Courts_And_Lines",
+          "center": [
+            108.73553,
+            2.41733
+          ],
+          "size": [
+            0.12,
+            3.1,
+            0.12
+          ],
+          "yaw": -1.5707963,
+          "id": "basket_post_02"
+        },
+        {
+          "kind": "basket_post",
+          "source_node": "south_basketball_east_four_Editable_Courts_And_Lines",
+          "center": [
+            111.50543,
+            -15.66192
+          ],
+          "size": [
+            0.12,
+            3.1,
+            0.12
+          ],
+          "yaw": -1.5707963,
+          "id": "basket_post_03"
+        },
+        {
+          "kind": "basket_post",
+          "source_node": "south_basketball_east_four_Editable_Courts_And_Lines",
+          "center": [
+            120.12674,
+            2.83969
+          ],
+          "size": [
+            0.12,
+            3.1,
+            0.12
+          ],
+          "yaw": -1.5707963,
+          "id": "basket_post_04"
+        },
+        {
+          "kind": "basket_post",
+          "source_node": "south_basketball_east_four_Editable_Courts_And_Lines",
+          "center": [
+            122.80802,
+            -15.34871
+          ],
+          "size": [
+            0.12,
+            3.1,
+            0.12
+          ],
+          "yaw": -1.5707963,
+          "id": "basket_post_05"
+        },
+        {
+          "kind": "basket_post",
+          "source_node": "south_basketball_east_four_Editable_Courts_And_Lines",
+          "center": [
+            131.51794,
+            3.26204
+          ],
+          "size": [
+            0.12,
+            3.1,
+            0.12
+          ],
+          "yaw": -1.5707963,
+          "id": "basket_post_06"
+        },
+        {
+          "kind": "basket_post",
+          "source_node": "south_basketball_east_four_Editable_Courts_And_Lines",
+          "center": [
+            134.11061,
+            -15.03551
+          ],
+          "size": [
+            0.12,
+            3.1,
+            0.12
+          ],
+          "yaw": -1.5707963,
+          "id": "basket_post_07"
+        },
+        {
+          "kind": "basket_post",
+          "source_node": "south_basketball_west_pair_Editable_Courts_And_Lines",
+          "center": [
+            61.48017,
+            1.14539
+          ],
+          "size": [
+            0.12,
+            3.1,
+            0.12
+          ],
+          "yaw": -0.0,
+          "id": "basket_post_08"
+        },
+        {
+          "kind": "basket_post",
+          "source_node": "south_basketball_west_pair_Editable_Courts_And_Lines",
+          "center": [
+            64.63115,
+            -16.4645
+          ],
+          "size": [
+            0.12,
+            3.1,
+            0.12
+          ],
+          "yaw": -1.5707963,
+          "id": "basket_post_09"
+        },
+        {
+          "kind": "basket_post",
+          "source_node": "south_basketball_west_pair_Editable_Courts_And_Lines",
+          "center": [
+            73.86651,
+            1.46731
+          ],
+          "size": [
+            0.12,
+            3.1,
+            0.12
+          ],
+          "yaw": -1.5707963,
+          "id": "basket_post_10"
+        },
+        {
+          "kind": "basket_post",
+          "source_node": "south_basketball_west_pair_Editable_Courts_And_Lines",
+          "center": [
+            77.01646,
+            -16.25505
+          ],
+          "size": [
+            0.12,
+            3.1,
+            0.12
+          ],
+          "yaw": -1.5707963,
+          "id": "basket_post_11"
+        }
+      ]
+    },
+    "north": {
+      "source_glb": "assets/blender_campus/north_campus/north_landscape.glb",
+      "sha256": "2257c678ac90374984a1e6751258c7ceb4cbcaaf12307b991a6ba1945d168ae8",
+      "obstacles": []
+    },
+    "hightech": {
+      "source_glb": "assets/blender_campus/hightech_campus/hightech_landscape.glb",
+      "sha256": "b442184c5da2aa0d82a5eec023ab7f1313d7f0e301f98a8c5fdfb4cba97776bd",
+      "obstacles": [
+        {
+          "kind": "basket_post",
+          "source_node": "LivingSouthBasketball_01_Editable_Courts_And_Lines",
+          "center": [
+            -38.73211,
+            96.01498
+          ],
+          "size": [
+            0.13,
+            3.1,
+            0.13
+          ],
+          "yaw": -1.5707963,
+          "id": "basket_post_00"
+        },
+        {
+          "kind": "basket_post",
+          "source_node": "LivingSouthBasketball_01_Editable_Courts_And_Lines",
+          "center": [
+            -33.37142,
+            80.78734
+          ],
+          "size": [
+            0.13,
+            3.1,
+            0.13
+          ],
+          "yaw": -1.5707963,
+          "id": "basket_post_01"
+        },
+        {
+          "kind": "basket_post",
+          "source_node": "LivingSouthBasketball_02_Editable_Courts_And_Lines",
+          "center": [
+            -27.99418,
+            98.27491
+          ],
+          "size": [
+            0.13,
+            3.1,
+            0.13
+          ],
+          "yaw": -1.5707963,
+          "id": "basket_post_02"
+        },
+        {
+          "kind": "basket_post",
+          "source_node": "LivingSouthBasketball_02_Editable_Courts_And_Lines",
+          "center": [
+            -22.53605,
+            82.90422
+          ],
+          "size": [
+            0.13,
+            3.1,
+            0.13
+          ],
+          "yaw": -1.5707963,
+          "id": "basket_post_03"
+        },
+        {
+          "kind": "basket_post",
+          "source_node": "LivingSouthBasketball_03_Editable_Courts_And_Lines",
+          "center": [
+            -17.33046,
+            99.91989
+          ],
+          "size": [
+            0.13,
+            3.1,
+            0.13
+          ],
+          "yaw": -1.5707963,
+          "id": "basket_post_04"
+        },
+        {
+          "kind": "basket_post",
+          "source_node": "LivingSouthBasketball_03_Editable_Courts_And_Lines",
+          "center": [
+            -11.86531,
+            84.97257
+          ],
+          "size": [
+            0.13,
+            3.1,
+            0.13
+          ],
+          "yaw": -1.5707963,
+          "id": "basket_post_05"
+        },
+        {
+          "kind": "basket_post",
+          "source_node": "LivingSouthBasketball_04_Editable_Courts_And_Lines",
+          "center": [
+            -6.72557,
+            102.22878
+          ],
+          "size": [
+            0.13,
+            3.1,
+            0.13
+          ],
+          "yaw": -1.5707963,
+          "id": "basket_post_06"
+        },
+        {
+          "kind": "basket_post",
+          "source_node": "LivingSouthBasketball_04_Editable_Courts_And_Lines",
+          "center": [
+            -1.19902,
+            86.8343
+          ],
+          "size": [
+            0.13,
+            3.1,
+            0.13
+          ],
+          "yaw": -1.5707963,
+          "id": "basket_post_07"
+        },
+        {
+          "kind": "bridge_rail",
+          "source_node": "ThreeFlatFootbridges_Decks_And_Rails",
+          "center": [
+            87.44864,
+            -3.78977
+          ],
+          "size": [
+            45.72821,
+            0.95,
+            0.12
+          ],
+          "yaw": -0.0452367,
+          "id": "bridge_rail_08"
+        },
+        {
+          "kind": "bridge_rail",
+          "source_node": "ThreeFlatFootbridges_Decks_And_Rails",
+          "center": [
+            87.54812,
+            -5.98752
+          ],
+          "size": [
+            45.72821,
+            0.95,
+            0.12
+          ],
+          "yaw": -0.0452367,
+          "id": "bridge_rail_09"
+        },
+        {
+          "kind": "bridge_rail",
+          "source_node": "ThreeFlatFootbridges_Decks_And_Rails",
+          "center": [
+            122.67764,
+            -134.46484
+          ],
+          "size": [
+            24.77178,
+            0.95,
+            0.12
+          ],
+          "yaw": -0.0367908,
+          "id": "bridge_rail_10"
+        },
+        {
+          "kind": "bridge_rail",
+          "source_node": "ThreeFlatFootbridges_Decks_And_Rails",
+          "center": [
+            122.78799,
+            -137.46279
+          ],
+          "size": [
+            24.77178,
+            0.95,
+            0.12
+          ],
+          "yaw": -0.0367908,
+          "id": "bridge_rail_11"
+        },
+        {
+          "kind": "bridge_rail",
+          "source_node": "ThreeFlatFootbridges_Decks_And_Rails",
+          "center": [
+            252.63904,
+            -4.5022
+          ],
+          "size": [
+            24.96556,
+            0.95,
+            0.12
+          ],
+          "yaw": -0.1239583,
+          "id": "bridge_rail_12"
+        },
+        {
+          "kind": "bridge_rail",
+          "source_node": "ThreeFlatFootbridges_Decks_And_Rails",
+          "center": [
+            252.94814,
+            -6.98302
+          ],
+          "size": [
+            24.96553,
+            0.95,
+            0.12
+          ],
+          "yaw": -0.1239584,
+          "id": "bridge_rail_13"
+        },
+        {
+          "kind": "tennis_net",
+          "source_node": "LivingSouthTennis_01_Editable_Courts_And_Lines",
+          "center": [
+            7.89679,
+            99.07642
+          ],
+          "size": [
+            8.20137,
+            1.12,
+            0.09
+          ],
+          "yaw": -0.1550069,
+          "id": "tennis_net_14"
+        },
+        {
+          "kind": "tennis_net",
+          "source_node": "LivingSouthTennis_02_Editable_Courts_And_Lines",
+          "center": [
+            21.07436,
+            101.53369
+          ],
+          "size": [
+            8.16334,
+            1.12,
+            0.09
+          ],
+          "yaw": -0.12692,
+          "id": "tennis_net_15"
+        }
+      ]
+    }
+  }
+}

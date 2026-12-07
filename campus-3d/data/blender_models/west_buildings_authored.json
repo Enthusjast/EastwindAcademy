@@ -1,0 +1,144 @@
+{
+  "schema_version": 1,
+  "id": "west_buildings",
+  "label": "西校区 · 逐栋独立建筑",
+  "origin": [540,380],
+  "camera_blender": [90,-250,260],
+  "source_reference": "assets/reconstruction/references/full_west/official_zoom2.png",
+  "footprint_source": "data/reconstruction/individual_rebuild/west.json",
+  "review_date": "2026-11-12",
+  "roof_coordinates": "Explicit equipment UV uses U along the longer quad edge and V across its depth. Equipment never changes the traced wing outline.",
+  "accuracy": "Official oblique-map interpretation, not survey dimensions. Existing trace wings are retained. Unobserved back facades and interiors are not asserted accurate.",
+  "buildings": [
+    {"id":"p10746","features":["Slender ochre library tower with white crown and faceted lantern","Two independent lower podium wings with polygonal roof accents"],"parts":[
+      {"source_part":0,"name":"LibraryTower","profile":"library_grid","pitch":1.55,"wall":"stone","roof":"flat","crown":true,"plant":[[0.20,0.27,0.80,0.74,2.2]],"doors":[3]},
+      {"source_part":1,"name":"WestPodium","profile":"ochre_labs","pitch":2.4,"wall":"stone","roof":"hip","rise":1.15,"doors":[3]},
+      {"source_part":2,"name":"EastPodium","profile":"ochre_labs","pitch":2.6,"wall":"stone","roof":"hip","rise":1.05,"doors":[2]}
+    ]},
+    {"id":"p10785","features":["Low circular disk above the polygon-traced annular hall","Segmented white coping teeth and a blue clerestory ring, not a high dome"],"parts":[
+      {"source_part":0,"name":"SynchrotronRingHall","profile":"peach_industrial","pitch":3.8,"wall":"concrete","roof":"ring_disk","rise":0.85,"doors":[2,6]}
+    ]},
+    {"id":"p10773","features":["Three separate light-grey food-service wings","Folded blue central roof lantern and horizontal ribbon glazing"],"parts":[
+      {"source_part":0,"name":"WestDiningWing","profile":"institutional_white","pitch":2.4,"wall":"warm_white","roof":"flat","plant":[[0.13,0.20,0.78,0.68,1.3]],"doors":[3]},
+      {"source_part":1,"name":"CentralDiningJunction","profile":"institutional_white","pitch":2.6,"wall":"warm_white","roof":"flat","folded_lantern":true,"doors":[3]},
+      {"source_part":2,"name":"EastServiceHall","profile":"institutional_white","pitch":3.2,"wall":"warm_white","roof":"gable","rise":1.0,"doors":[2]}
+    ]},
+    {"id":"p10790","features":["Two independent red high-rise slabs with strong vertical service cores","Blue horizontal window ribbons and differently placed rooftop towers"],"parts":[
+      {"source_part":0,"name":"EastTechnologyTower","profile":"orange_tower","pitch":2.25,"wall":"brick_red","roof":"flat","plant":[[0.09,0.22,0.25,0.75,2.9],[0.66,0.23,0.85,0.73,2.4]],"doors":[3]},
+      {"source_part":1,"name":"WestTechnologyTower","profile":"orange_tower","pitch":2.20,"wall":"brick_red","roof":"flat","plant":[[0.12,0.22,0.35,0.72,2.5],[0.72,0.30,0.86,0.73,2.8]],"doors":[3]}
+    ]},
+    {"id":"p10792","features":["Brown activity-centre front wing with tall expressed piers","Rear auditorium and inclined lower connector have separate roofs"],"parts":[
+      {"source_part":0,"name":"NorthAuditorium","profile":"brown_frame","pitch":3.5,"wall":"brown_stone","roof":"flat","roof_rim":0.45,"doors":[3]},
+      {"source_part":1,"name":"SouthActivitySlab","profile":"brown_frame","pitch":2.5,"wall":"brown_stone","roof":"flat","doors":[3]},
+      {"source_part":2,"name":"InclinedConnector","profile":"institutional_white","pitch":3.1,"wall":"brown_stone","roof":"gable","rise":2.0,"doors":[2]}
+    ]},
+    {"id":"p10853","features":["U-shaped life-science massing keeps all three wings and the open court","White vertical stair accents, glazed central portions, brick service risers and rooftop pergola"],"parts":[
+      {"source_part":0,"name":"SouthLifeScienceWing","profile":"ochre_labs","pitch":2.65,"wall":"brick_ochre","roof":"flat","plant":[[0.07,0.14,0.17,0.82,3.7],[0.73,0.23,0.84,0.78,2.3]],"white_piers":true,"doors":[3]},
+      {"source_part":1,"name":"EastLifeScienceWing","profile":"ochre_labs","pitch":2.7,"wall":"brick_ochre","roof":"flat","plant":[[0.10,0.18,0.26,0.80,4.4],[0.71,0.22,0.86,0.77,1.9]],"white_piers":true,"doors":[0]},
+      {"source_part":2,"name":"WestLifeScienceWing","profile":"curtain_vertical","pitch":2.4,"wall":"brick_ochre","roof":"flat","pergola":[0.10,0.13,0.89,0.88],"plant":[[0.10,0.14,0.27,0.54,3.9]]}
+    ]},
+    {"id":"west_north_tower","features":["Tall orange fins divide long blue glazed strips","Low glazed entrance block and roof lattice stay distinct from the tower"],"parts":[
+      {"source_part":0,"name":"NorthwestOrangeTower","profile":"curtain_vertical","pitch":2.45,"wall":"brick_ochre","roof":"flat","pergola":[0.06,0.10,0.95,0.90],"plant":[[0.08,0.20,0.24,0.75,2.0]],"doors":[3]},
+      {"source_part":1,"name":"NorthwestGlazedPodium","profile":"curtain_vertical","pitch":2.5,"wall":"brick_ochre","roof":"flat","plant":[[0.74,0.20,0.88,0.65,1.6]],"doors":[3]}
+    ]},
+    {"id":"west_north_square","features":["Orange-edged square teaching block with blue lower curtain glazing","Large pale-grey roof grid and an asymmetric rear rooftop service box"],"parts":[
+      {"source_part":0,"name":"NorthwestSquareHall","profile":"curtain_vertical","pitch":2.75,"wall":"brick_ochre","roof":"flat","plant":[[0.62,0.55,0.88,0.86,1.8]],"roof_grid":true,"doors":[3]}
+    ]},
+    {"id":"west_red_north","features":["Two independently modelled red residential-like slabs, not reused dormitory assets","Grey vertical core strips interrupt the red facade; observed flat roofs replace unsupported old gables"],"parts":[
+      {"source_part":0,"name":"NorthRedFrontSlab","profile":"red_ribbon","pitch":2.4,"wall":"brick_red","roof":"flat","stair_boxes":4,"doors":[3]},
+      {"source_part":1,"name":"NorthRedRearSlab","profile":"red_ribbon","pitch":2.5,"wall":"brick_red","roof":"flat","stair_boxes":3,"doors":[3]}
+    ]},
+    {"id":"west_white_north01","features":["Separate long rear and shorter front pale residential wings","White bay framing, grey stair strips and small repeated roof heads"],"parts":[
+      {"source_part":0,"name":"WhiteRearWing","profile":"white_residential","pitch":2.4,"wall":"warm_white","roof":"flat","stair_boxes":4,"doors":[3]},
+      {"source_part":1,"name":"WhiteFrontWing","profile":"white_residential","pitch":2.15,"wall":"warm_white","roof":"flat","stair_boxes":2,"doors":[3]}
+    ]},
+    {"id":"west_white_north02","features":["Two pale wings with expressed stair stacks and a stepped silhouette","Individual window layout and roof-head positions differ from the neighbouring W04"],"parts":[
+      {"source_part":0,"name":"SteppedWestWhiteWing","profile":"white_residential","pitch":2.3,"wall":"ivory","roof":"flat","stair_boxes":3,"doors":[3]},
+      {"source_part":1,"name":"SteppedEastWhiteWing","profile":"white_residential","pitch":2.4,"wall":"ivory","roof":"flat","stair_boxes":2,"doors":[3]}
+    ]},
+    {"id":"west_south_ring_wing","features":["Peach industrial support halls retain the three traced wings","Raised long roof monitors and sparse clerestory strips, not repeated classroom facades"],"parts":[
+      {"source_part":0,"name":"SouthRingSupportHall","profile":"peach_industrial","pitch":3.5,"wall":"peach","roof":"monitor","rise":1.8,"doors":[3]},
+      {"source_part":1,"name":"NorthRingSupportHall","profile":"peach_industrial","pitch":3.7,"wall":"peach","roof":"monitor","rise":1.0,"doors":[3]},
+      {"source_part":2,"name":"WestRingSupportHall","profile":"orange_hall","pitch":3.2,"wall":"brick_ochre","roof":"gable","rise":0.9,"doors":[3]}
+    ]},
+    {"id":"west_mid_lab01","features":["Two large brown-framed laboratory facades with deeply inset dark window fields","Separate slightly raised grey roof planes and thick end piers"],"parts":[
+      {"source_part":0,"name":"NorthInsetLaboratory","profile":"brown_frame","pitch":2.25,"wall":"brown_stone","roof":"gable","rise":1.15,"doors":[3]},
+      {"source_part":1,"name":"SouthInsetLaboratory","profile":"brown_frame","pitch":2.35,"wall":"brown_stone","roof":"gable","rise":0.95,"doors":[3]}
+    ]},
+    {"id":"west_mid_lab02","features":["A tall brown-framed laboratory and a separate cream low annex","Low annex has an offset service stair tower; no sharing with W06"],"parts":[
+      {"source_part":0,"name":"WestMainLaboratory","profile":"brown_frame","pitch":2.4,"wall":"brown_stone","roof":"flat","doors":[3]},
+      {"source_part":1,"name":"LowCreamAnnex","profile":"institutional_white","pitch":2.5,"wall":"ivory","roof":"flat","plant":[[0.68,0.17,0.90,0.82,3.0]],"doors":[3]}
+    ]},
+    {"id":"west_west_small","features":["Low orange-grey industrial pair with a grey western roof and blue eastern roof","Broad blank wall sections and sparse horizontal glazing"],"parts":[
+      {"source_part":0,"name":"GreyRoofWorkshop","profile":"peach_industrial","pitch":3.3,"wall":"brick_ochre","roof":"gable","rise":1.1,"doors":[3]},
+      {"source_part":1,"name":"BlueRoofWorkshop","profile":"orange_hall","pitch":3.1,"wall":"brick_ochre","roof":"gable","roof_color":"blue_roof","rise":1.2,"doors":[3]}
+    ]},
+    {"id":"west_lake_south01","features":["Three individually traced ochre research wings with low folded grey roof planes","White portico accents and irregularly sized service penthouses; hidden connections remain uncertain"],"parts":[
+      {"source_part":0,"name":"WestFoldedResearchWing","profile":"ochre_labs","pitch":2.1,"wall":"stone","roof":"hip","rise":1.35,"doors":[3]},
+      {"source_part":1,"name":"MiddleFoldedResearchWing","profile":"ochre_labs","pitch":2.0,"wall":"stone","roof":"hip","rise":0.95,"doors":[3]},
+      {"source_part":2,"name":"EastLowResearchWing","profile":"ochre_labs","pitch":2.2,"wall":"stone","roof":"hip","rise":0.7,"doors":[2]}
+    ]},
+    {"id":"west_lake_south02","features":["Two long pale labs with pronounced continuous horizontal bands","The separate west return wing is retained; roof heads and white end caps break up the long mass"],"parts":[
+      {"source_part":0,"name":"WestHorizontalResearchWing","profile":"stone_horizontal","pitch":2.4,"wall":"stone","roof":"flat","plant":[[0.38,0.18,0.58,0.78,1.9]],"white_piers":true,"doors":[3]},
+      {"source_part":1,"name":"EastHorizontalResearchWing","profile":"stone_horizontal","pitch":2.4,"wall":"stone","roof":"flat","plant":[[0.10,0.24,0.29,0.78,1.3],[0.76,0.16,0.89,0.76,1.6]],"doors":[3]},
+      {"source_part":2,"name":"DetachedWestReturn","profile":"institutional_white","pitch":2.45,"wall":"warm_white","roof":"gable","rise":0.75,"doors":[3]}
+    ]},
+    {"id":"west_lake_eastlab","features":["Ochre gridded facades on two separate angled wings","Blue roof hut, rear grey service head and a broad pale entrance canopy"],"parts":[
+      {"source_part":0,"name":"WestAngledLakeLaboratory","profile":"ochre_labs","pitch":2.05,"wall":"stone","roof":"flat","plant":[[0.10,0.12,0.25,0.55,1.4],[0.60,0.60,0.89,0.86,1.6]],"blue_hut":true,"doors":[3]},
+      {"source_part":1,"name":"EastAngledLakeLaboratory","profile":"ochre_labs","pitch":2.1,"wall":"stone","roof":"flat","plant":[[0.62,0.16,0.84,0.70,1.1]],"doors":[3]}
+    ]},
+    {"id":"west_southeast_lab","features":["Ochre long slab with a narrow separate return and blue-grey service roof details","Small red-brown end roof on the return differs from the main building"],"parts":[
+      {"source_part":0,"name":"SoutheastMainResearchWing","profile":"ochre_labs","pitch":2.1,"wall":"stone","roof":"flat","plant":[[0.12,0.25,0.28,0.80,1.6],[0.65,0.20,0.77,0.64,1.1]],"doors":[3]},
+      {"source_part":1,"name":"SoutheastNarrowReturn","profile":"institutional_white","pitch":2.45,"wall":"warm_white","roof":"flat","plant":[[0.65,0.12,0.91,0.89,0.5]],"end_roof_color":"brick_red","doors":[3]}
+    ]},
+    {"id":"west_south_red01","features":["Orange scientific low-rise, blue window strips and a gridded flat roof","Observed roof service boxes replace the old unsupported gabled silhouette"],"parts":[
+      {"source_part":0,"name":"SouthOrangeLaboratory","profile":"red_ribbon","pitch":2.7,"wall":"brick_ochre","roof":"flat","plant":[[0.06,0.22,0.16,0.73,1.7],[0.40,0.16,0.49,0.47,1.4],[0.78,0.55,0.89,0.83,2.0]],"roof_grid":true,"doors":[3]}
+    ]},
+    {"id":"west_south_red02","features":["Orange complex with long vertical slot glazing, blue upper ribbon and roof terrace","Both traced front and rear wings remain; untraced courtyard connectors are not invented"],"parts":[
+      {"source_part":0,"name":"SouthOrangeFrontWing","profile":"curtain_vertical","pitch":2.65,"wall":"brick_ochre","roof":"flat","plant":[[0.05,0.15,0.17,0.80,2.5],[0.76,0.20,0.91,0.78,3.4]],"doors":[3]},
+      {"source_part":1,"name":"SouthOrangeRearWing","profile":"red_ribbon","pitch":2.65,"wall":"brick_ochre","roof":"flat","plant":[[0.12,0.12,0.30,0.69,2.1]],"doors":[3]}
+    ]},
+    {"id":"west_dorm_type_a","reuse_kind":"dormitory","features":["Pale residential prototype A with grey stair recesses and protruding window bays","Flat roof, five small roof stair heads, no red-brick gable"],"parts":[
+      {"source_part":0,"name":"ResidentialMainSlab","profile":"white_residential","pitch":2.2,"wall":"warm_white","roof":"flat","stair_boxes":5,"doors":[3]},
+      {"source_part":1,"name":"ResidentialStairProjection","profile":"institutional_white","pitch":2.5,"wall":"ivory","roof":"flat","doors":[3]}
+    ]},
+    {"id":"west_dorm_a02","clone_of":"west_dorm_type_a","reuse_kind":"dormitory"},
+    {"id":"west_dorm_a03","clone_of":"west_dorm_type_a","reuse_kind":"dormitory"},
+    {"id":"west_dorm_type_b","reuse_kind":"dormitory","features":["Stepped dormitory prototype B with ivory balcony grid and pink entry accent","Two flat blue-grey solar roofs and separate stair heads; distinct from prototype A"],"parts":[
+      {"source_part":0,"name":"SteppedDormWestWing","profile":"stepped_dorm","pitch":2.5,"wall":"ivory","roof":"flat","solar":[[0.06,0.12,0.61,0.43],[0.70,0.48,0.91,0.82]],"plant":[[0.54,0.58,0.65,0.85,1.2]],"pink_entry":true,"doors":[3]},
+      {"source_part":1,"name":"SteppedDormEastWing","profile":"stepped_dorm","pitch":2.5,"wall":"ivory","roof":"flat","solar":[[0.12,0.14,0.85,0.50]],"plant":[[0.73,0.65,0.88,0.86,1.3]],"doors":[3]}
+    ]},
+    {"id":"west_dorm_b02","clone_of":"west_dorm_type_b","reuse_kind":"dormitory"},
+    {"id":"west_dorm_b03","clone_of":"west_dorm_type_b","reuse_kind":"dormitory"},
+    {"id":"west_dorm_b04","clone_of":"west_dorm_type_b","reuse_kind":"dormitory"},
+    {"id":"west_octagonal_hall","features":["Orange-red polygonal hall with sparse dark windows and a shallow folded grey roof","The inherited trace omits the adjoining irregular low wing; this is recorded rather than substituted with a circular generic hall"],"parts":[
+      {"source_part":0,"name":"OrangePolygonalHall","profile":"orange_hall","pitch":4.2,"wall":"brick_ochre","roof":"polygon_fold","rise":0.8,"doors":[4]}
+    ]},
+    {"id":"west_blue_hall","features":["Bright blue standing-seam gable roof on a low laboratory annex","A sparse grey-white industrial facade and large end service opening"],"parts":[
+      {"source_part":0,"name":"BlueStandingSeamHall","profile":"grey_warehouse","pitch":3.5,"wall":"concrete","roof":"gable","roof_color":"blue_roof","rise":1.7,"doors":[3]}
+    ]},
+    {"id":"west_west_warehouse","features":["Three adjoining grey hipped roof bays form the warehouse roof","Grey masonry base with tall loading shutters and limited clerestory windows"],"parts":[
+      {"source_part":0,"name":"GreyWarehouse","profile":"grey_warehouse","pitch":4.5,"wall":"grey_wall","roof":"triple_hip","rise":1.9,"doors":[0,3]}
+    ]},
+    {"id":"west_north_east_hall","features":["White curved membrane shell with actual triangulated diamond seams","Low base and curved end openings replace the old generic gabled classroom block"],"parts":[
+      {"source_part":0,"name":"WhiteMembranePavilion","profile":"pale_pavilion","pitch":3.8,"wall":"warm_white","roof":"membrane","base_height":1.1,"rise":6.2,"doors":[3]}
+    ]},
+    {"id":"west_southwest_small","features":["Long one-storey orange and white service hall","Very shallow grey roof with projecting white fascia, not a tall generic gable"],"parts":[
+      {"source_part":0,"name":"SouthwestSingleStoreyHall","profile":"stone_horizontal","pitch":3.6,"wall":"brick_ochre","roof":"flat","doors":[3]}
+    ]},
+    {"id":"west_lakeside_small","features":["Pale lakeside service building with horizontal glazed openings","Nearby circular pavilion is outside the inherited trace and is not silently merged into this building"],"parts":[
+      {"source_part":0,"name":"LakesideLowServiceBlock","profile":"institutional_white","pitch":3.3,"wall":"warm_white","roof":"flat","doors":[3]}
+    ]},
+    {"id":"west_south_gate_office","features":["Three genuine wings form the observed Y-shaped plan, including traversable concave gaps","Blue-white balcony grids and solid orange end walls identify the gate office","Original four-corner trace is retained as evidence only, never a base mesh or collider"],
+      "trace_refinement":{"source_part":0,"trace_envelope":[[389,598],[401,581],[429,589],[418,608]],"reference":"assets/reconstruction/references/full_west/official_zoom2.png","reference_review":"tools/qa/individual_20261103/west_06.png","reason":"Reference clearly shows a three-pronged building. The prior single quadrilateral closed all three exterior recesses.","accuracy":"Three-wing topology is observed; wing widths, five visible storey bands and concealed junction details are interpreted, not surveyed.","passage_probes_uv":[[0.50,0.10],[0.12,0.72],[0.88,0.72]]},
+      "parts":[
+        {"source_part":0,"name":"GateOfficeNorthWing","outline_uv":[[0.34,0.40],[0.66,0.40],[0.66,1.00],[0.34,1.00]],"floors":5,"height_overview":15.34,"profile":"balcony_white","edge_profiles":{"2":"solid_end"},"pitch":2.1,"wall":"brick_ochre","roof":"flat","plant":[[0.12,0.26,0.28,0.72,1.3]],"doors":[0]},
+        {"source_part":0,"name":"GateOfficeSouthwestWing","outline_uv":[[0.00,0.20],[0.20,0.00],[0.58,0.40],[0.38,0.62]],"floors":5,"height_overview":15.34,"profile":"balcony_white","edge_profiles":{"0":"solid_end"},"pitch":2.1,"wall":"brick_ochre","roof":"flat","doors":[1]},
+        {"source_part":0,"name":"GateOfficeSoutheastWing","outline_uv":[[0.80,0.00],[1.00,0.20],[0.62,0.62],[0.42,0.40]],"floors":5,"height_overview":15.34,"profile":"balcony_white","edge_profiles":{"0":"solid_end"},"pitch":2.1,"wall":"brick_ochre","roof":"flat","doors":[3]}
+      ]},
+    {"id":"west_south_dining","features":["Two retained pale dining-complex volumes at different heights","Broad grey flat roof, small upper service head and high horizontal glazing"],"parts":[
+      {"source_part":0,"name":"SouthDiningMainHall","profile":"institutional_white","pitch":3.2,"wall":"ivory","roof":"flat","plant":[[0.63,0.22,0.85,0.70,1.5]],"doors":[3]},
+      {"source_part":1,"name":"SouthDiningEastAnnex","profile":"institutional_white","pitch":2.7,"wall":"warm_white","roof":"flat","doors":[3]}
+    ]}
+  ]
+}

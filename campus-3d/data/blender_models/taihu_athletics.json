@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "id": "taihu_athletics",
+  "label": "太湖路园区 · 运动区样板",
+  "walking_hint": "WASD 步行查看场地 · 运动区样板，不是整个园区",
+  "source_reference": "assets/reconstruction/references/full_taihu/shuttle_figure2_original_20260824.png",
+  "source_trace": "assets/reconstruction/references/full_taihu/trace_20260824.json",
+  "layout_resource": "res://data/blender_models/taihu_athletics_layout.json",
+  "reference_projection": {"type":"euclidean_top_down","origin":[695,370],"unit":0.61,"right":[1,0],"up":[0,1],"blender_xy":"x=(px-695)*0.61; y=(370-py)*0.61","godot_xz":"x=(px-695)*0.61; z=(py-370)*0.61"},
+  "scale_evidence": "Selected a round 0.61 metre per source pixel. The schematic pitch is about 171–173 px long and 108 px wide (about 105 x 66 m); a basketball playing rectangle is about 46–47 px long (about 28 m). These are mutually consistent scale cues, NOT surveyed or a claim of 400 m track certification.",
+  "accuracy": "Local ground-plane landmark study, traced in plan; no terrain or surveyed building elevations. Court colours, hoop and goal hardware are original game interpretations. The northern tennis pad is visibly incomplete in the source and is not reconstructed as an entire court.",
+  "floor_height": 3.2,
+  "parts": [],
+  "trees": [],
+  "bounds": [-49.41,-127.49,53.07,126.88],
+  "entrance": [-1.83,54.29],
+  "entrance_label": "运动区",
+  "spawn": [-1.83,54.29],
+  "review_stops": [
+    {"label":"跑道内场","ground":[0,-35]},
+    {"label":"篮球架旁","ground":[-7.6,116.0]},
+    {"label":"网球场边","ground":[19.5,75.0]}
+  ],
+  "source_crop_px": [614,162,782,579],
+  "ground_features": {
+    "track": {"id":"track","fit":"least-squares distance to a two-point segment minus a radius over all 26 trace vertices","lane_count":8,"lane_width_m":1.22,"lane_note":"Eight stylized lanes inferred from the schematic's tightly spaced strokes; no certification or measured lane widths."},
+    "west_sprint_straight": {"image_outline_px":[[617,316],[633,315],[645,540],[630,540]],"note":"Straight finishing and starting tangents at negative transverse side; the adjacent road and the figure's callout are excluded."},
+    "football":{"painted_corners_px":[[638,343],[746,337],[755,509],[647,515]],"note":"Use both observed end lines and touchlines. Do not force the traced courts and the track to share an axis."},
+    "basketball":{"count":6,"rows":2,"columns":3,"painted_quads_px":[[[640.5,172.5],[663.4,172.8],[662.9,218.9],[639.9,218.4]],[[668.6,172.4],[691.6,172.8],[691.1,219.0],[668.0,218.8]],[[696.7,172.6],[719.7,173.0],[719.3,219.4],[696.1,219.0]],[[639.3,224.3],[662.5,224.4],[661.6,270.9],[638.7,270.4]],[[667.5,224.5],[690.6,224.8],[690.0,270.9],[666.9,270.8]],[[695.8,224.8],[718.9,224.9],[718.4,271.2],[695.0,271.0]]]},
+    "tennis":{"complete_count":1,"partial_count":1,"separate_pads_px":[[[726,180],[755,181],[755,210],[726,210]],[[726,219],[755,219],[754,277],[725,277]]],"complete_painted_quad_px":[[730.8,228.0],[749.4,228.0],[748.9,267.2],[730.1,267.1]],"partial_painted_quad_px":[[731.4,180.8],[749.8,180.8],[749.7,199.6],[731.3,199.6]],"partial_note":"Northern pad ends abruptly across the schematic at y~181. Show only visible side/service marks to the south baseline; no second baseline, centre net or guessed northern half."}
+  }
+}

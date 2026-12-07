@@ -1,0 +1,24 @@
+{
+  "source_reference": "assets/reconstruction/references/full_middle/official_zoom2.png",
+  "coordinate_system": "Overview x,y; image height normalized to 760. at = trunk foot; crown = visible crown center.",
+  "coverage": "Local counts only: north fence, sports-center frontage, west teaching block and residential garden. Obscured stems and shrubs are not counted. The existing north_link crosses the north-east square planting pit of the residential garden, so that pit is outside the verified polygons pending road correction.",
+  "areas": [
+    {"id":"north_fence_lawn","polygon":[[677,164],[685.8,160.6],[689.2,166],[679.3,171]],"trees":[
+      {"id":"md_fence_01","at":[682.2,168],"crown":[682.8,152.8],"kind":"conifer"}
+    ]},
+    {"id":"sports_front_planter_west","polygon":[[347.8,381.2],[357.4,383.7],[357.4,386.6],[347.6,384.0]],"trees":[
+      {"id":"md_planter_01","at":[349.6,383],"crown":[352.1,374.8],"kind":"broadleaf"},
+      {"id":"md_planter_02","at":[355.7,385.1],"crown":[357.1,379.7],"kind":"broadleaf","height":3.8}
+    ]},
+    {"id":"west_teaching_entry_east_bed","polygon":[[210,183.7],[234.7,189.8],[233.9,193],[209,186.7]],"notes":"Complete rectangular bed east of the classroom entrance: a columnar tree and a round flowering shrub, not a second tree.","trees":[
+      {"id":"md_entry_e_01","at":[216.5,187.5],"crown":[217.0,176.4],"kind":"columnar","height":14.7}
+    ]},
+    {"id":"residential_garden_west_paving_pits","polygon":[[545.8,169.1],[549.4,168.4],[553.2,179.8],[553.7,182.0],[549.8,182.4],[546.1,172.9]],"notes":"Two distinct small trees rise from the western inset squares in the white-paved residential garden; these are not the taller crowns beyond its fence.","trees":[
+      {"id":"md_garden_w_01","at":[548.0,171.0],"crown":[547.9,164.2],"kind":"broadleaf","height":6.9},
+      {"id":"md_garden_w_02","at":[551.5,180.7],"crown":[550.9,174.4],"kind":"broadleaf","height":7.7}
+    ]},
+    {"id":"residential_garden_east_lawn_trunk","polygon":[[571.4,181.3],[576.1,181],[575.6,184.9],[571.5,185.3]],"trees":[
+      {"id":"md_garden_e_01","at":[573.5,183.0],"crown":[573.0,168.6],"kind":"columnar","height":16.8}
+    ]}
+  ]
+}

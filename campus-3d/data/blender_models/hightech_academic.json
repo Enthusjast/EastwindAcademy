@@ -1,0 +1,931 @@
+{
+  "schema_version": 2,
+  "id": "hightech_academic",
+  "label": "高新教学与办公建筑 · 八栋独立模型",
+  "parts": [
+    {
+      "id": "p17994_TallFrontApartment",
+      "building_id": "p17994",
+      "polygon": [
+        [
+          251.26431274414062,
+          80.67976379394531
+        ],
+        [
+          252.73745727539062,
+          104.01932525634766
+        ],
+        [
+          213.57447814941406,
+          107.29911804199219
+        ],
+        [
+          209.6782684326172,
+          90.6903305053711
+        ]
+      ],
+      "height": 30.677083333333336,
+      "floors": 10
+    },
+    {
+      "id": "p17994_RearLowerBlock",
+      "building_id": "p17994",
+      "polygon": [
+        [
+          257.3457946777344,
+          116.53986358642578
+        ],
+        [
+          260.14410400390625,
+          142.52879333496094
+        ],
+        [
+          227.39950561523438,
+          144.86073303222656
+        ],
+        [
+          223.2364044189453,
+          120.55279541015625
+        ]
+      ],
+      "height": 15.338541666666668,
+      "floors": 5
+    },
+    {
+      "id": "p17995_SouthRestaurant",
+      "building_id": "p17995",
+      "polygon": [
+        [
+          286.4914245605469,
+          65.12152862548828
+        ],
+        [
+          289.0030517578125,
+          85.57647705078125
+        ],
+        [
+          267.3842468261719,
+          88.6552505493164
+        ],
+        [
+          263.50787353515625,
+          69.88128662109375
+        ]
+      ],
+      "height": 12.270833333333334,
+      "floors": 4
+    },
+    {
+      "id": "p17995_NortheastConnector",
+      "building_id": "p17995",
+      "polygon": [
+        [
+          300.6731872558594,
+          63.71002960205078
+        ],
+        [
+          306.8630065917969,
+          124.59068298339844
+        ],
+        [
+          296.3898620605469,
+          126.2511215209961
+        ],
+        [
+          289.96221923828125,
+          91.35254669189453
+        ],
+        [
+          285.79913330078125,
+          67.04460144042969
+        ]
+      ],
+      "height": 12.270833333333334,
+      "floors": 4
+    },
+    {
+      "id": "p17995_NorthLongWing",
+      "building_id": "p17995",
+      "polygon": [
+        [
+          317.35595703125,
+          120.76506805419922
+        ],
+        [
+          319.5610656738281,
+          137.85121154785156
+        ],
+        [
+          272.28857421875,
+          142.55618286132812
+        ],
+        [
+          269.39117431640625,
+          127.39312744140625
+        ]
+      ],
+      "height": 12.270833333333334,
+      "floors": 4
+    },
+    {
+      "id": "p17993_WestOfficeWing",
+      "building_id": "p17993",
+      "polygon": [
+        [
+          402.8520812988281,
+          104.83905029296875
+        ],
+        [
+          405.0373229980469,
+          124.0903549194336
+        ],
+        [
+          355.4012145996094,
+          129.03057861328125
+        ],
+        [
+          352.1972961425781,
+          110.49871826171875
+        ]
+      ],
+      "height": 15.338541666666668,
+      "floors": 3
+    },
+    {
+      "id": "p17993_EastOfficeWing",
+      "building_id": "p17993",
+      "polygon": [
+        [
+          454.1595153808594,
+          101.58663940429688
+        ],
+        [
+          456.34478759765625,
+          120.83795928955078
+        ],
+        [
+          407.38116455078125,
+          126.0202865600586
+        ],
+        [
+          404.86956787109375,
+          105.56533813476562
+        ]
+      ],
+      "height": 12.270833333333334,
+      "floors": 3
+    },
+    {
+      "id": "p17993_RedEndHall",
+      "building_id": "p17993",
+      "polygon": [
+        [
+          470.3785705566406,
+          98.73627471923828
+        ],
+        [
+          469.834228515625,
+          121.34954833984375
+        ],
+        [
+          456.9974670410156,
+          123.24523162841797
+        ],
+        [
+          454.48583984375,
+          102.790283203125
+        ]
+      ],
+      "height": 12.270833333333334,
+      "floors": 3
+    },
+    {
+      "id": "p17992_SouthTeachingWing",
+      "building_id": "p17992",
+      "polygon": [
+        [
+          382.0550537109375,
+          54.992122650146484
+        ],
+        [
+          384.9128112792969,
+          74.48553466796875
+        ],
+        [
+          343.0400695800781,
+          78.96211242675781
+        ],
+        [
+          340.18231201171875,
+          59.46870803833008
+        ]
+      ],
+      "height": 15.338541666666668,
+      "floors": 5
+    },
+    {
+      "id": "p17992_WestCourtyardWing",
+      "building_id": "p17992",
+      "polygon": [
+        [
+          351.32794189453125,
+          58.050357818603516
+        ],
+        [
+          359.0411071777344,
+          99.92864227294922
+        ],
+        [
+          346.5505065917969,
+          100.86279296875
+        ],
+        [
+          339.8361511230469,
+          60.430240631103516
+        ]
+      ],
+      "height": 15.338541666666668,
+      "floors": 5
+    },
+    {
+      "id": "p17992_NorthTeachingWing",
+      "building_id": "p17992",
+      "polygon": [
+        [
+          397.5316162109375,
+          96.40675354003906
+        ],
+        [
+          400.75531005859375,
+          112.77345275878906
+        ],
+        [
+          350.44671630859375,
+          117.4715805053711
+        ],
+        [
+          347.54931640625,
+          102.30851745605469
+        ]
+      ],
+      "height": 15.338541666666668,
+      "floors": 5
+    },
+    {
+      "id": "p17992_EastCourtyardWing",
+      "building_id": "p17992",
+      "polygon": [
+        [
+          394.8918151855469,
+          53.096431732177734
+        ],
+        [
+          400.91387939453125,
+          95.45207214355469
+        ],
+        [
+          388.42327880859375,
+          96.38621520996094
+        ],
+        [
+          382.0550537109375,
+          54.992122650146484
+        ]
+      ],
+      "height": 15.338541666666668,
+      "floors": 5
+    },
+    {
+      "id": "p17992_DetachedRedHall",
+      "building_id": "p17992",
+      "polygon": [
+        [
+          447.62353515625,
+          41.667537689208984
+        ],
+        [
+          454.01153564453125,
+          80.89644622802734
+        ],
+        [
+          416.19354248046875,
+          84.66043853759766
+        ],
+        [
+          409.4792175292969,
+          44.22788619995117
+        ]
+      ],
+      "height": 12.270833333333334,
+      "floors": 4
+    },
+    {
+      "id": "p17991_SouthWhiteTeachingWing",
+      "building_id": "p17991",
+      "polygon": [
+        [
+          349.3025207519531,
+          -52.380332946777344
+        ],
+        [
+          351.1416320800781,
+          -32.16748046875
+        ],
+        [
+          301.15936279296875,
+          -26.265716552734375
+        ],
+        [
+          298.3016052246094,
+          -45.75912857055664
+        ]
+      ],
+      "height": 21.473958333333336,
+      "floors": 7
+    },
+    {
+      "id": "p17991_SouthTallRedScreen",
+      "building_id": "p17991",
+      "polygon": [
+        [
+          368.8840026855469,
+          -54.020225524902344
+        ],
+        [
+          372.54241943359375,
+          -11.429360389709473
+        ],
+        [
+          354.9783935546875,
+          -9.063166618347168
+        ],
+        [
+          349.2826843261719,
+          -50.21516799926758
+        ]
+      ],
+      "height": 30.677083333333336,
+      "floors": 10
+    },
+    {
+      "id": "p17991_NorthWhiteTeachingWing",
+      "building_id": "p17991",
+      "polygon": [
+        [
+          366.8163146972656,
+          -12.40458869934082
+        ],
+        [
+          369.3477783203125,
+          5.88518762588501
+        ],
+        [
+          326.1102294921875,
+          12.042746543884277
+        ],
+        [
+          322.5601501464844,
+          -5.527586936950684
+        ]
+      ],
+      "height": 24.541666666666668,
+      "floors": 8
+    },
+    {
+      "id": "p17991_NorthTallRedScreen",
+      "building_id": "p17991",
+      "polygon": [
+        [
+          370.1788024902344,
+          -11.194097518920898
+        ],
+        [
+          373.9164733886719,
+          22.73607635498047
+        ],
+        [
+          360.4072265625,
+          24.389663696289062
+        ],
+        [
+          354.63226318359375,
+          -8.101633071899414
+        ]
+      ],
+      "height": 30.677083333333336,
+      "floors": 10
+    },
+    {
+      "id": "p17990_SouthLowTeachingSlab",
+      "building_id": "p17990",
+      "polygon": [
+        [
+          310.7248229980469,
+          -149.90216064453125
+        ],
+        [
+          312.583740234375,
+          -131.8544921875
+        ],
+        [
+          265.6375732421875,
+          -125.94586944580078
+        ],
+        [
+          262.4138488769531,
+          -142.31256103515625
+        ]
+      ],
+      "height": 15.338541666666668,
+      "floors": 5
+    },
+    {
+      "id": "p17990_MiddleLowTeachingSlab",
+      "building_id": "p17990",
+      "polygon": [
+        [
+          321.93914794921875,
+          -121.9696044921875
+        ],
+        [
+          324.8167419433594,
+          -104.64137268066406
+        ],
+        [
+          277.5244140625,
+          -97.7712173461914
+        ],
+        [
+          273.9743347167969,
+          -115.34154510498047
+        ]
+      ],
+      "height": 15.338541666666668,
+      "floors": 5
+    },
+    {
+      "id": "p17990_SouthTallReturn",
+      "building_id": "p17990",
+      "polygon": [
+        [
+          343.1827087402344,
+          -157.76809692382812
+        ],
+        [
+          346.2677001953125,
+          -126.24517059326172
+        ],
+        [
+          326.3400573730469,
+          -123.64374542236328
+        ],
+        [
+          321.1979675292969,
+          -151.56260681152344
+        ]
+      ],
+      "height": 21.473958333333336,
+      "floors": 7
+    },
+    {
+      "id": "p17990_NorthLongTallWing",
+      "building_id": "p17990",
+      "polygon": [
+        [
+          371.4365539550781,
+          -111.75362396240234
+        ],
+        [
+          374.2943115234375,
+          -92.26021575927734
+        ],
+        [
+          305.7293701171875,
+          -83.2728271484375
+        ],
+        [
+          302.52545166015625,
+          -101.80469512939453
+        ]
+      ],
+      "height": 21.473958333333336,
+      "floors": 7
+    },
+    {
+      "id": "p17990_EastLongTallWing",
+      "building_id": "p17990",
+      "polygon": [
+        [
+          361.4192199707031,
+          -159.89218139648438
+        ],
+        [
+          368.0740966796875,
+          -112.96410369873047
+        ],
+        [
+          351.5287170410156,
+          -111.3173599243164
+        ],
+        [
+          344.20135498046875,
+          -158.48753356933594
+        ]
+      ],
+      "height": 21.473958333333336,
+      "floors": 7
+    },
+    {
+      "id": "p17997_SouthTeachingWing",
+      "building_id": "p17997",
+      "polygon": [
+        [
+          208.07029724121094,
+          -139.06700134277344
+        ],
+        [
+          210.9280548095703,
+          -119.57359313964844
+        ],
+        [
+          156.56468200683594,
+          -114.16287231445312
+        ],
+        [
+          152.66845703125,
+          -130.77166748046875
+        ]
+      ],
+      "height": 12.270833333333334,
+      "floors": 4
+    },
+    {
+      "id": "p17997_WestCourtyardWing",
+      "building_id": "p17997",
+      "polygon": [
+        [
+          171.70562744140625,
+          -109.79829406738281
+        ],
+        [
+          176.80810546875,
+          -77.5490951538086
+        ],
+        [
+          164.31748962402344,
+          -76.61494445800781
+        ],
+        [
+          158.1963653564453,
+          -108.14469909667969
+        ]
+      ],
+      "height": 12.270833333333334,
+      "floors": 4
+    },
+    {
+      "id": "p17997_NorthTeachingWing",
+      "building_id": "p17997",
+      "polygon": [
+        [
+          219.37315368652344,
+          -83.94874572753906
+        ],
+        [
+          222.55726623535156,
+          -63.25170135498047
+        ],
+        [
+          168.1938934326172,
+          -57.84096908569336
+        ],
+        [
+          164.31748962402344,
+          -76.61494445800781
+        ]
+      ],
+      "height": 12.270833333333334,
+      "floors": 4
+    },
+    {
+      "id": "p17997_EastCourtyardWing",
+      "building_id": "p17997",
+      "polygon": [
+        [
+          224.68438720703125,
+          -111.36286926269531
+        ],
+        [
+          229.4605255126953,
+          -80.31729888916016
+        ],
+        [
+          214.6062774658203,
+          -79.14789581298828
+        ],
+        [
+          209.48399353027344,
+          -109.23191833496094
+        ]
+      ],
+      "height": 12.270833333333334,
+      "floors": 4
+    },
+    {
+      "id": "p17997_LowerCentralConnector",
+      "building_id": "p17997",
+      "polygon": [
+        [
+          220.36273193359375,
+          -118.34942626953125
+        ],
+        [
+          222.8941650390625,
+          -100.05965423583984
+        ],
+        [
+          169.20327758789062,
+          -94.40682983398438
+        ],
+        [
+          165.97955322265625,
+          -110.77352142333984
+        ]
+      ],
+      "height": 9.203125,
+      "floors": 3
+    },
+    {
+      "id": "p17998_SouthGlazedWing",
+      "building_id": "p17998",
+      "polygon": [
+        [
+          92.44029235839844,
+          -111.1799545288086
+        ],
+        [
+          94.68501281738281,
+          -98.42416381835938
+        ],
+        [
+          68.68514251708984,
+          -95.83642578125
+        ],
+        [
+          66.09426879882812,
+          -107.63068389892578
+        ]
+      ],
+      "height": 12.27,
+      "floors": 4
+    },
+    {
+      "id": "p17998_WestGlazedWing",
+      "building_id": "p17998",
+      "polygon": [
+        [
+          74.20378875732422,
+          -109.05587768554688
+        ],
+        [
+          79.71186828613281,
+          -84.26373291015625
+        ],
+        [
+          70.92986297607422,
+          -83.08063507080078
+        ],
+        [
+          66.09426879882812,
+          -107.63068389892578
+        ]
+      ],
+      "height": 12.27,
+      "floors": 4
+    },
+    {
+      "id": "p17998_NorthRoofBlock",
+      "building_id": "p17998",
+      "polygon": [
+        [
+          98.64068603515625,
+          -88.31089782714844
+        ],
+        [
+          100.86559295654297,
+          -73.38993835449219
+        ],
+        [
+          73.52073669433594,
+          -71.286376953125
+        ],
+        [
+          70.92986297607422,
+          -83.08063507080078
+        ]
+      ],
+      "height": 12.27,
+      "floors": 4
+    },
+    {
+      "id": "p17998_EastGlazedWing",
+      "building_id": "p17998",
+      "polygon": [
+        [
+          101.5684585571289,
+          -113.32459259033203
+        ],
+        [
+          105.71174621582031,
+          -86.85147094726562
+        ],
+        [
+          97.60222625732422,
+          -85.42627716064453
+        ],
+        [
+          92.44029235839844,
+          -111.1799545288086
+        ]
+      ],
+      "height": 12.27,
+      "floors": 4
+    }
+  ],
+  "buildings": [
+    {
+      "id": "p17994",
+      "label": "人才公寓",
+      "kind": "red_apartment_and_rear_block",
+      "clone_of": "",
+      "reuse_kind": "",
+      "blend": "art/blender/hightech_academic/p17994.blend",
+      "glb": "assets/blender_campus/hightech_academic/p17994.glb",
+      "mesh_objects": 11,
+      "parts": 2,
+      "features": [
+        "White full-height pilasters around orange-red window panels",
+        "Flat roof replaces unsupported legacy gable",
+        "Solar array and service penthouses on the tall front slab"
+      ],
+      "reference_status": "all_wings_preserved_unique_facades_roof_details_hidden_sides_interpreted"
+    },
+    {
+      "id": "p17995",
+      "label": "教工食堂及北侧低楼",
+      "kind": "three_wing_glazed_restaurant",
+      "clone_of": "",
+      "reuse_kind": "",
+      "blend": "art/blender/hightech_academic/p17995.blend",
+      "glb": "assets/blender_campus/hightech_academic/p17995.glb",
+      "mesh_objects": 16,
+      "parts": 3,
+      "features": [
+        "Three traced wings and open court",
+        "Continuous red/white vertical fins instead of classroom-window grid",
+        "Exposed white triangular roof frames on southern wing and connector"
+      ],
+      "reference_status": "all_wings_preserved_unique_facades_roof_details_hidden_sides_interpreted"
+    },
+    {
+      "id": "p17993",
+      "label": "行政与师生服务中心",
+      "kind": "segmented_long_office",
+      "clone_of": "",
+      "reuse_kind": "",
+      "blend": "art/blender/hightech_academic/p17993.blend",
+      "glb": "assets/blender_campus/hightech_academic/p17993.glb",
+      "mesh_objects": 16,
+      "parts": 3,
+      "features": [
+        "Three-storey facade bands per published project description",
+        "Two long solar roofs with different heights",
+        "Mostly solid red eastern end hall with sparse slots"
+      ],
+      "reference_status": "all_wings_preserved_unique_facades_roof_details_hidden_sides_interpreted"
+    },
+    {
+      "id": "p17992",
+      "label": "一号学科楼 · 中庭与东侧方厅",
+      "kind": "courtyard_with_detached_hall",
+      "clone_of": "",
+      "reuse_kind": "",
+      "blend": "art/blender/hightech_academic/p17992.blend",
+      "glb": "assets/blender_campus/hightech_academic/p17992.glb",
+      "mesh_objects": 26,
+      "parts": 5,
+      "features": [
+        "Four separately traced courtyard wings, never a filled block",
+        "Blue horizontal window bands and red spandrels",
+        "Detached eastern hall has red solid walls and rooftop air handlers"
+      ],
+      "reference_status": "all_wings_preserved_unique_facades_roof_details_hidden_sides_interpreted"
+    },
+    {
+      "id": "p17991",
+      "label": "信智楼 · 白格窗翼与高红屏墙",
+      "kind": "two_high_red_screens",
+      "clone_of": "",
+      "reuse_kind": "",
+      "blend": "art/blender/hightech_academic/p17991.blend",
+      "glb": "assets/blender_campus/hightech_academic/p17991.glb",
+      "mesh_objects": 20,
+      "parts": 4,
+      "features": [
+        "White structural window grid on the two lower teaching slabs",
+        "Tall eastern red screens with vertical relief and limited windows",
+        "Solar strips along two separate high roofs"
+      ],
+      "reference_status": "all_wings_preserved_unique_facades_roof_details_hidden_sides_interpreted"
+    },
+    {
+      "id": "p17990",
+      "label": "二号学科楼 · 错落院落与长翼",
+      "kind": "staggered_teaching_cluster",
+      "clone_of": "",
+      "reuse_kind": "",
+      "blend": "art/blender/hightech_academic/p17990.blend",
+      "glb": "assets/blender_campus/hightech_academic/p17990.glb",
+      "mesh_objects": 25,
+      "parts": 5,
+      "features": [
+        "Five preserved masses at two elevations",
+        "Two shorter red/blue teaching blocks and three taller white/red vertical-finned wings",
+        "Long rooftop solar strips and glazed stair accents"
+      ],
+      "reference_status": "all_wings_preserved_unique_facades_roof_details_hidden_sides_interpreted"
+    },
+    {
+      "id": "p17997",
+      "label": "三号学科楼 · 双院落楼群",
+      "kind": "double_courtyard_teaching",
+      "clone_of": "",
+      "reuse_kind": "",
+      "blend": "art/blender/hightech_academic/p17997.blend",
+      "glb": "assets/blender_campus/hightech_academic/p17997.glb",
+      "mesh_objects": 23,
+      "parts": 5,
+      "features": [
+        "Five traced wings form two genuine open courtyards",
+        "Lower central connector with solar roof",
+        "Horizontal glazing plus occasional white structural corner piers"
+      ],
+      "reference_status": "all_wings_preserved_unique_facades_roof_details_hidden_sides_interpreted"
+    },
+    {
+      "id": "p17998",
+      "label": "师生活动中心 · 玻璃转角与内院",
+      "kind": "wrapped_glass_courtyard",
+      "clone_of": "",
+      "reuse_kind": "",
+      "blend": "art/blender/hightech_academic/p17998.blend",
+      "glb": "assets/blender_campus/hightech_academic/p17998.glb",
+      "mesh_objects": 17,
+      "parts": 4,
+      "features": [
+        "Four-storey courtyard building per construction description",
+        "Continuous blue glazed lower bands wrap around corners",
+        "Raised north roof block and a visible open central court"
+      ],
+      "reference_status": "all_wings_preserved_unique_facades_roof_details_hidden_sides_interpreted"
+    }
+  ],
+  "floor_height": 3.2,
+  "trees": [],
+  "water": [],
+  "bounds": [
+    54.094268798828125,
+    -171.89218139648438,
+    482.3785705566406,
+    156.86073303222656
+  ],
+  "entrance": [
+    216.82858276367188,
+    83.48905944824219
+  ],
+  "spawn": [
+    208.47198486328125,
+    75.04991149902344
+  ],
+  "entrance_label": "人才公寓模型预览",
+  "accuracy": "Visible architecture interpreted from the official oblique map. Footprints retain every authored wing; heights and hidden facades are not surveyed dimensions.",
+  "source_reference": "assets/reconstruction/references/full_hightech/official_zoom2.png",
+  "reference_projection": {
+    "origin": [
+      270.0,
+      340.0
+    ],
+    "unit": 0.7147404551506042,
+    "right": [
+      0.9408873915672302,
+      0.3387194573879242,
+      0.0
+    ],
+    "up": [
+      -0.23689696192741394,
+      0.6580471396446228,
+      0.7147404551506042
+    ]
+  },
+  "style_policy": "Inherited hightech living camera, one fixed 1.7 student and 2.4 door scale"
+}

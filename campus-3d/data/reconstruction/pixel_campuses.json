@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "style_reference": "res://assets/reconstruction/d201_pixel_v2.png",
+  "generation_method": "built_in_imagegen_style_transfer_not_runtime_filter",
+  "registration": "Each image maps to its campus_inventory source_bounds, preserving normalized map positions; local AI geometry shifts require continued manual calibration.",
+  "review_status": "six_campus_pixel_redraw_v1_not_surveyed_or_per_building_acceptance",
+  "regions": {
+    "east":{"texture":"res://assets/reconstruction/east_pixel_v1.png"},
+    "west":{"texture":"res://assets/reconstruction/west_pixel_v1.png"},
+    "middle":{"texture":"res://assets/reconstruction/middle_pixel_v1.png"},
+    "north":{"texture":"res://assets/reconstruction/north_pixel_v1.png"},
+    "south":{"texture":"res://assets/reconstruction/south_pixel_v1.png"},
+    "hightech":{"texture":"res://assets/reconstruction/hightech_pixel_v1.png"}
+  }
+}

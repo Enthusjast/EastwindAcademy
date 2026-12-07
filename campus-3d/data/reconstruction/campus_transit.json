@@ -1,0 +1,732 @@
+{
+ "schema_version": 1,
+ "coordinate_space": "same reference_overview_pixels as full_campus_routes.json",
+ "notice": "Game transport network, not an official bus timetable. Boundaries and approach paths are visual traces requiring continued calibration. Named source_poi only evidences the official stop vicinity, not exact boarding position.",
+ "interaction_radius_source": 48,
+ "gate_trigger_radius_source": 18,
+ "arrival_clearance_source": 28,
+ "bus_sprite": "res://assets/reconstruction/shuttle_pixel_v1.png",
+ "bus_routes": {
+  "east": [
+   "north",
+   "south",
+   "hightech"
+  ],
+  "middle": [
+   "north",
+   "south",
+   "hightech"
+  ],
+  "west": [
+   "north",
+   "south",
+   "hightech"
+  ],
+  "north": [
+   "east",
+   "middle",
+   "west"
+  ],
+  "south": [
+   "east",
+   "middle",
+   "west"
+  ],
+  "hightech": [
+   "east",
+   "middle",
+   "west"
+  ]
+ },
+ "regions": {
+  "east": {
+   "boundary": [
+    [
+     7.9,
+     437.9
+    ],
+    [
+     74.0,
+     395.6
+    ],
+    [
+     114.0,
+     371.6
+    ],
+    [
+     126.9,
+     352.3
+    ],
+    [
+     151.2,
+     335.7
+    ],
+    [
+     237.3,
+     297.1
+    ],
+    [
+     244.2,
+     291.2
+    ],
+    [
+     254.1,
+     286.7
+    ],
+    [
+     366.9,
+     220.9
+    ],
+    [
+     382.0,
+     203.1
+    ],
+    [
+     410.9,
+     200.9
+    ],
+    [
+     694.7,
+     40.8
+    ],
+    [
+     736.0,
+     36.1
+    ],
+    [
+     870.3,
+     56.0
+    ],
+    [
+     997.2,
+     86.7
+    ],
+    [
+     1122.9,
+     160.1
+    ],
+    [
+     727.1,
+     758.0
+    ],
+    [
+     542.5,
+     712.0
+    ],
+    [
+     488.4,
+     694.9
+    ],
+    [
+     399.8,
+     676.9
+    ],
+    [
+     381.2,
+     661.8
+    ],
+    [
+     337.0,
+     659.1
+    ],
+    [
+     330.8,
+     648.7
+    ],
+    [
+     208.1,
+     605.1
+    ],
+    [
+     181.8,
+     597.0
+    ],
+    [
+     7.9,
+     540.1
+    ],
+    [
+     -7.9,
+     492.1
+    ],
+    [
+     4.2,
+     468.1
+    ]
+   ],
+   "station": {
+    "id": "bus_east",
+    "label": "东区校车站",
+    "position": [
+     495,
+     232
+    ],
+    "source_poi": "p10000343",
+    "evidence": "official_stop_vicinity"
+   },
+   "extra_paths": [
+    [
+     [
+      495,
+      232
+     ],
+     [
+      462,
+      223
+     ],
+     [
+      425,
+      211
+     ],
+     [
+      398,
+      211
+     ],
+     [
+      382,
+      212
+     ]
+    ],
+    [
+     [
+      584,
+      255
+     ],
+     [
+      592,
+      241
+     ],
+     [
+      604,
+      223
+     ]
+    ]
+   ],
+   "gates": [
+    {
+     "id": "east_middle_tunnel",
+     "label": "地下通道 → 中区",
+     "position": [
+      382,
+      212
+     ],
+     "arrival_toward": [
+      398,
+      211
+     ],
+     "target": "middle",
+     "target_gate": "middle_east_tunnel",
+     "mode": "tunnel",
+     "source_poi": "p10000277"
+    }
+   ],
+   "passages": []
+  },
+  "west": {
+   "boundary": [
+    [
+     268.1,
+     121.9
+    ],
+    [
+     991.1,
+     282.0
+    ],
+    [
+     955.2,
+     365.3
+    ],
+    [
+     912.1,
+     451.0
+    ],
+    [
+     927.6,
+     470.9
+    ],
+    [
+     920.0,
+     467.9
+    ],
+    [
+     911.8,
+     467.4
+    ],
+    [
+     903.6,
+     467.5
+    ],
+    [
+     935.3,
+     473.9
+    ],
+    [
+     895.4,
+     467.1
+    ],
+    [
+     735.8,
+     599.0
+    ],
+    [
+     723.8,
+     604.1
+    ],
+    [
+     711.5,
+     624.1
+    ],
+    [
+     627.1,
+     676.0
+    ],
+    [
+     552.3,
+     661.3
+    ],
+    [
+     24.9,
+     527.1
+    ]
+   ],
+   "station": {
+    "id": "bus_west",
+    "label": "西区校车站",
+    "position": [
+     690,
+     300
+    ],
+    "source_poi": "p10000327",
+    "evidence": "official_stop_vicinity"
+   },
+   "extra_paths": [
+    [
+     [
+      777,
+      438
+     ],
+     [
+      815,
+      446
+     ],
+     [
+      856,
+      456
+     ],
+     [
+      894,
+      467
+     ],
+     [
+      916,
+      467
+     ],
+     [
+      939,
+      476
+     ]
+    ]
+   ],
+   "gates": [
+    {
+     "id": "west_middle_feixi",
+     "label": "肥西路 → 中区",
+     "position": [
+      939,
+      476
+     ],
+     "arrival_toward": [
+      916,
+      467
+     ],
+     "target": "middle",
+     "target_gate": "middle_west_feixi",
+     "mode": "walk"
+    }
+   ],
+   "passages": [
+    [
+     [
+      856,
+      456
+     ],
+     [
+      894,
+      467
+     ],
+     [
+      916,
+      467
+     ],
+     [
+      939,
+      476
+     ]
+    ]
+   ]
+  },
+  "middle": {
+   "boundary": [
+    [
+     165.9,
+     173.8
+    ],
+    [
+     195.1,
+     155.9
+    ],
+    [
+     405.1,
+     115.1
+    ],
+    [
+     830.9,
+     113.1
+    ],
+    [
+     855.0,
+     208.1
+    ],
+    [
+     773.9,
+     337.1
+    ],
+    [
+     967.2,
+     375.1
+    ],
+    [
+     964.8,
+     410.0
+    ],
+    [
+     1000.0,
+     615.0
+    ],
+    [
+     971.1,
+     569.3
+    ],
+    [
+     998.2,
+     656.7
+    ],
+    [
+     918.9,
+     532.5
+    ],
+    [
+     966.3,
+     684.0
+    ],
+    [
+     857.3,
+     514.6
+    ],
+    [
+     911.9,
+     689.1
+    ],
+    [
+     803.3,
+     519.9
+    ],
+    [
+     850.5,
+     671.2
+    ],
+    [
+     770.8,
+     547.3
+    ],
+    [
+     798.1,
+     634.4
+    ],
+    [
+     768.9,
+     588.9
+    ],
+    [
+     726.0,
+     518.9
+    ],
+    [
+     274.1,
+     375.1
+    ],
+    [
+     196.9,
+     248.7
+    ]
+   ],
+   "station": {
+    "id": "bus_middle",
+    "label": "中区校车站",
+    "position": [
+     648,
+     319
+    ],
+    "evidence": "gameplay_stop_not_officially_verified"
+   },
+   "extra_paths": [
+    [
+     [
+      264,
+      213
+     ],
+     [
+      224,
+      202
+     ],
+     [
+      197,
+      192
+     ],
+     [
+      174,
+      181
+     ]
+    ],
+    [
+     [
+      859,
+      375
+     ],
+     [
+      861,
+      372
+     ]
+    ]
+   ],
+   "gates": [
+    {
+     "id": "middle_west_feixi",
+     "label": "肥西路 → 西区",
+     "position": [
+      174,
+      181
+     ],
+     "arrival_toward": [
+      197,
+      192
+     ],
+     "target": "west",
+     "target_gate": "west_middle_feixi",
+     "mode": "walk"
+    },
+    {
+     "id": "middle_east_tunnel",
+     "label": "地下通道 → 东区",
+     "position": [
+      861,
+      372
+     ],
+     "arrival_toward": [
+      859,
+      375
+     ],
+     "target": "east",
+     "target_gate": "east_middle_tunnel",
+     "mode": "tunnel",
+     "source_poi": "p10000278"
+    }
+   ],
+   "passages": [
+    [
+     [
+      174,
+      181
+     ],
+     [
+      197,
+      192
+     ]
+    ]
+   ]
+  },
+  "north": {
+   "boundary": [
+    [
+     26.7,
+     501.7
+    ],
+    [
+     353.3,
+     603.2
+    ],
+    [
+     489.2,
+     622.2
+    ],
+    [
+     740.3,
+     551.7
+    ],
+    [
+     963.1,
+     425.7
+    ],
+    [
+     941.1,
+     276.1
+    ],
+    [
+     779.0,
+     112.8
+    ],
+    [
+     615.7,
+     156.8
+    ],
+    [
+     563.5,
+     209.0
+    ],
+    [
+     552.8,
+     285.0
+    ],
+    [
+     212.0,
+     365.2
+    ]
+   ],
+   "station": {
+    "id": "bus_north",
+    "label": "北区校车站",
+    "position": [
+     347,
+     577
+    ],
+    "source_poi": "p10000326",
+    "evidence": "official_stop_vicinity"
+   },
+   "extra_paths": [],
+   "gates": [],
+   "passages": []
+  },
+  "south": {
+   "boundary": [
+    [
+     37.9,
+     337.1
+    ],
+    [
+     213.1,
+     118.1
+    ],
+    [
+     690.1,
+     222.0
+    ],
+    [
+     981.0,
+     373.1
+    ],
+    [
+     885.4,
+     504.4
+    ],
+    [
+     747.1,
+     650.2
+    ],
+    [
+     39.9,
+     362.8
+    ]
+   ],
+   "station": {
+    "id": "bus_south",
+    "label": "南区校车站",
+    "position": [
+     344,
+     474
+    ],
+    "source_poi": "p10000328",
+    "evidence": "official_stop_vicinity"
+   },
+   "extra_paths": [],
+   "gates": [],
+   "passages": []
+  },
+  "hightech": {
+   "boundary": [
+    [
+     14.1,
+     374.1
+    ],
+    [
+     113.7,
+     245.3
+    ],
+    [
+     112.8,
+     232.1
+    ],
+    [
+     134.4,
+     235.1
+    ],
+    [
+     125.9,
+     218.1
+    ],
+    [
+     175.0,
+     184.7
+    ],
+    [
+     191.1,
+     178.5
+    ],
+    [
+     186.1,
+     171.6
+    ],
+    [
+     210.0,
+     153.2
+    ],
+    [
+     210.0,
+     72.0
+    ],
+    [
+     330.0,
+     72.0
+    ],
+    [
+     330.0,
+     125.0
+    ],
+    [
+     350.0,
+     132.5
+    ],
+    [
+     1007.0,
+     379.0
+    ],
+    [
+     700.0,
+     657.1
+    ]
+   ],
+   "station": {
+    "id": "bus_hightech",
+    "label": "高新区校车站",
+    "position": [
+     359,
+     505
+    ],
+    "evidence": "gameplay_stop_not_officially_verified",
+    "nearby_gate_poi": "p18010"
+   },
+   "extra_paths": [],
+   "gates": [],
+   "passages": []
+  }
+ }
+}

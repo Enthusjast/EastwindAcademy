@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-03",
+  "coordinate_space": "overview_1280x760",
+  "notice": "逐栋恢复有来源的描摹几何并重新生成原生模型。未以POI数量虚构建筑；全校外观精度仍待逐栋验收。",
+  "regions": {
+    "east": {
+      "source": "res://data/reconstruction/individual_rebuild/east.json",
+      "buildings": 95,
+      "unique_models": 65,
+      "reused_dormitories": 30
+    },
+    "west": {
+      "source": "res://data/reconstruction/individual_rebuild/west.json",
+      "buildings": 36,
+      "unique_models": 31,
+      "reused_dormitories": 5
+    },
+    "middle": {
+      "source": "res://data/reconstruction/individual_rebuild/middle.json",
+      "buildings": 14,
+      "unique_models": 11,
+      "reused_dormitories": 3
+    },
+    "north": {
+      "source": "res://data/reconstruction/individual_rebuild/north.json",
+      "buildings": 25,
+      "unique_models": 17,
+      "reused_dormitories": 8
+    },
+    "south": {
+      "source": "res://data/reconstruction/individual_rebuild/south.json",
+      "buildings": 28,
+      "unique_models": 22,
+      "reused_dormitories": 6
+    },
+    "hightech": {
+      "source": "res://data/reconstruction/individual_rebuild/hightech.json",
+      "buildings": 20,
+      "unique_models": 17,
+      "reused_dormitories": 3
+    }
+  }
+}

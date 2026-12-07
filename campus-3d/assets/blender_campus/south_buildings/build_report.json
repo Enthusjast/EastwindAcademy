@@ -1,0 +1,712 @@
+{
+  "blender_version": "4.5.14 LTS",
+  "building_instances": 28,
+  "unique_buildings": 22,
+  "residential_copies": 6,
+  "buildings": [
+    {
+      "id": "p10782",
+      "label": "南区图书馆",
+      "blend": "art/blender/south_buildings/p10782.blend",
+      "glb": "assets/blender_campus/south_buildings/p10782.glb",
+      "mesh_objects": 4,
+      "clone_of": null,
+      "reuse_kind": "none",
+      "reuse_evidence": "independent design; no prototype reuse",
+      "offset_overview": [
+        0,
+        0
+      ],
+      "reference_status": "visible architecture interpreted; back facades and dimensions unverified"
+    },
+    {
+      "id": "p10737",
+      "label": "南区第二实验楼",
+      "blend": "art/blender/south_buildings/p10737.blend",
+      "glb": "assets/blender_campus/south_buildings/p10737.glb",
+      "mesh_objects": 5,
+      "clone_of": null,
+      "reuse_kind": "none",
+      "reuse_evidence": "independent design; no prototype reuse",
+      "offset_overview": [
+        0,
+        0
+      ],
+      "reference_status": "visible architecture interpreted; back facades and dimensions unverified"
+    },
+    {
+      "id": "p10738",
+      "label": "南区第一实验楼",
+      "blend": "art/blender/south_buildings/p10738.blend",
+      "glb": "assets/blender_campus/south_buildings/p10738.glb",
+      "mesh_objects": 4,
+      "clone_of": null,
+      "reuse_kind": "none",
+      "reuse_evidence": "independent design; no prototype reuse",
+      "offset_overview": [
+        0,
+        0
+      ],
+      "reference_status": "visible architecture interpreted; back facades and dimensions unverified"
+    },
+    {
+      "id": "p10783",
+      "label": "南区教学楼",
+      "blend": "art/blender/south_buildings/p10783.blend",
+      "glb": "assets/blender_campus/south_buildings/p10783.glb",
+      "mesh_objects": 11,
+      "clone_of": null,
+      "reuse_kind": "none",
+      "reuse_evidence": "independent design; no prototype reuse",
+      "offset_overview": [
+        0,
+        0
+      ],
+      "reference_status": "visible architecture interpreted; back facades and dimensions unverified"
+    },
+    {
+      "id": "p10736",
+      "label": "南区电教人文楼",
+      "blend": "art/blender/south_buildings/p10736.blend",
+      "glb": "assets/blender_campus/south_buildings/p10736.glb",
+      "mesh_objects": 8,
+      "clone_of": null,
+      "reuse_kind": "none",
+      "reuse_evidence": "independent design; no prototype reuse",
+      "offset_overview": [
+        0,
+        0
+      ],
+      "reference_status": "visible architecture interpreted; back facades and dimensions unverified"
+    },
+    {
+      "id": "p10775",
+      "label": "南区体育馆",
+      "blend": "art/blender/south_buildings/p10775.blend",
+      "glb": "assets/blender_campus/south_buildings/p10775.glb",
+      "mesh_objects": 4,
+      "clone_of": null,
+      "reuse_kind": "none",
+      "reuse_evidence": "independent design; no prototype reuse",
+      "offset_overview": [
+        0,
+        0
+      ],
+      "reference_status": "visible architecture interpreted; back facades and dimensions unverified"
+    },
+    {
+      "id": "south_north_slab",
+      "label": "南区西北板式楼 S01（名称待核对）",
+      "blend": "art/blender/south_buildings/south_north_slab.blend",
+      "glb": "assets/blender_campus/south_buildings/south_north_slab.glb",
+      "mesh_objects": 4,
+      "clone_of": null,
+      "reuse_kind": "none",
+      "reuse_evidence": "independent design; no prototype reuse",
+      "offset_overview": [
+        0,
+        0
+      ],
+      "reference_status": "visible architecture interpreted; back facades and dimensions unverified"
+    },
+    {
+      "id": "south_north_slab02",
+      "label": "南区西北板式楼 S02（同型）",
+      "blend": "art/blender/south_buildings/south_north_slab.blend",
+      "glb": "assets/blender_campus/south_buildings/south_north_slab02.glb",
+      "mesh_objects": 4,
+      "clone_of": "south_north_slab",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+      "offset_overview": [
+        -31,
+        31
+      ],
+      "reference_status": "visible architecture interpreted; back facades and dimensions unverified"
+    },
+    {
+      "id": "south_north_slab03",
+      "label": "南区西北板式楼 S03（同型）",
+      "blend": "art/blender/south_buildings/south_north_slab.blend",
+      "glb": "assets/blender_campus/south_buildings/south_north_slab03.glb",
+      "mesh_objects": 4,
+      "clone_of": "south_north_slab",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+      "offset_overview": [
+        -52,
+        65
+      ],
+      "reference_status": "visible architecture interpreted; back facades and dimensions unverified"
+    },
+    {
+      "id": "south_north_slab04",
+      "label": "南区西北板式楼 S04（同型）",
+      "blend": "art/blender/south_buildings/south_north_slab.blend",
+      "glb": "assets/blender_campus/south_buildings/south_north_slab04.glb",
+      "mesh_objects": 4,
+      "clone_of": "south_north_slab",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+      "offset_overview": [
+        -76,
+        97
+      ],
+      "reference_status": "visible architecture interpreted; back facades and dimensions unverified"
+    },
+    {
+      "id": "south_west_slab",
+      "label": "南区西北小板楼 S05（名称待核对）",
+      "blend": "art/blender/south_buildings/south_west_slab.blend",
+      "glb": "assets/blender_campus/south_buildings/south_west_slab.glb",
+      "mesh_objects": 4,
+      "clone_of": null,
+      "reuse_kind": "none",
+      "reuse_evidence": "independent design; no prototype reuse",
+      "offset_overview": [
+        0,
+        0
+      ],
+      "reference_status": "visible architecture interpreted; back facades and dimensions unverified"
+    },
+    {
+      "id": "south_west_slab02",
+      "label": "南区西北小板楼 S06（同型）",
+      "blend": "art/blender/south_buildings/south_west_slab.blend",
+      "glb": "assets/blender_campus/south_buildings/south_west_slab02.glb",
+      "mesh_objects": 4,
+      "clone_of": "south_west_slab",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+      "offset_overview": [
+        -27,
+        29
+      ],
+      "reference_status": "visible architecture interpreted; back facades and dimensions unverified"
+    },
+    {
+      "id": "south_west_slab03",
+      "label": "南区西北小板楼 S07（同型）",
+      "blend": "art/blender/south_buildings/south_west_slab.blend",
+      "glb": "assets/blender_campus/south_buildings/south_west_slab03.glb",
+      "mesh_objects": 4,
+      "clone_of": "south_west_slab",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+      "offset_overview": [
+        -51,
+        61
+      ],
+      "reference_status": "visible architecture interpreted; back facades and dimensions unverified"
+    },
+    {
+      "id": "south_west_slab04",
+      "label": "南区西北小板楼 S08（同型）",
+      "blend": "art/blender/south_buildings/south_west_slab.blend",
+      "glb": "assets/blender_campus/south_buildings/south_west_slab04.glb",
+      "mesh_objects": 4,
+      "clone_of": "south_west_slab",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+      "offset_overview": [
+        -79,
+        90
+      ],
+      "reference_status": "visible architecture interpreted; back facades and dimensions unverified"
+    },
+    {
+      "id": "south_west_facility",
+      "label": "南区西侧低层楼 S09（名称待核对）",
+      "blend": "art/blender/south_buildings/south_west_facility.blend",
+      "glb": "assets/blender_campus/south_buildings/south_west_facility.glb",
+      "mesh_objects": 4,
+      "clone_of": null,
+      "reuse_kind": "none",
+      "reuse_evidence": "independent design; no prototype reuse",
+      "offset_overview": [
+        0,
+        0
+      ],
+      "reference_status": "visible architecture interpreted; back facades and dimensions unverified"
+    },
+    {
+      "id": "p10734",
+      "label": "南区软件学院楼",
+      "blend": "art/blender/south_buildings/p10734.blend",
+      "glb": "assets/blender_campus/south_buildings/p10734.glb",
+      "mesh_objects": 4,
+      "clone_of": null,
+      "reuse_kind": "none",
+      "reuse_evidence": "independent design; no prototype reuse",
+      "offset_overview": [
+        0,
+        0
+      ],
+      "reference_status": "visible architecture interpreted; back facades and dimensions unverified"
+    },
+    {
+      "id": "p10733",
+      "label": "南区工商管理楼",
+      "blend": "art/blender/south_buildings/p10733.blend",
+      "glb": "assets/blender_campus/south_buildings/p10733.glb",
+      "mesh_objects": 7,
+      "clone_of": null,
+      "reuse_kind": "none",
+      "reuse_evidence": "independent design; no prototype reuse",
+      "offset_overview": [
+        0,
+        0
+      ],
+      "reference_status": "visible architecture interpreted; back facades and dimensions unverified"
+    },
+    {
+      "id": "south_southwest_l",
+      "label": "南区西南L型楼 S10（名称待核对）",
+      "blend": "art/blender/south_buildings/south_southwest_l.blend",
+      "glb": "assets/blender_campus/south_buildings/south_southwest_l.glb",
+      "mesh_objects": 10,
+      "clone_of": null,
+      "reuse_kind": "none",
+      "reuse_evidence": "independent design; no prototype reuse",
+      "offset_overview": [
+        0,
+        0
+      ],
+      "reference_status": "visible architecture interpreted; back facades and dimensions unverified"
+    },
+    {
+      "id": "south_northeast_hall",
+      "label": "南区北侧多边形厅 S11（名称待核对）",
+      "blend": "art/blender/south_buildings/south_northeast_hall.blend",
+      "glb": "assets/blender_campus/south_buildings/south_northeast_hall.glb",
+      "mesh_objects": 7,
+      "clone_of": null,
+      "reuse_kind": "none",
+      "reuse_evidence": "independent design; no prototype reuse",
+      "offset_overview": [
+        0,
+        0
+      ],
+      "reference_status": "visible architecture interpreted; back facades and dimensions unverified"
+    },
+    {
+      "id": "south_northeast_slab",
+      "label": "南区东北白色楼 S12（名称待核对）",
+      "blend": "art/blender/south_buildings/south_northeast_slab.blend",
+      "glb": "assets/blender_campus/south_buildings/south_northeast_slab.glb",
+      "mesh_objects": 4,
+      "clone_of": null,
+      "reuse_kind": "none",
+      "reuse_evidence": "independent design; no prototype reuse",
+      "offset_overview": [
+        0,
+        0
+      ],
+      "reference_status": "visible architecture interpreted; back facades and dimensions unverified"
+    },
+    {
+      "id": "south_northeast_slab02",
+      "label": "南区东北独立浅色楼（用途待核验）",
+      "blend": "art/blender/south_buildings/south_northeast_slab02.blend",
+      "glb": "assets/blender_campus/south_buildings/south_northeast_slab02.glb",
+      "mesh_objects": 4,
+      "clone_of": null,
+      "reuse_kind": "none",
+      "reuse_evidence": "independent design; no prototype reuse",
+      "offset_overview": [
+        0,
+        0
+      ],
+      "reference_status": "visible architecture interpreted; back facades and dimensions unverified"
+    },
+    {
+      "id": "south_east_lab",
+      "label": "南区东侧实验楼 S14（名称待核对）",
+      "blend": "art/blender/south_buildings/south_east_lab.blend",
+      "glb": "assets/blender_campus/south_buildings/south_east_lab.glb",
+      "mesh_objects": 8,
+      "clone_of": null,
+      "reuse_kind": "none",
+      "reuse_evidence": "independent design; no prototype reuse",
+      "offset_overview": [
+        0,
+        0
+      ],
+      "reference_status": "visible architecture interpreted; back facades and dimensions unverified"
+    },
+    {
+      "id": "south_east_slab",
+      "label": "南区东侧红色长楼 S15（名称待核对）",
+      "blend": "art/blender/south_buildings/south_east_slab.blend",
+      "glb": "assets/blender_campus/south_buildings/south_east_slab.glb",
+      "mesh_objects": 4,
+      "clone_of": null,
+      "reuse_kind": "none",
+      "reuse_evidence": "independent design; no prototype reuse",
+      "offset_overview": [
+        0,
+        0
+      ],
+      "reference_status": "visible architecture interpreted; back facades and dimensions unverified"
+    },
+    {
+      "id": "south_east_court",
+      "label": "南区东侧多厅附楼 S16（名称待核对）",
+      "blend": "art/blender/south_buildings/south_east_court.blend",
+      "glb": "assets/blender_campus/south_buildings/south_east_court.glb",
+      "mesh_objects": 7,
+      "clone_of": null,
+      "reuse_kind": "none",
+      "reuse_evidence": "independent design; no prototype reuse",
+      "offset_overview": [
+        0,
+        0
+      ],
+      "reference_status": "visible architecture interpreted; back facades and dimensions unverified"
+    },
+    {
+      "id": "south_east_white_l",
+      "label": "南区东门白色折线楼 S17（名称待核对）",
+      "blend": "art/blender/south_buildings/south_east_white_l.blend",
+      "glb": "assets/blender_campus/south_buildings/south_east_white_l.glb",
+      "mesh_objects": 7,
+      "clone_of": null,
+      "reuse_kind": "none",
+      "reuse_evidence": "independent design; no prototype reuse",
+      "offset_overview": [
+        0,
+        0
+      ],
+      "reference_status": "visible architecture interpreted; back facades and dimensions unverified"
+    },
+    {
+      "id": "south_central_hall_wing",
+      "label": "南区教学组团东侧圆端附翼",
+      "blend": "art/blender/south_buildings/south_central_hall_wing.blend",
+      "glb": "assets/blender_campus/south_buildings/south_central_hall_wing.glb",
+      "mesh_objects": 5,
+      "clone_of": null,
+      "reuse_kind": "none",
+      "reuse_evidence": "independent design; no prototype reuse",
+      "offset_overview": [
+        0,
+        0
+      ],
+      "reference_status": "visible architecture interpreted; back facades and dimensions unverified"
+    },
+    {
+      "id": "south_stadium_stand",
+      "label": "南区运动场西看台",
+      "blend": "art/blender/south_buildings/south_stadium_stand.blend",
+      "glb": "assets/blender_campus/south_buildings/south_stadium_stand.glb",
+      "mesh_objects": 2,
+      "clone_of": null,
+      "reuse_kind": "none",
+      "reuse_evidence": "independent design; no prototype reuse",
+      "offset_overview": [
+        0,
+        0
+      ],
+      "reference_status": "visible architecture interpreted; back facades and dimensions unverified"
+    },
+    {
+      "id": "south_west_central_small",
+      "label": "南区西侧小型宿舍附楼",
+      "blend": "art/blender/south_buildings/south_west_central_small.blend",
+      "glb": "assets/blender_campus/south_buildings/south_west_central_small.glb",
+      "mesh_objects": 4,
+      "clone_of": null,
+      "reuse_kind": "none",
+      "reuse_evidence": "independent design; no prototype reuse",
+      "offset_overview": [
+        0,
+        0
+      ],
+      "reference_status": "visible architecture interpreted; back facades and dimensions unverified"
+    }
+  ],
+  "all_mesh_objects": 145,
+  "collision_parts": 39,
+  "actual_roof_voids": 7,
+  "image_textures": 0,
+  "source_validation": {
+    "p10782": {
+      "mesh_objects": 4,
+      "building_ids": [
+        "p10782"
+      ],
+      "image_textures": 0,
+      "normal_scene_open": true
+    },
+    "p10737": {
+      "mesh_objects": 5,
+      "building_ids": [
+        "p10737"
+      ],
+      "image_textures": 0,
+      "normal_scene_open": true
+    },
+    "p10738": {
+      "mesh_objects": 4,
+      "building_ids": [
+        "p10738"
+      ],
+      "image_textures": 0,
+      "normal_scene_open": true
+    },
+    "p10783": {
+      "mesh_objects": 11,
+      "building_ids": [
+        "p10783"
+      ],
+      "image_textures": 0,
+      "normal_scene_open": true
+    },
+    "p10736": {
+      "mesh_objects": 8,
+      "building_ids": [
+        "p10736"
+      ],
+      "image_textures": 0,
+      "normal_scene_open": true
+    },
+    "p10775": {
+      "mesh_objects": 4,
+      "building_ids": [
+        "p10775"
+      ],
+      "image_textures": 0,
+      "normal_scene_open": true
+    },
+    "south_north_slab": {
+      "mesh_objects": 4,
+      "building_ids": [
+        "south_north_slab"
+      ],
+      "image_textures": 0,
+      "normal_scene_open": true
+    },
+    "south_west_slab": {
+      "mesh_objects": 4,
+      "building_ids": [
+        "south_west_slab"
+      ],
+      "image_textures": 0,
+      "normal_scene_open": true
+    },
+    "south_west_facility": {
+      "mesh_objects": 4,
+      "building_ids": [
+        "south_west_facility"
+      ],
+      "image_textures": 0,
+      "normal_scene_open": true
+    },
+    "p10734": {
+      "mesh_objects": 4,
+      "building_ids": [
+        "p10734"
+      ],
+      "image_textures": 0,
+      "normal_scene_open": true
+    },
+    "p10733": {
+      "mesh_objects": 7,
+      "building_ids": [
+        "p10733"
+      ],
+      "image_textures": 0,
+      "normal_scene_open": true
+    },
+    "south_southwest_l": {
+      "mesh_objects": 10,
+      "building_ids": [
+        "south_southwest_l"
+      ],
+      "image_textures": 0,
+      "normal_scene_open": true
+    },
+    "south_northeast_hall": {
+      "mesh_objects": 7,
+      "building_ids": [
+        "south_northeast_hall"
+      ],
+      "image_textures": 0,
+      "normal_scene_open": true
+    },
+    "south_northeast_slab": {
+      "mesh_objects": 4,
+      "building_ids": [
+        "south_northeast_slab"
+      ],
+      "image_textures": 0,
+      "normal_scene_open": true
+    },
+    "south_northeast_slab02": {
+      "mesh_objects": 4,
+      "building_ids": [
+        "south_northeast_slab02"
+      ],
+      "image_textures": 0,
+      "normal_scene_open": true
+    },
+    "south_east_lab": {
+      "mesh_objects": 8,
+      "building_ids": [
+        "south_east_lab"
+      ],
+      "image_textures": 0,
+      "normal_scene_open": true
+    },
+    "south_east_slab": {
+      "mesh_objects": 4,
+      "building_ids": [
+        "south_east_slab"
+      ],
+      "image_textures": 0,
+      "normal_scene_open": true
+    },
+    "south_east_court": {
+      "mesh_objects": 7,
+      "building_ids": [
+        "south_east_court"
+      ],
+      "image_textures": 0,
+      "normal_scene_open": true
+    },
+    "south_east_white_l": {
+      "mesh_objects": 7,
+      "building_ids": [
+        "south_east_white_l"
+      ],
+      "image_textures": 0,
+      "normal_scene_open": true
+    },
+    "south_central_hall_wing": {
+      "mesh_objects": 5,
+      "building_ids": [
+        "south_central_hall_wing"
+      ],
+      "image_textures": 0,
+      "normal_scene_open": true
+    },
+    "south_stadium_stand": {
+      "mesh_objects": 2,
+      "building_ids": [
+        "south_stadium_stand"
+      ],
+      "image_textures": 0,
+      "normal_scene_open": true
+    },
+    "south_west_central_small": {
+      "mesh_objects": 4,
+      "building_ids": [
+        "south_west_central_small"
+      ],
+      "image_textures": 0,
+      "normal_scene_open": true
+    },
+    "south_buildings_group": {
+      "mesh_objects": 145,
+      "building_ids": [
+        "p10733",
+        "p10734",
+        "p10736",
+        "p10737",
+        "p10738",
+        "p10775",
+        "p10782",
+        "p10783",
+        "south_central_hall_wing",
+        "south_east_court",
+        "south_east_lab",
+        "south_east_slab",
+        "south_east_white_l",
+        "south_north_slab",
+        "south_north_slab02",
+        "south_north_slab03",
+        "south_north_slab04",
+        "south_northeast_hall",
+        "south_northeast_slab",
+        "south_northeast_slab02",
+        "south_southwest_l",
+        "south_stadium_stand",
+        "south_west_central_small",
+        "south_west_facility",
+        "south_west_slab",
+        "south_west_slab02",
+        "south_west_slab03",
+        "south_west_slab04"
+      ],
+      "image_textures": 0,
+      "normal_scene_open": true
+    },
+    "south_north_slab02": {
+      "shared_mesh_prototype": "south_north_slab",
+      "translation_only": true,
+      "mesh_objects": 4
+    },
+    "south_north_slab03": {
+      "shared_mesh_prototype": "south_north_slab",
+      "translation_only": true,
+      "mesh_objects": 4
+    },
+    "south_north_slab04": {
+      "shared_mesh_prototype": "south_north_slab",
+      "translation_only": true,
+      "mesh_objects": 4
+    },
+    "south_west_slab02": {
+      "shared_mesh_prototype": "south_west_slab",
+      "translation_only": true,
+      "mesh_objects": 4
+    },
+    "south_west_slab03": {
+      "shared_mesh_prototype": "south_west_slab",
+      "translation_only": true,
+      "mesh_objects": 4
+    },
+    "south_west_slab04": {
+      "shared_mesh_prototype": "south_west_slab",
+      "translation_only": true,
+      "mesh_objects": 4
+    }
+  },
+  "generated_sources": {
+    "art/blender/south_buildings/p10782.blend": "1b341edf68e43d79842a87c5e1374e6c1396cecc0edb93db32f6890e9c19779f",
+    "art/blender/south_buildings/p10737.blend": "ce959033429c61b23dbb29cd2b5c516a1dbc85c3044f9135a836aeca32fc82e3",
+    "art/blender/south_buildings/p10738.blend": "b7fc6490d0b48cb76dd53fd1504bfbfe172ad548ebbbc48488f1ad4e3798a874",
+    "art/blender/south_buildings/p10783.blend": "5bdf166fda0843610fc947cb6c34e6dd1dbc7b95c0db8cfe95d314afa670e3d3",
+    "art/blender/south_buildings/p10736.blend": "35952bd54b3b6a7c290dbdab941c392c36728b820434b9e71f6d3763a876317f",
+    "art/blender/south_buildings/p10775.blend": "77e5a585d356344590859f8ff63bf3bcb214a9e44015dfb58dad7fda0b37fe5e",
+    "art/blender/south_buildings/south_north_slab.blend": "d12b12318f3da0b78cef168d08ceb5d5be837d7a8b67909682be7aaa1ab021d2",
+    "art/blender/south_buildings/south_west_slab.blend": "32728113ae6a2c64b20ba2c51ad241dc41d8754d127e7ba0ae452f6406cbbcbc",
+    "art/blender/south_buildings/south_west_facility.blend": "48cb3b58b3a435e4e04e762527f741fd0c470e4e5b676d23e7b7b25ac2f394cd",
+    "art/blender/south_buildings/p10734.blend": "dc66102c53f19dd2c811dec4d9a938f11aed84b34362d2519661136b98897c40",
+    "art/blender/south_buildings/p10733.blend": "7b0c984a4ae20f25083c5728eb5379a813dffc199876d8d55fb4d29844d1dad1",
+    "art/blender/south_buildings/south_southwest_l.blend": "525304b8afaa370d16368772a90c6567d5594f61c55c11fe45d095db189da5cb",
+    "art/blender/south_buildings/south_northeast_hall.blend": "043d81bac876f55c4f38cae3b10efb7cc9ad36c4b2696f82bccfcfcb3d18adf3",
+    "art/blender/south_buildings/south_northeast_slab.blend": "dfc8c957a4c1ebf92f532c4b4fe9fdb269c45c1d73c02737f470725b25565b97",
+    "art/blender/south_buildings/south_northeast_slab02.blend": "81cfab998d5c2fc6560af412b881d1e2453ce1b6a4844897f390afe2bcdb2cd1",
+    "art/blender/south_buildings/south_east_lab.blend": "24a00615043f1eb6946b0e6420e1ed8adcfd87247a728e7f935eb8d00cb795d6",
+    "art/blender/south_buildings/south_east_slab.blend": "5b55eed1e9cba45faf314b65ad401a7bec50a21d901e9556b86f9e311b69bbf4",
+    "art/blender/south_buildings/south_east_court.blend": "729025478cd9634d1fbd42bebf7beb8090a24d90178b9587a03770f34971d643",
+    "art/blender/south_buildings/south_east_white_l.blend": "cb874848b47265e3f59b7b103b4e38628518458a5b71418d9109f5a5a37ce31f",
+    "art/blender/south_buildings/south_central_hall_wing.blend": "c4b3bfc3f1dee06861628e729e7c55df5f9ac8251d4c839e907190a32e65e65b",
+    "art/blender/south_buildings/south_stadium_stand.blend": "7c6913ae4887a7566e2412076ff4b5b4d2ebc69814294f63a5ce06b3a10bd4f8",
+    "art/blender/south_buildings/south_west_central_small.blend": "4403fe8dddc346caeec1e1f51e54e4c1e77084159785f1621dbf28d4c793d6a9",
+    "art/blender/south_buildings/south_buildings_group.blend": "88ee60226de1d8e14516acf82c397f9e1264826355b710997792873930f1dbe4"
+  },
+  "review_image": "assets/blender_campus/south_buildings/south_buildings_review.png",
+  "source_reference": "assets/reconstruction/references/full_south/official_zoom2.png",
+  "fidelity_gaps": [
+    "外轮廓位置保留原追踪数据，层高沿用校区原比例；不宣称测绘1:1或实测层数。",
+    "天井、院落、顶层退台与附属设备按官方斜视图可见部分解释，背立面、入口内部及院落底面未现场核验。",
+    "住宅同型复用仍可能省略各楼设备的个别差异，明确记录六个平移实例。",
+    "south_stadium_stand 所示形体为下沉长方形运动设施及单侧雨棚；名称/是否泳池待核验，不按旧双盒子还原。",
+    "灰白未详绘建筑及树冠遮挡部分未根据POI臆造补全。",
+    "图书馆后方白色附属小楼不在现有28条独立建筑记录中，未把它误建为图书馆屋顶设备；需后续独立追踪。",
+    "窗格、背立面、屋顶小设备仍为像素风分件表达，不能作为逐窗实测复原。天井保留保守外轮廓碰撞，尚未作为可进入室内区域。"
+  ],
+  "status": "blender_sources_verified_pending_visual_review_and_godot_integration"
+}

@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "id": "north_buildings",
+  "label": "北区二十五栋 · Blender 独立建筑",
+  "footprint_source": "data/reconstruction/individual_rebuild/north.json",
+  "source_reference": "assets/reconstruction/references/full_north/official_zoom2.png",
+  "projection": {"origin":[540,380],"unit":"UP.z","view":[90,-250,260]},
+  "accuracy": "Official oblique illustration interpreted as independent architecture; no surveyed dimensions or hidden-facade guarantee.",
+  "fidelity_gaps": [
+    "屋顶及可见立面按官方斜视图解释；隐藏立面、层高与设备尺寸未实测。",
+    "25条既有独立记录完整保留，8个住宅复制严格沿用显式prototype和平移坐标；不按POI臆造额外建筑。",
+    "西侧低层楼梯凹槽与内侧十字服务楼按官方可见轮廓作局部细化，旧追踪四边形保留作证据；不用于回避道路碰撞。",
+    "北附楼曲面蓝顶和中央双排楼的通行间隙有独立实体；参考遮挡处的连接细节仍待现场核验。",
+    "本批不含地景与道路，等待校区组装后做实际Godot同坐标检查。"
+  ],
+  "buildings": [
+    {"id":"p10826","features":["白色主体","红色竖向窗框","底层蓝色商业带","浅灰坡屋顶"],"parts":[
+      {"source_part":0,"name":"red_white_comprehensive","wall":"warm_white","profile":"red_vertical_frames","pitch":2.7,"roof":"gable","roof_color":"roof_white","rise":1.05,"doors":[0,3]}
+    ]},
+    {"id":"p10780","features":["黄褐竖柱","三层融合楼","深灰人字坡屋面","两端浅灰坡面"],"parts":[
+      {"source_part":0,"name":"ochre_fusion_hall","wall":"ochre","profile":"ochre_piers","pitch":3.1,"roof":"fusion_gable","roof_color":"roof_charcoal","rise":2.25,"doors":[0,3]}
+    ]},
+    {"id":"north_front_brick","features":["连续红砖外墙","白色窗套与细层间线","灰色浅坡屋顶"],"parts":[
+      {"source_part":0,"name":"redbrick_front_bar","wall":"brick_red","profile":"brick_white_frames","pitch":3.0,"roof":"gable","roof_color":"roof_white","rise":0.85,"doors":[0]}
+    ]},
+    {"id":"north_center_twin","features":["两排独立平行体量","白色水平窗带","深蓝连续窗组","阶梯屋顶机房"],"parts":[
+      {"source_part":0,"name":"front_ribbon_bar","wall":"warm_white","profile":"blue_horizontal_bands","pitch":2.4,"roof":"flat","roof_color":"roof_light","stair_boxes":7,"doors":[0]},
+      {"source_part":1,"name":"rear_ribbon_bar","wall":"warm_white","profile":"blue_horizontal_bands","pitch":2.4,"roof":"flat","roof_color":"roof_light","stair_boxes":7,"doors":[0]}
+    ]},
+    {"id":"north_north_slab","features":["粉色竖向楼梯墙","米黄横向阳台","灰色平顶","五组屋顶梯间"],"parts":[
+      {"source_part":0,"name":"pink_balcony_slab","wall":"rose","profile":"pink_balconies","pitch":2.6,"roof":"flat","roof_color":"roof_light","stair_boxes":5,"doors":[0]},
+      {"source_part":1,"name":"front_stair_riser","wall":"rose","profile":"stair_vertical","pitch":2.4,"roof":"flat","roof_color":"roof_light","doors":[0]}
+    ]},
+    {"id":"north_north_slab02","clone_of":"north_north_slab","reuse_kind":"dormitory"},
+    {"id":"north_cream_slab","features":["米色板楼","成组蓝窗","灰色平顶","三组明显屋顶梯间"],"parts":[
+      {"source_part":0,"name":"cream_window_slab","wall":"cream","profile":"cream_grid","pitch":2.6,"roof":"flat","roof_color":"roof_light","stair_boxes":3,"doors":[0]}
+    ]},
+    {"id":"north_cream_slab02","clone_of":"north_cream_slab","reuse_kind":"dormitory"},
+    {"id":"north_east_tower","features":["主塔与低一层侧翼","米黄墙面","凹入阳台与浅色挑檐","独立屋顶方形梯间"],"parts":[
+      {"source_part":0,"name":"cream_main_tower","wall":"cream","profile":"cream_tower_balconies","pitch":2.6,"roof":"flat","roof_color":"roof_white","plant":[[0.3,0.28,0.60,0.63,1.55]],"doors":[0]},
+      {"source_part":1,"name":"cream_side_return","wall":"cream","profile":"cream_tower_balconies","pitch":2.4,"roof":"flat","roof_color":"roof_white","plant":[[0.26,0.22,0.64,0.64,1.2]],"doors":[0]}
+    ]},
+    {"id":"north_east_tower02","clone_of":"north_east_tower","reuse_kind":"dormitory"},
+    {"id":"north_east_tower03","features":["窄米色独立高楼","楼角蓝窗","平顶独立机房"],"parts":[
+      {"source_part":0,"name":"slender_cream_tower","wall":"cream","profile":"cream_tower_balconies","pitch":2.5,"roof":"flat","roof_color":"roof_white","plant":[[0.26,0.3,0.60,0.66,1.3]],"doors":[0]}
+    ]},
+    {"id":"north_east_tower04","clone_of":"north_east_tower03","reuse_kind":"dormitory"},
+    {"id":"north_east_tower05","clone_of":"north_east_tower03","reuse_kind":"dormitory"},
+    {"id":"north_east_white","features":["浅灰白双翼高低错层","深蓝横向阳台条带","白色层间板","梯间屋顶凹凸"],"parts":[
+      {"source_part":0,"name":"white_tall_balcony_wing","wall":"warm_white","profile":"white_residential_bands","pitch":2.5,"roof":"flat","roof_color":"roof_white","stair_boxes":3,"doors":[0]},
+      {"source_part":1,"name":"white_lower_balcony_wing","wall":"warm_white","profile":"white_residential_bands","pitch":2.5,"roof":"flat","roof_color":"roof_white","stair_boxes":2,"doors":[0]}
+    ]},
+    {"id":"north_east_white02","clone_of":"north_east_white","reuse_kind":"dormitory"},
+    {"id":"north_southeast_small","features":["白色独立板式住宅","蓝灰凸窗","外露窄白柱","屋顶单机房"],"parts":[
+      {"source_part":0,"name":"white_southeast_tower","wall":"warm_white","profile":"white_projecting_bays","pitch":2.7,"roof":"flat","roof_color":"roof_white","plant":[[0.30,0.35,0.45,0.55,0.6]],"doors":[0]}
+    ]},
+    {"id":"north_southeast_small02","clone_of":"north_southeast_small","reuse_kind":"dormitory"},
+    {"id":"north_southeast_small03","clone_of":"north_southeast_small","reuse_kind":"dormitory"},
+    {"id":"north_west_small01","features":["短米色四层楼","两段凹凸梯间","浅灰屋面"],"parts":[
+      {"source_part":0,"name":"west_short_stepped_house","wall":"peach","profile":"ochre_stair_recesses","pitch":2.6,"roof":"flat","roof_color":"roof_white","stair_bays":[0.28,0.68],"stair_width":1.05,"doors":[0]}
+    ]},
+    {"id":"north_west_small02","features":["长米色五层楼","三段楼梯立面","灰白屋面与梯间凸出"],"parts":[
+      {"source_part":0,"name":"west_long_stepped_house","wall":"peach","profile":"ochre_stair_recesses","pitch":2.8,"roof":"flat","roof_color":"roof_white","stair_bays":[0.2,0.50,0.80],"stair_width":1.2,"doors":[0]}
+    ]},
+    {"id":"north_west_small03","features":["长米色四层楼","五组阶梯立面","屋顶浅灰平顶"],"parts":[
+      {"source_part":0,"name":"west_low_stepped_house","wall":"peach","profile":"ochre_stair_recesses","pitch":2.7,"roof":"flat","roof_color":"roof_white","stair_bays":[0.12,0.32,0.52,0.72,0.92],"stair_width":0.9,"doors":[0]}
+    ]},
+    {"id":"north_service01","features":["两个错位低层服务翼","浅灰坡屋顶","后部白色金属顶设备房"],"parts":[
+      {"source_part":0,"name":"service_low_wing","wall":"ivory","profile":"service_horizontal","pitch":3.6,"roof":"gable","roof_color":"roof_light","rise":0.55,"doors":[0]},
+      {"source_part":1,"name":"service_high_wing","wall":"ivory","profile":"service_horizontal","pitch":3.8,"roof":"gable","roof_color":"roof_light","rise":0.45,"doors":[0],"plant":[[0.42,0.20,0.78,0.45,0.45]]}
+    ]},
+    {"id":"north_west_warehouse","features":["狭长低库房","两侧不同浅灰和蓝色坡顶","低矮窄窗"],"parts":[
+      {"source_part":0,"name":"west_mixed_roof_warehouse","wall":"ivory","profile":"warehouse_low","pitch":3.8,"roof":"warehouse_dual","roof_color":"blue_roof","rise":0.85,"doors":[0]}
+    ]},
+    {"id":"north_inner_lowhall","features":["真实十字低厅","窄翼与侧附楼","灰色平顶","蓝色小附屋"],"trace_refinement":{"reason":"The official north_04 source clearly shows a cross-shaped low hall; the former quad was an envelope. Recesses refined from visible roof silhouette, without moving the envelope.","source_part":0,"envelope_is_collider":false},"parts":[
+      {"source_part":0,"name":"cross_shaped_low_hall","wall":"ivory","profile":"service_horizontal","pitch":3.2,"roof":"flat","roof_color":"roof_light","doors":[0],"outline_uv":[[0,0.22],[0.34,0.22],[0.34,0],[0.63,0],[0.63,0.22],[1,0.22],[1,0.78],[0.63,0.78],[0.63,1],[0.34,1],[0.34,0.78],[0,0.78]]},
+      {"source_part":1,"name":"side_flat_service_wing","wall":"ivory","profile":"service_horizontal","pitch":3.0,"roof":"flat","roof_color":"roof_light","blue_hut":true,"doors":[0]}
+    ]},
+    {"id":"north_blue_hall","features":["后部折线蓝顶附厅","前部弯曲蓝顶厅","灰白不对称女儿墙","条形高窗"],"parts":[
+      {"source_part":0,"name":"folded_blue_back_roof","wall":"ivory","profile":"hall_clerestory","pitch":3.4,"roof":"blue_fold","roof_color":"blue_roof","rise":2.2,"doors":[0]},
+      {"source_part":1,"name":"curved_blue_front_roof","wall":"ivory","profile":"hall_clerestory","pitch":3.4,"roof":"curved_blue","roof_color":"blue_roof","rise":1.75,"doors":[0]}
+    ]}
+  ]
+}

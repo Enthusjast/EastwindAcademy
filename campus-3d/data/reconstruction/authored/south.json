@@ -1,0 +1,1155 @@
+{
+ "region": "south",
+ "base": "traced_v1",
+ "coordinate_space": "overview_1280x760",
+ "source": "assets/reconstruction/references/full_south/official_zoom2.png",
+ "notice": "以官方斜视图可见楼体为单位，补充西北成排宿舍和东侧教学附楼。复用只用于可见同型宿舍，复杂楼分别分翼。名称不确定使用外形编号；层数为参考估计并非实测。",
+ "buildings": [
+  {
+   "id": "south_north_slab",
+   "label": "3号楼",
+   "status": "estimated_by_kind_nearest_poi",
+   "parts": [
+    {
+     "footprint": [
+      [
+       292,
+       181
+      ],
+      [
+       305,
+       162
+      ],
+      [
+       374,
+       181
+      ],
+      [
+       361,
+       204
+      ]
+     ],
+     "floors": 6,
+     "wall_color": "#d0d2b9",
+     "roof_color": "#c7cebb",
+     "facade_style": "balcony",
+     "window_pitch": 24,
+     "roof_feature": "vents"
+    }
+   ]
+  },
+  {
+   "id": "south_north_slab02",
+   "label": "5号楼",
+   "clone_of": "south_north_slab",
+   "offset": [
+    -31,
+    31
+   ],
+   "status": "estimated_by_kind_nearest_poi"
+  },
+  {
+   "id": "south_north_slab03",
+   "label": "7号楼",
+   "clone_of": "south_north_slab",
+   "offset": [
+    -52,
+    65
+   ],
+   "status": "estimated_by_kind_nearest_poi"
+  },
+  {
+   "id": "south_north_slab04",
+   "label": "9号楼",
+   "clone_of": "south_north_slab",
+   "offset": [
+    -76,
+    97
+   ],
+   "status": "estimated_by_kind_nearest_poi",
+   "enabled": false,
+   "disabled_reason": "与「南区西侧小型宿舍附楼」重叠且无处可挪"
+  },
+  {
+   "id": "south_west_slab",
+   "label": "4号楼",
+   "status": "estimated_by_kind_nearest_poi",
+   "parts": [
+    {
+     "footprint": [
+      [
+       226,
+       157
+      ],
+      [
+       237,
+       141
+      ],
+      [
+       269,
+       150
+      ],
+      [
+       259,
+       170
+      ]
+     ],
+     "floors": 6,
+     "wall_color": "#d0d0b6",
+     "roof_color": "#c4ccb7",
+     "facade_style": "balcony",
+     "windows": 4,
+     "roof_feature": "vents"
+    }
+   ]
+  },
+  {
+   "id": "south_west_slab02",
+   "label": "6号楼",
+   "clone_of": "south_west_slab",
+   "offset": [
+    -27,
+    29
+   ],
+   "status": "estimated_by_kind_nearest_poi"
+  },
+  {
+   "id": "south_west_slab03",
+   "label": "8号楼",
+   "clone_of": "south_west_slab",
+   "offset": [
+    -51,
+    61
+   ],
+   "status": "estimated_by_kind_nearest_poi"
+  },
+  {
+   "id": "south_west_slab04",
+   "label": "10号楼",
+   "clone_of": "south_west_slab",
+   "offset": [
+    -79,
+    90
+   ],
+   "status": "estimated_by_kind_nearest_poi"
+  },
+  {
+   "id": "south_west_facility",
+   "label": "接待中心（成教中心）",
+   "status": "estimated_by_kind_nearest_poi",
+   "parts": [
+    {
+     "footprint": [
+      [
+       112,
+       267
+      ],
+      [
+       124,
+       248
+      ],
+      [
+       167,
+       260
+      ],
+      [
+       155,
+       280
+      ]
+     ],
+     "floors": 3,
+     "wall_color": "#cf9e79",
+     "roof_color": "#b8c0ad",
+     "windows": 6
+    }
+   ]
+  },
+  {
+   "id": "p10734",
+   "label": "南区软件学院楼",
+   "status": "manual_reference_trace",
+   "parts": [
+    {
+     "footprint": [
+      [
+       178,
+       328
+      ],
+      [
+       192,
+       307
+      ],
+      [
+       255,
+       326
+      ],
+      [
+       243,
+       349
+      ]
+     ],
+     "floors": 5,
+     "wall_color": "#c9c6b2",
+     "roof_color": "#c5cbbb",
+     "window_pitch": 24,
+     "roof_feature": "vents"
+    }
+   ]
+  },
+  {
+   "id": "p10733",
+   "label": "南区工商管理楼",
+   "status": "manual_reference_trace",
+   "parts": [
+    {
+     "footprint": [
+      [
+       153,
+       378
+      ],
+      [
+       169,
+       352
+      ],
+      [
+       222,
+       368
+      ],
+      [
+       207,
+       396
+      ]
+     ],
+     "floors": 5,
+     "wall_color": "#c8ae91",
+     "roof_color": "#c9ceba",
+     "window_pitch": 24,
+     "roof_feature": "vents"
+    },
+    {
+     "footprint": [
+      [
+       204,
+       393
+      ],
+      [
+       223,
+       366
+      ],
+      [
+       241,
+       372
+      ],
+      [
+       223,
+       399
+      ]
+     ],
+     "floors": 4,
+     "wall_color": "#c8ae91",
+     "roof_color": "#c9ceba",
+     "windows": 3,
+     "roof_feature": "vents"
+    }
+   ]
+  },
+  {
+   "id": "south_southwest_l",
+   "label": "南区西南L型楼 S10（名称待核对）",
+   "status": "manual_reference_trace",
+   "parts": [
+    {
+     "footprint": [
+      [
+       51,
+       342
+      ],
+      [
+       64,
+       323
+      ],
+      [
+       101,
+       333
+      ],
+      [
+       90,
+       354
+      ]
+     ],
+     "floors": 3,
+     "wall_color": "#c7b4a0",
+     "roof_color": "#bdc5b4",
+     "windows": 5
+    },
+    {
+     "footprint": [
+      [
+       91,
+       337
+      ],
+      [
+       111,
+       304
+      ],
+      [
+       130,
+       310
+      ],
+      [
+       110,
+       346
+      ]
+     ],
+     "floors": 4,
+     "wall_color": "#c7b4a0",
+     "roof_color": "#bdc5b4",
+     "windows": 3,
+     "roof_feature": "vents"
+    },
+    {
+     "footprint": [
+      [
+       114,
+       331
+      ],
+      [
+       127,
+       311
+      ],
+      [
+       164,
+       321
+      ],
+      [
+       151,
+       344
+      ]
+     ],
+     "floors": 3,
+     "wall_color": "#c7b4a0",
+     "roof_color": "#bdc5b4",
+     "windows": 5
+    }
+   ]
+  },
+  {
+   "id": "south_northeast_hall",
+   "label": "食堂",
+   "status": "estimated_by_kind_nearest_poi",
+   "parts": [
+    {
+     "footprint": [
+      [
+       560,
+       256
+      ],
+      [
+       574,
+       230
+      ],
+      [
+       606,
+       221
+      ],
+      [
+       634,
+       237
+      ],
+      [
+       645,
+       256
+      ],
+      [
+       627,
+       271
+      ],
+      [
+       591,
+       275
+      ]
+     ],
+     "floors": 2,
+     "wall_color": "#c5cbb6",
+     "roof_color": "#a5b7b5",
+     "windows": 2
+    },
+    {
+     "footprint": [
+      [
+       520,
+       243
+      ],
+      [
+       535,
+       221
+      ],
+      [
+       573,
+       232
+      ],
+      [
+       558,
+       256
+      ]
+     ],
+     "floors": 3,
+     "wall_color": "#d0c6a7",
+     "roof_color": "#3c5a67",
+     "windows": 5
+    }
+   ]
+  },
+  {
+   "id": "south_northeast_slab",
+   "label": "学生公寓5号楼（女学生宿舍）",
+   "status": "estimated_by_kind_nearest_poi",
+   "parts": [
+    {
+     "footprint": [
+      [
+       657,
+       253
+      ],
+      [
+       669,
+       236
+      ],
+      [
+       713,
+       249
+      ],
+      [
+       701,
+       269
+      ]
+     ],
+     "floors": 5,
+     "wall_color": "#c9cdb7",
+     "roof_color": "#c5cbb8",
+     "facade_style": "balcony",
+     "windows": 5,
+     "roof_feature": "vents"
+    }
+   ]
+  },
+  {
+   "id": "south_northeast_slab02",
+   "label": "水泵房",
+   "clone_of": "south_northeast_slab",
+   "offset": [
+    -22,
+    28
+   ],
+   "status": "estimated_by_kind_nearest_poi"
+  },
+  {
+   "id": "south_east_lab",
+   "label": "附中小学部（智科楼、彗科楼）",
+   "status": "estimated_by_kind_nearest_poi",
+   "parts": [
+    {
+     "footprint": [
+      [
+       679,
+       343
+      ],
+      [
+       693,
+       321
+      ],
+      [
+       767,
+       344
+      ],
+      [
+       753,
+       365
+      ]
+     ],
+     "floors": 4,
+     "wall_color": "#c69171",
+     "roof_color": "#bcc5b3",
+     "window_pitch": 24,
+     "roof_feature": "vents"
+    },
+    {
+     "footprint": [
+      [
+       676,
+       361
+      ],
+      [
+       689,
+       344
+      ],
+      [
+       749,
+       362
+      ],
+      [
+       737,
+       383
+      ]
+     ],
+     "floors": 3,
+     "wall_color": "#c69171",
+     "roof_color": "#bcc5b3",
+     "window_pitch": 24
+    }
+   ]
+  },
+  {
+   "id": "south_east_slab",
+   "label": "附中办公楼",
+   "status": "estimated_by_kind_nearest_poi",
+   "parts": [
+    {
+     "footprint": [
+      [
+       808,
+       347
+      ],
+      [
+       822,
+       328
+      ],
+      [
+       896,
+       350
+      ],
+      [
+       881,
+       373
+      ]
+     ],
+     "floors": 5,
+     "wall_color": "#bd805c",
+     "roof_color": "#bdc7b1",
+     "window_pitch": 24,
+     "roof_feature": "vents"
+    }
+   ]
+  },
+  {
+   "id": "south_east_court",
+   "label": "附中初中部（润科楼）",
+   "status": "estimated_by_kind_nearest_poi",
+   "parts": [
+    {
+     "footprint": [
+      [
+       774,
+       392
+      ],
+      [
+       787,
+       374
+      ],
+      [
+       861,
+       395
+      ],
+      [
+       847,
+       417
+      ]
+     ],
+     "floors": 3,
+     "wall_color": "#b77f5d",
+     "roof_color": "#bcc6b3",
+     "windows": 8
+    },
+    {
+     "footprint": [
+      [
+       791,
+       374
+      ],
+      [
+       806,
+       356
+      ],
+      [
+       870,
+       374
+      ],
+      [
+       858,
+       392
+      ]
+     ],
+     "floors": 2,
+     "wall_color": "#b77f5d",
+     "roof_color": "#c4cbb7",
+     "windows": 8
+    }
+   ]
+  },
+  {
+   "id": "south_east_white_l",
+   "label": "徽州大道沿街房（北）",
+   "status": "estimated_by_kind_nearest_poi",
+   "parts": [
+    {
+     "footprint": [
+      [
+       890,
+       397
+      ],
+      [
+       902,
+       378
+      ],
+      [
+       938,
+       388
+      ],
+      [
+       927,
+       410
+      ]
+     ],
+     "floors": 5,
+     "wall_color": "#d2d9cb",
+     "roof_color": "#c6d0c1",
+     "windows": 4,
+     "roof_feature": "vents"
+    },
+    {
+     "footprint": [
+      [
+       926,
+       409
+      ],
+      [
+       947,
+       378
+      ],
+      [
+       960,
+       382
+      ],
+      [
+       942,
+       418
+      ]
+     ],
+     "floors": 4,
+     "wall_color": "#d2d9cb",
+     "roof_color": "#c6d0c1",
+     "windows": 2,
+     "roof_feature": "vents"
+    }
+   ]
+  },
+  {
+   "id": "infill_south_10736",
+   "label": "电教楼（人文学院）",
+   "status": "estimated_by_kind_infill",
+   "parts": [
+    {
+     "footprint": [
+      [
+       464.0,
+       441.1
+      ],
+      [
+       489.5,
+       383.8
+      ],
+      [
+       509.1,
+       392.5
+      ],
+      [
+       483.6,
+       449.8
+      ]
+     ],
+     "floors": 6,
+     "roof_type": "gable",
+     "roof_feature": "",
+     "wall_color": "#b0573f",
+     "roof_color": "#b2bab6",
+     "trim_color": "#e9e2cf",
+     "facade_style": "balcony",
+     "windows": 8
+    }
+   ],
+   "enabled": false,
+   "disabled_reason": "与留档描摹「南区电教人文楼」重复"
+  },
+  {
+   "id": "infill_south_10737",
+   "label": "实验二楼",
+   "status": "estimated_by_kind_infill",
+   "parts": [
+    {
+     "footprint": [
+      [
+       323.6,
+       314.4
+      ],
+      [
+       372.6,
+       236.1
+      ],
+      [
+       403.4,
+       255.3
+      ],
+      [
+       354.4,
+       333.6
+      ]
+     ],
+     "floors": 5,
+     "roof_type": "flat",
+     "roof_feature": "vents",
+     "wall_color": "#d8d1bf",
+     "roof_color": "#b9c0bb",
+     "trim_color": "#e9e2cf",
+     "facade_style": "punched",
+     "windows": 8
+    }
+   ],
+   "enabled": false,
+   "disabled_reason": "与留档描摹「南区第二实验楼」重复"
+  },
+  {
+   "id": "infill_south_10738",
+   "label": "实验一楼",
+   "status": "estimated_by_kind_infill",
+   "parts": [
+    {
+     "footprint": [
+      [
+       384.0,
+       329.1
+      ],
+      [
+       441.1,
+       256.4
+      ],
+      [
+       469.6,
+       278.9
+      ],
+      [
+       412.6,
+       351.5
+      ]
+     ],
+     "floors": 5,
+     "roof_type": "flat",
+     "roof_feature": "vents",
+     "wall_color": "#d8d1bf",
+     "roof_color": "#b9c0bb",
+     "trim_color": "#e9e2cf",
+     "facade_style": "punched",
+     "windows": 8
+    }
+   ],
+   "enabled": false,
+   "disabled_reason": "与留档描摹「南区第一实验楼」重复"
+  },
+  {
+   "id": "infill_south_10749",
+   "label": "徽州大道沿街房（南）",
+   "status": "estimated_by_kind_infill",
+   "parts": [
+    {
+     "footprint": [
+      [
+       861.0416666666667,
+       491.6
+      ],
+      [
+       888.7416666666666,
+       441.0
+      ],
+      [
+       909.6416666666667,
+       452.5
+      ],
+      [
+       881.8416666666667,
+       503.0
+      ]
+     ],
+     "floors": 4,
+     "roof_type": "flat",
+     "roof_feature": "vents",
+     "wall_color": "#d8d1bf",
+     "roof_color": "#b9c0bb",
+     "trim_color": "#e9e2cf",
+     "facade_style": "punched",
+     "windows": 8
+    }
+   ]
+  },
+  {
+   "id": "infill_south_10775",
+   "label": "体育馆",
+   "status": "estimated_by_kind_infill",
+   "parts": [
+    {
+     "footprint": [
+      [
+       538.2,
+       462.2
+      ],
+      [
+       654.9,
+       508.0
+      ],
+      [
+       628.4,
+       575.5
+      ],
+      [
+       511.7,
+       529.8
+      ]
+     ],
+     "floors": 3,
+     "roof_type": "hip",
+     "roof_feature": "",
+     "wall_color": "#cfd4cc",
+     "roof_color": "#b6bdb8",
+     "trim_color": "#e9e2cf",
+     "facade_style": "curtain",
+     "windows": 8
+    }
+   ],
+   "enabled": false,
+   "disabled_reason": "与留档描摹「南区体育馆」重复"
+  },
+  {
+   "id": "infill_south_10782",
+   "label": "图书馆",
+   "status": "estimated_by_kind_infill",
+   "parts": [
+    {
+     "footprint": [
+      [
+       266.1,
+       400.7
+      ],
+      [
+       324.1,
+       316.5
+      ],
+      [
+       367.6,
+       346.5
+      ],
+      [
+       309.5,
+       430.6
+      ]
+     ],
+     "floors": 5,
+     "roof_type": "flat",
+     "roof_feature": "glass_crown",
+     "wall_color": "#d5cdb8",
+     "roof_color": "#b9c0bb",
+     "trim_color": "#e9e2cf",
+     "facade_style": "punched",
+     "windows": 8
+    }
+   ],
+   "enabled": false,
+   "disabled_reason": "与留档描摹「南区图书馆」重复"
+  },
+  {
+   "id": "infill_south_10783",
+   "label": "教学楼（附中高中部）",
+   "status": "estimated_by_kind_infill",
+   "parts": [
+    {
+     "footprint": [
+      [
+       403.3,
+       369.3
+      ],
+      [
+       460.4,
+       296.7
+      ],
+      [
+       488.9,
+       319.1
+      ],
+      [
+       431.9,
+       391.7
+      ]
+     ],
+     "floors": 5,
+     "roof_type": "flat",
+     "roof_feature": "vents",
+     "wall_color": "#d8d1bf",
+     "roof_color": "#b9c0bb",
+     "trim_color": "#e9e2cf",
+     "facade_style": "punched",
+     "windows": 8
+    }
+   ],
+   "enabled": false,
+   "disabled_reason": "与留档描摹「南区第一实验楼」重复"
+  },
+  {
+   "id": "infill_south_10820",
+   "label": "中心变电所",
+   "status": "estimated_by_kind_infill",
+   "parts": [
+    {
+     "footprint": [
+      [
+       328.9756944444444,
+       285.7006944444444
+      ],
+      [
+       344.87569444444443,
+       260.60069444444446
+      ],
+      [
+       362.9756944444444,
+       272.00069444444443
+      ],
+      [
+       347.0756944444444,
+       297.10069444444446
+      ]
+     ],
+     "floors": 2,
+     "roof_type": "flat",
+     "roof_feature": "",
+     "wall_color": "#c9c2ae",
+     "roof_color": "#b6bdb8",
+     "trim_color": "#e9e2cf",
+     "facade_style": "punched",
+     "windows": 8
+    }
+   ]
+  },
+  {
+   "id": "infill_south_10862",
+   "label": "游泳池",
+   "status": "estimated_by_kind_infill",
+   "parts": [
+    {
+     "footprint": [
+      [
+       582.4,
+       475.6
+      ],
+      [
+       620.6,
+       389.6
+      ],
+      [
+       673.3,
+       413.0
+      ],
+      [
+       635.1,
+       499.0
+      ]
+     ],
+     "floors": 2,
+     "roof_type": "folded",
+     "roof_feature": "ribbed",
+     "wall_color": "#cfd4cc",
+     "roof_color": "#b6bdb8",
+     "trim_color": "#e9e2cf",
+     "facade_style": "curtain",
+     "windows": 8
+    }
+   ],
+   "enabled": false,
+   "disabled_reason": "与复查层「南区运动场西看台」重复"
+  },
+  {
+   "id": "infill_south_17950",
+   "label": "运动场（南区）",
+   "status": "estimated_by_kind_infill",
+   "parts": [
+    {
+     "footprint": [
+      [
+       709.8,
+       561.3
+      ],
+      [
+       751.4,
+       497.9
+      ],
+      [
+       777.6,
+       515.1
+      ],
+      [
+       736.0,
+       578.5
+      ]
+     ],
+     "floors": 4,
+     "roof_type": "flat",
+     "roof_feature": "vents",
+     "wall_color": "#d8d1bf",
+     "roof_color": "#b9c0bb",
+     "trim_color": "#e9e2cf",
+     "facade_style": "punched",
+     "windows": 8
+    }
+   ],
+   "enabled": false,
+   "disabled_reason": "「运动场（南区）」不是楼栋（运动场），不应按建筑建模"
+  },
+  {
+   "id": "infill_south_10000215",
+   "label": "图书馆ATM",
+   "status": "estimated_by_kind_infill",
+   "parts": [
+    {
+     "footprint": [
+      [
+       312.4,
+       430.4
+      ],
+      [
+       368.4,
+       354.8
+      ],
+      [
+       407.4,
+       383.7
+      ],
+      [
+       351.4,
+       459.3
+      ]
+     ],
+     "floors": 5,
+     "roof_type": "flat",
+     "roof_feature": "glass_crown",
+     "wall_color": "#d5cdb8",
+     "roof_color": "#b9c0bb",
+     "trim_color": "#e9e2cf",
+     "facade_style": "punched",
+     "windows": 8
+    }
+   ],
+   "enabled": false,
+   "disabled_reason": "「图书馆ATM」是自助设施不是楼栋，不应按建筑建模"
+  },
+  {
+   "id": "infill_south_10001354",
+   "label": "附中高中部",
+   "status": "estimated_by_kind_infill",
+   "parts": [
+    {
+     "footprint": [
+      [
+       485.5,
+       342.30000000000007
+      ],
+      [
+       516.3,
+       272.90000000000003
+      ],
+      [
+       545.0,
+       285.70000000000005
+      ],
+      [
+       514.2,
+       355.00000000000006
+      ]
+     ],
+     "floors": 4,
+     "roof_type": "flat",
+     "roof_feature": "vents",
+     "wall_color": "#d8d1bf",
+     "roof_color": "#b9c0bb",
+     "trim_color": "#e9e2cf",
+     "facade_style": "punched",
+     "windows": 8
+    }
+   ]
+  }
+ ],
+ "groves": [
+  {
+   "id": "south_central_wood",
+   "boundary": [
+    [
+     396,
+     190
+    ],
+    [
+     437,
+     181
+    ],
+    [
+     494,
+     201
+    ],
+    [
+     489,
+     243
+    ],
+    [
+     452,
+     260
+    ],
+    [
+     412,
+     250
+    ],
+    [
+     398,
+     219
+    ]
+   ],
+   "spacing": 15,
+   "height": 66,
+   "clearance": 3
+  },
+  {
+   "id": "south_east_greenbelt",
+   "boundary": [
+    [
+     580,
+     400
+    ],
+    [
+     607,
+     382
+    ],
+    [
+     637,
+     397
+    ],
+    [
+     617,
+     427
+    ],
+    [
+     597,
+     443
+    ],
+    [
+     573,
+     432
+    ]
+   ],
+   "spacing": 15,
+   "height": 65,
+   "clearance": 3
+  }
+ ]
+}

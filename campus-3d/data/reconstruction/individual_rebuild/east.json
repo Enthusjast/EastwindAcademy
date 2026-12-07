@@ -1,0 +1,4155 @@
+{
+ "schema_version": 1,
+ "region": "east",
+ "coordinate_space": "overview_1280x760",
+ "source_revision": "d79269f",
+ "policy": "每栋独特楼体独立场景；只允许已声明的同型住宅/宿舍复用；不做自动挪楼、缩楼或以POI类型补盒子。",
+ "buildings": [
+  {
+   "id": "p10620",
+   "source_poi": "p10620",
+   "label": "第一教学楼 D201",
+   "chunk": "d201",
+   "status": "three_wing_footprint_from_reviewed_chunk",
+   "asset_kind": "unique",
+   "source_reference": "res://assets/reconstruction/references/full_east/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "p10621",
+   "source_poi": "p10621",
+   "label": "专家楼",
+   "status": "manual_reference_trace",
+   "wall_color": "#c99162",
+   "parts": [
+    {
+     "footprint": [
+      [
+       680,
+       130
+      ],
+      [
+       690,
+       113
+      ],
+      [
+       716,
+       120
+      ],
+      [
+       707,
+       137
+      ]
+     ],
+     "floors": 2,
+     "roof_type": "gable",
+     "roof_color": "#87908a"
+    },
+    {
+     "footprint": [
+      [
+       713,
+       137
+      ],
+      [
+       725,
+       120
+      ],
+      [
+       752,
+       127
+      ],
+      [
+       741,
+       145
+      ]
+     ],
+     "floors": 2,
+     "roof_type": "gable",
+     "roof_color": "#87908a"
+    },
+    {
+     "footprint": [
+      [
+       706,
+       147
+      ],
+      [
+       713,
+       136
+      ],
+      [
+       725,
+       139
+      ],
+      [
+       720,
+       152
+      ]
+     ],
+     "floors": 2,
+     "roof_type": "gable",
+     "roof_color": "#8c948e"
+    }
+   ],
+   "asset_kind": "unique",
+   "source_reference": "res://assets/reconstruction/references/full_east/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "p10622",
+   "source_poi": "p10622",
+   "label": "教学行政楼",
+   "status": "manual_reference_trace",
+   "wall_color": "#b96648",
+   "parts": [
+    {
+     "footprint": [
+      [
+       817,
+       104
+      ],
+      [
+       830,
+       87
+      ],
+      [
+       915,
+       109
+      ],
+      [
+       902,
+       128
+      ]
+     ],
+     "floors": 16,
+     "roof_type": "hip",
+     "roof_color": "#b9c0bc",
+     "window_pitch": 25
+    },
+    {
+     "footprint": [
+      [
+       819,
+       113
+      ],
+      [
+       827,
+       103
+      ],
+      [
+       848,
+       108
+      ],
+      [
+       842,
+       120
+      ]
+     ],
+     "floors": 2,
+     "roof_type": "hip",
+     "roof_color": "#b9c0bc"
+    }
+   ],
+   "asset_kind": "unique",
+   "source_reference": "res://assets/reconstruction/references/full_east/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "p10623",
+   "source_poi": "p10623",
+   "label": "管理科学教学科研楼",
+   "status": "manual_reference_trace",
+   "wall_color": "#b86448",
+   "parts": [
+    {
+     "footprint": [
+      [
+       951,
+       135
+      ],
+      [
+       966,
+       116
+      ],
+      [
+       1042,
+       137
+      ],
+      [
+       1028,
+       156
+      ]
+     ],
+     "floors": 15,
+     "roof_type": "hip",
+     "roof_color": "#b9c0bc",
+     "window_pitch": 25
+    },
+    {
+     "footprint": [
+      [
+       943,
+       142
+      ],
+      [
+       952,
+       128
+      ],
+      [
+       968,
+       133
+      ],
+      [
+       961,
+       149
+      ]
+     ],
+     "floors": 3,
+     "roof_type": "hip",
+     "roof_color": "#b9c0bc"
+    }
+   ],
+   "asset_kind": "unique",
+   "source_reference": "res://assets/reconstruction/references/full_east/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "p10624",
+   "source_poi": "p10624",
+   "label": "第五教学楼",
+   "status": "manual_reference_trace",
+   "wall_color": "#c7c3ae",
+   "parts": [
+    {
+     "footprint": [
+      [
+       856,
+       152
+      ],
+      [
+       872,
+       130
+      ],
+      [
+       895,
+       137
+      ],
+      [
+       879,
+       159
+      ]
+     ],
+     "floors": 5,
+     "roof_type": "hip",
+     "roof_color": "#b9c0bc"
+    },
+    {
+     "footprint": [
+      [
+       893,
+       162
+      ],
+      [
+       907,
+       139
+      ],
+      [
+       931,
+       146
+      ],
+      [
+       917,
+       169
+      ]
+     ],
+     "floors": 5,
+     "roof_type": "hip",
+     "roof_color": "#b9c0bc"
+    },
+    {
+     "footprint": [
+      [
+       932,
+       174
+      ],
+      [
+       947,
+       151
+      ],
+      [
+       970,
+       158
+      ],
+      [
+       956,
+       181
+      ]
+     ],
+     "floors": 5,
+     "roof_type": "hip",
+     "roof_color": "#b9c0bc"
+    },
+    {
+     "footprint": [
+      [
+       867,
+       144
+      ],
+      [
+       876,
+       131
+      ],
+      [
+       964,
+       154
+      ],
+      [
+       956,
+       167
+      ]
+     ],
+     "floors": 3,
+     "roof_type": "flat",
+     "roof_color": "#aab9b5"
+    }
+   ],
+   "asset_kind": "unique",
+   "source_reference": "res://assets/reconstruction/references/full_east/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "p10625",
+   "source_poi": "p10625",
+   "label": "东区科研楼",
+   "status": "manual_reference_trace",
+   "wall_color": "#c5cfc9",
+   "parts": [
+    {
+     "footprint": [
+      [
+       985,
+       173
+      ],
+      [
+       996,
+       157
+      ],
+      [
+       1041,
+       168
+      ],
+      [
+       1031,
+       186
+      ]
+     ],
+     "floors": 6,
+     "roof_type": "flat",
+     "window_pitch": 25,
+     "roof_feature": "vents"
+    },
+    {
+     "footprint": [
+      [
+       1031,
+       185
+      ],
+      [
+       1055,
+       151
+      ],
+      [
+       1072,
+       157
+      ],
+      [
+       1049,
+       192
+      ]
+     ],
+     "floors": 6,
+     "roof_type": "flat",
+     "window_pitch": 25,
+     "roof_feature": "vents"
+    },
+    {
+     "footprint": [
+      [
+       1039,
+       166
+      ],
+      [
+       1049,
+       153
+      ],
+      [
+       1068,
+       159
+      ],
+      [
+       1058,
+       173
+      ]
+     ],
+     "floors": 7,
+     "roof_type": "flat",
+     "window_pitch": 25,
+     "roof_feature": "vents"
+    }
+   ],
+   "asset_kind": "unique",
+   "source_reference": "res://assets/reconstruction/references/full_east/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "p10626",
+   "source_poi": "p10626",
+   "label": "所系结合专家公寓2",
+   "status": "manual_reference_trace",
+   "wall_color": "#d1ad79",
+   "parts": [
+    {
+     "footprint": [
+      [
+       752,
+       168
+      ],
+      [
+       765,
+       150
+      ],
+      [
+       831,
+       168
+      ],
+      [
+       818,
+       188
+      ]
+     ],
+     "floors": 5,
+     "roof_type": "gable",
+     "roof_color": "#bfc8bb",
+     "window_pitch": 23,
+     "wall_color": "#b0573f",
+     "facade_style": "balcony"
+    },
+    {
+     "footprint": [
+      [
+       758,
+       158
+      ],
+      [
+       769,
+       146
+      ],
+      [
+       821,
+       159
+      ],
+      [
+       814,
+       173
+      ]
+     ],
+     "floors": 6,
+     "roof_type": "gable",
+     "roof_color": "#c5cec0",
+     "windows": 8,
+     "wall_color": "#b0573f",
+     "facade_style": "balcony"
+    }
+   ],
+   "asset_kind": "dormitory",
+   "source_reference": "res://assets/reconstruction/references/full_east/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "p10627",
+   "source_poi": "p10627",
+   "label": "所系结合专家公寓1",
+   "status": "manual_reference_trace",
+   "clone_of": "p10626",
+   "offset": [
+    -22,
+    39
+   ],
+   "asset_kind": "dormitory",
+   "reuse_kind": "dormitory",
+   "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+   "source_reference": "res://assets/reconstruction/references/full_east/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "p10630",
+   "source_poi": "p10630",
+   "label": "第二教学楼 D205",
+   "status": "manual_reference_trace",
+   "wall_color": "#d2d8ce",
+   "parts": [
+    {
+     "footprint": [
+      [
+       668,
+       327
+      ],
+      [
+       681,
+       308
+      ],
+      [
+       754,
+       327
+      ],
+      [
+       741,
+       348
+      ]
+     ],
+     "floors": 8,
+     "roof_type": "hip",
+     "roof_color": "#b9c0bc",
+     "window_pitch": 22
+    },
+    {
+     "footprint": [
+      [
+       664,
+       309
+      ],
+      [
+       678,
+       285
+      ],
+      [
+       693,
+       289
+      ],
+      [
+       681,
+       314
+      ]
+     ],
+     "floors": 8,
+     "roof_type": "hip",
+     "roof_color": "#b9c0bc",
+     "windows": 2
+    },
+    {
+     "footprint": [
+      [
+       735,
+       341
+      ],
+      [
+       746,
+       324
+      ],
+      [
+       758,
+       327
+      ],
+      [
+       746,
+       346
+      ]
+     ],
+     "floors": 9,
+     "roof_type": "hip",
+     "roof_color": "#b9c0bc",
+     "windows": 2
+    }
+   ],
+   "asset_kind": "unique",
+   "source_reference": "res://assets/reconstruction/references/full_east/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "p10631",
+   "source_poi": "p10631",
+   "label": "少年班学院 D204",
+   "status": "manual_reference_trace",
+   "wall_color": "#d5d4bd",
+   "parts": [
+    {
+     "footprint": [
+      [
+       642,
+       338
+      ],
+      [
+       656,
+       314
+      ],
+      [
+       668,
+       319
+      ],
+      [
+       655,
+       343
+      ]
+     ],
+     "floors": 5,
+     "roof_type": "flat",
+     "roof_color": "#d5d5c5",
+     "windows": 3,
+     "roof_feature": "vents"
+    }
+   ],
+   "asset_kind": "unique",
+   "source_reference": "res://assets/reconstruction/references/full_east/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "p10632",
+   "source_poi": "p10632",
+   "label": "水上报告厅 D203",
+   "status": "manual_reference_trace",
+   "wall_color": "#d3c9a9",
+   "parts": [
+    {
+     "footprint": [
+      [
+       676,
+       297
+      ],
+      [
+       682,
+       286
+      ],
+      [
+       734,
+       300
+      ],
+      [
+       727,
+       312
+      ]
+     ],
+     "floors": 1,
+     "roof_type": "gable",
+     "roof_color": "#a8563f",
+     "windows": 6
+    }
+   ],
+   "asset_kind": "unique",
+   "source_reference": "res://assets/reconstruction/references/full_east/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "p16877",
+   "source_poi": "p16877",
+   "label": "教二楼南侧附楼",
+   "status": "manual_reference_trace",
+   "wall_color": "#dbd8bd",
+   "parts": [
+    {
+     "footprint": [
+      [
+       690,
+       354
+      ],
+      [
+       700,
+       341
+      ],
+      [
+       718,
+       346
+      ],
+      [
+       726,
+       339
+      ],
+      [
+       741,
+       345
+      ],
+      [
+       735,
+       359
+      ],
+      [
+       718,
+       357
+      ],
+      [
+       711,
+       365
+      ]
+     ],
+     "floors": 2,
+     "roof_type": "flat",
+     "roof_color": "#bac4ba",
+     "windows": 2
+    }
+   ],
+   "asset_kind": "unique",
+   "source_reference": "res://assets/reconstruction/references/full_east/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "p10662",
+   "source_poi": "p10662",
+   "source_aliases": [
+    "p10628"
+   ],
+   "label": "东区图书馆与办公楼组团",
+   "status": "manual_reference_trace",
+   "wall_color": "#cc8958",
+   "parts": [
+    {
+     "footprint": [
+      [
+       476,
+       331
+      ],
+      [
+       486,
+       315
+      ],
+      [
+       560,
+       334
+      ],
+      [
+       550,
+       351
+      ]
+     ],
+     "floors": 3,
+     "roof_type": "flat",
+     "roof_color": "#b3beb7",
+     "window_pitch": 22
+    },
+    {
+     "footprint": [
+      [
+       557,
+       352
+      ],
+      [
+       567,
+       335
+      ],
+      [
+       601,
+       344
+      ],
+      [
+       591,
+       361
+      ]
+     ],
+     "floors": 3,
+     "roof_type": "flat",
+     "roof_color": "#b3beb7",
+     "window_pitch": 22
+    },
+    {
+     "footprint": [
+      [
+       460,
+       352
+      ],
+      [
+       473,
+       332
+      ],
+      [
+       512,
+       343
+      ],
+      [
+       500,
+       363
+      ]
+     ],
+     "floors": 5,
+     "roof_type": "flat",
+     "roof_color": "#b6c3b9",
+     "window_pitch": 21,
+     "roof_feature": "vents"
+    },
+    {
+     "footprint": [
+      [
+       532,
+       373
+      ],
+      [
+       543,
+       352
+      ],
+      [
+       583,
+       363
+      ],
+      [
+       573,
+       384
+      ]
+     ],
+     "floors": 5,
+     "roof_type": "flat",
+     "roof_color": "#b6c3b9",
+     "window_pitch": 21,
+     "roof_feature": "vents"
+    },
+    {
+     "footprint": [
+      [
+       503,
+       366
+      ],
+      [
+       515,
+       348
+      ],
+      [
+       542,
+       355
+      ],
+      [
+       531,
+       375
+      ]
+     ],
+     "floors": 4,
+     "roof_type": "flat",
+     "roof_color": "#b7c0b7",
+     "windows": 4,
+     "roof_feature": "vents"
+    },
+    {
+     "footprint": [
+      [
+       510,
+       373
+      ],
+      [
+       516,
+       362
+      ],
+      [
+       529,
+       366
+      ],
+      [
+       523,
+       378
+      ]
+     ],
+     "floors": 2,
+     "roof_type": "flat",
+     "roof_color": "#d2d5c5",
+     "windows": 1
+    }
+   ],
+   "asset_kind": "unique",
+   "source_reference": "res://assets/reconstruction/references/full_east/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "p17946",
+   "source_poi": "p17946",
+   "label": "行政楼 D218",
+   "status": "manual_reference_trace",
+   "wall_color": "#dbd0b3",
+   "parts": [
+    {
+     "footprint": [
+      [
+       524,
+       402
+      ],
+      [
+       534,
+       386
+      ],
+      [
+       599,
+       403
+      ],
+      [
+       589,
+       419
+      ]
+     ],
+     "floors": 3,
+     "roof_type": "gable",
+     "roof_color": "#b77552",
+     "window_pitch": 23
+    },
+    {
+     "footprint": [
+      [
+       550,
+       410
+      ],
+      [
+       556,
+       399
+      ],
+      [
+       570,
+       403
+      ],
+      [
+       564,
+       415
+      ]
+     ],
+     "floors": 3,
+     "roof_type": "gable",
+     "roof_color": "#a96347",
+     "windows": 2
+    }
+   ],
+   "asset_kind": "unique",
+   "source_reference": "res://assets/reconstruction/references/full_east/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "p17947",
+   "source_poi": "p17947",
+   "label": "校史馆 D219",
+   "status": "manual_reference_trace",
+   "wall_color": "#dbd1b9",
+   "parts": [
+    {
+     "footprint": [
+      [
+       496,
+       456
+      ],
+      [
+       506,
+       441
+      ],
+      [
+       571,
+       459
+      ],
+      [
+       561,
+       474
+      ]
+     ],
+     "floors": 3,
+     "roof_type": "gable",
+     "roof_color": "#b77652",
+     "window_pitch": 23
+    },
+    {
+     "footprint": [
+      [
+       523,
+       465
+      ],
+      [
+       528,
+       454
+      ],
+      [
+       543,
+       457
+      ],
+      [
+       538,
+       469
+      ]
+     ],
+     "floors": 3,
+     "roof_type": "gable",
+     "roof_color": "#a96347",
+     "windows": 2
+    }
+   ],
+   "asset_kind": "unique",
+   "source_reference": "res://assets/reconstruction/references/full_east/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "p10633",
+   "source_poi": "p10633",
+   "label": "东区食堂 D208",
+   "status": "manual_reference_trace",
+   "wall_color": "#c9d0c6",
+   "parts": [
+    {
+     "footprint": [
+      [
+       620,
+       408
+      ],
+      [
+       635,
+       387
+      ],
+      [
+       708,
+       406
+      ],
+      [
+       694,
+       429
+      ]
+     ],
+     "floors": 3,
+     "roof_type": "flat",
+     "roof_color": "#b4bfbc",
+     "window_pitch": 23,
+     "roof_feature": "ribbed"
+    },
+    {
+     "footprint": [
+      [
+       624,
+       397
+      ],
+      [
+       632,
+       384
+      ],
+      [
+       656,
+       390
+      ],
+      [
+       649,
+       404
+      ]
+     ],
+     "floors": 3,
+     "roof_type": "flat",
+     "roof_color": "#c1c9bf",
+     "windows": 3,
+     "roof_feature": "ribbed"
+    }
+   ],
+   "asset_kind": "unique",
+   "source_reference": "res://assets/reconstruction/references/full_east/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "p10636",
+   "source_poi": "p10636",
+   "label": "师生活动中心 D211",
+   "status": "manual_reference_trace",
+   "wall_color": "#c0cbc6",
+   "parts": [
+    {
+     "footprint": [
+      [
+       612,
+       450
+      ],
+      [
+       629,
+       423
+      ],
+      [
+       686,
+       439
+      ],
+      [
+       670,
+       465
+      ]
+     ],
+     "floors": 6,
+     "roof_type": "flat",
+     "roof_color": "#a8b9b8",
+     "window_pitch": 22,
+     "roof_feature": "vents"
+    },
+    {
+     "footprint": [
+      [
+       605,
+       441
+      ],
+      [
+       619,
+       420
+      ],
+      [
+       634,
+       424
+      ],
+      [
+       621,
+       447
+      ]
+     ],
+     "floors": 3,
+     "roof_type": "flat",
+     "roof_color": "#b9c5be",
+     "windows": 3
+    },
+    {
+     "footprint": [
+      [
+       653,
+       459
+      ],
+      [
+       663,
+       443
+      ],
+      [
+       679,
+       448
+      ],
+      [
+       670,
+       465
+      ]
+     ],
+     "floors": 4,
+     "roof_type": "flat",
+     "roof_color": "#b9c5be",
+     "windows": 3,
+     "roof_feature": "vents"
+    }
+   ],
+   "asset_kind": "unique",
+   "source_reference": "res://assets/reconstruction/references/full_east/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "p10637",
+   "source_poi": "p10637",
+   "label": "服务楼 D213",
+   "status": "manual_reference_trace",
+   "wall_color": "#ccd0bc",
+   "parts": [
+    {
+     "footprint": [
+      [
+       592,
+       477
+      ],
+      [
+       603,
+       462
+      ],
+      [
+       668,
+       480
+      ],
+      [
+       656,
+       496
+      ]
+     ],
+     "floors": 3,
+     "roof_type": "flat",
+     "roof_color": "#b5c0b5",
+     "window_pitch": 25
+    }
+   ],
+   "asset_kind": "unique",
+   "source_reference": "res://assets/reconstruction/references/full_east/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "p10638",
+   "source_poi": "p10638",
+   "label": "档案馆 D214",
+   "status": "manual_reference_trace",
+   "wall_color": "#c7c9b5",
+   "parts": [
+    {
+     "footprint": [
+      [
+       574,
+       497
+      ],
+      [
+       587,
+       479
+      ],
+      [
+       642,
+       494
+      ],
+      [
+       631,
+       512
+      ]
+     ],
+     "floors": 3,
+     "roof_type": "flat",
+     "roof_color": "#b6c2b6",
+     "window_pitch": 24
+    }
+   ],
+   "asset_kind": "unique",
+   "source_reference": "res://assets/reconstruction/references/full_east/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "p10667",
+   "source_poi": "p10667",
+   "label": "物质科学教研 A 楼",
+   "status": "manual_reference_trace",
+   "wall_color": "#a7b1b2",
+   "parts": [
+    {
+     "footprint": [
+      [
+       449,
+       552
+      ],
+      [
+       462,
+       533
+      ],
+      [
+       527,
+       551
+      ],
+      [
+       514,
+       571
+      ]
+     ],
+     "floors": 12,
+     "roof_type": "flat",
+     "roof_color": "#bcc6c5",
+     "window_pitch": 20,
+     "roof_feature": "vents"
+    },
+    {
+     "footprint": [
+      [
+       455,
+       544
+      ],
+      [
+       466,
+       529
+      ],
+      [
+       515,
+       542
+      ],
+      [
+       505,
+       559
+      ]
+     ],
+     "floors": 13,
+     "roof_type": "flat",
+     "roof_color": "#c5ccc6",
+     "window_pitch": 22,
+     "roof_feature": "vents"
+    }
+   ],
+   "asset_kind": "unique",
+   "source_reference": "res://assets/reconstruction/references/full_east/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "p10640",
+   "source_poi": "p10640",
+   "label": "物质科学教研 B 楼",
+   "status": "manual_reference_trace",
+   "wall_color": "#a8b3b3",
+   "parts": [
+    {
+     "footprint": [
+      [
+       538,
+       555
+      ],
+      [
+       553,
+       534
+      ],
+      [
+       613,
+       551
+      ],
+      [
+       598,
+       574
+      ]
+     ],
+     "floors": 13,
+     "roof_type": "flat",
+     "roof_color": "#c1cac5",
+     "window_pitch": 21,
+     "roof_feature": "vents"
+    },
+    {
+     "footprint": [
+      [
+       545,
+       542
+      ],
+      [
+       558,
+       524
+      ],
+      [
+       602,
+       537
+      ],
+      [
+       589,
+       555
+      ]
+     ],
+     "floors": 14,
+     "roof_type": "flat",
+     "roof_color": "#c6cfca",
+     "window_pitch": 22,
+     "roof_feature": "vents"
+    }
+   ],
+   "asset_kind": "unique",
+   "source_reference": "res://assets/reconstruction/references/full_east/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "p17948",
+   "source_poi": "p17948",
+   "label": "物质科学教研 C 楼",
+   "status": "manual_reference_trace",
+   "wall_color": "#a6b2b2",
+   "parts": [
+    {
+     "footprint": [
+      [
+       504,
+       623
+      ],
+      [
+       520,
+       599
+      ],
+      [
+       583,
+       617
+      ],
+      [
+       568,
+       644
+      ]
+     ],
+     "floors": 17,
+     "roof_type": "flat",
+     "roof_color": "#c2ccc6",
+     "window_pitch": 21,
+     "roof_feature": "vents"
+    },
+    {
+     "footprint": [
+      [
+       509,
+       610
+      ],
+      [
+       523,
+       590
+      ],
+      [
+       576,
+       605
+      ],
+      [
+       562,
+       626
+      ]
+     ],
+     "floors": 18,
+     "roof_type": "flat",
+     "roof_color": "#c9d0c8",
+     "window_pitch": 23,
+     "roof_feature": "vents"
+    }
+   ],
+   "asset_kind": "unique",
+   "source_reference": "res://assets/reconstruction/references/full_east/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "p10652",
+   "source_poi": "p10652",
+   "label": "基础科学教学实验中心（18层大楼）",
+   "status": "manual_reference_trace",
+   "wall_color": "#c4cbc8",
+   "parts": [
+    {
+     "footprint": [
+      [
+       332,
+       646
+      ],
+      [
+       346,
+       622
+      ],
+      [
+       394,
+       633
+      ],
+      [
+       382,
+       659
+      ]
+     ],
+     "floors": 18,
+     "roof_type": "flat",
+     "roof_color": "#bec8c4",
+     "window_pitch": 27,
+     "roof_feature": "vents"
+    },
+    {
+     "footprint": [
+      [
+       337,
+       656
+      ],
+      [
+       354,
+       640
+      ],
+      [
+       412,
+       655
+      ],
+      [
+       399,
+       674
+      ]
+     ],
+     "floors": 2,
+     "roof_type": "flat",
+     "roof_color": "#bdc7c1",
+     "window_pitch": 24
+    }
+   ],
+   "asset_kind": "unique",
+   "source_reference": "res://assets/reconstruction/references/full_east/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "p10651",
+   "source_poi": "p10651",
+   "label": "新数学楼 D224",
+   "status": "manual_reference_trace",
+   "wall_color": "#d0d7ca",
+   "parts": [
+    {
+     "footprint": [
+      [
+       351,
+       585
+      ],
+      [
+       363,
+       566
+      ],
+      [
+       434,
+       587
+      ],
+      [
+       424,
+       605
+      ]
+     ],
+     "floors": 5,
+     "roof_type": "flat",
+     "roof_color": "#bcc9c4",
+     "window_pitch": 23,
+     "roof_feature": "vents"
+    }
+   ],
+   "asset_kind": "unique",
+   "source_reference": "res://assets/reconstruction/references/full_east/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "p17949",
+   "source_poi": "p17949",
+   "label": "地球和空间科学前沿研究中心",
+   "status": "manual_reference_trace",
+   "wall_color": "#c98d65",
+   "parts": [
+    {
+     "footprint": [
+      [
+       488,
+       692
+      ],
+      [
+       505,
+       667
+      ],
+      [
+       557,
+       681
+      ],
+      [
+       542,
+       709
+      ]
+     ],
+     "floors": 4,
+     "roof_type": "flat",
+     "roof_color": "#b9c8c3",
+     "window_color": "#467d94",
+     "window_pitch": 20,
+     "roof_feature": "vents"
+    },
+    {
+     "footprint": [
+      [
+       495,
+       664
+      ],
+      [
+       507,
+       644
+      ],
+      [
+       546,
+       656
+      ],
+      [
+       533,
+       677
+      ]
+     ],
+     "floors": 10,
+     "roof_type": "flat",
+     "roof_color": "#b9c9c8",
+     "window_color": "#39768f",
+     "window_pitch": 18,
+     "roof_feature": "vents"
+    },
+    {
+     "footprint": [
+      [
+       543,
+       704
+      ],
+      [
+       558,
+       680
+      ],
+      [
+       583,
+       687
+      ],
+      [
+       569,
+       714
+      ]
+     ],
+     "floors": 4,
+     "roof_type": "flat",
+     "roof_color": "#becac5",
+     "windows": 4,
+     "roof_feature": "vents"
+    }
+   ],
+   "asset_kind": "unique",
+   "source_reference": "res://assets/reconstruction/references/full_east/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "p10649",
+   "source_poi": "p10649",
+   "label": "大礼堂 D331",
+   "status": "manual_reference_trace",
+   "wall_color": "#c7c9b6",
+   "parts": [
+    {
+     "footprint": [
+      [
+       230,
+       537
+      ],
+      [
+       244,
+       515
+      ],
+      [
+       318,
+       531
+      ],
+      [
+       303,
+       557
+      ]
+     ],
+     "floors": 2,
+     "roof_type": "gable",
+     "roof_color": "#bcc6bd",
+     "windows": 8
+    }
+   ],
+   "asset_kind": "unique",
+   "source_reference": "res://assets/reconstruction/references/full_east/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "p10643",
+   "source_poi": "p10643",
+   "label": "单分子实验楼 D232",
+   "status": "manual_reference_trace",
+   "wall_color": "#d3d9cd",
+   "parts": [
+    {
+     "footprint": [
+      [
+       260,
+       588
+      ],
+      [
+       279,
+       556
+      ],
+      [
+       293,
+       560
+      ],
+      [
+       274,
+       593
+      ]
+     ],
+     "floors": 5,
+     "roof_type": "flat",
+     "roof_color": "#bac8bf",
+     "windows": 3,
+     "roof_feature": "vents"
+    },
+    {
+     "footprint": [
+      [
+       274,
+       592
+      ],
+      [
+       288,
+       572
+      ],
+      [
+       320,
+       581
+      ],
+      [
+       307,
+       601
+      ]
+     ],
+     "floors": 3,
+     "roof_type": "flat",
+     "roof_color": "#bccbc1",
+     "windows": 5
+    }
+   ],
+   "asset_kind": "unique",
+   "source_reference": "res://assets/reconstruction/references/full_east/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "p10642",
+   "source_poi": "p10642",
+   "label": "计算小楼 D233",
+   "status": "manual_reference_trace",
+   "wall_color": "#d6d5bd",
+   "parts": [
+    {
+     "footprint": [
+      [
+       266,
+       610
+      ],
+      [
+       277,
+       595
+      ],
+      [
+       313,
+       605
+      ],
+      [
+       302,
+       621
+      ]
+     ],
+     "floors": 3,
+     "roof_type": "flat",
+     "roof_color": "#b8c3b8",
+     "windows": 5
+    }
+   ],
+   "asset_kind": "unique",
+   "source_reference": "res://assets/reconstruction/references/full_east/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "p10644",
+   "source_poi": "p10644",
+   "label": "近代物理楼 D234",
+   "status": "manual_reference_trace",
+   "wall_color": "#d4d9c9",
+   "parts": [
+    {
+     "footprint": [
+      [
+       203,
+       574
+      ],
+      [
+       221,
+       548
+      ],
+      [
+       239,
+       554
+      ],
+      [
+       221,
+       580
+      ]
+     ],
+     "floors": 5,
+     "roof_type": "flat",
+     "roof_color": "#b7c7bf",
+     "windows": 3,
+     "roof_feature": "vents"
+    },
+    {
+     "footprint": [
+      [
+       213,
+       580
+      ],
+      [
+       224,
+       565
+      ],
+      [
+       249,
+       572
+      ],
+      [
+       239,
+       588
+      ]
+     ],
+     "floors": 2,
+     "roof_type": "flat",
+     "roof_color": "#b7c7bf",
+     "windows": 4
+    }
+   ],
+   "asset_kind": "unique",
+   "source_reference": "res://assets/reconstruction/references/full_east/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "p10645",
+   "source_poi": "p10645",
+   "label": "化学实验楼 D347",
+   "status": "manual_reference_trace",
+   "wall_color": "#d6dccd",
+   "parts": [
+    {
+     "footprint": [
+      [
+       184,
+       595
+      ],
+      [
+       196,
+       576
+      ],
+      [
+       222,
+       583
+      ],
+      [
+       210,
+       603
+      ]
+     ],
+     "floors": 3,
+     "roof_type": "flat",
+     "roof_color": "#b8c7bb",
+     "windows": 4
+    }
+   ],
+   "asset_kind": "unique",
+   "source_reference": "res://assets/reconstruction/references/full_east/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "p10646",
+   "source_poi": "p10646",
+   "label": "材料楼 D345",
+   "status": "manual_reference_trace",
+   "wall_color": "#d5d9c9",
+   "parts": [
+    {
+     "footprint": [
+      [
+       147,
+       563
+      ],
+      [
+       161,
+       542
+      ],
+      [
+       182,
+       549
+      ],
+      [
+       168,
+       570
+      ]
+     ],
+     "floors": 3,
+     "roof_type": "flat",
+     "roof_color": "#b3c2b9",
+     "windows": 3
+    }
+   ],
+   "asset_kind": "unique",
+   "source_reference": "res://assets/reconstruction/references/full_east/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "p10648",
+   "source_poi": "p10648",
+   "label": "环境与资源楼",
+   "status": "manual_reference_trace",
+   "wall_color": "#c3cdc8",
+   "parts": [
+    {
+     "footprint": [
+      [
+       89,
+       497
+      ],
+      [
+       103,
+       475
+      ],
+      [
+       168,
+       492
+      ],
+      [
+       153,
+       515
+      ]
+     ],
+     "floors": 9,
+     "roof_type": "flat",
+     "roof_color": "#bdc9c4",
+     "window_pitch": 24,
+     "roof_feature": "vents"
+    },
+    {
+     "footprint": [
+      [
+       152,
+       514
+      ],
+      [
+       172,
+       484
+      ],
+      [
+       187,
+       489
+      ],
+      [
+       168,
+       521
+      ]
+     ],
+     "floors": 9,
+     "roof_type": "flat",
+     "roof_color": "#bdc9c4",
+     "windows": 4,
+     "roof_feature": "vents"
+    },
+    {
+     "footprint": [
+      [
+       173,
+       496
+      ],
+      [
+       191,
+       469
+      ],
+      [
+       219,
+       477
+      ],
+      [
+       201,
+       505
+      ]
+     ],
+     "floors": 10,
+     "roof_type": "flat",
+     "roof_color": "#c0cbc6",
+     "windows": 5,
+     "roof_feature": "vents"
+    }
+   ],
+   "asset_kind": "unique",
+   "source_reference": "res://assets/reconstruction/references/full_east/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "p11862",
+   "source_poi": "p11862",
+   "label": "化材院行政楼 D336",
+   "status": "manual_reference_trace",
+   "wall_color": "#cbd2c8",
+   "parts": [
+    {
+     "footprint": [
+      [
+       140,
+       466
+      ],
+      [
+       155,
+       442
+      ],
+      [
+       174,
+       447
+      ],
+      [
+       159,
+       472
+      ]
+     ],
+     "floors": 4,
+     "roof_type": "flat",
+     "roof_color": "#bbc8bf",
+     "windows": 3,
+     "roof_feature": "vents"
+    },
+    {
+     "footprint": [
+      [
+       159,
+       472
+      ],
+      [
+       171,
+       454
+      ],
+      [
+       191,
+       459
+      ],
+      [
+       179,
+       478
+      ]
+     ],
+     "floors": 4,
+     "roof_type": "flat",
+     "roof_color": "#bbc8bf",
+     "windows": 3,
+     "roof_feature": "vents"
+    }
+   ],
+   "asset_kind": "unique",
+   "source_reference": "res://assets/reconstruction/references/full_east/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "p11867",
+   "source_poi": "p11867",
+   "label": "校医院门诊楼",
+   "status": "manual_reference_trace",
+   "wall_color": "#cdd8d0",
+   "parts": [
+    {
+     "footprint": [
+      [
+       29,
+       540
+      ],
+      [
+       42,
+       521
+      ],
+      [
+       93,
+       535
+      ],
+      [
+       79,
+       557
+      ]
+     ],
+     "floors": 3,
+     "roof_type": "flat",
+     "roof_color": "#b6c8c0",
+     "window_pitch": 24
+    },
+    {
+     "footprint": [
+      [
+       81,
+       558
+      ],
+      [
+       96,
+       534
+      ],
+      [
+       116,
+       540
+      ],
+      [
+       101,
+       565
+      ]
+     ],
+     "floors": 3,
+     "roof_type": "flat",
+     "roof_color": "#bacbc3",
+     "windows": 3
+    }
+   ],
+   "asset_kind": "unique",
+   "source_reference": "res://assets/reconstruction/references/full_east/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "p10664",
+   "source_poi": "p10664",
+   "label": "国际学院 D325",
+   "status": "manual_reference_trace",
+   "wall_color": "#c88b5d",
+   "parts": [
+    {
+     "footprint": [
+      [
+       325,
+       435
+      ],
+      [
+       336,
+       420
+      ],
+      [
+       369,
+       429
+      ],
+      [
+       357,
+       445
+      ]
+     ],
+     "floors": 4,
+     "roof_type": "flat",
+     "roof_color": "#a9bcb5",
+     "windows": 5,
+     "roof_feature": "vents"
+    },
+    {
+     "footprint": [
+      [
+       328,
+       423
+      ],
+      [
+       334,
+       414
+      ],
+      [
+       361,
+       421
+      ],
+      [
+       355,
+       431
+      ]
+     ],
+     "floors": 3,
+     "roof_type": "flat",
+     "roof_color": "#b7c6bb",
+     "windows": 4
+    }
+   ],
+   "asset_kind": "unique",
+   "source_reference": "res://assets/reconstruction/references/full_east/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "p10660",
+   "source_poi": "p10660",
+   "label": "学生服务中心",
+   "status": "manual_reference_trace",
+   "wall_color": "#d0d9ce",
+   "parts": [
+    {
+     "footprint": [
+      [
+       299,
+       484
+      ],
+      [
+       312,
+       466
+      ],
+      [
+       342,
+       474
+      ],
+      [
+       330,
+       493
+      ]
+     ],
+     "floors": 4,
+     "roof_type": "flat",
+     "roof_color": "#b7c9bf",
+     "windows": 5,
+     "roof_feature": "vents"
+    },
+    {
+     "footprint": [
+      [
+       315,
+       471
+      ],
+      [
+       323,
+       459
+      ],
+      [
+       344,
+       464
+      ],
+      [
+       336,
+       478
+      ]
+     ],
+     "floors": 5,
+     "roof_type": "flat",
+     "roof_color": "#c3cec4",
+     "windows": 3,
+     "roof_feature": "vents"
+    }
+   ],
+   "asset_kind": "unique",
+   "source_reference": "res://assets/reconstruction/references/full_east/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "p17945",
+   "source_poi": "p17945",
+   "label": "机械厂平房 D357",
+   "status": "manual_reference_trace",
+   "wall_color": "#c1bda7",
+   "parts": [
+    {
+     "footprint": [
+      [
+       62,
+       420
+      ],
+      [
+       77,
+       395
+      ],
+      [
+       156,
+       416
+      ],
+      [
+       141,
+       442
+      ]
+     ],
+     "floors": 5,
+     "roof_type": "flat",
+     "roof_color": "#b6bfb8",
+     "window_pitch": 24,
+     "roof_feature": "vents"
+    },
+    {
+     "footprint": [
+      [
+       117,
+       406
+      ],
+      [
+       130,
+       387
+      ],
+      [
+       176,
+       400
+      ],
+      [
+       162,
+       419
+      ]
+     ],
+     "floors": 5,
+     "roof_type": "flat",
+     "roof_color": "#b8c1b8",
+     "window_pitch": 24,
+     "roof_feature": "vents"
+    }
+   ],
+   "asset_kind": "unique",
+   "source_reference": "res://assets/reconstruction/references/full_east/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "east_visual_west_lab",
+   "label": "西侧橙墙实验楼（外形 E36，名称待复核）",
+   "status": "manual_reference_trace",
+   "wall_color": "#c88f62",
+   "parts": [
+    {
+     "footprint": [
+      [
+       117,
+       371
+      ],
+      [
+       130,
+       352
+      ],
+      [
+       177,
+       364
+      ],
+      [
+       164,
+       385
+      ]
+     ],
+     "floors": 4,
+     "roof_type": "flat",
+     "roof_color": "#b9c2b8",
+     "windows": 6,
+     "roof_feature": "vents"
+    },
+    {
+     "footprint": [
+      [
+       141,
+       354
+      ],
+      [
+       154,
+       337
+      ],
+      [
+       184,
+       345
+      ],
+      [
+       172,
+       365
+      ]
+     ],
+     "floors": 4,
+     "roof_type": "flat",
+     "roof_color": "#c0c8bc",
+     "windows": 4,
+     "roof_feature": "vents"
+    }
+   ],
+   "asset_kind": "unique",
+   "source_reference": "res://assets/reconstruction/references/full_east/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "p10657",
+   "source_poi": "p10657",
+   "label": "学生公寓320",
+   "status": "manual_reference_trace",
+   "reuse_family": "east_student_dorm_320_323",
+   "wall_color": "#c6cdb7",
+   "parts": [
+    {
+     "footprint": [
+      [
+       340,
+       322
+      ],
+      [
+       352,
+       303
+      ],
+      [
+       430,
+       324
+      ],
+      [
+       417,
+       344
+      ]
+     ],
+     "floors": 6,
+     "roof_type": "gable",
+     "roof_color": "#b8c5ba",
+     "window_pitch": 23,
+     "wall_color": "#b0573f",
+     "facade_style": "balcony"
+    }
+   ],
+   "asset_kind": "dormitory",
+   "source_reference": "res://assets/reconstruction/references/full_east/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "p10656",
+   "source_poi": "p10656",
+   "label": "学生公寓321",
+   "status": "manual_reference_trace",
+   "clone_of": "p10657",
+   "offset": [
+    -16,
+    27
+   ],
+   "asset_kind": "dormitory",
+   "reuse_kind": "dormitory",
+   "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+   "source_reference": "res://assets/reconstruction/references/full_east/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "p10655",
+   "source_poi": "p10655",
+   "label": "学生公寓322",
+   "status": "manual_reference_trace",
+   "clone_of": "p10657",
+   "offset": [
+    -30,
+    50
+   ],
+   "asset_kind": "dormitory",
+   "reuse_kind": "dormitory",
+   "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+   "source_reference": "res://assets/reconstruction/references/full_east/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "p10654",
+   "source_poi": "p10654",
+   "label": "学生公寓323",
+   "status": "manual_reference_trace",
+   "clone_of": "p10657",
+   "offset": [
+    -42,
+    73
+   ],
+   "asset_kind": "dormitory",
+   "reuse_kind": "dormitory",
+   "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+   "source_reference": "res://assets/reconstruction/references/full_east/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "p10666",
+   "source_poi": "p10666",
+   "label": "学生公寓229",
+   "status": "manual_reference_trace",
+   "reuse_family": "east_student_dorm_229_230",
+   "wall_color": "#b88c72",
+   "parts": [
+    {
+     "footprint": [
+      [
+       374,
+       483
+      ],
+      [
+       387,
+       464
+      ],
+      [
+       446,
+       480
+      ],
+      [
+       433,
+       499
+      ]
+     ],
+     "floors": 4,
+     "roof_type": "gable",
+     "roof_color": "#a3afa7",
+     "window_pitch": 24
+    }
+   ],
+   "asset_kind": "dormitory",
+   "source_reference": "res://assets/reconstruction/references/full_east/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "p10665",
+   "source_poi": "p10665",
+   "label": "学生公寓230",
+   "status": "manual_reference_trace",
+   "clone_of": "p10666",
+   "offset": [
+    -14,
+    23
+   ],
+   "asset_kind": "dormitory",
+   "reuse_kind": "dormitory",
+   "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+   "source_reference": "res://assets/reconstruction/references/full_east/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "p10670",
+   "source_poi": "p10670",
+   "label": "学生公寓221",
+   "status": "manual_reference_trace",
+   "wall_color": "#b99073",
+   "parts": [
+    {
+     "footprint": [
+      [
+       467,
+       492
+      ],
+      [
+       479,
+       473
+      ],
+      [
+       540,
+       490
+      ],
+      [
+       527,
+       510
+      ]
+     ],
+     "floors": 4,
+     "roof_type": "gable",
+     "roof_color": "#a9b6ac",
+     "window_pitch": 23,
+     "wall_color": "#b0573f",
+     "facade_style": "balcony"
+    }
+   ],
+   "asset_kind": "unique",
+   "source_reference": "res://assets/reconstruction/references/full_east/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "p10672",
+   "source_poi": "p10672",
+   "label": "学生公寓366",
+   "status": "manual_reference_trace",
+   "wall_color": "#d0d6c8",
+   "parts": [
+    {
+     "footprint": [
+      [
+       7,
+       467
+      ],
+      [
+       20,
+       447
+      ],
+      [
+       83,
+       464
+      ],
+      [
+       70,
+       485
+      ]
+     ],
+     "floors": 5,
+     "roof_type": "gable",
+     "roof_color": "#bac7bd",
+     "window_pitch": 24,
+     "wall_color": "#b0573f",
+     "facade_style": "balcony"
+    }
+   ],
+   "asset_kind": "dormitory",
+   "source_reference": "res://assets/reconstruction/references/full_east/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "p10671",
+   "source_poi": "p10671",
+   "label": "学生公寓367",
+   "status": "manual_reference_trace",
+   "clone_of": "p10672",
+   "offset": [
+    -12,
+    24
+   ],
+   "asset_kind": "dormitory",
+   "reuse_kind": "dormitory",
+   "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+   "source_reference": "res://assets/reconstruction/references/full_east/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "p10678",
+   "source_poi": "p10678",
+   "label": "7号楼",
+   "status": "manual_reference_trace",
+   "reuse_family": "east_residential_low_north",
+   "wall_color": "#d3ceb1",
+   "parts": [
+    {
+     "footprint": [
+      [
+       841,
+       165
+      ],
+      [
+       852,
+       148
+      ],
+      [
+       899,
+       160
+      ],
+      [
+       889,
+       178
+      ]
+     ],
+     "floors": 4,
+     "roof_type": "flat",
+     "roof_color": "#bcc7b8",
+     "window_pitch": 25,
+     "roof_feature": "vents"
+    }
+   ],
+   "asset_kind": "dormitory",
+   "source_reference": "res://assets/reconstruction/references/full_east/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "p10679",
+   "source_poi": "p10679",
+   "label": "15号楼",
+   "status": "manual_reference_trace",
+   "clone_of": "p10678",
+   "offset": [
+    62,
+    16
+   ],
+   "asset_kind": "dormitory",
+   "reuse_kind": "dormitory",
+   "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+   "source_reference": "res://assets/reconstruction/references/full_east/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "p10680",
+   "source_poi": "p10680",
+   "label": "8号楼",
+   "status": "manual_reference_trace",
+   "clone_of": "p10678",
+   "offset": [
+    -11,
+    24
+   ],
+   "asset_kind": "dormitory",
+   "reuse_kind": "dormitory",
+   "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+   "source_reference": "res://assets/reconstruction/references/full_east/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "p10682",
+   "source_poi": "p10682",
+   "label": "17号楼",
+   "status": "manual_reference_trace",
+   "wall_color": "#d5d1b8",
+   "parts": [
+    {
+     "footprint": [
+      [
+       875,
+       207
+      ],
+      [
+       883,
+       193
+      ],
+      [
+       921,
+       203
+      ],
+      [
+       912,
+       219
+      ]
+     ],
+     "floors": 4,
+     "roof_type": "flat",
+     "roof_color": "#c1c8b9",
+     "windows": 5,
+     "roof_feature": "vents"
+    }
+   ],
+   "asset_kind": "unique",
+   "source_reference": "res://assets/reconstruction/references/full_east/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "p10683",
+   "source_poi": "p10683",
+   "label": "12号楼",
+   "status": "manual_reference_trace",
+   "reuse_family": "east_residential_north_four",
+   "wall_color": "#c6cfc7",
+   "parts": [
+    {
+     "footprint": [
+      [
+       804,
+       240
+      ],
+      [
+       817,
+       221
+      ],
+      [
+       860,
+       233
+      ],
+      [
+       847,
+       252
+      ]
+     ],
+     "floors": 6,
+     "roof_type": "flat",
+     "roof_color": "#aebfb8",
+     "window_pitch": 23,
+     "roof_feature": "vents"
+    }
+   ],
+   "asset_kind": "dormitory",
+   "source_reference": "res://assets/reconstruction/references/full_east/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "p10685",
+   "source_poi": "p10685",
+   "label": "13号楼",
+   "status": "manual_reference_trace",
+   "clone_of": "p10683",
+   "offset": [
+    -10,
+    20
+   ],
+   "asset_kind": "dormitory",
+   "reuse_kind": "dormitory",
+   "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+   "source_reference": "res://assets/reconstruction/references/full_east/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "p10687",
+   "source_poi": "p10687",
+   "label": "14号楼",
+   "status": "manual_reference_trace",
+   "clone_of": "p10683",
+   "offset": [
+    -21,
+    40
+   ],
+   "asset_kind": "dormitory",
+   "reuse_kind": "dormitory",
+   "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+   "source_reference": "res://assets/reconstruction/references/full_east/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "p10684",
+   "source_poi": "p10684",
+   "label": "19号楼",
+   "status": "manual_reference_trace",
+   "wall_color": "#c8d0c7",
+   "parts": [
+    {
+     "footprint": [
+      [
+       858,
+       253
+      ],
+      [
+       871,
+       234
+      ],
+      [
+       923,
+       248
+      ],
+      [
+       910,
+       269
+      ]
+     ],
+     "floors": 6,
+     "roof_type": "flat",
+     "roof_color": "#b2c1b7",
+     "window_pitch": 23,
+     "roof_feature": "vents"
+    }
+   ],
+   "asset_kind": "dormitory",
+   "source_reference": "res://assets/reconstruction/references/full_east/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "p10686",
+   "source_poi": "p10686",
+   "label": "20号楼",
+   "status": "manual_reference_trace",
+   "clone_of": "p10684",
+   "offset": [
+    -9,
+    21
+   ],
+   "asset_kind": "dormitory",
+   "reuse_kind": "dormitory",
+   "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+   "source_reference": "res://assets/reconstruction/references/full_east/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "p10688",
+   "source_poi": "p10688",
+   "label": "21号楼",
+   "status": "manual_reference_trace",
+   "clone_of": "p10684",
+   "offset": [
+    -18,
+    40
+   ],
+   "asset_kind": "dormitory",
+   "reuse_kind": "dormitory",
+   "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+   "source_reference": "res://assets/reconstruction/references/full_east/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "p10711",
+   "source_poi": "p10711",
+   "label": "23号楼",
+   "status": "manual_reference_trace",
+   "reuse_family": "east_residential_east_finger",
+   "wall_color": "#d0d6c8",
+   "parts": [
+    {
+     "footprint": [
+      [
+       964,
+       213
+      ],
+      [
+       977,
+       193
+      ],
+      [
+       1011,
+       203
+      ],
+      [
+       998,
+       224
+      ]
+     ],
+     "floors": 5,
+     "roof_type": "flat",
+     "roof_color": "#b3c2b8",
+     "window_pitch": 24,
+     "roof_feature": "vents"
+    },
+    {
+     "footprint": [
+      [
+       999,
+       223
+      ],
+      [
+       1008,
+       209
+      ],
+      [
+       1021,
+       213
+      ],
+      [
+       1011,
+       229
+      ]
+     ],
+     "floors": 6,
+     "roof_type": "flat",
+     "roof_color": "#b7c4ba",
+     "windows": 2,
+     "roof_feature": "vents"
+    }
+   ],
+   "asset_kind": "dormitory",
+   "source_reference": "res://assets/reconstruction/references/full_east/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "p10710",
+   "source_poi": "p10710",
+   "label": "24号楼",
+   "status": "manual_reference_trace",
+   "wall_color": "#cad4c8",
+   "parts": [
+    {
+     "footprint": [
+      [
+       1014,
+       212
+      ],
+      [
+       1024,
+       197
+      ],
+      [
+       1047,
+       203
+      ],
+      [
+       1037,
+       219
+      ]
+     ],
+     "floors": 6,
+     "roof_type": "flat",
+     "roof_color": "#bac7bc",
+     "windows": 3,
+     "roof_feature": "vents"
+    }
+   ],
+   "asset_kind": "dormitory",
+   "source_reference": "res://assets/reconstruction/references/full_east/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "p10712",
+   "source_poi": "p10712",
+   "label": "27号楼",
+   "status": "manual_reference_trace",
+   "clone_of": "p10711",
+   "offset": [
+    -10,
+    20
+   ],
+   "asset_kind": "dormitory",
+   "reuse_kind": "dormitory",
+   "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+   "source_reference": "res://assets/reconstruction/references/full_east/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "p10713",
+   "source_poi": "p10713",
+   "label": "25号楼",
+   "status": "manual_reference_trace",
+   "clone_of": "p10710",
+   "offset": [
+    -9,
+    22
+   ],
+   "asset_kind": "dormitory",
+   "reuse_kind": "dormitory",
+   "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+   "source_reference": "res://assets/reconstruction/references/full_east/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "p10715",
+   "source_poi": "p10715",
+   "label": "28号楼",
+   "status": "manual_reference_trace",
+   "clone_of": "p10711",
+   "offset": [
+    -21,
+    41
+   ],
+   "asset_kind": "dormitory",
+   "reuse_kind": "dormitory",
+   "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+   "source_reference": "res://assets/reconstruction/references/full_east/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "p10714",
+   "source_poi": "p10714",
+   "label": "26号楼",
+   "status": "manual_reference_trace",
+   "clone_of": "p10710",
+   "offset": [
+    -20,
+    44
+   ],
+   "asset_kind": "dormitory",
+   "reuse_kind": "dormitory",
+   "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+   "source_reference": "res://assets/reconstruction/references/full_east/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "p10717",
+   "source_poi": "p10717",
+   "label": "29号楼",
+   "status": "manual_reference_trace",
+   "clone_of": "p10711",
+   "offset": [
+    -31,
+    63
+   ],
+   "asset_kind": "dormitory",
+   "reuse_kind": "dormitory",
+   "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+   "source_reference": "res://assets/reconstruction/references/full_east/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "p10716",
+   "source_poi": "p10716",
+   "label": "33号楼",
+   "status": "manual_reference_trace",
+   "clone_of": "p10710",
+   "offset": [
+    -31,
+    65
+   ],
+   "asset_kind": "dormitory",
+   "reuse_kind": "dormitory",
+   "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+   "source_reference": "res://assets/reconstruction/references/full_east/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "p10718",
+   "source_poi": "p10718",
+   "label": "30号楼",
+   "status": "manual_reference_trace",
+   "wall_color": "#cfc59f",
+   "parts": [
+    {
+     "footprint": [
+      [
+       917,
+       276
+      ],
+      [
+       930,
+       257
+      ],
+      [
+       980,
+       270
+      ],
+      [
+       967,
+       291
+      ]
+     ],
+     "floors": 5,
+     "roof_type": "flat",
+     "roof_color": "#b7c2b0",
+     "window_pitch": 22,
+     "roof_feature": "vents"
+    }
+   ],
+   "asset_kind": "unique",
+   "source_reference": "res://assets/reconstruction/references/full_east/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "p10719",
+   "source_poi": "p10719",
+   "label": "34号楼",
+   "status": "manual_reference_trace",
+   "clone_of": "p10710",
+   "offset": [
+    -41,
+    87
+   ],
+   "asset_kind": "dormitory",
+   "reuse_kind": "dormitory",
+   "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+   "source_reference": "res://assets/reconstruction/references/full_east/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "p10835",
+   "source_poi": "p10835",
+   "label": "老干部活动中心 D40",
+   "status": "manual_reference_trace",
+   "wall_color": "#d3d6b8",
+   "parts": [
+    {
+     "footprint": [
+      [
+       778,
+       307
+      ],
+      [
+       788,
+       292
+      ],
+      [
+       811,
+       298
+      ],
+      [
+       802,
+       315
+      ]
+     ],
+     "floors": 3,
+     "roof_type": "flat",
+     "roof_color": "#b0bfae",
+     "windows": 3
+    }
+   ],
+   "asset_kind": "unique",
+   "source_reference": "res://assets/reconstruction/references/full_east/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "p10834",
+   "source_poi": "p10834",
+   "label": "41号楼",
+   "status": "manual_reference_trace",
+   "reuse_family": "east_residential_mid_41_45",
+   "wall_color": "#d7d9bd",
+   "parts": [
+    {
+     "footprint": [
+      [
+       810,
+       315
+      ],
+      [
+       821,
+       298
+      ],
+      [
+       855,
+       307
+      ],
+      [
+       844,
+       326
+      ]
+     ],
+     "floors": 5,
+     "roof_type": "flat",
+     "roof_color": "#b6c3ac",
+     "window_pitch": 23,
+     "roof_feature": "vents"
+    }
+   ],
+   "asset_kind": "unique",
+   "source_reference": "res://assets/reconstruction/references/full_east/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "p10690",
+   "source_poi": "p10690",
+   "label": "42号楼",
+   "status": "manual_reference_trace",
+   "wall_color": "#d6d8bb",
+   "parts": [
+    {
+     "footprint": [
+      [
+       775,
+       330
+      ],
+      [
+       788,
+       309
+      ],
+      [
+       843,
+       324
+      ],
+      [
+       830,
+       346
+      ]
+     ],
+     "floors": 5,
+     "roof_type": "flat",
+     "roof_color": "#b8c3ad",
+     "window_pitch": 23,
+     "roof_feature": "vents"
+    }
+   ],
+   "asset_kind": "dormitory",
+   "source_reference": "res://assets/reconstruction/references/full_east/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "p10691",
+   "source_poi": "p10691",
+   "label": "44号楼",
+   "status": "manual_reference_trace",
+   "clone_of": "p10690",
+   "offset": [
+    -11,
+    25
+   ],
+   "asset_kind": "dormitory",
+   "reuse_kind": "dormitory",
+   "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+   "source_reference": "res://assets/reconstruction/references/full_east/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "p10692",
+   "source_poi": "p10692",
+   "label": "45号楼",
+   "status": "manual_reference_trace",
+   "clone_of": "p10690",
+   "offset": [
+    -22,
+    49
+   ],
+   "asset_kind": "dormitory",
+   "reuse_kind": "dormitory",
+   "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+   "source_reference": "res://assets/reconstruction/references/full_east/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "p13866",
+   "source_poi": "p13866",
+   "label": "幼儿园35号楼",
+   "status": "manual_reference_trace",
+   "wall_color": "#9bc4cb",
+   "parts": [
+    {
+     "footprint": [
+      [
+       910,
+       299
+      ],
+      [
+       919,
+       287
+      ],
+      [
+       942,
+       293
+      ],
+      [
+       934,
+       307
+      ]
+     ],
+     "floors": 3,
+     "roof_type": "flat",
+     "roof_color": "#90b3bd",
+     "windows": 3
+    },
+    {
+     "footprint": [
+      [
+       936,
+       306
+      ],
+      [
+       945,
+       293
+      ],
+      [
+       967,
+       299
+      ],
+      [
+       958,
+       314
+      ]
+     ],
+     "floors": 2,
+     "roof_type": "flat",
+     "roof_color": "#83b1c0",
+     "windows": 3
+    }
+   ],
+   "asset_kind": "unique",
+   "source_reference": "res://assets/reconstruction/references/full_east/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "p13867",
+   "source_poi": "p13867",
+   "label": "幼儿园36号楼",
+   "status": "manual_reference_trace",
+   "wall_color": "#c1d0c1",
+   "parts": [
+    {
+     "footprint": [
+      [
+       857,
+       325
+      ],
+      [
+       868,
+       310
+      ],
+      [
+       897,
+       318
+      ],
+      [
+       887,
+       335
+      ]
+     ],
+     "floors": 2,
+     "roof_type": "flat",
+     "roof_color": "#b8c7b8",
+     "windows": 4
+    }
+   ],
+   "asset_kind": "unique",
+   "source_reference": "res://assets/reconstruction/references/full_east/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "p13869",
+   "source_poi": "p13869",
+   "label": "幼儿园37号楼 · 独立园舍",
+   "status": "manual_reference_trace",
+   "asset_kind": "unique",
+   "parts": [
+    {
+     "footprint": [
+      [
+       873,
+       321
+      ],
+      [
+       883,
+       306
+      ],
+      [
+       916,
+       315
+      ],
+      [
+       907,
+       331
+      ]
+     ],
+     "floors": 3,
+     "roof_type": "flat",
+     "wall_color": "#d2c5ac",
+     "roof_color": "#adbec0",
+     "trim_color": "#eee3ca",
+     "window_color": "#547887",
+     "windows": 5,
+     "roof_feature": "vents"
+    }
+   ],
+   "previous_prototype": "p13867",
+   "reference_status": "individual_retrace_pending_facade_verification",
+   "source_reference": "res://assets/reconstruction/references/full_east/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "p13870",
+   "source_poi": "p13870",
+   "label": "幼儿园38号楼",
+   "status": "manual_reference_trace",
+   "wall_color": "#c8d2bd",
+   "parts": [
+    {
+     "footprint": [
+      [
+       894,
+       355
+      ],
+      [
+       903,
+       340
+      ],
+      [
+       931,
+       348
+      ],
+      [
+       922,
+       364
+      ]
+     ],
+     "floors": 2,
+     "roof_type": "flat",
+     "roof_color": "#b7c5b4",
+     "windows": 4
+    }
+   ],
+   "asset_kind": "unique",
+   "source_reference": "res://assets/reconstruction/references/full_east/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "p13871",
+   "source_poi": "p13871",
+   "label": "幼儿园39号楼",
+   "status": "manual_reference_trace",
+   "wall_color": "#cdd2ba",
+   "parts": [
+    {
+     "footprint": [
+      [
+       871,
+       364
+      ],
+      [
+       881,
+       349
+      ],
+      [
+       908,
+       357
+      ],
+      [
+       899,
+       373
+      ]
+     ],
+     "floors": 2,
+     "roof_type": "flat",
+     "roof_color": "#bcc6b4",
+     "windows": 4
+    }
+   ],
+   "asset_kind": "unique",
+   "source_reference": "res://assets/reconstruction/references/full_east/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "p10675",
+   "source_poi": "p10675",
+   "label": "学生公寓47",
+   "status": "manual_reference_trace",
+   "wall_color": "#d0c6ae",
+   "parts": [
+    {
+     "footprint": [
+      [
+       724,
+       420
+      ],
+      [
+       737,
+       399
+      ],
+      [
+       795,
+       415
+      ],
+      [
+       781,
+       438
+      ]
+     ],
+     "floors": 6,
+     "roof_type": "gable",
+     "roof_color": "#aebcb5",
+     "window_pitch": 23,
+     "wall_color": "#b0573f",
+     "facade_style": "balcony"
+    },
+    {
+     "footprint": [
+      [
+       734,
+       402
+      ],
+      [
+       746,
+       385
+      ],
+      [
+       806,
+       401
+      ],
+      [
+       795,
+       419
+      ]
+     ],
+     "floors": 3,
+     "roof_type": "gable",
+     "roof_color": "#b6c2b7",
+     "window_pitch": 24,
+     "wall_color": "#b0573f",
+     "facade_style": "balcony"
+    }
+   ],
+   "asset_kind": "unique",
+   "source_reference": "res://assets/reconstruction/references/full_east/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "p10708",
+   "source_poi": "p10708",
+   "label": "67号楼",
+   "status": "manual_reference_trace",
+   "wall_color": "#ced0bc",
+   "parts": [
+    {
+     "footprint": [
+      [
+       702,
+       437
+      ],
+      [
+       714,
+       417
+      ],
+      [
+       774,
+       433
+      ],
+      [
+       762,
+       455
+      ]
+     ],
+     "floors": 5,
+     "roof_type": "flat",
+     "roof_color": "#b3c0b4",
+     "window_pitch": 23,
+     "roof_feature": "vents"
+    }
+   ],
+   "asset_kind": "unique",
+   "source_reference": "res://assets/reconstruction/references/full_east/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "p10706",
+   "source_poi": "p10706",
+   "label": "68号楼",
+   "status": "manual_reference_trace",
+   "wall_color": "#ccd0ba",
+   "parts": [
+    {
+     "footprint": [
+      [
+       678,
+       452
+      ],
+      [
+       690,
+       433
+      ],
+      [
+       729,
+       444
+      ],
+      [
+       717,
+       464
+      ]
+     ],
+     "floors": 4,
+     "roof_type": "flat",
+     "roof_color": "#b5c0b4",
+     "window_pitch": 23,
+     "roof_feature": "vents"
+    }
+   ],
+   "asset_kind": "dormitory",
+   "source_reference": "res://assets/reconstruction/references/full_east/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "p10707",
+   "source_poi": "p10707",
+   "label": "69号楼",
+   "status": "manual_reference_trace",
+   "clone_of": "p10706",
+   "offset": [
+    -12,
+    22
+   ],
+   "asset_kind": "dormitory",
+   "reuse_kind": "dormitory",
+   "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+   "source_reference": "res://assets/reconstruction/references/full_east/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "p10704",
+   "source_poi": "p10704",
+   "label": "59号楼",
+   "status": "manual_reference_trace",
+   "wall_color": "#cdd3c2",
+   "parts": [
+    {
+     "footprint": [
+      [
+       776,
+       444
+      ],
+      [
+       790,
+       424
+      ],
+      [
+       843,
+       439
+      ],
+      [
+       830,
+       461
+      ]
+     ],
+     "floors": 6,
+     "roof_type": "flat",
+     "roof_color": "#b6c3b8",
+     "window_pitch": 23,
+     "roof_feature": "vents"
+    }
+   ],
+   "asset_kind": "dormitory",
+   "source_reference": "res://assets/reconstruction/references/full_east/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "p10705",
+   "source_poi": "p10705",
+   "label": "60号楼",
+   "status": "manual_reference_trace",
+   "clone_of": "p10704",
+   "offset": [
+    -11,
+    24
+   ],
+   "asset_kind": "dormitory",
+   "reuse_kind": "dormitory",
+   "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+   "source_reference": "res://assets/reconstruction/references/full_east/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "p10709",
+   "source_poi": "p10709",
+   "label": "61号楼",
+   "status": "manual_reference_trace",
+   "clone_of": "p10704",
+   "offset": [
+    -23,
+    47
+   ],
+   "asset_kind": "dormitory",
+   "reuse_kind": "dormitory",
+   "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+   "source_reference": "res://assets/reconstruction/references/full_east/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "p10722",
+   "source_poi": "p10722",
+   "label": "78号楼",
+   "status": "manual_reference_trace",
+   "reuse_family": "east_red_roof_residential_southeast",
+   "wall_color": "#d6d8c4",
+   "parts": [
+    {
+     "footprint": [
+      [
+       761,
+       504
+      ],
+      [
+       775,
+       483
+      ],
+      [
+       831,
+       498
+      ],
+      [
+       817,
+       521
+      ]
+     ],
+     "floors": 6,
+     "roof_type": "gable",
+     "roof_color": "#b27068",
+     "window_pitch": 24
+    }
+   ],
+   "asset_kind": "dormitory",
+   "source_reference": "res://assets/reconstruction/references/full_east/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "p10725",
+   "source_poi": "p10725",
+   "label": "79号楼",
+   "status": "manual_reference_trace",
+   "clone_of": "p10722",
+   "offset": [
+    -14,
+    25
+   ],
+   "asset_kind": "dormitory",
+   "reuse_kind": "dormitory",
+   "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+   "source_reference": "res://assets/reconstruction/references/full_east/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "p10728",
+   "source_poi": "p10728",
+   "label": "80号楼",
+   "status": "manual_reference_trace",
+   "clone_of": "p10722",
+   "offset": [
+    -27,
+    49
+   ],
+   "asset_kind": "dormitory",
+   "reuse_kind": "dormitory",
+   "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+   "source_reference": "res://assets/reconstruction/references/full_east/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "p17956",
+   "source_poi": "p17956",
+   "label": "71号楼",
+   "status": "manual_reference_trace",
+   "reuse_family": "east_southeast_long_residential",
+   "wall_color": "#cbd0b7",
+   "parts": [
+    {
+     "footprint": [
+      [
+       676,
+       485
+      ],
+      [
+       689,
+       465
+      ],
+      [
+       741,
+       480
+      ],
+      [
+       728,
+       501
+      ]
+     ],
+     "floors": 5,
+     "roof_type": "flat",
+     "roof_color": "#b2c0b1",
+     "window_pitch": 24,
+     "roof_feature": "vents"
+    }
+   ],
+   "asset_kind": "dormitory",
+   "source_reference": "res://assets/reconstruction/references/full_east/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "p17955",
+   "source_poi": "p17955",
+   "label": "72号楼",
+   "status": "manual_reference_trace",
+   "clone_of": "p17956",
+   "offset": [
+    -12,
+    23
+   ],
+   "asset_kind": "dormitory",
+   "reuse_kind": "dormitory",
+   "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+   "source_reference": "res://assets/reconstruction/references/full_east/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "p17954",
+   "source_poi": "p17954",
+   "label": "73号楼",
+   "status": "manual_reference_trace",
+   "clone_of": "p17956",
+   "offset": [
+    -23,
+    45
+   ],
+   "asset_kind": "dormitory",
+   "reuse_kind": "dormitory",
+   "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+   "source_reference": "res://assets/reconstruction/references/full_east/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "p17953",
+   "source_poi": "p17953",
+   "label": "74号楼",
+   "status": "manual_reference_trace",
+   "clone_of": "p17956",
+   "offset": [
+    -35,
+    67
+   ],
+   "asset_kind": "dormitory",
+   "reuse_kind": "dormitory",
+   "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+   "source_reference": "res://assets/reconstruction/references/full_east/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "p17952",
+   "source_poi": "p17952",
+   "label": "75号楼",
+   "status": "manual_reference_trace",
+   "clone_of": "p17956",
+   "offset": [
+    -47,
+    89
+   ],
+   "asset_kind": "dormitory",
+   "reuse_kind": "dormitory",
+   "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+   "source_reference": "res://assets/reconstruction/references/full_east/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "east_kindergarten_wing",
+   "label": "东区幼儿园东侧小楼（边线待核对）",
+   "status": "manual_reference_trace_occluded",
+   "parts": [
+    {
+     "footprint": [
+      [
+       865,
+       363
+      ],
+      [
+       876,
+       347
+      ],
+      [
+       909,
+       355
+      ],
+      [
+       897,
+       374
+      ]
+     ],
+     "floors": 2,
+     "wall_color": "#c7ceb6",
+     "roof_color": "#d6d7b9",
+     "windows": 4
+    }
+   ],
+   "asset_kind": "unique",
+   "source_reference": "res://assets/reconstruction/references/full_east/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "east_kindergarten_wing_b",
+   "label": "东区幼儿园南侧小楼（边线待核对）",
+   "status": "manual_reference_trace_occluded",
+   "parts": [
+    {
+     "footprint": [
+      [
+       856,
+       384
+      ],
+      [
+       868,
+       367
+      ],
+      [
+       895,
+       375
+      ],
+      [
+       883,
+       393
+      ]
+     ],
+     "floors": 2,
+     "wall_color": "#cbd0b6",
+     "roof_color": "#cad2bd",
+     "windows": 4
+    }
+   ],
+   "asset_kind": "unique",
+   "source_reference": "res://assets/reconstruction/references/full_east/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "east_sports_annex",
+   "label": "东区操场南侧低层附楼",
+   "status": "manual_reference_trace",
+   "parts": [
+    {
+     "footprint": [
+      [
+       227,
+       415
+      ],
+      [
+       240,
+       395
+      ],
+      [
+       260,
+       401
+      ],
+      [
+       248,
+       421
+      ]
+     ],
+     "floors": 2,
+     "wall_color": "#d8c9ab",
+     "roof_color": "#bb6950",
+     "roof_type": "gable",
+     "windows": 3
+    }
+   ],
+   "asset_kind": "unique",
+   "source_reference": "res://assets/reconstruction/references/full_east/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  }
+ ],
+ "review_notes": [
+  "已恢复参考轮廓；细部立面及全部楼名尚未完成现场核验。",
+  "灰色未绘制建筑与遮挡背立面不从POI猜测补造。"
+ ]
+}

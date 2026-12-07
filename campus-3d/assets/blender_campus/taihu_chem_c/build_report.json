@@ -1,0 +1,25 @@
+{
+  "unique_building": "chem_c",
+  "source_vertices": 18,
+  "source_area_square_m": 2190.553,
+  "building_meshes": 9,
+  "study_base_meshes": 1,
+  "image_textures": 0,
+  "photo_wall_edge_px": [
+    [
+      354,
+      577
+    ],
+    [
+      337,
+      563
+    ]
+  ],
+  "height_is_measured": false,
+  "generated_sources": {
+    "art/blender/taihu_chem_c/taihu_chem_c.blend": "0e414f97f0a46dd92de3a87caed2dd026f105ee2ffdb77788ba1d668a725407d",
+    "assets/blender_campus/taihu_chem_c/taihu_chem_c.glb": "c60102a6fd1b04466537ac946879dd291180ff5264b5d537a0cdf66dfe26f523",
+    "assets/blender_campus/taihu_chem_c/taihu_chem_c_study_base.glb": "c0ecdddf8ad8c3d1753baa9c1b8952900cd092f0841ef72a72dc5dfe99627cb4",
+    "data/blender_models/taihu_chem_c_layout.json": "820eb21efc1109dd7d61c29eab224d63a69fa1bfec77467ccb8a28e6f8d86a88"
+  }
+}

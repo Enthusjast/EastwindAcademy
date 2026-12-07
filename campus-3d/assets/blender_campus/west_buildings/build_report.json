@@ -1,0 +1,687 @@
+{
+  "blender_version": "4.5.14 LTS",
+  "buildings": [
+    {
+      "id": "p10746",
+      "label": "西区图书馆",
+      "blend": "art/blender/west_buildings/p10746.blend",
+      "glb": "assets/blender_campus/west_buildings/p10746.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 13,
+      "parts": 3,
+      "features": [
+        "Slender ochre library tower with white crown and faceted lantern",
+        "Two independent lower podium wings with polygonal roof accents"
+      ],
+      "reference_status": "independent_visible_architecture_hidden_details_interpreted"
+    },
+    {
+      "id": "p10785",
+      "label": "同步辐射环大厅",
+      "blend": "art/blender/west_buildings/p10785.blend",
+      "glb": "assets/blender_campus/west_buildings/p10785.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 4,
+      "parts": 1,
+      "features": [
+        "Low circular disk above the polygon-traced annular hall",
+        "Segmented white coping teeth and a blue clerestory ring, not a high dome"
+      ],
+      "reference_status": "independent_visible_architecture_hidden_details_interpreted"
+    },
+    {
+      "id": "p10773",
+      "label": "西区北侧食堂",
+      "blend": "art/blender/west_buildings/p10773.blend",
+      "glb": "assets/blender_campus/west_buildings/p10773.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 14,
+      "parts": 3,
+      "features": [
+        "Three separate light-grey food-service wings",
+        "Folded blue central roof lantern and horizontal ribbon glazing"
+      ],
+      "reference_status": "independent_visible_architecture_hidden_details_interpreted"
+    },
+    {
+      "id": "p10790",
+      "label": "科技实验楼",
+      "blend": "art/blender/west_buildings/p10790.blend",
+      "glb": "assets/blender_campus/west_buildings/p10790.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 10,
+      "parts": 2,
+      "features": [
+        "Two independent red high-rise slabs with strong vertical service cores",
+        "Blue horizontal window ribbons and differently placed rooftop towers"
+      ],
+      "reference_status": "independent_visible_architecture_hidden_details_interpreted"
+    },
+    {
+      "id": "p10792",
+      "label": "学生活动中心",
+      "blend": "art/blender/west_buildings/p10792.blend",
+      "glb": "assets/blender_campus/west_buildings/p10792.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 12,
+      "parts": 3,
+      "features": [
+        "Brown activity-centre front wing with tall expressed piers",
+        "Rear auditorium and inclined lower connector have separate roofs"
+      ],
+      "reference_status": "independent_visible_architecture_hidden_details_interpreted"
+    },
+    {
+      "id": "p10853",
+      "label": "生命科学楼",
+      "blend": "art/blender/west_buildings/p10853.blend",
+      "glb": "assets/blender_campus/west_buildings/p10853.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 15,
+      "parts": 3,
+      "features": [
+        "U-shaped life-science massing keeps all three wings and the open court",
+        "White vertical stair accents, glazed central portions, brick service risers and rooftop pergola"
+      ],
+      "reference_status": "independent_visible_architecture_hidden_details_interpreted"
+    },
+    {
+      "id": "west_north_tower",
+      "label": "西区西北高楼 W01（名称待核对）",
+      "blend": "art/blender/west_buildings/west_north_tower.blend",
+      "glb": "assets/blender_campus/west_buildings/west_north_tower.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 10,
+      "parts": 2,
+      "features": [
+        "Tall orange fins divide long blue glazed strips",
+        "Low glazed entrance block and roof lattice stay distinct from the tower"
+      ],
+      "reference_status": "independent_visible_architecture_hidden_details_interpreted"
+    },
+    {
+      "id": "west_north_square",
+      "label": "西区西北独立方楼 W02（名称待核对）",
+      "blend": "art/blender/west_buildings/west_north_square.blend",
+      "glb": "assets/blender_campus/west_buildings/west_north_square.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 5,
+      "parts": 1,
+      "features": [
+        "Orange-edged square teaching block with blue lower curtain glazing",
+        "Large pale-grey roof grid and an asymmetric rear rooftop service box"
+      ],
+      "reference_status": "independent_visible_architecture_hidden_details_interpreted"
+    },
+    {
+      "id": "west_red_north",
+      "label": "西区北侧红砖长楼 W03（名称待核对）",
+      "blend": "art/blender/west_buildings/west_red_north.blend",
+      "glb": "assets/blender_campus/west_buildings/west_red_north.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 10,
+      "parts": 2,
+      "features": [
+        "Two independently modelled red residential-like slabs, not reused dormitory assets",
+        "Grey vertical core strips interrupt the red facade; observed flat roofs replace unsupported old gables"
+      ],
+      "reference_status": "independent_visible_architecture_hidden_details_interpreted"
+    },
+    {
+      "id": "west_white_north01",
+      "label": "西区北侧白色楼 W04（名称待核对）",
+      "blend": "art/blender/west_buildings/west_white_north01.blend",
+      "glb": "assets/blender_campus/west_buildings/west_white_north01.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 10,
+      "parts": 2,
+      "features": [
+        "Separate long rear and shorter front pale residential wings",
+        "White bay framing, grey stair strips and small repeated roof heads"
+      ],
+      "reference_status": "independent_visible_architecture_hidden_details_interpreted"
+    },
+    {
+      "id": "west_white_north02",
+      "label": "西区北侧白色楼 W05（名称待核对）",
+      "blend": "art/blender/west_buildings/west_white_north02.blend",
+      "glb": "assets/blender_campus/west_buildings/west_white_north02.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 10,
+      "parts": 2,
+      "features": [
+        "Two pale wings with expressed stair stacks and a stepped silhouette",
+        "Individual window layout and roof-head positions differ from the neighbouring W04"
+      ],
+      "reference_status": "independent_visible_architecture_hidden_details_interpreted"
+    },
+    {
+      "id": "west_south_ring_wing",
+      "label": "同步辐射大厅北西两翼",
+      "blend": "art/blender/west_buildings/west_south_ring_wing.blend",
+      "glb": "assets/blender_campus/west_buildings/west_south_ring_wing.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 12,
+      "parts": 3,
+      "features": [
+        "Peach industrial support halls retain the three traced wings",
+        "Raised long roof monitors and sparse clerestory strips, not repeated classroom facades"
+      ],
+      "reference_status": "independent_visible_architecture_hidden_details_interpreted"
+    },
+    {
+      "id": "west_mid_lab01",
+      "label": "西区西侧阶梯实验楼 W06（名称待核对）",
+      "blend": "art/blender/west_buildings/west_mid_lab01.blend",
+      "glb": "assets/blender_campus/west_buildings/west_mid_lab01.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 8,
+      "parts": 2,
+      "features": [
+        "Two large brown-framed laboratory facades with deeply inset dark window fields",
+        "Separate slightly raised grey roof planes and thick end piers"
+      ],
+      "reference_status": "independent_visible_architecture_hidden_details_interpreted"
+    },
+    {
+      "id": "west_mid_lab02",
+      "label": "西区西侧实验楼 W07（名称待核对）",
+      "blend": "art/blender/west_buildings/west_mid_lab02.blend",
+      "glb": "assets/blender_campus/west_buildings/west_mid_lab02.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 9,
+      "parts": 2,
+      "features": [
+        "A tall brown-framed laboratory and a separate cream low annex",
+        "Low annex has an offset service stair tower; no sharing with W06"
+      ],
+      "reference_status": "independent_visible_architecture_hidden_details_interpreted"
+    },
+    {
+      "id": "west_west_small",
+      "label": "西区西侧低层双翼 W08（名称待核对）",
+      "blend": "art/blender/west_buildings/west_west_small.blend",
+      "glb": "assets/blender_campus/west_buildings/west_west_small.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 8,
+      "parts": 2,
+      "features": [
+        "Low orange-grey industrial pair with a grey western roof and blue eastern roof",
+        "Broad blank wall sections and sparse horizontal glazing"
+      ],
+      "reference_status": "independent_visible_architecture_hidden_details_interpreted"
+    },
+    {
+      "id": "west_lake_south01",
+      "label": "西区湖南三翼科研楼（楼名待核验）",
+      "blend": "art/blender/west_buildings/west_lake_south01.blend",
+      "glb": "assets/blender_campus/west_buildings/west_lake_south01.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 12,
+      "parts": 3,
+      "features": [
+        "Three individually traced ochre research wings with low folded grey roof planes",
+        "White portico accents and irregularly sized service penthouses; hidden connections remain uncertain"
+      ],
+      "reference_status": "independent_visible_architecture_hidden_details_interpreted"
+    },
+    {
+      "id": "west_lake_south02",
+      "label": "西区湖畔南长楼 W10（名称待核对）",
+      "blend": "art/blender/west_buildings/west_lake_south02.blend",
+      "glb": "assets/blender_campus/west_buildings/west_lake_south02.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 14,
+      "parts": 3,
+      "features": [
+        "Two long pale labs with pronounced continuous horizontal bands",
+        "The separate west return wing is retained; roof heads and white end caps break up the long mass"
+      ],
+      "reference_status": "independent_visible_architecture_hidden_details_interpreted"
+    },
+    {
+      "id": "west_lake_eastlab",
+      "label": "西区湖畔东侧折线楼 W11（名称待核对）",
+      "blend": "art/blender/west_buildings/west_lake_eastlab.blend",
+      "glb": "assets/blender_campus/west_buildings/west_lake_eastlab.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 10,
+      "parts": 2,
+      "features": [
+        "Ochre gridded facades on two separate angled wings",
+        "Blue roof hut, rear grey service head and a broad pale entrance canopy"
+      ],
+      "reference_status": "independent_visible_architecture_hidden_details_interpreted"
+    },
+    {
+      "id": "west_southeast_lab",
+      "label": "西区东南独立长楼 W12（名称待核对）",
+      "blend": "art/blender/west_buildings/west_southeast_lab.blend",
+      "glb": "assets/blender_campus/west_buildings/west_southeast_lab.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 10,
+      "parts": 2,
+      "features": [
+        "Ochre long slab with a narrow separate return and blue-grey service roof details",
+        "Small red-brown end roof on the return differs from the main building"
+      ],
+      "reference_status": "independent_visible_architecture_hidden_details_interpreted"
+    },
+    {
+      "id": "west_south_red01",
+      "label": "西区南侧红砖楼 W13（名称待核对）",
+      "blend": "art/blender/west_buildings/west_south_red01.blend",
+      "glb": "assets/blender_campus/west_buildings/west_south_red01.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 5,
+      "parts": 1,
+      "features": [
+        "Orange scientific low-rise, blue window strips and a gridded flat roof",
+        "Observed roof service boxes replace the old unsupported gabled silhouette"
+      ],
+      "reference_status": "independent_visible_architecture_hidden_details_interpreted"
+    },
+    {
+      "id": "west_south_red02",
+      "label": "西区西南红砖折线楼 W14（名称待核对）",
+      "blend": "art/blender/west_buildings/west_south_red02.blend",
+      "glb": "assets/blender_campus/west_buildings/west_south_red02.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 10,
+      "parts": 2,
+      "features": [
+        "Orange complex with long vertical slot glazing, blue upper ribbon and roof terrace",
+        "Both traced front and rear wings remain; untraced courtyard connectors are not invented"
+      ],
+      "reference_status": "independent_visible_architecture_hidden_details_interpreted"
+    },
+    {
+      "id": "west_dorm_type_a",
+      "label": "西区东南板式宿舍 W-D01（名称待核对）",
+      "blend": "art/blender/west_buildings/west_dorm_type_a.blend",
+      "glb": "assets/blender_campus/west_buildings/west_dorm_type_a.glb",
+      "clone_of": "",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "",
+      "mesh_objects": 9,
+      "parts": 2,
+      "features": [
+        "Pale residential prototype A with grey stair recesses and protruding window bays",
+        "Flat roof, five small roof stair heads, no red-brick gable"
+      ],
+      "reference_status": "independent_visible_architecture_hidden_details_interpreted"
+    },
+    {
+      "id": "west_dorm_a02",
+      "label": "西区东南板式宿舍 W-D02（同型）",
+      "blend": "art/blender/west_buildings/west_dorm_type_a.blend",
+      "glb": "assets/blender_campus/west_buildings/west_dorm_a02.glb",
+      "clone_of": "west_dorm_type_a",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+      "mesh_objects": 9,
+      "parts": 2,
+      "features": [],
+      "reference_status": "independent_visible_architecture_hidden_details_interpreted"
+    },
+    {
+      "id": "west_dorm_a03",
+      "label": "西区东南住宅楼 W-D03（楼名待核验）",
+      "blend": "art/blender/west_buildings/west_dorm_type_a.blend",
+      "glb": "assets/blender_campus/west_buildings/west_dorm_a03.glb",
+      "clone_of": "west_dorm_type_a",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+      "mesh_objects": 9,
+      "parts": 2,
+      "features": [],
+      "reference_status": "independent_visible_architecture_hidden_details_interpreted"
+    },
+    {
+      "id": "west_dorm_type_b",
+      "label": "西区南侧阶梯宿舍 W-D04（名称待核对）",
+      "blend": "art/blender/west_buildings/west_dorm_type_b.blend",
+      "glb": "assets/blender_campus/west_buildings/west_dorm_type_b.glb",
+      "clone_of": "",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "",
+      "mesh_objects": 12,
+      "parts": 2,
+      "features": [
+        "Stepped dormitory prototype B with ivory balcony grid and pink entry accent",
+        "Two flat blue-grey solar roofs and separate stair heads; distinct from prototype A"
+      ],
+      "reference_status": "independent_visible_architecture_hidden_details_interpreted"
+    },
+    {
+      "id": "west_dorm_b02",
+      "label": "西区南侧阶梯宿舍 W-D05（同型）",
+      "blend": "art/blender/west_buildings/west_dorm_type_b.blend",
+      "glb": "assets/blender_campus/west_buildings/west_dorm_b02.glb",
+      "clone_of": "west_dorm_type_b",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+      "mesh_objects": 12,
+      "parts": 2,
+      "features": [],
+      "reference_status": "independent_visible_architecture_hidden_details_interpreted"
+    },
+    {
+      "id": "west_dorm_b03",
+      "label": "西区南侧阶梯宿舍 W-D06（同型）",
+      "blend": "art/blender/west_buildings/west_dorm_type_b.blend",
+      "glb": "assets/blender_campus/west_buildings/west_dorm_b03.glb",
+      "clone_of": "west_dorm_type_b",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+      "mesh_objects": 12,
+      "parts": 2,
+      "features": [],
+      "reference_status": "independent_visible_architecture_hidden_details_interpreted"
+    },
+    {
+      "id": "west_dorm_b04",
+      "label": "西区南侧阶梯宿舍 W-D07（同型）",
+      "blend": "art/blender/west_buildings/west_dorm_type_b.blend",
+      "glb": "assets/blender_campus/west_buildings/west_dorm_b04.glb",
+      "clone_of": "west_dorm_type_b",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+      "mesh_objects": 12,
+      "parts": 2,
+      "features": [],
+      "reference_status": "independent_visible_architecture_hidden_details_interpreted"
+    },
+    {
+      "id": "west_octagonal_hall",
+      "label": "西区八角形小厅（外形核对稿）",
+      "blend": "art/blender/west_buildings/west_octagonal_hall.blend",
+      "glb": "assets/blender_campus/west_buildings/west_octagonal_hall.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 4,
+      "parts": 1,
+      "features": [
+        "Orange-red polygonal hall with sparse dark windows and a shallow folded grey roof",
+        "The inherited trace omits the adjoining irregular low wing; this is recorded rather than substituted with a circular generic hall"
+      ],
+      "reference_status": "independent_visible_architecture_hidden_details_interpreted"
+    },
+    {
+      "id": "west_blue_hall",
+      "label": "西区蓝顶实验附楼（名称待核对）",
+      "blend": "art/blender/west_buildings/west_blue_hall.blend",
+      "glb": "assets/blender_campus/west_buildings/west_blue_hall.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 4,
+      "parts": 1,
+      "features": [
+        "Bright blue standing-seam gable roof on a low laboratory annex",
+        "A sparse grey-white industrial facade and large end service opening"
+      ],
+      "reference_status": "independent_visible_architecture_hidden_details_interpreted"
+    },
+    {
+      "id": "west_west_warehouse",
+      "label": "西区西门北侧库房",
+      "blend": "art/blender/west_buildings/west_west_warehouse.blend",
+      "glb": "assets/blender_campus/west_buildings/west_west_warehouse.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 4,
+      "parts": 1,
+      "features": [
+        "Three adjoining grey hipped roof bays form the warehouse roof",
+        "Grey masonry base with tall loading shutters and limited clerestory windows"
+      ],
+      "reference_status": "independent_visible_architecture_hidden_details_interpreted"
+    },
+    {
+      "id": "west_north_east_hall",
+      "label": "西区北侧独立小厅 W15",
+      "blend": "art/blender/west_buildings/west_north_east_hall.blend",
+      "glb": "assets/blender_campus/west_buildings/west_north_east_hall.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 3,
+      "parts": 1,
+      "features": [
+        "White curved membrane shell with actual triangulated diamond seams",
+        "Low base and curved end openings replace the old generic gabled classroom block"
+      ],
+      "reference_status": "independent_visible_architecture_hidden_details_interpreted"
+    },
+    {
+      "id": "west_southwest_small",
+      "label": "西区西南独立平房 W16",
+      "blend": "art/blender/west_buildings/west_southwest_small.blend",
+      "glb": "assets/blender_campus/west_buildings/west_southwest_small.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 4,
+      "parts": 1,
+      "features": [
+        "Long one-storey orange and white service hall",
+        "Very shallow grey roof with projecting white fascia, not a tall generic gable"
+      ],
+      "reference_status": "independent_visible_architecture_hidden_details_interpreted"
+    },
+    {
+      "id": "west_lakeside_small",
+      "label": "西区湖畔南侧小楼 W17",
+      "blend": "art/blender/west_buildings/west_lakeside_small.blend",
+      "glb": "assets/blender_campus/west_buildings/west_lakeside_small.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 4,
+      "parts": 1,
+      "features": [
+        "Pale lakeside service building with horizontal glazed openings",
+        "Nearby circular pavilion is outside the inherited trace and is not silently merged into this building"
+      ],
+      "reference_status": "independent_visible_architecture_hidden_details_interpreted"
+    },
+    {
+      "id": "west_south_gate_office",
+      "label": "西区南门旁小楼 W18",
+      "blend": "art/blender/west_buildings/west_south_gate_office.blend",
+      "glb": "assets/blender_campus/west_buildings/west_south_gate_office.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 13,
+      "parts": 3,
+      "features": [
+        "Three genuine wings form the observed Y-shaped plan, including traversable concave gaps",
+        "Blue-white balcony grids and solid orange end walls identify the gate office",
+        "Original four-corner trace is retained as evidence only, never a base mesh or collider"
+      ],
+      "reference_status": "independent_visible_architecture_hidden_details_interpreted",
+      "trace_refinement": {
+        "source_part": 0,
+        "trace_envelope": [
+          [
+            389,
+            598
+          ],
+          [
+            401,
+            581
+          ],
+          [
+            429,
+            589
+          ],
+          [
+            418,
+            608
+          ]
+        ],
+        "reference": "assets/reconstruction/references/full_west/official_zoom2.png",
+        "reference_review": "tools/qa/individual_20261103/west_06.png",
+        "reason": "Reference clearly shows a three-pronged building. The prior single quadrilateral closed all three exterior recesses.",
+        "accuracy": "Three-wing topology is observed; wing widths, five visible storey bands and concealed junction details are interpreted, not surveyed.",
+        "passage_probes_uv": [
+          [
+            0.5,
+            0.1
+          ],
+          [
+            0.12,
+            0.72
+          ],
+          [
+            0.88,
+            0.72
+          ]
+        ],
+        "trace_envelope_world": [
+          [
+            -23.58145523071289,
+            -222.5494842529297
+          ],
+          [
+            -21.60587501525879,
+            -205.14552307128906
+          ],
+          [
+            -2.0795373916625977,
+            -205.97146606445312
+          ],
+          [
+            -2.821274757385254,
+            -224.8950958251953
+          ]
+        ],
+        "passage_probes_world": [
+          [
+            -13.065497398376465,
+            -221.9059295654297
+          ],
+          [
+            -19.77439308166504,
+            -210.1688232421875
+          ],
+          [
+            -4.671823024749756,
+            -211.11996459960938
+          ]
+        ],
+        "envelope_is_collider": false
+      }
+    },
+    {
+      "id": "west_south_dining",
+      "label": "西区南部食堂组团补充（名称待核对）",
+      "blend": "art/blender/west_buildings/west_south_dining.blend",
+      "glb": "assets/blender_campus/west_buildings/west_south_dining.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 9,
+      "parts": 2,
+      "features": [
+        "Two retained pale dining-complex volumes at different heights",
+        "Broad grey flat roof, small upper service head and high horizontal glazing"
+      ],
+      "reference_status": "independent_visible_architecture_hidden_details_interpreted"
+    }
+  ],
+  "unique_buildings": 31,
+  "residential_copies": 5,
+  "all_mesh_objects": 331,
+  "vertices": 708614,
+  "faces": 177336,
+  "image_textures": 0,
+  "generated_sources": {
+    "art/blender/west_buildings/p10746.blend": "7ff40bcaee60d95a0efb62a5b3e8f27e0da62f671f19b2892a0f61a196b1ffad",
+    "art/blender/west_buildings/p10785.blend": "4433477c9e35e43c72acd85c30853df2994f9934641241239e97ba35a2ea9f3d",
+    "art/blender/west_buildings/p10773.blend": "75267aa18d3ccfbe6d13229a9b848b6af33c7a3295efcf0c23020eb05d28ac80",
+    "art/blender/west_buildings/p10790.blend": "2f2ab8822e11c54d0549162e44bf2f129cfa7bce3cdd4f6eead79fee96bd8463",
+    "art/blender/west_buildings/p10792.blend": "1b933cc80c36b853f43e74e6a6dcf725001126103bca73efdb42f7f6dc16fb4a",
+    "art/blender/west_buildings/p10853.blend": "172ca9bf4204a24d0dbb5ab2e5cf91eabc2f2ef24da6ea7b3c2c091ebb856283",
+    "art/blender/west_buildings/west_north_tower.blend": "6dc72569ea9e94e42cc1f5e21dfe24bf3e9815aae588717d397ea3891c06ba6a",
+    "art/blender/west_buildings/west_north_square.blend": "35f4f32dd336f394001c0dc6fee02af5a41f2bb0b62fdb1765ce132f71826665",
+    "art/blender/west_buildings/west_red_north.blend": "166d49d58a7fa35db5371766325c24a09022c14a8d2bfcb158d1b9eeace6e594",
+    "art/blender/west_buildings/west_white_north01.blend": "b4352ab4b7e819dd607facbe06e23fb9600d3efbfecc2777db12fbbde79e900c",
+    "art/blender/west_buildings/west_white_north02.blend": "2a22fb7a929e525ce8f08b120ed74b893115efc14a64c30a0e855600edf1e22b",
+    "art/blender/west_buildings/west_south_ring_wing.blend": "15b9ab5075828220c4a2665dcf29b910f75ffa4eee8cf0ecf8e1f565008ae000",
+    "art/blender/west_buildings/west_mid_lab01.blend": "a33a17c2cd49197769703824692c20951457e29cac8b00f531046e5093a831c1",
+    "art/blender/west_buildings/west_mid_lab02.blend": "eca94db5fed873c1e736411ef7af5ce950574c4e88dd332efb42dc5d356fc5c2",
+    "art/blender/west_buildings/west_west_small.blend": "8a3bc96778a4ac62db9c89cfd9d3dec4830895cd909ad6206be9498419f68d36",
+    "art/blender/west_buildings/west_lake_south01.blend": "94fbd9de572c44483dd9093a35eee2ae32fb0aeb006c198a58b925365e82ff8d",
+    "art/blender/west_buildings/west_lake_south02.blend": "b4c95581cc937e1f4995be587dd5f0e9370ff0d792d99a65087bf3fe358e7389",
+    "art/blender/west_buildings/west_lake_eastlab.blend": "f474e293286d619d611ef85456c71c17c40d55bb6fe4a8a230244a21c4f4d683",
+    "art/blender/west_buildings/west_southeast_lab.blend": "3943bc0f2917b0861cbd0099167a61e16f2c9c1e3ae562464c2bf9408ee8c36c",
+    "art/blender/west_buildings/west_south_red01.blend": "2efdbe4ae369ee66397ddc575e1d5ee4d1dd416245a4d247bf120f22890f5ab0",
+    "art/blender/west_buildings/west_south_red02.blend": "7da7651e7039811d82bc9594fed164c42c4df1375b622769f3cf3bd4e5d48740",
+    "art/blender/west_buildings/west_dorm_type_a.blend": "db5aeb37691815a0aaea1d08a497d1b15ab90e96282e5e0dec244823b823cade",
+    "art/blender/west_buildings/west_dorm_type_b.blend": "f6a7096380e2e0ea211b35ef916bdbc62a2a7278650d41f101c3b3ec970eace8",
+    "art/blender/west_buildings/west_octagonal_hall.blend": "6aca7423385cce8ae49f2f4839a7dc1c972b86ae2d17c54c561887093c6c65ee",
+    "art/blender/west_buildings/west_blue_hall.blend": "6ae31e39af85608ef2206d2d21c1f9129a41b283de679f223b2d555c00de702e",
+    "art/blender/west_buildings/west_west_warehouse.blend": "aeef484ea496264920dbfdc0ce8a137533a43b38eb2137601fdb53cac87d2608",
+    "art/blender/west_buildings/west_north_east_hall.blend": "b8fc32f0014ddc7040b4534d63a195044c9192e24e3f3887f0e7931f0fab86b4",
+    "art/blender/west_buildings/west_southwest_small.blend": "ea364e94a319746da443ff09b6163e02de5675b06b7f4141589e27af6b9aedf3",
+    "art/blender/west_buildings/west_lakeside_small.blend": "945d629a5cb2a187d516a59c9e33fc8cde368ccc6584bcd6252c7103427ff5e3",
+    "art/blender/west_buildings/west_south_gate_office.blend": "9b1492c5ba073ec8afe052be3aa46e6b520c8b93fe219dc884656588b8f4300e",
+    "art/blender/west_buildings/west_south_dining.blend": "3d850b2c27da76c940947efcfbfc2ee8aadf4843a8d2d4b211afd4ddb306f2f4",
+    "art/blender/west_buildings/west_buildings_group.blend": "ffd1b5aaf260b6e0cad2065b72f9997f5ea45839ee1b65be3e9be3c395ce249e"
+  },
+  "authoring": "data/blender_models/west_buildings_authored.json",
+  "status": "actual_blender_exports_ready_for_godot_visual_review",
+  "known_limits": [
+    "Oblique-map scale, elevations and hidden facades are not surveyed.",
+    "Untraced connections at lake laboratories and the octagonal hall remain unresolved.",
+    "South gate office Y topology is corrected from the visible reference; precise wing widths, height and hidden junction are not surveyed.",
+    "No campus roads, water, collision adjustments or environmental assets are included in this architectural batch."
+  ]
+}

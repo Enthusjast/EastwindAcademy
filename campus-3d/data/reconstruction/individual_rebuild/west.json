@@ -1,0 +1,1983 @@
+{
+ "schema_version": 1,
+ "region": "west",
+ "coordinate_space": "overview_1280x760",
+ "source_revision": "d79269f",
+ "policy": "每栋独特楼体独立场景；只允许已声明的同型住宅/宿舍复用；不做自动挪楼、缩楼或以POI类型补盒子。",
+ "buildings": [
+  {
+   "id": "p10746",
+   "label": "西区图书馆",
+   "wall_color": "#b4ad8a",
+   "parts": [
+    {
+     "floors": 14,
+     "footprint": [
+      [
+       681,
+       370
+      ],
+      [
+       693,
+       351
+      ],
+      [
+       717,
+       358
+      ],
+      [
+       705,
+       382
+      ]
+     ],
+     "window_pitch": 24
+    },
+    {
+     "floors": 3,
+     "footprint": [
+      [
+       670,
+       387
+      ],
+      [
+       680,
+       369
+      ],
+      [
+       711,
+       377
+      ],
+      [
+       700,
+       396
+      ]
+     ]
+    },
+    {
+     "floors": 3,
+     "footprint": [
+      [
+       709,
+       389
+      ],
+      [
+       722,
+       367
+      ],
+      [
+       746,
+       375
+      ],
+      [
+       733,
+       398
+      ]
+     ]
+    }
+   ],
+   "asset_kind": "unique",
+   "source_reference": "res://assets/reconstruction/references/full_west/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "p10785",
+   "label": "同步辐射环大厅",
+   "wall_color": "#c8cfbe",
+   "parts": [
+    {
+     "floors": 2,
+     "footprint": [
+      [
+       159,
+       490
+      ],
+      [
+       166,
+       480
+      ],
+      [
+       181,
+       475
+      ],
+      [
+       202,
+       478
+      ],
+      [
+       219,
+       488
+      ],
+      [
+       222,
+       500
+      ],
+      [
+       212,
+       513
+      ],
+      [
+       194,
+       519
+      ],
+      [
+       175,
+       515
+      ],
+      [
+       160,
+       504
+      ]
+     ],
+     "roof_color": "#b7c1bd",
+     "windows": 1,
+     "roof_type": "dome",
+     "roof_rise": 17
+    }
+   ],
+   "asset_kind": "unique",
+   "source_reference": "res://assets/reconstruction/references/full_west/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "p10773",
+   "label": "西区北侧食堂",
+   "wall_color": "#c4c6b7",
+   "parts": [
+    {
+     "floors": 3,
+     "footprint": [
+      [
+       419,
+       202
+      ],
+      [
+       430,
+       185
+      ],
+      [
+       472,
+       196
+      ],
+      [
+       463,
+       212
+      ]
+     ]
+    },
+    {
+     "floors": 3,
+     "footprint": [
+      [
+       461,
+       217
+      ],
+      [
+       476,
+       191
+      ],
+      [
+       499,
+       196
+      ],
+      [
+       485,
+       225
+      ]
+     ]
+    },
+    {
+     "floors": 2,
+     "footprint": [
+      [
+       493,
+       220
+      ],
+      [
+       508,
+       190
+      ],
+      [
+       527,
+       197
+      ],
+      [
+       513,
+       225
+      ]
+     ]
+    }
+   ],
+   "asset_kind": "unique",
+   "source_reference": "res://assets/reconstruction/references/full_west/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "p10790",
+   "label": "科技实验楼",
+   "wall_color": "#c8754f",
+   "parts": [
+    {
+     "floors": 16,
+     "footprint": [
+      [
+       894,
+       315
+      ],
+      [
+       909,
+       292
+      ],
+      [
+       952,
+       305
+      ],
+      [
+       939,
+       330
+      ]
+     ],
+     "window_pitch": 27
+    },
+    {
+     "floors": 15,
+     "footprint": [
+      [
+       834,
+       284
+      ],
+      [
+       845,
+       266
+      ],
+      [
+       882,
+       275
+      ],
+      [
+       872,
+       297
+      ]
+     ],
+     "window_pitch": 27
+    }
+   ],
+   "asset_kind": "unique",
+   "source_reference": "res://assets/reconstruction/references/full_west/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "p10792",
+   "label": "学生活动中心",
+   "wall_color": "#b2a18a",
+   "parts": [
+    {
+     "floors": 3,
+     "footprint": [
+      [
+       345,
+       281
+      ],
+      [
+       357,
+       258
+      ],
+      [
+       389,
+       265
+      ],
+      [
+       377,
+       290
+      ]
+     ]
+    },
+    {
+     "floors": 4,
+     "footprint": [
+      [
+       347,
+       315
+      ],
+      [
+       356,
+       299
+      ],
+      [
+       412,
+       314
+      ],
+      [
+       402,
+       337
+      ]
+     ]
+    },
+    {
+     "floors": 2,
+     "footprint": [
+      [
+       377,
+       301
+      ],
+      [
+       389,
+       278
+      ],
+      [
+       412,
+       292
+      ],
+      [
+       402,
+       309
+      ]
+     ],
+     "roof_type": "gable"
+    }
+   ],
+   "asset_kind": "unique",
+   "source_reference": "res://assets/reconstruction/references/full_west/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "p10853",
+   "label": "生命科学楼",
+   "wall_color": "#bb8b67",
+   "parts": [
+    {
+     "floors": 6,
+     "footprint": [
+      [
+       808,
+       423
+      ],
+      [
+       820,
+       403
+      ],
+      [
+       896,
+       424
+      ],
+      [
+       886,
+       444
+      ]
+     ]
+    },
+    {
+     "floors": 6,
+     "footprint": [
+      [
+       886,
+       424
+      ],
+      [
+       912,
+       374
+      ],
+      [
+       934,
+       380
+      ],
+      [
+       910,
+       432
+      ]
+     ]
+    },
+    {
+     "floors": 5,
+     "footprint": [
+      [
+       826,
+       407
+      ],
+      [
+       844,
+       374
+      ],
+      [
+       860,
+       380
+      ],
+      [
+       842,
+       413
+      ]
+     ]
+    }
+   ],
+   "asset_kind": "unique",
+   "source_reference": "res://assets/reconstruction/references/full_west/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "west_north_tower",
+   "label": "西区西北高楼 W01（名称待核对）",
+   "status": "manual_reference_trace",
+   "parts": [
+    {
+     "footprint": [
+      [
+       294,
+       163
+      ],
+      [
+       306,
+       143
+      ],
+      [
+       364,
+       157
+      ],
+      [
+       352,
+       181
+      ]
+     ],
+     "floors": 18,
+     "wall_color": "#b98355",
+     "roof_color": "#c4cbbf",
+     "window_color": "#396977",
+     "window_pitch": 26,
+     "roof_feature": "vents",
+     "facade_style": "curtain"
+    },
+    {
+     "footprint": [
+      [
+       276,
+       177
+      ],
+      [
+       292,
+       157
+      ],
+      [
+       337,
+       168
+      ],
+      [
+       325,
+       190
+      ]
+     ],
+     "floors": 3,
+     "wall_color": "#bba576",
+     "roof_color": "#bbc6b8",
+     "facade_style": "curtain"
+    }
+   ],
+   "asset_kind": "unique",
+   "source_reference": "res://assets/reconstruction/references/full_west/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "west_north_square",
+   "label": "西区西北独立方楼 W02（名称待核对）",
+   "status": "manual_reference_trace",
+   "parts": [
+    {
+     "footprint": [
+      [
+       374,
+       188
+      ],
+      [
+       389,
+       168
+      ],
+      [
+       426,
+       179
+      ],
+      [
+       411,
+       201
+      ]
+     ],
+     "floors": 5,
+     "wall_color": "#c2c5ad",
+     "roof_color": "#b9c8c2",
+     "windows": 4,
+     "roof_feature": "vents"
+    }
+   ],
+   "asset_kind": "unique",
+   "source_reference": "res://assets/reconstruction/references/full_west/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "west_red_north",
+   "label": "西区北侧红砖长楼 W03（名称待核对）",
+   "status": "manual_reference_trace",
+   "parts": [
+    {
+     "footprint": [
+      [
+       532,
+       219
+      ],
+      [
+       545,
+       199
+      ],
+      [
+       622,
+       219
+      ],
+      [
+       609,
+       241
+      ]
+     ],
+     "floors": 6,
+     "wall_color": "#b16643",
+     "roof_color": "#b6bfaf",
+     "window_pitch": 25,
+     "roof_type": "gable",
+     "facade_style": "balcony"
+    },
+    {
+     "footprint": [
+      [
+       539,
+       199
+      ],
+      [
+       548,
+       184
+      ],
+      [
+       619,
+       202
+      ],
+      [
+       611,
+       219
+      ]
+     ],
+     "floors": 4,
+     "wall_color": "#b16643",
+     "roof_color": "#bec5b2",
+     "window_pitch": 25,
+     "roof_type": "gable",
+     "facade_style": "balcony"
+    }
+   ],
+   "previous_inferred_label": "学生公寓二号楼",
+   "asset_kind": "unique",
+   "source_reference": "res://assets/reconstruction/references/full_west/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "west_white_north01",
+   "label": "西区北侧白色楼 W04（名称待核对）",
+   "status": "manual_reference_trace",
+   "parts": [
+    {
+     "footprint": [
+      [
+       407,
+       242
+      ],
+      [
+       419,
+       222
+      ],
+      [
+       483,
+       239
+      ],
+      [
+       470,
+       261
+      ]
+     ],
+     "floors": 5,
+     "wall_color": "#cbd3c5",
+     "roof_color": "#bdc8ba",
+     "window_pitch": 24,
+     "roof_feature": "vents"
+    },
+    {
+     "footprint": [
+      [
+       420,
+       255
+      ],
+      [
+       430,
+       243
+      ],
+      [
+       467,
+       254
+      ],
+      [
+       456,
+       269
+      ]
+     ],
+     "floors": 4,
+     "wall_color": "#cbd3c5",
+     "roof_color": "#b8c3b6",
+     "windows": 5,
+     "roof_feature": "vents"
+    }
+   ],
+   "previous_inferred_label": "学生公寓五号楼",
+   "asset_kind": "unique",
+   "source_reference": "res://assets/reconstruction/references/full_west/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "west_white_north02",
+   "label": "西区北侧白色楼 W05（名称待核对）",
+   "status": "manual_reference_trace",
+   "parts": [
+    {
+     "footprint": [
+      [
+       496,
+       257
+      ],
+      [
+       510,
+       237
+      ],
+      [
+       567,
+       251
+      ],
+      [
+       555,
+       275
+      ]
+     ],
+     "floors": 5,
+     "wall_color": "#cbd3c5",
+     "roof_color": "#bfc9b8",
+     "window_pitch": 24,
+     "roof_feature": "vents"
+    },
+    {
+     "footprint": [
+      [
+       554,
+       277
+      ],
+      [
+       565,
+       257
+      ],
+      [
+       596,
+       266
+      ],
+      [
+       585,
+       286
+      ]
+     ],
+     "floors": 5,
+     "wall_color": "#cbd3c5",
+     "roof_color": "#bfc9b8",
+     "windows": 4,
+     "roof_feature": "vents"
+    }
+   ],
+   "previous_inferred_label": "学生公寓三号楼",
+   "asset_kind": "unique",
+   "source_reference": "res://assets/reconstruction/references/full_west/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "west_south_ring_wing",
+   "label": "同步辐射大厅北西两翼",
+   "status": "manual_reference_trace",
+   "parts": [
+    {
+     "footprint": [
+      [
+       78,
+       466
+      ],
+      [
+       89,
+       449
+      ],
+      [
+       164,
+       470
+      ],
+      [
+       153,
+       488
+      ]
+     ],
+     "floors": 3,
+     "wall_color": "#cf9c76",
+     "roof_color": "#c7cdbd",
+     "window_pitch": 24
+    },
+    {
+     "footprint": [
+      [
+       84,
+       448
+      ],
+      [
+       95,
+       435
+      ],
+      [
+       169,
+       455
+      ],
+      [
+       159,
+       470
+      ]
+     ],
+     "floors": 2,
+     "wall_color": "#d3a986",
+     "roof_color": "#d5d7bd",
+     "window_pitch": 24
+    },
+    {
+     "footprint": [
+      [
+       63,
+       487
+      ],
+      [
+       78,
+       461
+      ],
+      [
+       94,
+       466
+      ],
+      [
+       80,
+       492
+      ]
+     ],
+     "floors": 2,
+     "wall_color": "#cfa580",
+     "roof_color": "#b9c8c0",
+     "windows": 3
+    }
+   ],
+   "asset_kind": "unique",
+   "source_reference": "res://assets/reconstruction/references/full_west/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "west_mid_lab01",
+   "label": "西区西侧阶梯实验楼 W06（名称待核对）",
+   "status": "manual_reference_trace",
+   "parts": [
+    {
+     "footprint": [
+      [
+       296,
+       355
+      ],
+      [
+       310,
+       333
+      ],
+      [
+       365,
+       349
+      ],
+      [
+       352,
+       372
+      ]
+     ],
+     "floors": 6,
+     "wall_color": "#bda890",
+     "roof_color": "#c2c7b5",
+     "window_pitch": 25,
+     "roof_feature": "vents"
+    },
+    {
+     "footprint": [
+      [
+       281,
+       380
+      ],
+      [
+       296,
+       357
+      ],
+      [
+       347,
+       371
+      ],
+      [
+       331,
+       395
+      ]
+     ],
+     "floors": 6,
+     "wall_color": "#bda890",
+     "roof_color": "#c2c7b5",
+     "window_pitch": 25,
+     "roof_feature": "vents"
+    }
+   ],
+   "previous_inferred_label": "特种实验楼火灾楼（新大楼）",
+   "asset_kind": "unique",
+   "source_reference": "res://assets/reconstruction/references/full_west/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "west_mid_lab02",
+   "label": "西区西侧实验楼 W07（名称待核对）",
+   "status": "manual_reference_trace",
+   "parts": [
+    {
+     "footprint": [
+      [
+       248,
+       399
+      ],
+      [
+       263,
+       374
+      ],
+      [
+       302,
+       385
+      ],
+      [
+       287,
+       411
+      ]
+     ],
+     "floors": 6,
+     "wall_color": "#b5a48b",
+     "roof_color": "#bbc3b1",
+     "window_pitch": 25,
+     "roof_feature": "vents"
+    },
+    {
+     "footprint": [
+      [
+       292,
+       424
+      ],
+      [
+       302,
+       405
+      ],
+      [
+       329,
+       412
+      ],
+      [
+       318,
+       432
+      ]
+     ],
+     "floors": 3,
+     "wall_color": "#c6bfa4",
+     "roof_color": "#c5cdb8",
+     "windows": 4
+    }
+   ],
+   "previous_inferred_label": "火灾实验厅群房（科研楼）",
+   "asset_kind": "unique",
+   "source_reference": "res://assets/reconstruction/references/full_west/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "west_west_small",
+   "label": "西区西侧低层双翼 W08（名称待核对）",
+   "status": "manual_reference_trace",
+   "parts": [
+    {
+     "footprint": [
+      [
+       168,
+       382
+      ],
+      [
+       181,
+       363
+      ],
+      [
+       213,
+       372
+      ],
+      [
+       201,
+       392
+      ]
+     ],
+     "floors": 3,
+     "wall_color": "#d2c3a7",
+     "roof_color": "#c6cabc",
+     "windows": 4
+    },
+    {
+     "footprint": [
+      [
+       197,
+       391
+      ],
+      [
+       214,
+       369
+      ],
+      [
+       239,
+       377
+      ],
+      [
+       223,
+       400
+      ]
+     ],
+     "floors": 2,
+     "wall_color": "#c6b18d",
+     "roof_color": "#b6c1b0",
+     "windows": 3
+    }
+   ],
+   "previous_inferred_label": "先导C新建洁净室",
+   "asset_kind": "unique",
+   "source_reference": "res://assets/reconstruction/references/full_west/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "west_lake_south01",
+   "label": "西区湖南三翼科研楼（楼名待核验）",
+   "status": "manual_reference_trace",
+   "parts": [
+    {
+     "footprint": [
+      [
+       421,
+       393
+      ],
+      [
+       435,
+       372
+      ],
+      [
+       473,
+       383
+      ],
+      [
+       461,
+       404
+      ]
+     ],
+     "floors": 4,
+     "wall_color": "#c3c5b0",
+     "roof_color": "#bdc6b7",
+     "window_pitch": 24,
+     "roof_feature": "vents"
+    },
+    {
+     "footprint": [
+      [
+       462,
+       404
+      ],
+      [
+       477,
+       385
+      ],
+      [
+       518,
+       396
+      ],
+      [
+       504,
+       418
+      ]
+     ],
+     "floors": 4,
+     "wall_color": "#c3c5b0",
+     "roof_color": "#bdc6b7",
+     "window_pitch": 24,
+     "roof_feature": "vents"
+    },
+    {
+     "footprint": [
+      [
+       510,
+       413
+      ],
+      [
+       522,
+       395
+      ],
+      [
+       545,
+       402
+      ],
+      [
+       532,
+       422
+      ]
+     ],
+     "floors": 3,
+     "wall_color": "#c3c5b0",
+     "roof_color": "#c8cfbc",
+     "windows": 3
+    }
+   ],
+   "previous_inferred_label": "严济慈铜像",
+   "asset_kind": "unique",
+   "source_reference": "res://assets/reconstruction/references/full_west/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "west_lake_south02",
+   "label": "西区湖畔南长楼 W10（名称待核对）",
+   "status": "manual_reference_trace",
+   "parts": [
+    {
+     "footprint": [
+      [
+       446,
+       461
+      ],
+      [
+       462,
+       438
+      ],
+      [
+       531,
+       458
+      ],
+      [
+       516,
+       481
+      ]
+     ],
+     "floors": 6,
+     "wall_color": "#c7bea1",
+     "roof_color": "#c2cab7",
+     "window_pitch": 24,
+     "roof_feature": "vents"
+    },
+    {
+     "footprint": [
+      [
+       516,
+       480
+      ],
+      [
+       531,
+       458
+      ],
+      [
+       594,
+       475
+      ],
+      [
+       580,
+       500
+      ]
+     ],
+     "floors": 6,
+     "wall_color": "#c7bea1",
+     "roof_color": "#c2cab7",
+     "window_pitch": 24,
+     "roof_feature": "vents"
+    },
+    {
+     "footprint": [
+      [
+       394,
+       427
+      ],
+      [
+       410,
+       401
+      ],
+      [
+       427,
+       407
+      ],
+      [
+       412,
+       434
+      ]
+     ],
+     "floors": 3,
+     "wall_color": "#cfccb7",
+     "roof_color": "#ced1bd",
+     "windows": 3
+    }
+   ],
+   "previous_inferred_label": "电三楼",
+   "asset_kind": "unique",
+   "source_reference": "res://assets/reconstruction/references/full_west/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "west_lake_eastlab",
+   "label": "西区湖畔东侧折线楼 W11（名称待核对）",
+   "status": "manual_reference_trace",
+   "parts": [
+    {
+     "footprint": [
+      [
+       563,
+       424
+      ],
+      [
+       578,
+       402
+      ],
+      [
+       625,
+       416
+      ],
+      [
+       611,
+       439
+      ]
+     ],
+     "floors": 5,
+     "wall_color": "#c3c2a7",
+     "roof_color": "#bdc6b5",
+     "window_pitch": 24,
+     "roof_feature": "vents"
+    },
+    {
+     "footprint": [
+      [
+       611,
+       439
+      ],
+      [
+       625,
+       418
+      ],
+      [
+       662,
+       428
+      ],
+      [
+       649,
+       450
+      ]
+     ],
+     "floors": 4,
+     "wall_color": "#bcb69a",
+     "roof_color": "#bdc6b5",
+     "windows": 5,
+     "roof_feature": "vents"
+    }
+   ],
+   "previous_inferred_label": "工程科学学院",
+   "asset_kind": "unique",
+   "source_reference": "res://assets/reconstruction/references/full_west/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "west_southeast_lab",
+   "label": "西区东南独立长楼 W12（名称待核对）",
+   "status": "manual_reference_trace",
+   "parts": [
+    {
+     "footprint": [
+      [
+       619,
+       484
+      ],
+      [
+       634,
+       461
+      ],
+      [
+       690,
+       478
+      ],
+      [
+       676,
+       501
+      ]
+     ],
+     "floors": 5,
+     "wall_color": "#c0bea3",
+     "roof_color": "#bfc8b8",
+     "window_pitch": 24,
+     "roof_feature": "vents"
+    },
+    {
+     "footprint": [
+      [
+       695,
+       481
+      ],
+      [
+       713,
+       453
+      ],
+      [
+       735,
+       458
+      ],
+      [
+       717,
+       490
+      ]
+     ],
+     "floors": 3,
+     "wall_color": "#c9c6ad",
+     "roof_color": "#c6cebc",
+     "windows": 3
+    }
+   ],
+   "previous_inferred_label": "力四楼",
+   "asset_kind": "unique",
+   "source_reference": "res://assets/reconstruction/references/full_west/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "west_south_red01",
+   "label": "西区南侧红砖楼 W13（名称待核对）",
+   "status": "manual_reference_trace",
+   "parts": [
+    {
+     "footprint": [
+      [
+       440,
+       606
+      ],
+      [
+       455,
+       585
+      ],
+      [
+       516,
+       601
+      ],
+      [
+       502,
+       625
+      ]
+     ],
+     "floors": 6,
+     "wall_color": "#b0573f",
+     "roof_color": "#c2cbbc",
+     "window_pitch": 24,
+     "roof_type": "gable",
+     "facade_style": "balcony"
+    }
+   ],
+   "previous_inferred_label": "国家同步辐射实验室新建光源预研科研用房（5号楼）",
+   "asset_kind": "unique",
+   "source_reference": "res://assets/reconstruction/references/full_west/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "west_south_red02",
+   "label": "西区西南红砖折线楼 W14（名称待核对）",
+   "status": "manual_reference_trace",
+   "parts": [
+    {
+     "footprint": [
+      [
+       297,
+       572
+      ],
+      [
+       309,
+       554
+      ],
+      [
+       351,
+       566
+      ],
+      [
+       340,
+       587
+      ]
+     ],
+     "floors": 4,
+     "wall_color": "#b0573f",
+     "roof_color": "#bdc7b7",
+     "window_pitch": 24,
+     "roof_type": "gable",
+     "facade_style": "balcony"
+    },
+    {
+     "footprint": [
+      [
+       303,
+       558
+      ],
+      [
+       312,
+       545
+      ],
+      [
+       338,
+       553
+      ],
+      [
+       329,
+       569
+      ]
+     ],
+     "floors": 5,
+     "wall_color": "#b0573f",
+     "roof_color": "#bdc7b7",
+     "windows": 4,
+     "roof_type": "gable",
+     "facade_style": "balcony"
+    }
+   ],
+   "previous_inferred_label": "加速器实验楼（用户楼/3号楼）",
+   "asset_kind": "unique",
+   "source_reference": "res://assets/reconstruction/references/full_west/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "west_dorm_type_a",
+   "label": "西区东南板式宿舍 W-D01（名称待核对）",
+   "status": "manual_reference_trace",
+   "parts": [
+    {
+     "footprint": [
+      [
+       758,
+       476
+      ],
+      [
+       772,
+       453
+      ],
+      [
+       833,
+       471
+      ],
+      [
+       820,
+       493
+      ]
+     ],
+     "floors": 6,
+     "wall_color": "#b0573f",
+     "roof_color": "#bcc7bb",
+     "facade_style": "balcony",
+     "window_pitch": 24,
+     "roof_type": "gable"
+    },
+    {
+     "footprint": [
+      [
+       783,
+       484
+      ],
+      [
+       788,
+       477
+      ],
+      [
+       800,
+       481
+      ],
+      [
+       796,
+       489
+      ]
+     ],
+     "floors": 6,
+     "wall_color": "#b0573f",
+     "roof_color": "#bcc7bb",
+     "windows": 1,
+     "roof_type": "gable",
+     "facade_style": "balcony"
+    }
+   ],
+   "previous_inferred_label": "3号楼",
+   "asset_kind": "dormitory",
+   "source_reference": "res://assets/reconstruction/references/full_west/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "west_dorm_a02",
+   "label": "西区东南板式宿舍 W-D02（同型）",
+   "clone_of": "west_dorm_type_a",
+   "offset": [
+    -19,
+    29
+   ],
+   "status": "manual_reference_trace",
+   "previous_inferred_label": "4号楼",
+   "asset_kind": "dormitory",
+   "reuse_kind": "dormitory",
+   "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+   "source_reference": "res://assets/reconstruction/references/full_west/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "west_dorm_a03",
+   "label": "西区东南住宅楼 W-D03（楼名待核验）",
+   "clone_of": "west_dorm_type_a",
+   "offset": [
+    -37,
+    58
+   ],
+   "status": "manual_reference_trace",
+   "previous_inferred_label": "西苑餐厅",
+   "asset_kind": "dormitory",
+   "reuse_kind": "dormitory",
+   "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+   "source_reference": "res://assets/reconstruction/references/full_west/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "west_dorm_type_b",
+   "label": "西区南侧阶梯宿舍 W-D04（名称待核对）",
+   "status": "manual_reference_trace",
+   "parts": [
+    {
+     "footprint": [
+      [
+       653,
+       570
+      ],
+      [
+       666,
+       552
+      ],
+      [
+       719,
+       568
+      ],
+      [
+       706,
+       590
+      ]
+     ],
+     "floors": 6,
+     "wall_color": "#b0573f",
+     "roof_color": "#bdc7ba",
+     "facade_style": "balcony",
+     "window_pitch": 24,
+     "roof_type": "gable"
+    },
+    {
+     "footprint": [
+      [
+       699,
+       583
+      ],
+      [
+       710,
+       567
+      ],
+      [
+       746,
+       577
+      ],
+      [
+       734,
+       597
+      ]
+     ],
+     "floors": 6,
+     "wall_color": "#b0573f",
+     "roof_color": "#bdc7ba",
+     "facade_style": "balcony",
+     "window_pitch": 24,
+     "roof_type": "gable"
+    }
+   ],
+   "previous_inferred_label": "学生公寓十号楼",
+   "asset_kind": "dormitory",
+   "source_reference": "res://assets/reconstruction/references/full_west/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "west_dorm_b02",
+   "label": "西区南侧阶梯宿舍 W-D05（同型）",
+   "clone_of": "west_dorm_type_b",
+   "offset": [
+    -24,
+    25
+   ],
+   "status": "manual_reference_trace",
+   "previous_inferred_label": "学生公寓九号楼",
+   "asset_kind": "dormitory",
+   "reuse_kind": "dormitory",
+   "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+   "source_reference": "res://assets/reconstruction/references/full_west/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "west_dorm_b03",
+   "label": "西区南侧阶梯宿舍 W-D06（同型）",
+   "clone_of": "west_dorm_type_b",
+   "offset": [
+    -46,
+    50
+   ],
+   "asset_kind": "dormitory",
+   "reuse_kind": "dormitory",
+   "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+   "source_reference": "res://assets/reconstruction/references/full_west/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "west_dorm_b04",
+   "label": "西区南侧阶梯宿舍 W-D07（同型）",
+   "clone_of": "west_dorm_type_b",
+   "offset": [
+    -69,
+    76
+   ],
+   "asset_kind": "dormitory",
+   "reuse_kind": "dormitory",
+   "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+   "source_reference": "res://assets/reconstruction/references/full_west/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "west_octagonal_hall",
+   "label": "西区八角形小厅（外形核对稿）",
+   "status": "manual_reference_trace",
+   "parts": [
+    {
+     "footprint": [
+      [
+       238,
+       412
+      ],
+      [
+       244,
+       401
+      ],
+      [
+       258,
+       399
+      ],
+      [
+       272,
+       406
+      ],
+      [
+       275,
+       416
+      ],
+      [
+       267,
+       424
+      ],
+      [
+       253,
+       425
+      ],
+      [
+       241,
+       420
+      ]
+     ],
+     "floors": 2,
+     "roof_type": "dome",
+     "roof_rise": 15,
+     "wall_color": "#c9bd96",
+     "roof_color": "#c2bd99",
+     "windows": 1
+    }
+   ],
+   "asset_kind": "unique",
+   "source_reference": "res://assets/reconstruction/references/full_west/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "west_blue_hall",
+   "label": "西区蓝顶实验附楼（名称待核对）",
+   "status": "manual_reference_trace",
+   "parts": [
+    {
+     "footprint": [
+      [
+       339,
+       435
+      ],
+      [
+       355,
+       412
+      ],
+      [
+       383,
+       420
+      ],
+      [
+       368,
+       447
+      ]
+     ],
+     "floors": 2,
+     "roof_type": "gable",
+     "wall_color": "#bfbda3",
+     "roof_color": "#4c839c",
+     "windows": 3
+    }
+   ],
+   "asset_kind": "unique",
+   "source_reference": "res://assets/reconstruction/references/full_west/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "west_west_warehouse",
+   "label": "西区西门北侧库房",
+   "status": "manual_reference_trace",
+   "parts": [
+    {
+     "footprint": [
+      [
+       134,
+       356
+      ],
+      [
+       147,
+       336
+      ],
+      [
+       171,
+       341
+      ],
+      [
+       158,
+       362
+      ]
+     ],
+     "floors": 2,
+     "roof_type": "gable",
+     "wall_color": "#bac5b8",
+     "roof_color": "#9aaba1",
+     "windows": 3
+    }
+   ],
+   "asset_kind": "unique",
+   "source_reference": "res://assets/reconstruction/references/full_west/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "west_north_east_hall",
+   "label": "西区北侧独立小厅 W15",
+   "status": "manual_reference_trace",
+   "parts": [
+    {
+     "footprint": [
+      [
+       769,
+       283
+      ],
+      [
+       782,
+       263
+      ],
+      [
+       811,
+       271
+      ],
+      [
+       798,
+       294
+      ]
+     ],
+     "floors": 2,
+     "roof_type": "gable",
+     "wall_color": "#d0d5c3",
+     "roof_color": "#b6c7c1",
+     "windows": 4
+    }
+   ],
+   "asset_kind": "unique",
+   "source_reference": "res://assets/reconstruction/references/full_west/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "west_southwest_small",
+   "label": "西区西南独立平房 W16",
+   "status": "manual_reference_trace",
+   "parts": [
+    {
+     "footprint": [
+      [
+       220,
+       551
+      ],
+      [
+       230,
+       538
+      ],
+      [
+       276,
+       550
+      ],
+      [
+       267,
+       565
+      ]
+     ],
+     "floors": 1,
+     "roof_type": "gable",
+     "wall_color": "#d0c7aa",
+     "roof_color": "#b2c2b9",
+     "windows": 5
+    }
+   ],
+   "asset_kind": "unique",
+   "source_reference": "res://assets/reconstruction/references/full_west/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "west_lakeside_small",
+   "label": "西区湖畔南侧小楼 W17",
+   "status": "manual_reference_trace",
+   "parts": [
+    {
+     "footprint": [
+      [
+       335,
+       516
+      ],
+      [
+       345,
+       502
+      ],
+      [
+       367,
+       508
+      ],
+      [
+       357,
+       524
+      ]
+     ],
+     "floors": 2,
+     "roof_type": "gable",
+     "wall_color": "#c4c7ae",
+     "roof_color": "#aebfb4",
+     "windows": 3
+    }
+   ],
+   "asset_kind": "unique",
+   "source_reference": "res://assets/reconstruction/references/full_west/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "west_south_gate_office",
+   "label": "西区南门旁小楼 W18",
+   "status": "manual_reference_trace",
+   "parts": [
+    {
+     "footprint": [
+      [
+       389,
+       598
+      ],
+      [
+       401,
+       581
+      ],
+      [
+       429,
+       589
+      ],
+      [
+       418,
+       608
+      ]
+     ],
+     "floors": 3,
+     "wall_color": "#bcb797",
+     "roof_color": "#b5c2ae",
+     "windows": 4
+    }
+   ],
+   "asset_kind": "unique",
+   "source_reference": "res://assets/reconstruction/references/full_west/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "west_south_dining",
+   "label": "西区南部食堂组团补充（名称待核对）",
+   "status": "manual_reference_trace",
+   "parts": [
+    {
+     "footprint": [
+      [
+       712,
+       548
+      ],
+      [
+       728,
+       526
+      ],
+      [
+       760,
+       535
+      ],
+      [
+       744,
+       559
+      ]
+     ],
+     "floors": 3,
+     "wall_color": "#c4c7ae",
+     "roof_color": "#b9c5b4",
+     "windows": 5
+    },
+    {
+     "footprint": [
+      [
+       742,
+       559
+      ],
+      [
+       754,
+       540
+      ],
+      [
+       773,
+       545
+      ],
+      [
+       760,
+       568
+      ]
+     ],
+     "floors": 4,
+     "wall_color": "#c4c7ae",
+     "roof_color": "#b9c5b4",
+     "windows": 3
+    }
+   ],
+   "asset_kind": "unique",
+   "source_reference": "res://assets/reconstruction/references/full_west/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  }
+ ],
+ "review_notes": [
+  "已恢复参考轮廓；细部立面及全部楼名尚未完成现场核验。",
+  "灰色未绘制建筑与遮挡背立面不从POI猜测补造。"
+ ]
+}

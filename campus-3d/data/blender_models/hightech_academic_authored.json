@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "id": "hightech_academic",
+  "label": "高新教学与办公建筑 · 八栋独立模型",
+  "reference": "assets/reconstruction/references/full_hightech/official_zoom2.png",
+  "footprint_source": "data/reconstruction/individual_rebuild/hightech.json",
+  "projection": "Import the unchanged hightech_living inverse projection: origin [270,340], camera [90,-250,260], unit=UP.z.",
+  "accuracy": "Visible architecture interpreted from the official oblique map. Footprints retain every authored wing; heights and hidden facades are not surveyed dimensions.",
+  "review_date": "2026-11-12",
+  "buildings": [
+    {
+      "id":"p17994", "label":"人才公寓", "kind":"red_apartment_and_rear_block",
+      "features":["White full-height pilasters around orange-red window panels","Flat roof replaces unsupported legacy gable","Solar array and service penthouses on the tall front slab"],
+      "parts":[
+        {"source_part":0,"name":"TallFrontApartment","facade":"apartment_frame","pitch":2.3,"roof":"flat","solar":[[0.10,0.13,0.90,0.33]],"plant_rooms":[[0.20,0.50,0.36,0.78,2.2],[0.65,0.52,0.76,0.76,1.7]],"door_edges":[3]},
+        {"source_part":1,"name":"RearLowerBlock","facade":"red_band","pitch":2.3,"roof":"flat","plant_rooms":[[0.22,0.20,0.81,0.55,2.8]],"door_edges":[3]}
+      ]
+    },
+    {
+      "id":"p17995", "label":"教工食堂及北侧低楼", "kind":"three_wing_glazed_restaurant",
+      "features":["Three traced wings and open court","Continuous red/white vertical fins instead of classroom-window grid","Exposed white triangular roof frames on southern wing and connector"],
+      "parts":[
+        {"source_part":0,"name":"SouthRestaurant","facade":"red_fins","pitch":1.6,"roof":"truss","truss_count":7,"door_edges":[3]},
+        {"source_part":1,"name":"NortheastConnector","facade":"red_fins","pitch":1.65,"roof":"truss_path","truss_path":[[687,370],[725,328]],"truss_width":6.1,"truss_count":13},
+        {"source_part":2,"name":"NorthLongWing","facade":"red_fins","pitch":1.8,"roof":"flat","plant_rooms":[[0.17,0.34,0.55,0.62,1.8]],"roof_fins":true,"door_edges":[3]}
+      ]
+    },
+    {
+      "id":"p17993", "label":"行政与师生服务中心", "kind":"segmented_long_office",
+      "floor_source":"https://news.ustc.edu.cn/info/1056/79767.htm",
+      "features":["Three-storey facade bands per published project description","Two long solar roofs with different heights","Mostly solid red eastern end hall with sparse slots"],
+      "parts":[
+        {"source_part":0,"name":"WestOfficeWing","floors":3,"facade":"red_band","pitch":2.0,"roof":"flat","solar":[[0.08,0.17,0.44,0.48],[0.59,0.17,0.89,0.48]],"plant_rooms":[[0.44,0.57,0.55,0.80,1.4]],"door_edges":[3]},
+        {"source_part":1,"name":"EastOfficeWing","floors":3,"facade":"red_band","pitch":2.0,"roof":"flat","solar":[[0.10,0.17,0.89,0.48]],"door_edges":[3]},
+        {"source_part":2,"name":"RedEndHall","floors":3,"facade":"red_screen","pitch":2.8,"roof":"flat","plant_rooms":[[0.20,0.23,0.72,0.66,0.9]],"door_edges":[2]}
+      ]
+    },
+    {
+      "id":"p17992", "label":"一号学科楼 · 中庭与东侧方厅", "kind":"courtyard_with_detached_hall",
+      "features":["Four separately traced courtyard wings, never a filled block","Blue horizontal window bands and red spandrels","Detached eastern hall has red solid walls and rooftop air handlers"],
+      "parts":[
+        {"source_part":0,"name":"SouthTeachingWing","facade":"red_band","pitch":2.3,"roof":"flat","solar":[[0.16,0.18,0.76,0.45]],"plant_rooms":[[0.73,0.58,0.88,0.82,1.8]],"door_edges":[3]},
+        {"source_part":1,"name":"WestCourtyardWing","facade":"red_band","pitch":2.3,"roof":"flat","plant_rooms":[[0.25,0.32,0.56,0.64,1.6]]},
+        {"source_part":2,"name":"NorthTeachingWing","facade":"red_band","pitch":2.3,"roof":"flat","plant_rooms":[[0.17,0.40,0.35,0.72,1.9],[0.65,0.39,0.81,0.72,1.7]]},
+        {"source_part":3,"name":"EastCourtyardWing","facade":"red_band","pitch":2.3,"roof":"flat","plant_rooms":[[0.29,0.28,0.56,0.58,1.5]]},
+        {"source_part":4,"name":"DetachedRedHall","facade":"red_hall","pitch":3.1,"roof":"flat","hvac":[[0.22,0.23,0.41,0.42,1.5],[0.51,0.25,0.70,0.44,1.5],[0.38,0.56,0.61,0.74,1.5]],"door_edges":[3]}
+      ]
+    },
+    {
+      "id":"p17991", "label":"信智楼 · 白格窗翼与高红屏墙", "kind":"two_high_red_screens",
+      "features":["White structural window grid on the two lower teaching slabs","Tall eastern red screens with vertical relief and limited windows","Solar strips along two separate high roofs"],
+      "parts":[
+        {"source_part":0,"name":"SouthWhiteTeachingWing","facade":"white_grid","pitch":2.3,"roof":"flat","plant_rooms":[[0.23,0.38,0.37,0.65,1.5]],"door_edges":[3]},
+        {"source_part":1,"name":"SouthTallRedScreen","facade":"red_screen","edge_profiles":{"0":"white_grid"},"pitch":2.2,"roof":"flat","solar":[[0.08,0.14,0.90,0.32],[0.08,0.64,0.90,0.82]]},
+        {"source_part":2,"name":"NorthWhiteTeachingWing","facade":"white_grid","pitch":2.3,"roof":"flat","plant_rooms":[[0.24,0.36,0.40,0.68,1.5]],"door_edges":[3]},
+        {"source_part":3,"name":"NorthTallRedScreen","facade":"red_screen","edge_profiles":{"0":"white_grid"},"pitch":2.2,"roof":"flat","solar":[[0.08,0.14,0.90,0.32],[0.08,0.64,0.90,0.82]]}
+      ]
+    },
+    {
+      "id":"p17990", "label":"二号学科楼 · 错落院落与长翼", "kind":"staggered_teaching_cluster",
+      "features":["Five preserved masses at two elevations","Two shorter red/blue teaching blocks and three taller white/red vertical-finned wings","Long rooftop solar strips and glazed stair accents"],
+      "parts":[
+        {"source_part":0,"name":"SouthLowTeachingSlab","facade":"red_band","pitch":2.2,"roof":"flat","solar":[[0.10,0.18,0.85,0.43]],"door_edges":[3]},
+        {"source_part":1,"name":"MiddleLowTeachingSlab","facade":"red_band","pitch":2.2,"roof":"flat","solar":[[0.10,0.18,0.85,0.43]],"door_edges":[3]},
+        {"source_part":2,"name":"SouthTallReturn","facade":"white_red_fins","pitch":2.0,"roof":"flat","plant_rooms":[[0.25,0.35,0.68,0.65,1.6]]},
+        {"source_part":3,"name":"NorthLongTallWing","facade":"white_red_fins","pitch":2.0,"roof":"flat","plant_rooms":[[0.14,0.40,0.24,0.72,1.4],[0.71,0.40,0.80,0.72,1.4]],"door_edges":[3]},
+        {"source_part":4,"name":"EastLongTallWing","facade":"white_red_fins","pitch":2.0,"roof":"flat","plant_rooms":[[0.25,0.35,0.55,0.65,1.5]],"door_edges":[2]}
+      ]
+    },
+    {
+      "id":"p17997", "label":"三号学科楼 · 双院落楼群", "kind":"double_courtyard_teaching",
+      "features":["Five traced wings form two genuine open courtyards","Lower central connector with solar roof","Horizontal glazing plus occasional white structural corner piers"],
+      "parts":[
+        {"source_part":0,"name":"SouthTeachingWing","facade":"red_band","pitch":2.25,"roof":"flat","plant_rooms":[[0.12,0.38,0.25,0.72,1.7]],"door_edges":[3]},
+        {"source_part":1,"name":"WestCourtyardWing","facade":"red_band","pitch":2.25,"roof":"flat"},
+        {"source_part":2,"name":"NorthTeachingWing","facade":"red_band","pitch":2.25,"roof":"flat","plant_rooms":[[0.68,0.36,0.83,0.69,1.7]],"door_edges":[3]},
+        {"source_part":3,"name":"EastCourtyardWing","facade":"red_band","pitch":2.25,"roof":"flat"},
+        {"source_part":4,"name":"LowerCentralConnector","facade":"red_band","pitch":2.25,"roof":"flat","solar":[[0.14,0.20,0.84,0.58]]}
+      ]
+    },
+    {
+      "id":"p17998", "label":"师生活动中心 · 玻璃转角与内院", "kind":"wrapped_glass_courtyard",
+      "floor_source":"https://5b2.cscec.com/xwzx/gsyw/201810/3061130.html",
+      "features":["Four-storey courtyard building per construction description","Continuous blue glazed lower bands wrap around corners","Raised north roof block and a visible open central court"],
+      "parts":[
+        {"source_part":0,"name":"SouthGlazedWing","floors":4,"height_overview":12.27,"facade":"wrapped_glass","pitch":2.0,"roof":"flat","door_edges":[3]},
+        {"source_part":1,"name":"WestGlazedWing","floors":4,"height_overview":12.27,"facade":"wrapped_glass","pitch":2.0,"roof":"flat"},
+        {"source_part":2,"name":"NorthRoofBlock","floors":4,"height_overview":12.27,"facade":"wrapped_glass","pitch":2.0,"roof":"flat","plant_rooms":[[0.14,0.27,0.85,0.75,2.2]]},
+        {"source_part":3,"name":"EastGlazedWing","floors":4,"height_overview":12.27,"facade":"wrapped_glass","pitch":2.0,"roof":"flat","door_edges":[2]}
+      ]
+    }
+  ]
+}

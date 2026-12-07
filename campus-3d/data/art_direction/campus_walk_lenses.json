@@ -1,0 +1,8 @@
+{
+  "default": "street",
+  "lenses": [
+    {"id":"portrait","label":"人物近景","height_m":8.5},
+    {"id":"street","label":"街巷步行","height_m":13.5},
+    {"id":"district","label":"街区远景","use_scene_framing":true}
+  ]
+}

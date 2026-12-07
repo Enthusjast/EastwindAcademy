@@ -1,0 +1,6587 @@
+{
+  "schema_version": 2,
+  "map_revision": "ustc-official-20261024-v1",
+  "source": {
+    "url": "https://map.ustc.edu.cn/",
+    "checked_at": "2026-10-24",
+    "coordinates": "official projected scene coordinates, NOT longitude/latitude",
+    "origin": [
+      4200,
+      1000
+    ],
+    "scale": 0.28,
+    "bounds": [
+      4200,
+      1000,
+      23200,
+      10800
+    ],
+    "notice": "建筑中心参考官网公开点位；道路、轮廓与门口为游戏化示意，非实测导航。",
+    "scope": "连续场景：东、中、西、北校区；南校区和高新校区未在本次连续地图中展开。"
+  },
+  "world": [
+    167,
+    86
+  ],
+  "spawn": [
+    4060.0,
+    1610.0
+  ],
+  "districts": [
+    {
+      "name": "西校区",
+      "points": [
+        [
+          840.0,
+          224.0
+        ],
+        [
+          2520.0,
+          700.0
+        ],
+        [
+          1932.0,
+          1568.0
+        ],
+        [
+          140.0,
+          1092.0
+        ]
+      ],
+      "kind": "campus",
+      "district": "west",
+      "evidence": "schematic_trace_of_official_map"
+    },
+    {
+      "name": "中校区",
+      "points": [
+        [
+          2716.0,
+          868.0
+        ],
+        [
+          3388.0,
+          840.0
+        ],
+        [
+          3696.0,
+          1120.0
+        ],
+        [
+          3276.0,
+          1498.0
+        ],
+        [
+          2352.0,
+          1246.0
+        ]
+      ],
+      "kind": "campus",
+      "district": "middle",
+      "evidence": "schematic_trace_of_official_map"
+    },
+    {
+      "name": "东校区",
+      "points": [
+        [
+          4676.0,
+          1106.0
+        ],
+        [
+          5292.0,
+          1288.0
+        ],
+        [
+          4284.0,
+          2688.0
+        ],
+        [
+          2884.0,
+          2310.0
+        ],
+        [
+          3696.0,
+          1498.0
+        ]
+      ],
+      "kind": "campus",
+      "district": "east",
+      "evidence": "schematic_trace_of_official_map"
+    },
+    {
+      "name": "北校区",
+      "points": [
+        [
+          4312.0,
+          518.0
+        ],
+        [
+          4872.0,
+          588.0
+        ],
+        [
+          4928.0,
+          896.0
+        ],
+        [
+          4200.0,
+          1008.0
+        ],
+        [
+          3920.0,
+          896.0
+        ]
+      ],
+      "kind": "campus",
+      "district": "north",
+      "evidence": "schematic_trace_of_official_map"
+    }
+  ],
+  "roads": [
+    {
+      "name": "黄山路",
+      "points": [
+        [
+          840.0,
+          182.0
+        ],
+        [
+          2604.0,
+          672.0
+        ],
+        [
+          3864.0,
+          1024.8
+        ],
+        [
+          5096.0,
+          1064.0
+        ]
+      ],
+      "width": 65,
+      "style": "city",
+      "evidence": "schematic_trace_of_official_map"
+    },
+    {
+      "name": "肥西路",
+      "points": [
+        [
+          2604.0,
+          672.0
+        ],
+        [
+          2352.0,
+          1008.0
+        ],
+        [
+          1974.0,
+          1498.0
+        ]
+      ],
+      "width": 65,
+      "style": "city",
+      "evidence": "schematic_trace_of_official_map"
+    },
+    {
+      "name": "金寨路",
+      "points": [
+        [
+          5096.0,
+          1064.0
+        ],
+        [
+          3640.0,
+          1456.0
+        ],
+        [
+          2772.0,
+          2520.0
+        ]
+      ],
+      "width": 75,
+      "style": "city",
+      "evidence": "schematic_trace_of_official_map"
+    },
+    {
+      "name": "太湖路",
+      "points": [
+        [
+          140.0,
+          1176.0
+        ],
+        [
+          1974.0,
+          1666.0
+        ],
+        [
+          2828.0,
+          1920.8
+        ],
+        [
+          4368.0,
+          2744.0
+        ]
+      ],
+      "width": 62,
+      "style": "city",
+      "evidence": "schematic_trace_of_official_map"
+    },
+    {
+      "name": "西区主轴",
+      "points": [
+        [
+          1680.0,
+          420.0
+        ],
+        [
+          1652.0,
+          560.0
+        ],
+        [
+          1540.0,
+          714.0
+        ],
+        [
+          1400.0,
+          924.0
+        ],
+        [
+          1176.0,
+          1260.0
+        ]
+      ],
+      "width": 32,
+      "style": "path",
+      "evidence": "schematic_trace_of_official_map"
+    },
+    {
+      "name": "西区北部步道",
+      "points": [
+        [
+          560.0,
+          280.0
+        ],
+        [
+          1036.0,
+          406.0
+        ],
+        [
+          1652.0,
+          560.0
+        ],
+        [
+          2296.0,
+          686.0
+        ]
+      ],
+      "width": 24,
+      "style": "path",
+      "evidence": "schematic_trace_of_official_map"
+    },
+    {
+      "name": "西区教学路",
+      "points": [
+        [
+          392.0,
+          672.0
+        ],
+        [
+          1036.0,
+          812.0
+        ],
+        [
+          1708.0,
+          980.0
+        ],
+        [
+          2184.0,
+          1050.0
+        ]
+      ],
+      "width": 30,
+      "style": "path",
+      "evidence": "schematic_trace_of_official_map"
+    },
+    {
+      "name": "西区南部步道",
+      "points": [
+        [
+          252.0,
+          980.0
+        ],
+        [
+          980.0,
+          1162.0
+        ],
+        [
+          1624.0,
+          1344.0
+        ],
+        [
+          1974.0,
+          1498.0
+        ]
+      ],
+      "width": 28,
+      "style": "path",
+      "evidence": "schematic_trace_of_official_map"
+    },
+    {
+      "name": "西区西侧步道",
+      "points": [
+        [
+          560.0,
+          280.0
+        ],
+        [
+          392.0,
+          672.0
+        ],
+        [
+          252.0,
+          980.0
+        ]
+      ],
+      "width": 24,
+      "style": "path",
+      "evidence": "schematic_trace_of_official_map"
+    },
+    {
+      "name": "西区东侧步道",
+      "points": [
+        [
+          2296.0,
+          686.0
+        ],
+        [
+          2184.0,
+          1050.0
+        ],
+        [
+          1974.0,
+          1498.0
+        ]
+      ],
+      "width": 28,
+      "style": "path",
+      "evidence": "schematic_trace_of_official_map"
+    },
+    {
+      "name": "中区通行轴",
+      "points": [
+        [
+          2352.0,
+          1008.0
+        ],
+        [
+          2744.0,
+          1120.0
+        ],
+        [
+          3192.0,
+          1232.0
+        ],
+        [
+          3437.84,
+          1355.2
+        ]
+      ],
+      "width": 34,
+      "style": "path",
+      "evidence": "schematic_trace_of_official_map"
+    },
+    {
+      "name": "中区北门步道",
+      "points": [
+        [
+          3334.24,
+          835.8
+        ],
+        [
+          3192.0,
+          1064.0
+        ],
+        [
+          3192.0,
+          1232.0
+        ]
+      ],
+      "width": 26,
+      "style": "path",
+      "evidence": "schematic_trace_of_official_map"
+    },
+    {
+      "name": "中区场馆步道",
+      "points": [
+        [
+          2744.0,
+          1120.0
+        ],
+        [
+          2632.0,
+          1302.0
+        ],
+        [
+          2940.0,
+          1400.0
+        ],
+        [
+          3192.0,
+          1232.0
+        ]
+      ],
+      "width": 26,
+      "style": "path",
+      "evidence": "schematic_trace_of_official_map"
+    },
+    {
+      "name": "东区主轴",
+      "points": [
+        [
+          4352.32,
+          1232.28
+        ],
+        [
+          4172.0,
+          1568.0
+        ],
+        [
+          4032.0,
+          1820.0
+        ],
+        [
+          3864.0,
+          2100.0
+        ],
+        [
+          3865.68,
+          2555.56
+        ]
+      ],
+      "width": 36,
+      "style": "path",
+      "evidence": "schematic_trace_of_official_map"
+    },
+    {
+      "name": "东区北部步道",
+      "points": [
+        [
+          3703.28,
+          1490.72
+        ],
+        [
+          3948.0,
+          1568.0
+        ],
+        [
+          4172.0,
+          1568.0
+        ],
+        [
+          4648.0,
+          1708.0
+        ],
+        [
+          4956.0,
+          1764.0
+        ]
+      ],
+      "width": 32,
+      "style": "path",
+      "evidence": "schematic_trace_of_official_map"
+    },
+    {
+      "name": "东区教学步道",
+      "points": [
+        [
+          4680.76,
+          1177.68
+        ],
+        [
+          4620.0,
+          1428.0
+        ],
+        [
+          4480.0,
+          1624.0
+        ],
+        [
+          4368.0,
+          1820.0
+        ]
+      ],
+      "width": 28,
+      "style": "path",
+      "evidence": "schematic_trace_of_official_map"
+    },
+    {
+      "name": "东区中部步道",
+      "points": [
+        [
+          3192.0,
+          1848.0
+        ],
+        [
+          3724.0,
+          1974.0
+        ],
+        [
+          4032.0,
+          2044.0
+        ],
+        [
+          4536.0,
+          2184.0
+        ]
+      ],
+      "width": 32,
+      "style": "path",
+      "evidence": "schematic_trace_of_official_map"
+    },
+    {
+      "name": "东区南部步道",
+      "points": [
+        [
+          3042.2,
+          2293.2
+        ],
+        [
+          3584.0,
+          2408.0
+        ],
+        [
+          3865.68,
+          2555.56
+        ],
+        [
+          4228.0,
+          2646.0
+        ]
+      ],
+      "width": 28,
+      "style": "path",
+      "evidence": "schematic_trace_of_official_map"
+    },
+    {
+      "name": "东区西侧步道",
+      "points": [
+        [
+          3703.28,
+          1490.72
+        ],
+        [
+          3472.0,
+          1736.0
+        ],
+        [
+          3192.0,
+          1848.0
+        ],
+        [
+          3042.2,
+          2293.2
+        ]
+      ],
+      "width": 28,
+      "style": "path",
+      "evidence": "schematic_trace_of_official_map"
+    },
+    {
+      "name": "东区东侧步道",
+      "points": [
+        [
+          4956.0,
+          1764.0
+        ],
+        [
+          4536.0,
+          2184.0
+        ],
+        [
+          4228.0,
+          2646.0
+        ]
+      ],
+      "width": 26,
+      "style": "path",
+      "evidence": "schematic_trace_of_official_map"
+    },
+    {
+      "name": "东中地下通道",
+      "points": [
+        [
+          3437.84,
+          1355.2
+        ],
+        [
+          3608.64,
+          1435.28
+        ],
+        [
+          3703.28,
+          1490.72
+        ]
+      ],
+      "width": 26,
+      "style": "tunnel",
+      "evidence": "schematic_trace_of_official_map"
+    },
+    {
+      "name": "北区步道",
+      "points": [
+        [
+          4172.0,
+          812.0
+        ],
+        [
+          4508.0,
+          896.0
+        ],
+        [
+          4732.0,
+          840.0
+        ],
+        [
+          4872.0,
+          686.0
+        ]
+      ],
+      "width": 24,
+      "style": "path",
+      "evidence": "schematic_trace_of_official_map"
+    },
+    {
+      "name": "北区连接示意",
+      "points": [
+        [
+          4508.0,
+          896.0
+        ],
+        [
+          4648.0,
+          1041.6
+        ]
+      ],
+      "width": 24,
+      "style": "connector",
+      "evidence": "schematic_trace_of_official_map"
+    }
+  ],
+  "grounds": [
+    {
+      "name": "眼镜湖",
+      "points": [
+        [
+          4326.0,
+          1307.6
+        ],
+        [
+          4401.6,
+          1318.8
+        ],
+        [
+          4449.2,
+          1372.0
+        ],
+        [
+          4435.2,
+          1433.6
+        ],
+        [
+          4387.6,
+          1450.4
+        ],
+        [
+          4340.0,
+          1402.8
+        ],
+        [
+          4303.6,
+          1360.8
+        ]
+      ],
+      "kind": "water",
+      "district": "",
+      "evidence": "schematic_trace_of_official_map"
+    },
+    {
+      "name": "也西湖",
+      "points": [
+        [
+          1279.6,
+          562.8
+        ],
+        [
+          1372.0,
+          576.8
+        ],
+        [
+          1461.6,
+          635.6
+        ],
+        [
+          1528.8,
+          641.2
+        ],
+        [
+          1537.2,
+          705.6
+        ],
+        [
+          1472.8,
+          756.0
+        ],
+        [
+          1380.4,
+          730.8
+        ],
+        [
+          1344.0,
+          677.6
+        ],
+        [
+          1285.2,
+          658.0
+        ]
+      ],
+      "kind": "water",
+      "district": "",
+      "evidence": "schematic_trace_of_official_map"
+    },
+    {
+      "name": "运动场（东区）",
+      "points": [
+        [
+          3388.0,
+          1640.8
+        ],
+        [
+          3634.4,
+          1705.2
+        ],
+        [
+          3502.8,
+          1895.6
+        ],
+        [
+          3262.0,
+          1825.6
+        ]
+      ],
+      "kind": "sport",
+      "district": "",
+      "evidence": "schematic_trace_of_official_map"
+    },
+    {
+      "name": "运动场（西区）",
+      "points": [
+        [
+          616.0,
+          361.2
+        ],
+        [
+          840.0,
+          425.6
+        ],
+        [
+          719.6,
+          590.8
+        ],
+        [
+          501.2,
+          523.6
+        ]
+      ],
+      "kind": "sport",
+      "district": "",
+      "evidence": "schematic_trace_of_official_map"
+    },
+    {
+      "name": "郭沫若广场",
+      "points": [
+        [
+          4023.6,
+          1638.0
+        ],
+        [
+          4144.0,
+          1668.8
+        ],
+        [
+          4093.6,
+          1758.4
+        ],
+        [
+          3967.6,
+          1716.4
+        ]
+      ],
+      "kind": "plaza",
+      "district": "",
+      "evidence": "schematic_trace_of_official_map"
+    }
+  ],
+  "buildings": [
+    {
+      "id": "p10620",
+      "source_pid": "10620",
+      "label": "第一教学楼（D201）",
+      "source_label": "教学一楼（D201）",
+      "source_position": [
+        19197,
+        6220
+      ],
+      "position": [
+        4199.16,
+        1461.6
+      ],
+      "footprint": [
+        90,
+        36
+      ],
+      "kind": "course",
+      "course": "physics",
+      "district": "east",
+      "interactive": true,
+      "major": true,
+      "evidence": "official_poi",
+      "verified_on": "2026-10-24"
+    },
+    {
+      "id": "p10621",
+      "source_pid": "10621",
+      "label": "专家楼（东区）",
+      "source_label": "专家楼（东区）",
+      "source_position": [
+        20119,
+        5542
+      ],
+      "position": [
+        4457.32,
+        1271.76
+      ],
+      "footprint": [
+        90,
+        43
+      ],
+      "kind": "building",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10622",
+      "source_pid": "10622",
+      "label": "教学行政楼",
+      "source_label": "教学行政楼",
+      "source_position": [
+        21352,
+        5074
+      ],
+      "position": [
+        4802.56,
+        1140.72
+      ],
+      "footprint": [
+        100,
+        46
+      ],
+      "kind": "building",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10623",
+      "source_pid": "10623",
+      "label": "管理科学教学科研楼",
+      "source_label": "管理科学教学科研楼",
+      "source_position": [
+        22376,
+        5320
+      ],
+      "position": [
+        5089.28,
+        1209.6
+      ],
+      "footprint": [
+        100,
+        46
+      ],
+      "kind": "lab",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10624",
+      "source_pid": "10624",
+      "label": "第五教学楼",
+      "source_label": "第五教学楼",
+      "source_position": [
+        21682,
+        5597
+      ],
+      "position": [
+        4894.96,
+        1287.16
+      ],
+      "footprint": [
+        74,
+        35
+      ],
+      "kind": "course",
+      "course": "coding",
+      "district": "east",
+      "interactive": true,
+      "major": true,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10625",
+      "source_pid": "10625",
+      "label": "科研楼",
+      "source_label": "科研楼",
+      "source_position": [
+        22659,
+        5871
+      ],
+      "position": [
+        5168.52,
+        1363.88
+      ],
+      "footprint": [
+        67,
+        32
+      ],
+      "kind": "building",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10626",
+      "source_pid": "10626",
+      "label": "所系结合专家公寓2",
+      "source_label": "所系结合专家公寓2",
+      "source_position": [
+        20711,
+        5831
+      ],
+      "position": [
+        4623.08,
+        1352.68
+      ],
+      "footprint": [
+        82,
+        39
+      ],
+      "kind": "dorm",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10627",
+      "source_pid": "10627",
+      "label": "所系结合专家公寓1",
+      "source_label": "所系结合专家公寓1",
+      "source_position": [
+        20535,
+        6154
+      ],
+      "position": [
+        4573.8,
+        1443.12
+      ],
+      "footprint": [
+        82,
+        39
+      ],
+      "kind": "dorm",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10628",
+      "source_pid": "10628",
+      "label": "办公楼（老图书馆）",
+      "source_label": "办公楼（老图书馆）",
+      "source_position": [
+        18645,
+        7203
+      ],
+      "position": [
+        4044.6,
+        1736.84
+      ],
+      "footprint": [
+        31,
+        15
+      ],
+      "kind": "hall",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": true,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10630",
+      "source_pid": "10630",
+      "label": "第二教学楼（D205）",
+      "source_label": "第二教学楼（D205）",
+      "source_position": [
+        20040,
+        7065
+      ],
+      "position": [
+        4435.2,
+        1698.2
+      ],
+      "footprint": [
+        63,
+        30
+      ],
+      "kind": "course",
+      "course": "math",
+      "district": "east",
+      "interactive": true,
+      "major": true,
+      "evidence": "official_poi",
+      "verified_on": "2026-10-24"
+    },
+    {
+      "id": "p10631",
+      "source_pid": "10631",
+      "label": "少年班学院（D204）",
+      "source_label": "少年班（D204）",
+      "source_position": [
+        19641,
+        7171
+      ],
+      "position": [
+        4323.48,
+        1727.88
+      ],
+      "footprint": [
+        70,
+        33
+      ],
+      "kind": "dialogue",
+      "course": "",
+      "district": "east",
+      "interactive": true,
+      "major": true,
+      "evidence": "official_poi",
+      "verified_on": "2026-10-24"
+    },
+    {
+      "id": "p10632",
+      "source_pid": "10632",
+      "label": "水上报告厅",
+      "source_label": "水上报告厅",
+      "source_position": [
+        19809,
+        6905
+      ],
+      "position": [
+        4370.52,
+        1653.4
+      ],
+      "footprint": [
+        63,
+        30
+      ],
+      "kind": "building",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10633",
+      "source_pid": "10633",
+      "label": "东区学生食堂",
+      "source_label": "东区学生食堂",
+      "source_position": [
+        19726,
+        7750
+      ],
+      "position": [
+        4347.28,
+        1890.0
+      ],
+      "footprint": [
+        78,
+        37
+      ],
+      "kind": "canteen",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10636",
+      "source_pid": "10636",
+      "label": "师生活动中心（东区）",
+      "source_label": "师生活动中心（东区）",
+      "source_position": [
+        19596,
+        8071
+      ],
+      "position": [
+        4310.88,
+        1979.88
+      ],
+      "footprint": [
+        78,
+        37
+      ],
+      "kind": "building",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10637",
+      "source_pid": "10637",
+      "label": "服务楼",
+      "source_label": "服务楼",
+      "source_position": [
+        19422,
+        8379
+      ],
+      "position": [
+        4262.16,
+        2066.12
+      ],
+      "footprint": [
+        50,
+        24
+      ],
+      "kind": "building",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10638",
+      "source_pid": "10638",
+      "label": "档案馆",
+      "source_label": "档案馆",
+      "source_position": [
+        19259,
+        8533
+      ],
+      "position": [
+        4216.52,
+        2109.24
+      ],
+      "footprint": [
+        45,
+        21
+      ],
+      "kind": "hall",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10640",
+      "source_pid": "10640",
+      "label": "物质科学教研B楼",
+      "source_label": "物质科学教研B楼",
+      "source_position": [
+        18978,
+        8759
+      ],
+      "position": [
+        4137.84,
+        2172.52
+      ],
+      "footprint": [
+        36,
+        17
+      ],
+      "kind": "lab",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10642",
+      "source_pid": "10642",
+      "label": "计算小楼",
+      "source_label": "计算小楼",
+      "source_position": [
+        16724,
+        9432
+      ],
+      "position": [
+        3506.72,
+        2360.96
+      ],
+      "footprint": [
+        63,
+        30
+      ],
+      "kind": "building",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10643",
+      "source_pid": "10643",
+      "label": "单分子实验楼（结构中心）",
+      "source_label": "单分子实验楼（结构中心）",
+      "source_position": [
+        16700,
+        9151
+      ],
+      "position": [
+        3500.0,
+        2282.28
+      ],
+      "footprint": [
+        63,
+        30
+      ],
+      "kind": "lab",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10644",
+      "source_pid": "10644",
+      "label": "近代物理楼",
+      "source_label": "近代物理楼",
+      "source_position": [
+        16168,
+        9084
+      ],
+      "position": [
+        3351.04,
+        2263.52
+      ],
+      "footprint": [
+        61,
+        29
+      ],
+      "kind": "building",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10645",
+      "source_pid": "10645",
+      "label": "化学实验楼",
+      "source_label": "化学实验楼",
+      "source_position": [
+        16005,
+        9304
+      ],
+      "position": [
+        3305.4,
+        2325.12
+      ],
+      "footprint": [
+        61,
+        29
+      ],
+      "kind": "lab",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10646",
+      "source_pid": "10646",
+      "label": "材料楼",
+      "source_label": "材料楼",
+      "source_position": [
+        15677,
+        9026
+      ],
+      "position": [
+        3213.56,
+        2247.28
+      ],
+      "footprint": [
+        96,
+        46
+      ],
+      "kind": "building",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10648",
+      "source_pid": "10648",
+      "label": "环境与资源楼",
+      "source_label": "环境与资源楼",
+      "source_position": [
+        15569,
+        8389
+      ],
+      "position": [
+        3183.32,
+        2068.92
+      ],
+      "footprint": [
+        59,
+        28
+      ],
+      "kind": "building",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10649",
+      "source_pid": "10649",
+      "label": "东区礼堂",
+      "source_label": "东区礼堂",
+      "source_position": [
+        16471,
+        8757
+      ],
+      "position": [
+        3435.88,
+        2171.96
+      ],
+      "footprint": [
+        100,
+        46
+      ],
+      "kind": "hall",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10651",
+      "source_pid": "10651",
+      "label": "新数学楼（物理楼）",
+      "source_label": "新数学楼（物理楼）",
+      "source_position": [
+        17486,
+        9284
+      ],
+      "position": [
+        3720.08,
+        2319.52
+      ],
+      "footprint": [
+        40,
+        19
+      ],
+      "kind": "building",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10652",
+      "source_pid": "10652",
+      "label": "基础科学教学实验中心",
+      "source_label": "基础科学教学实验中心",
+      "source_position": [
+        17396,
+        9439
+      ],
+      "position": [
+        3694.88,
+        2362.92
+      ],
+      "footprint": [
+        40,
+        19
+      ],
+      "kind": "lab",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10662",
+      "source_pid": "10662",
+      "label": "图书馆楼（东区）",
+      "source_label": "图书馆楼（东区）",
+      "source_position": [
+        18581,
+        7328
+      ],
+      "position": [
+        4026.68,
+        1771.84
+      ],
+      "footprint": [
+        31,
+        15
+      ],
+      "kind": "notes",
+      "course": "",
+      "district": "east",
+      "interactive": true,
+      "major": true,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10664",
+      "source_pid": "10664",
+      "label": "国际学院",
+      "source_label": "国际学院",
+      "source_position": [
+        17147,
+        8008
+      ],
+      "position": [
+        3625.16,
+        1962.24
+      ],
+      "footprint": [
+        61,
+        29
+      ],
+      "kind": "building",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10665",
+      "source_pid": "10665",
+      "label": "学生公寓230",
+      "source_label": "学生公寓230",
+      "source_position": [
+        17527,
+        8541
+      ],
+      "position": [
+        3731.56,
+        2111.48
+      ],
+      "footprint": [
+        53,
+        25
+      ],
+      "kind": "dorm",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10666",
+      "source_pid": "10666",
+      "label": "学生公寓229",
+      "source_label": "学生公寓229",
+      "source_position": [
+        17650,
+        8341
+      ],
+      "position": [
+        3766.0,
+        2055.48
+      ],
+      "footprint": [
+        53,
+        25
+      ],
+      "kind": "dorm",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10667",
+      "source_pid": "10667",
+      "label": "物质科学教研A楼",
+      "source_label": "物质科学教研A楼",
+      "source_position": [
+        18279,
+        8782
+      ],
+      "position": [
+        3942.12,
+        2178.96
+      ],
+      "footprint": [
+        24,
+        14
+      ],
+      "kind": "lab",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10668",
+      "source_pid": "10668",
+      "label": "学生公寓215",
+      "source_label": "学生公寓215",
+      "source_position": [
+        19103,
+        8661
+      ],
+      "position": [
+        4172.84,
+        2145.08
+      ],
+      "footprint": [
+        36,
+        17
+      ],
+      "kind": "dorm",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10669",
+      "source_pid": "10669",
+      "label": "学生公寓222",
+      "source_label": "学生公寓222",
+      "source_position": [
+        18309,
+        8678
+      ],
+      "position": [
+        3950.52,
+        2149.84
+      ],
+      "footprint": [
+        24,
+        14
+      ],
+      "kind": "dorm",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10670",
+      "source_pid": "10670",
+      "label": "学生公寓221",
+      "source_label": "学生公寓221",
+      "source_position": [
+        18424,
+        8488
+      ],
+      "position": [
+        3982.72,
+        2096.64
+      ],
+      "footprint": [
+        50,
+        24
+      ],
+      "kind": "dorm",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10671",
+      "source_pid": "10671",
+      "label": "学生公寓367",
+      "source_label": "学生公寓367",
+      "source_position": [
+        14561,
+        8382
+      ],
+      "position": [
+        2901.08,
+        2066.96
+      ],
+      "footprint": [
+        50,
+        24
+      ],
+      "kind": "dorm",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10672",
+      "source_pid": "10672",
+      "label": "学生公寓366",
+      "source_label": "学生公寓366",
+      "source_position": [
+        14652,
+        8176
+      ],
+      "position": [
+        2926.56,
+        2009.28
+      ],
+      "footprint": [
+        50,
+        24
+      ],
+      "kind": "dorm",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10675",
+      "source_pid": "10675",
+      "label": "学生公寓47",
+      "source_label": "学生公寓47",
+      "source_position": [
+        20504,
+        7794
+      ],
+      "position": [
+        4565.12,
+        1902.32
+      ],
+      "footprint": [
+        42,
+        20
+      ],
+      "kind": "dorm",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10678",
+      "source_pid": "10678",
+      "label": "7号楼",
+      "source_label": "7号楼",
+      "source_position": [
+        21411,
+        5788
+      ],
+      "position": [
+        4819.08,
+        1340.64
+      ],
+      "footprint": [
+        39,
+        19
+      ],
+      "kind": "dorm",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10679",
+      "source_pid": "10679",
+      "label": "15号楼",
+      "source_label": "15号楼",
+      "source_position": [
+        21906,
+        5893
+      ],
+      "position": [
+        4957.68,
+        1370.04
+      ],
+      "footprint": [
+        83,
+        39
+      ],
+      "kind": "dorm",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10680",
+      "source_pid": "10680",
+      "label": "8号楼",
+      "source_label": "8号楼",
+      "source_position": [
+        21353,
+        5952
+      ],
+      "position": [
+        4802.84,
+        1386.56
+      ],
+      "footprint": [
+        39,
+        19
+      ],
+      "kind": "dorm",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10682",
+      "source_pid": "10682",
+      "label": "17号楼",
+      "source_label": "17号楼",
+      "source_position": [
+        21625,
+        6164
+      ],
+      "position": [
+        4879.0,
+        1445.92
+      ],
+      "footprint": [
+        74,
+        35
+      ],
+      "kind": "dorm",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10683",
+      "source_pid": "10683",
+      "label": "12号楼",
+      "source_label": "12号楼",
+      "source_position": [
+        21070,
+        6381
+      ],
+      "position": [
+        4723.6,
+        1506.68
+      ],
+      "footprint": [
+        38,
+        18
+      ],
+      "kind": "dorm",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10684",
+      "source_pid": "10684",
+      "label": "19号楼",
+      "source_label": "19号楼",
+      "source_position": [
+        21584,
+        6492
+      ],
+      "position": [
+        4867.52,
+        1537.76
+      ],
+      "footprint": [
+        42,
+        20
+      ],
+      "kind": "dorm",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10685",
+      "source_pid": "10685",
+      "label": "13号楼",
+      "source_label": "13号楼",
+      "source_position": [
+        20984,
+        6527
+      ],
+      "position": [
+        4699.52,
+        1547.56
+      ],
+      "footprint": [
+        38,
+        18
+      ],
+      "kind": "dorm",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10686",
+      "source_pid": "10686",
+      "label": "20号楼",
+      "source_label": "20号楼",
+      "source_position": [
+        21443,
+        6616
+      ],
+      "position": [
+        4828.04,
+        1572.48
+      ],
+      "footprint": [
+        39,
+        18
+      ],
+      "kind": "dorm",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10687",
+      "source_pid": "10687",
+      "label": "14号楼",
+      "source_label": "14号楼",
+      "source_position": [
+        20897,
+        6678
+      ],
+      "position": [
+        4675.16,
+        1589.84
+      ],
+      "footprint": [
+        39,
+        19
+      ],
+      "kind": "dorm",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10688",
+      "source_pid": "10688",
+      "label": "21号楼",
+      "source_label": "21号楼",
+      "source_position": [
+        21395,
+        6783
+      ],
+      "position": [
+        4814.6,
+        1619.24
+      ],
+      "footprint": [
+        39,
+        18
+      ],
+      "kind": "dorm",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10690",
+      "source_pid": "10690",
+      "label": "42号楼",
+      "source_label": "42号楼",
+      "source_position": [
+        20873,
+        7081
+      ],
+      "position": [
+        4668.44,
+        1702.68
+      ],
+      "footprint": [
+        36,
+        17
+      ],
+      "kind": "dorm",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10691",
+      "source_pid": "10691",
+      "label": "44号楼",
+      "source_label": "44号楼",
+      "source_position": [
+        20805,
+        7255
+      ],
+      "position": [
+        4649.4,
+        1751.4
+      ],
+      "footprint": [
+        42,
+        20
+      ],
+      "kind": "dorm",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10692",
+      "source_pid": "10692",
+      "label": "45号楼",
+      "source_label": "45号楼",
+      "source_position": [
+        20699,
+        7433
+      ],
+      "position": [
+        4619.72,
+        1801.24
+      ],
+      "footprint": [
+        46,
+        22
+      ],
+      "kind": "dorm",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10693",
+      "source_pid": "10693",
+      "label": "48号楼",
+      "source_label": "48号楼",
+      "source_position": [
+        21274,
+        7285
+      ],
+      "position": [
+        4780.72,
+        1759.8
+      ],
+      "footprint": [
+        34,
+        16
+      ],
+      "kind": "dorm",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10694",
+      "source_pid": "10694",
+      "label": "49号楼",
+      "source_label": "49号楼",
+      "source_position": [
+        21282,
+        7436
+      ],
+      "position": [
+        4782.96,
+        1802.08
+      ],
+      "footprint": [
+        34,
+        16
+      ],
+      "kind": "dorm",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10695",
+      "source_pid": "10695",
+      "label": "50号楼",
+      "source_label": "50号楼",
+      "source_position": [
+        21697,
+        7529
+      ],
+      "position": [
+        4899.16,
+        1828.12
+      ],
+      "footprint": [
+        32,
+        15
+      ],
+      "kind": "dorm",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10696",
+      "source_pid": "10696",
+      "label": "53号楼",
+      "source_label": "53号楼",
+      "source_position": [
+        21309,
+        7603
+      ],
+      "position": [
+        4790.52,
+        1848.84
+      ],
+      "footprint": [
+        38,
+        18
+      ],
+      "kind": "dorm",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10697",
+      "source_pid": "10697",
+      "label": "51号楼",
+      "source_label": "51号楼",
+      "source_position": [
+        21701,
+        7714
+      ],
+      "position": [
+        4900.28,
+        1879.92
+      ],
+      "footprint": [
+        34,
+        16
+      ],
+      "kind": "dorm",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10698",
+      "source_pid": "10698",
+      "label": "52号楼",
+      "source_label": "52号楼",
+      "source_position": [
+        21620,
+        7844
+      ],
+      "position": [
+        4877.6,
+        1916.32
+      ],
+      "footprint": [
+        34,
+        16
+      ],
+      "kind": "dorm",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10699",
+      "source_pid": "10699",
+      "label": "57号楼",
+      "source_label": "57号楼",
+      "source_position": [
+        21461,
+        7918
+      ],
+      "position": [
+        4833.08,
+        1937.04
+      ],
+      "footprint": [
+        39,
+        19
+      ],
+      "kind": "dorm",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10700",
+      "source_pid": "10700",
+      "label": "63号楼",
+      "source_label": "63号楼",
+      "source_position": [
+        21478,
+        8111
+      ],
+      "position": [
+        4837.84,
+        1991.08
+      ],
+      "footprint": [
+        40,
+        19
+      ],
+      "kind": "dorm",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10701",
+      "source_pid": "10701",
+      "label": "58号楼",
+      "source_label": "58号楼",
+      "source_position": [
+        21305,
+        8060
+      ],
+      "position": [
+        4789.4,
+        1976.8
+      ],
+      "footprint": [
+        39,
+        19
+      ],
+      "kind": "dorm",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10702",
+      "source_pid": "10702",
+      "label": "64号楼",
+      "source_label": "64号楼",
+      "source_position": [
+        21282,
+        8234
+      ],
+      "position": [
+        4782.96,
+        2025.52
+      ],
+      "footprint": [
+        39,
+        19
+      ],
+      "kind": "dorm",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10703",
+      "source_pid": "10703",
+      "label": "65号楼",
+      "source_label": "65号楼",
+      "source_position": [
+        21206,
+        8392
+      ],
+      "position": [
+        4761.68,
+        2069.76
+      ],
+      "footprint": [
+        39,
+        19
+      ],
+      "kind": "dorm",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10704",
+      "source_pid": "10704",
+      "label": "59号楼",
+      "source_label": "59号楼",
+      "source_position": [
+        20905,
+        8015
+      ],
+      "position": [
+        4677.4,
+        1964.2
+      ],
+      "footprint": [
+        37,
+        18
+      ],
+      "kind": "dorm",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10705",
+      "source_pid": "10705",
+      "label": "60号楼",
+      "source_label": "60号楼",
+      "source_position": [
+        20830,
+        8163
+      ],
+      "position": [
+        4656.4,
+        2005.64
+      ],
+      "footprint": [
+        37,
+        18
+      ],
+      "kind": "dorm",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10706",
+      "source_pid": "10706",
+      "label": "68号楼",
+      "source_label": "68号楼",
+      "source_position": [
+        20120,
+        8034
+      ],
+      "position": [
+        4457.6,
+        1969.52
+      ],
+      "footprint": [
+        36,
+        17
+      ],
+      "kind": "dorm",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10707",
+      "source_pid": "10707",
+      "label": "69号楼",
+      "source_label": "69号楼",
+      "source_position": [
+        20117,
+        8196
+      ],
+      "position": [
+        4456.76,
+        2014.88
+      ],
+      "footprint": [
+        36,
+        17
+      ],
+      "kind": "dorm",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10708",
+      "source_pid": "10708",
+      "label": "67号楼",
+      "source_label": "67号楼",
+      "source_position": [
+        20361,
+        7914
+      ],
+      "position": [
+        4525.08,
+        1935.92
+      ],
+      "footprint": [
+        42,
+        20
+      ],
+      "kind": "dorm",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10709",
+      "source_pid": "10709",
+      "label": "61号楼",
+      "source_label": "61号楼",
+      "source_position": [
+        20638,
+        8300
+      ],
+      "position": [
+        4602.64,
+        2044.0
+      ],
+      "footprint": [
+        52,
+        25
+      ],
+      "kind": "dorm",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10710",
+      "source_pid": "10710",
+      "label": "24号楼",
+      "source_label": "24号楼",
+      "source_position": [
+        22599,
+        6165
+      ],
+      "position": [
+        5151.72,
+        1446.2
+      ],
+      "footprint": [
+        23,
+        14
+      ],
+      "kind": "dorm",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10711",
+      "source_pid": "10711",
+      "label": "23号楼",
+      "source_label": "23号楼",
+      "source_position": [
+        22310,
+        6140
+      ],
+      "position": [
+        5070.8,
+        1439.2
+      ],
+      "footprint": [
+        36,
+        17
+      ],
+      "kind": "dorm",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10712",
+      "source_pid": "10712",
+      "label": "27号楼",
+      "source_label": "27号楼",
+      "source_position": [
+        22241,
+        6285
+      ],
+      "position": [
+        5051.48,
+        1479.8
+      ],
+      "footprint": [
+        35,
+        17
+      ],
+      "kind": "dorm",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10713",
+      "source_pid": "10713",
+      "label": "25号楼",
+      "source_label": "25号楼",
+      "source_position": [
+        22592,
+        6314
+      ],
+      "position": [
+        5149.76,
+        1487.92
+      ],
+      "footprint": [
+        33,
+        16
+      ],
+      "kind": "dorm",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10714",
+      "source_pid": "10714",
+      "label": "26号楼",
+      "source_label": "26号楼",
+      "source_position": [
+        22395,
+        6463
+      ],
+      "position": [
+        5094.6,
+        1529.64
+      ],
+      "footprint": [
+        39,
+        19
+      ],
+      "kind": "dorm",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10715",
+      "source_pid": "10715",
+      "label": "28号楼",
+      "source_label": "28号楼",
+      "source_position": [
+        22158,
+        6417
+      ],
+      "position": [
+        5028.24,
+        1516.76
+      ],
+      "footprint": [
+        35,
+        17
+      ],
+      "kind": "dorm",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10716",
+      "source_pid": "10716",
+      "label": "33号楼",
+      "source_label": "33号楼",
+      "source_position": [
+        22304,
+        6612
+      ],
+      "position": [
+        5069.12,
+        1571.36
+      ],
+      "footprint": [
+        36,
+        17
+      ],
+      "kind": "dorm",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10717",
+      "source_pid": "10717",
+      "label": "29号楼",
+      "source_label": "29号楼",
+      "source_position": [
+        22064,
+        6587
+      ],
+      "position": [
+        5001.92,
+        1564.36
+      ],
+      "footprint": [
+        34,
+        16
+      ],
+      "kind": "dorm",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10718",
+      "source_pid": "10718",
+      "label": "30号楼",
+      "source_label": "30号楼",
+      "source_position": [
+        22032,
+        6734
+      ],
+      "position": [
+        4992.96,
+        1605.52
+      ],
+      "footprint": [
+        34,
+        16
+      ],
+      "kind": "dorm",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10719",
+      "source_pid": "10719",
+      "label": "34号楼",
+      "source_label": "34号楼",
+      "source_position": [
+        22372,
+        6760
+      ],
+      "position": [
+        5088.16,
+        1612.8
+      ],
+      "footprint": [
+        36,
+        17
+      ],
+      "kind": "dorm",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10722",
+      "source_pid": "10722",
+      "label": "78号楼",
+      "source_label": "78号楼",
+      "source_position": [
+        20803,
+        8485
+      ],
+      "position": [
+        4648.84,
+        2095.8
+      ],
+      "footprint": [
+        50,
+        24
+      ],
+      "kind": "dorm",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10725",
+      "source_pid": "10725",
+      "label": "79号楼",
+      "source_label": "79号楼",
+      "source_position": [
+        20683,
+        8675
+      ],
+      "position": [
+        4615.24,
+        2149.0
+      ],
+      "footprint": [
+        42,
+        20
+      ],
+      "kind": "dorm",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10727",
+      "source_pid": "10727",
+      "label": "77号楼",
+      "source_label": "77号楼",
+      "source_position": [
+        20195,
+        8737
+      ],
+      "position": [
+        4478.6,
+        2166.36
+      ],
+      "footprint": [
+        43,
+        21
+      ],
+      "kind": "dorm",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10728",
+      "source_pid": "10728",
+      "label": "80号楼",
+      "source_label": "80号楼",
+      "source_position": [
+        20591,
+        8839
+      ],
+      "position": [
+        4589.48,
+        2194.92
+      ],
+      "footprint": [
+        42,
+        20
+      ],
+      "kind": "dorm",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10746",
+      "source_pid": "10746",
+      "label": "图书馆楼（西区）",
+      "source_label": "图书馆楼（西区）",
+      "source_position": [
+        10230,
+        3276
+      ],
+      "position": [
+        1688.4,
+        637.28
+      ],
+      "footprint": [
+        90,
+        36
+      ],
+      "kind": "notes",
+      "course": "",
+      "district": "west",
+      "interactive": true,
+      "major": true,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10748",
+      "source_pid": "10748",
+      "label": "电三楼",
+      "source_label": "电三楼",
+      "source_position": [
+        8394,
+        4470
+      ],
+      "position": [
+        1174.32,
+        971.6
+      ],
+      "footprint": [
+        31,
+        15
+      ],
+      "kind": "building",
+      "course": "",
+      "district": "west",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10750",
+      "source_pid": "10750",
+      "label": "力四楼",
+      "source_label": "力四楼",
+      "source_position": [
+        9843,
+        4646
+      ],
+      "position": [
+        1580.04,
+        1020.88
+      ],
+      "footprint": [
+        57,
+        27
+      ],
+      "kind": "building",
+      "course": "",
+      "district": "west",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10755",
+      "source_pid": "10755",
+      "label": "教三楼",
+      "source_label": "教三楼",
+      "source_position": [
+        8084,
+        3752
+      ],
+      "position": [
+        1087.52,
+        770.56
+      ],
+      "footprint": [
+        90,
+        36
+      ],
+      "kind": "course",
+      "course": "coding",
+      "district": "west",
+      "interactive": true,
+      "major": true,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10756",
+      "source_pid": "10756",
+      "label": "理化科学实验中心楼",
+      "source_label": "理化科学实验中心楼",
+      "source_position": [
+        13252,
+        4488
+      ],
+      "position": [
+        2534.56,
+        976.64
+      ],
+      "footprint": [
+        100,
+        46
+      ],
+      "kind": "lab",
+      "course": "",
+      "district": "west",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10757",
+      "source_pid": "10757",
+      "label": "力一楼",
+      "source_label": "力一楼",
+      "source_position": [
+        9423,
+        4053
+      ],
+      "position": [
+        1462.44,
+        854.84
+      ],
+      "footprint": [
+        100,
+        46
+      ],
+      "kind": "building",
+      "course": "",
+      "district": "west",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10758",
+      "source_pid": "10758",
+      "label": "力二楼",
+      "source_label": "力二楼",
+      "source_position": [
+        9962,
+        4420
+      ],
+      "position": [
+        1613.36,
+        957.6
+      ],
+      "footprint": [
+        57,
+        27
+      ],
+      "kind": "building",
+      "course": "",
+      "district": "west",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10760",
+      "source_pid": "10760",
+      "label": "电一楼",
+      "source_label": "电一楼",
+      "source_position": [
+        8483,
+        4363
+      ],
+      "position": [
+        1199.24,
+        941.64
+      ],
+      "footprint": [
+        31,
+        15
+      ],
+      "kind": "building",
+      "course": "",
+      "district": "west",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10763",
+      "source_pid": "10763",
+      "label": "电二楼",
+      "source_label": "电二楼",
+      "source_position": [
+        9105,
+        4519
+      ],
+      "position": [
+        1373.4,
+        985.32
+      ],
+      "footprint": [
+        100,
+        46
+      ],
+      "kind": "building",
+      "course": "",
+      "district": "west",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10764",
+      "source_pid": "10764",
+      "label": "力三楼",
+      "source_label": "力三楼",
+      "source_position": [
+        10453,
+        4517
+      ],
+      "position": [
+        1750.84,
+        984.76
+      ],
+      "footprint": [
+        100,
+        46
+      ],
+      "kind": "building",
+      "course": "",
+      "district": "west",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10766",
+      "source_pid": "10766",
+      "label": "电四楼",
+      "source_label": "电四楼",
+      "source_position": [
+        7704,
+        4218
+      ],
+      "position": [
+        981.12,
+        901.04
+      ],
+      "footprint": [
+        93,
+        44
+      ],
+      "kind": "building",
+      "course": "",
+      "district": "west",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10771",
+      "source_pid": "10771",
+      "label": "小白楼",
+      "source_label": "小白楼",
+      "source_position": [
+        7291,
+        4205
+      ],
+      "position": [
+        865.48,
+        897.4
+      ],
+      "footprint": [
+        93,
+        44
+      ],
+      "kind": "building",
+      "course": "",
+      "district": "west",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10779",
+      "source_pid": "10779",
+      "label": "医学中心楼",
+      "source_label": "医学中心楼",
+      "source_position": [
+        13951,
+        4437
+      ],
+      "position": [
+        2730.28,
+        962.36
+      ],
+      "footprint": [
+        88,
+        42
+      ],
+      "kind": "building",
+      "course": "",
+      "district": "middle",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10780",
+      "source_pid": "10780",
+      "label": "融合楼",
+      "source_label": "融合楼",
+      "source_position": [
+        20102,
+        4184
+      ],
+      "position": [
+        4452.56,
+        891.52
+      ],
+      "footprint": [
+        62,
+        29
+      ],
+      "kind": "building",
+      "course": "",
+      "district": "north",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10781",
+      "source_pid": "10781",
+      "label": "等离子体楼",
+      "source_label": "等离子体楼",
+      "source_position": [
+        20867,
+        3991
+      ],
+      "position": [
+        4666.76,
+        837.48
+      ],
+      "footprint": [
+        26,
+        14
+      ],
+      "kind": "building",
+      "course": "",
+      "district": "north",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10785",
+      "source_pid": "10785",
+      "label": "国家同步辐射实验室",
+      "source_label": "国家同步辐射实验室",
+      "source_position": [
+        5441,
+        4718
+      ],
+      "position": [
+        347.48,
+        1041.04
+      ],
+      "footprint": [
+        100,
+        46
+      ],
+      "kind": "lab",
+      "course": "",
+      "district": "west",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10790",
+      "source_pid": "10790",
+      "label": "科技实验楼",
+      "source_label": "科技实验楼",
+      "source_position": [
+        12126,
+        2768
+      ],
+      "position": [
+        2219.28,
+        495.04
+      ],
+      "footprint": [
+        100,
+        46
+      ],
+      "kind": "lab",
+      "course": "",
+      "district": "west",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10794",
+      "source_pid": "10794",
+      "label": "火灾实验厅裙房",
+      "source_label": "火灾实验厅裙房",
+      "source_position": [
+        6727,
+        4154
+      ],
+      "position": [
+        707.56,
+        883.12
+      ],
+      "footprint": [
+        60,
+        28
+      ],
+      "kind": "lab",
+      "course": "",
+      "district": "west",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10801",
+      "source_pid": "10801",
+      "label": "学生公寓1",
+      "source_label": "学生公寓1",
+      "source_position": [
+        15636,
+        5098
+      ],
+      "position": [
+        3202.08,
+        1147.44
+      ],
+      "footprint": [
+        100,
+        46
+      ],
+      "kind": "dorm",
+      "course": "",
+      "district": "middle",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10806",
+      "source_pid": "10806",
+      "label": "学生公寓3",
+      "source_label": "学生公寓3",
+      "source_position": [
+        14228,
+        4714
+      ],
+      "position": [
+        2807.84,
+        1039.92
+      ],
+      "footprint": [
+        88,
+        42
+      ],
+      "kind": "dorm",
+      "course": "",
+      "district": "middle",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10807",
+      "source_pid": "10807",
+      "label": "学生公寓1",
+      "source_label": "学生公寓1",
+      "source_position": [
+        9189,
+        2201
+      ],
+      "position": [
+        1396.92,
+        336.28
+      ],
+      "footprint": [
+        45,
+        22
+      ],
+      "kind": "dorm",
+      "course": "",
+      "district": "west",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10808",
+      "source_pid": "10808",
+      "label": "学生公寓2",
+      "source_label": "学生公寓2",
+      "source_position": [
+        9112,
+        2388
+      ],
+      "position": [
+        1375.36,
+        388.64
+      ],
+      "footprint": [
+        45,
+        22
+      ],
+      "kind": "dorm",
+      "course": "",
+      "district": "west",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10809",
+      "source_pid": "10809",
+      "label": "学生公寓3",
+      "source_label": "学生公寓3",
+      "source_position": [
+        8762,
+        2553
+      ],
+      "position": [
+        1277.36,
+        434.84
+      ],
+      "footprint": [
+        76,
+        36
+      ],
+      "kind": "dorm",
+      "course": "",
+      "district": "west",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10810",
+      "source_pid": "10810",
+      "label": "学生公寓6",
+      "source_label": "学生公寓6",
+      "source_position": [
+        9201,
+        2618
+      ],
+      "position": [
+        1400.28,
+        453.04
+      ],
+      "footprint": [
+        55,
+        26
+      ],
+      "kind": "dorm",
+      "course": "",
+      "district": "west",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10811",
+      "source_pid": "10811",
+      "label": "学生公寓4",
+      "source_label": "学生公寓4",
+      "source_position": [
+        8067,
+        2504
+      ],
+      "position": [
+        1082.76,
+        421.12
+      ],
+      "footprint": [
+        48,
+        23
+      ],
+      "kind": "dorm",
+      "course": "",
+      "district": "west",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10812",
+      "source_pid": "10812",
+      "label": "学生公寓5",
+      "source_label": "学生公寓5",
+      "source_position": [
+        8005,
+        2709
+      ],
+      "position": [
+        1065.4,
+        478.52
+      ],
+      "footprint": [
+        48,
+        23
+      ],
+      "kind": "dorm",
+      "course": "",
+      "district": "west",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10814",
+      "source_pid": "10814",
+      "label": "学生公寓8",
+      "source_label": "学生公寓8",
+      "source_position": [
+        9423,
+        5820
+      ],
+      "position": [
+        1462.44,
+        1349.6
+      ],
+      "footprint": [
+        69,
+        33
+      ],
+      "kind": "dorm",
+      "course": "",
+      "district": "west",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10815",
+      "source_pid": "10815",
+      "label": "学生公寓9",
+      "source_label": "学生公寓9",
+      "source_position": [
+        9839,
+        5679
+      ],
+      "position": [
+        1578.92,
+        1310.12
+      ],
+      "footprint": [
+        68,
+        32
+      ],
+      "kind": "dorm",
+      "course": "",
+      "district": "west",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10816",
+      "source_pid": "10816",
+      "label": "学生公寓10",
+      "source_label": "学生公寓10",
+      "source_position": [
+        10078,
+        5493
+      ],
+      "position": [
+        1645.84,
+        1258.04
+      ],
+      "footprint": [
+        63,
+        30
+      ],
+      "kind": "dorm",
+      "course": "",
+      "district": "west",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10817",
+      "source_pid": "10817",
+      "label": "学生公寓11",
+      "source_label": "学生公寓11",
+      "source_position": [
+        10289,
+        5304
+      ],
+      "position": [
+        1704.92,
+        1205.12
+      ],
+      "footprint": [
+        63,
+        30
+      ],
+      "kind": "dorm",
+      "course": "",
+      "district": "west",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10826",
+      "source_pid": "10826",
+      "label": "学生公寓25号楼（成教院综合楼）",
+      "source_label": "学生公寓25号楼（成教院综合楼）",
+      "source_position": [
+        19844,
+        4326
+      ],
+      "position": [
+        4380.32,
+        931.28
+      ],
+      "footprint": [
+        66,
+        31
+      ],
+      "kind": "dorm",
+      "course": "",
+      "district": "north",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10833",
+      "source_pid": "10833",
+      "label": "USTC1958",
+      "source_label": "USTC1958",
+      "source_position": [
+        18666,
+        6591
+      ],
+      "position": [
+        4050.48,
+        1565.48
+      ],
+      "footprint": [
+        100,
+        46
+      ],
+      "kind": "building",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10834",
+      "source_pid": "10834",
+      "label": "41号楼",
+      "source_label": "41号楼",
+      "source_position": [
+        21063,
+        7001
+      ],
+      "position": [
+        4721.64,
+        1680.28
+      ],
+      "footprint": [
+        46,
+        22
+      ],
+      "kind": "dorm",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10835",
+      "source_pid": "10835",
+      "label": "老干部活动中心",
+      "source_label": "老干部活动中心",
+      "source_position": [
+        20771,
+        6959
+      ],
+      "position": [
+        4639.88,
+        1668.52
+      ],
+      "footprint": [
+        36,
+        17
+      ],
+      "kind": "building",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10836",
+      "source_pid": "10836",
+      "label": "出版社楼",
+      "source_label": "出版社楼",
+      "source_position": [
+        14398,
+        8228
+      ],
+      "position": [
+        2855.44,
+        2023.84
+      ],
+      "footprint": [
+        50,
+        24
+      ],
+      "kind": "building",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10853",
+      "source_pid": "10853",
+      "label": "生命科学楼",
+      "source_label": "生命科学楼",
+      "source_position": [
+        11843,
+        3885
+      ],
+      "position": [
+        2140.04,
+        807.8
+      ],
+      "footprint": [
+        82,
+        39
+      ],
+      "kind": "lab",
+      "course": "",
+      "district": "west",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10854",
+      "source_pid": "10854",
+      "label": "生命科学大楼二期",
+      "source_label": "生命科学大楼二期",
+      "source_position": [
+        12127,
+        3652
+      ],
+      "position": [
+        2219.56,
+        742.56
+      ],
+      "footprint": [
+        82,
+        39
+      ],
+      "kind": "lab",
+      "course": "",
+      "district": "west",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10857",
+      "source_pid": "10857",
+      "label": "学生公寓2、4（仲英书院）",
+      "source_label": "学生公寓2、4（仲英书院）",
+      "source_position": [
+        15036,
+        4708
+      ],
+      "position": [
+        3034.08,
+        1038.24
+      ],
+      "footprint": [
+        100,
+        46
+      ],
+      "kind": "dorm",
+      "course": "",
+      "district": "middle",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10858",
+      "source_pid": "10858",
+      "label": "学生公寓5、6",
+      "source_label": "学生公寓5、6",
+      "source_position": [
+        16014,
+        4577
+      ],
+      "position": [
+        3307.92,
+        1001.56
+      ],
+      "footprint": [
+        100,
+        46
+      ],
+      "kind": "dorm",
+      "course": "",
+      "district": "middle",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10860",
+      "source_pid": "10860",
+      "label": "特种实验楼",
+      "source_label": "特种实验楼",
+      "source_position": [
+        7380,
+        3164
+      ],
+      "position": [
+        890.4,
+        605.92
+      ],
+      "footprint": [
+        73,
+        34
+      ],
+      "kind": "lab",
+      "course": "",
+      "district": "west",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p11862",
+      "source_pid": "11862",
+      "label": "化材院行政楼",
+      "source_label": "化材院行政楼",
+      "source_position": [
+        15764,
+        8209
+      ],
+      "position": [
+        3237.92,
+        2018.52
+      ],
+      "footprint": [
+        59,
+        28
+      ],
+      "kind": "building",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p11863",
+      "source_pid": "11863",
+      "label": "21号公寓楼",
+      "source_label": "21号公寓楼",
+      "source_position": [
+        19314,
+        4234
+      ],
+      "position": [
+        4231.92,
+        905.52
+      ],
+      "footprint": [
+        56,
+        26
+      ],
+      "kind": "dorm",
+      "course": "",
+      "district": "north",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p11866",
+      "source_pid": "11866",
+      "label": "校医院综合楼",
+      "source_label": "校医院综合楼",
+      "source_position": [
+        14589,
+        8664
+      ],
+      "position": [
+        2908.92,
+        2145.92
+      ],
+      "footprint": [
+        63,
+        30
+      ],
+      "kind": "building",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p11867",
+      "source_pid": "11867",
+      "label": "校医院门诊楼",
+      "source_label": "校医院门诊楼",
+      "source_position": [
+        15024,
+        8969
+      ],
+      "position": [
+        3030.72,
+        2231.32
+      ],
+      "footprint": [
+        38,
+        12
+      ],
+      "kind": "gate",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p12883",
+      "source_pid": "12883",
+      "label": "火灾实验楼",
+      "source_label": "火灾实验楼",
+      "source_position": [
+        6290,
+        4010
+      ],
+      "position": [
+        585.2,
+        842.8
+      ],
+      "footprint": [
+        87,
+        41
+      ],
+      "kind": "lab",
+      "course": "",
+      "district": "west",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p12886",
+      "source_pid": "12886",
+      "label": "力五楼",
+      "source_label": "力五楼",
+      "source_position": [
+        6977,
+        3490
+      ],
+      "position": [
+        777.56,
+        697.2
+      ],
+      "footprint": [
+        54,
+        25
+      ],
+      "kind": "building",
+      "course": "",
+      "district": "west",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p12887",
+      "source_pid": "12887",
+      "label": "火灾楼",
+      "source_label": "火灾楼",
+      "source_position": [
+        6837,
+        3684
+      ],
+      "position": [
+        738.36,
+        751.52
+      ],
+      "footprint": [
+        54,
+        25
+      ],
+      "kind": "building",
+      "course": "",
+      "district": "west",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p13866",
+      "source_pid": "13866",
+      "label": "幼儿园35号楼",
+      "source_label": "幼儿园35号楼",
+      "source_position": [
+        21829,
+        6907
+      ],
+      "position": [
+        4936.12,
+        1653.96
+      ],
+      "footprint": [
+        60,
+        28
+      ],
+      "kind": "dorm",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p13867",
+      "source_pid": "13867",
+      "label": "幼儿园36号楼",
+      "source_label": "幼儿园36号楼",
+      "source_position": [
+        21510,
+        7109
+      ],
+      "position": [
+        4846.8,
+        1710.52
+      ],
+      "footprint": [
+        27,
+        14
+      ],
+      "kind": "dorm",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p13869",
+      "source_pid": "13869",
+      "label": "幼儿园37号楼",
+      "source_label": "幼儿园37号楼",
+      "source_position": [
+        21534,
+        7227
+      ],
+      "position": [
+        4853.52,
+        1743.56
+      ],
+      "footprint": [
+        27,
+        14
+      ],
+      "kind": "dorm",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p13870",
+      "source_pid": "13870",
+      "label": "幼儿园38号楼",
+      "source_label": "幼儿园38号楼",
+      "source_position": [
+        21711,
+        7386
+      ],
+      "position": [
+        4903.08,
+        1788.08
+      ],
+      "footprint": [
+        32,
+        15
+      ],
+      "kind": "dorm",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p13871",
+      "source_pid": "13871",
+      "label": "幼儿园39号楼",
+      "source_label": "幼儿园39号楼",
+      "source_position": [
+        21557,
+        7450
+      ],
+      "position": [
+        4859.96,
+        1806.0
+      ],
+      "footprint": [
+        36,
+        17
+      ],
+      "kind": "dorm",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p14874",
+      "source_pid": "14874",
+      "label": "应用化学楼",
+      "source_label": "应用化学楼",
+      "source_position": [
+        12600,
+        4527
+      ],
+      "position": [
+        2352.0,
+        987.56
+      ],
+      "footprint": [
+        78,
+        37
+      ],
+      "kind": "building",
+      "course": "",
+      "district": "west",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p16877",
+      "source_pid": "16877",
+      "label": "教二楼南",
+      "source_label": "教二楼南",
+      "source_position": [
+        20076,
+        7439
+      ],
+      "position": [
+        4445.28,
+        1802.92
+      ],
+      "footprint": [
+        84,
+        40
+      ],
+      "kind": "building",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p16891",
+      "source_pid": "16891",
+      "label": "西区住宅1号楼",
+      "source_label": "西区住宅1号楼",
+      "source_position": [
+        11236,
+        4360
+      ],
+      "position": [
+        1970.08,
+        940.8
+      ],
+      "footprint": [
+        47,
+        22
+      ],
+      "kind": "dorm",
+      "course": "",
+      "district": "west",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p16892",
+      "source_pid": "16892",
+      "label": "西区住宅2号楼",
+      "source_label": "西区住宅2号楼",
+      "source_position": [
+        11111,
+        4529
+      ],
+      "position": [
+        1935.08,
+        988.12
+      ],
+      "footprint": [
+        42,
+        20
+      ],
+      "kind": "dorm",
+      "course": "",
+      "district": "west",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p16893",
+      "source_pid": "16893",
+      "label": "西区住宅3号楼",
+      "source_label": "西区住宅3号楼",
+      "source_position": [
+        11004,
+        4682
+      ],
+      "position": [
+        1905.12,
+        1030.96
+      ],
+      "footprint": [
+        42,
+        20
+      ],
+      "kind": "dorm",
+      "course": "",
+      "district": "west",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p16894",
+      "source_pid": "16894",
+      "label": "西区住宅4号楼",
+      "source_label": "西区住宅4号楼",
+      "source_position": [
+        10859,
+        4827
+      ],
+      "position": [
+        1864.52,
+        1071.56
+      ],
+      "footprint": [
+        46,
+        22
+      ],
+      "kind": "dorm",
+      "course": "",
+      "district": "west",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p16895",
+      "source_pid": "16895",
+      "label": "西区住宅5号楼",
+      "source_label": "西区住宅5号楼",
+      "source_position": [
+        10705,
+        4967
+      ],
+      "position": [
+        1821.4,
+        1110.76
+      ],
+      "footprint": [
+        47,
+        22
+      ],
+      "kind": "dorm",
+      "course": "",
+      "district": "west",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p16897",
+      "source_pid": "16897",
+      "label": "北区住宅1号楼",
+      "source_label": "北区住宅1号楼",
+      "source_position": [
+        20998,
+        3058
+      ],
+      "position": [
+        4703.44,
+        576.24
+      ],
+      "footprint": [
+        64,
+        30
+      ],
+      "kind": "dorm",
+      "course": "",
+      "district": "north",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p16898",
+      "source_pid": "16898",
+      "label": "北区住宅2号楼",
+      "source_label": "北区住宅2号楼",
+      "source_position": [
+        20708,
+        3176
+      ],
+      "position": [
+        4622.24,
+        609.28
+      ],
+      "footprint": [
+        46,
+        22
+      ],
+      "kind": "dorm",
+      "course": "",
+      "district": "north",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p16899",
+      "source_pid": "16899",
+      "label": "北区住宅3号楼",
+      "source_label": "北区住宅3号楼",
+      "source_position": [
+        20621,
+        3362
+      ],
+      "position": [
+        4597.88,
+        661.36
+      ],
+      "footprint": [
+        40,
+        19
+      ],
+      "kind": "dorm",
+      "course": "",
+      "district": "north",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p16900",
+      "source_pid": "16900",
+      "label": "北区住宅4号楼",
+      "source_label": "北区住宅4号楼",
+      "source_position": [
+        20546,
+        3523
+      ],
+      "position": [
+        4576.88,
+        706.44
+      ],
+      "footprint": [
+        40,
+        19
+      ],
+      "kind": "dorm",
+      "course": "",
+      "district": "north",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p16901",
+      "source_pid": "16901",
+      "label": "北区住宅5号楼",
+      "source_label": "北区住宅5号楼",
+      "source_position": [
+        21378,
+        3296
+      ],
+      "position": [
+        4809.84,
+        642.88
+      ],
+      "footprint": [
+        47,
+        22
+      ],
+      "kind": "dorm",
+      "course": "",
+      "district": "north",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p16902",
+      "source_pid": "16902",
+      "label": "北区住宅6号楼",
+      "source_label": "北区住宅6号楼",
+      "source_position": [
+        21168,
+        3285
+      ],
+      "position": [
+        4751.04,
+        639.8
+      ],
+      "footprint": [
+        42,
+        20
+      ],
+      "kind": "dorm",
+      "course": "",
+      "district": "north",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p16903",
+      "source_pid": "16903",
+      "label": "北区住宅7号楼",
+      "source_label": "北区住宅7号楼",
+      "source_position": [
+        21205,
+        3468
+      ],
+      "position": [
+        4761.4,
+        691.04
+      ],
+      "footprint": [
+        42,
+        20
+      ],
+      "kind": "dorm",
+      "course": "",
+      "district": "north",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p16904",
+      "source_pid": "16904",
+      "label": "北区住宅8号楼",
+      "source_label": "北区住宅8号楼",
+      "source_position": [
+        21006,
+        3451
+      ],
+      "position": [
+        4705.68,
+        686.28
+      ],
+      "footprint": [
+        45,
+        21
+      ],
+      "kind": "dorm",
+      "course": "",
+      "district": "north",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p16905",
+      "source_pid": "16905",
+      "label": "北区住宅9号楼",
+      "source_label": "北区住宅9号楼",
+      "source_position": [
+        20903,
+        3646
+      ],
+      "position": [
+        4676.84,
+        740.88
+      ],
+      "footprint": [
+        49,
+        23
+      ],
+      "kind": "dorm",
+      "course": "",
+      "district": "north",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p16906",
+      "source_pid": "16906",
+      "label": "北区住宅10号楼",
+      "source_label": "北区住宅10号楼",
+      "source_position": [
+        21299,
+        3707
+      ],
+      "position": [
+        4787.72,
+        757.96
+      ],
+      "footprint": [
+        52,
+        25
+      ],
+      "kind": "dorm",
+      "course": "",
+      "district": "north",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p16907",
+      "source_pid": "16907",
+      "label": "北区住宅11号楼",
+      "source_label": "北区住宅11号楼",
+      "source_position": [
+        21087,
+        3801
+      ],
+      "position": [
+        4728.36,
+        784.28
+      ],
+      "footprint": [
+        52,
+        25
+      ],
+      "kind": "dorm",
+      "course": "",
+      "district": "north",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p16908",
+      "source_pid": "16908",
+      "label": "北区住宅14号楼",
+      "source_label": "北区住宅14号楼",
+      "source_position": [
+        19178,
+        3884
+      ],
+      "position": [
+        4193.84,
+        807.52
+      ],
+      "footprint": [
+        32,
+        15
+      ],
+      "kind": "dorm",
+      "course": "",
+      "district": "north",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p16909",
+      "source_pid": "16909",
+      "label": "北区住宅15号楼",
+      "source_label": "北区住宅15号楼",
+      "source_position": [
+        19174,
+        4028
+      ],
+      "position": [
+        4192.72,
+        847.84
+      ],
+      "footprint": [
+        32,
+        15
+      ],
+      "kind": "dorm",
+      "course": "",
+      "district": "north",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p16910",
+      "source_pid": "16910",
+      "label": "北区住宅19号楼",
+      "source_label": "北区住宅19号楼",
+      "source_position": [
+        19542,
+        4136
+      ],
+      "position": [
+        4295.76,
+        878.08
+      ],
+      "footprint": [
+        56,
+        26
+      ],
+      "kind": "dorm",
+      "course": "",
+      "district": "north",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p16911",
+      "source_pid": "16911",
+      "label": "北区住宅22号楼",
+      "source_label": "北区住宅22号楼",
+      "source_position": [
+        20307,
+        3790
+      ],
+      "position": [
+        4509.96,
+        781.2
+      ],
+      "footprint": [
+        38,
+        18
+      ],
+      "kind": "dorm",
+      "course": "",
+      "district": "north",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p16912",
+      "source_pid": "16912",
+      "label": "北区住宅23号楼",
+      "source_label": "北区住宅23号楼",
+      "source_position": [
+        20218,
+        3933
+      ],
+      "position": [
+        4485.04,
+        821.24
+      ],
+      "footprint": [
+        38,
+        18
+      ],
+      "kind": "dorm",
+      "course": "",
+      "district": "north",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p16913",
+      "source_pid": "16913",
+      "label": "北区住宅28号楼",
+      "source_label": "北区住宅28号楼",
+      "source_position": [
+        20829,
+        4101
+      ],
+      "position": [
+        4656.12,
+        868.28
+      ],
+      "footprint": [
+        26,
+        14
+      ],
+      "kind": "dorm",
+      "course": "",
+      "district": "north",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p16914",
+      "source_pid": "16914",
+      "label": "北区住宅29号楼",
+      "source_label": "北区住宅29号楼",
+      "source_position": [
+        20637,
+        4082
+      ],
+      "position": [
+        4602.36,
+        862.96
+      ],
+      "footprint": [
+        36,
+        17
+      ],
+      "kind": "dorm",
+      "course": "",
+      "district": "north",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p16915",
+      "source_pid": "16915",
+      "label": "北区住宅30号楼",
+      "source_label": "北区住宅30号楼",
+      "source_position": [
+        20546,
+        4217
+      ],
+      "position": [
+        4576.88,
+        900.76
+      ],
+      "footprint": [
+        36,
+        17
+      ],
+      "kind": "dorm",
+      "course": "",
+      "district": "north",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p17928",
+      "source_pid": "17928",
+      "label": "医算中心附楼",
+      "source_label": "医算中心附楼",
+      "source_position": [
+        6337,
+        2187
+      ],
+      "position": [
+        598.36,
+        332.36
+      ],
+      "footprint": [
+        100,
+        46
+      ],
+      "kind": "building",
+      "course": "",
+      "district": "west",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p17931",
+      "source_pid": "17931",
+      "label": "加速器实验小楼",
+      "source_label": "加速器实验小楼",
+      "source_position": [
+        5779,
+        3680
+      ],
+      "position": [
+        442.12,
+        750.4
+      ],
+      "footprint": [
+        52,
+        25
+      ],
+      "kind": "lab",
+      "course": "",
+      "district": "west",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p17934",
+      "source_pid": "17934",
+      "label": "加速器办公楼",
+      "source_label": "加速器办公楼",
+      "source_position": [
+        6224,
+        5307
+      ],
+      "position": [
+        566.72,
+        1205.96
+      ],
+      "footprint": [
+        100,
+        46
+      ],
+      "kind": "building",
+      "course": "",
+      "district": "west",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p17935",
+      "source_pid": "17935",
+      "label": "加速器实验楼",
+      "source_label": "加速器实验楼",
+      "source_position": [
+        6913,
+        5464
+      ],
+      "position": [
+        759.64,
+        1249.92
+      ],
+      "footprint": [
+        85,
+        40
+      ],
+      "kind": "lab",
+      "course": "",
+      "district": "west",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p17936",
+      "source_pid": "17936",
+      "label": "加速器专家楼",
+      "source_label": "加速器专家楼",
+      "source_position": [
+        7675,
+        5612
+      ],
+      "position": [
+        973.0,
+        1291.36
+      ],
+      "footprint": [
+        100,
+        46
+      ],
+      "kind": "building",
+      "course": "",
+      "district": "west",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p17937",
+      "source_pid": "17937",
+      "label": "国家同步辐射新光源",
+      "source_label": "国家同步辐射新光源",
+      "source_position": [
+        8313,
+        5722
+      ],
+      "position": [
+        1151.64,
+        1322.16
+      ],
+      "footprint": [
+        100,
+        46
+      ],
+      "kind": "building",
+      "course": "",
+      "district": "west",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p17944",
+      "source_pid": "17944",
+      "label": "人文学院楼",
+      "source_label": "人文学院楼",
+      "source_position": [
+        15621,
+        7447
+      ],
+      "position": [
+        3197.88,
+        1805.16
+      ],
+      "footprint": [
+        65,
+        31
+      ],
+      "kind": "building",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p17945",
+      "source_pid": "17945",
+      "label": "羽毛球馆",
+      "source_label": "羽毛球馆",
+      "source_position": [
+        15615,
+        7735
+      ],
+      "position": [
+        3196.2,
+        1885.8
+      ],
+      "footprint": [
+        65,
+        31
+      ],
+      "kind": "hall",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p17946",
+      "source_pid": "17946",
+      "label": "行政楼",
+      "source_label": "行政楼",
+      "source_position": [
+        18890,
+        7772
+      ],
+      "position": [
+        4113.2,
+        1896.16
+      ],
+      "footprint": [
+        100,
+        46
+      ],
+      "kind": "building",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p17947",
+      "source_pid": "17947",
+      "label": "校史馆楼",
+      "source_label": "校史馆楼",
+      "source_position": [
+        18669,
+        8188
+      ],
+      "position": [
+        4051.32,
+        2012.64
+      ],
+      "footprint": [
+        87,
+        41
+      ],
+      "kind": "hall",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p17948",
+      "source_pid": "17948",
+      "label": "物质科学教研C楼",
+      "source_label": "物质科学教研C楼",
+      "source_position": [
+        18778,
+        9170
+      ],
+      "position": [
+        4081.84,
+        2287.6
+      ],
+      "footprint": [
+        100,
+        46
+      ],
+      "kind": "lab",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p17952",
+      "source_pid": "17952",
+      "label": "75号楼",
+      "source_label": "75号楼",
+      "source_position": [
+        19666,
+        8965
+      ],
+      "position": [
+        4330.48,
+        2230.2
+      ],
+      "footprint": [
+        39,
+        18
+      ],
+      "kind": "dorm",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p17953",
+      "source_pid": "17953",
+      "label": "74号楼",
+      "source_label": "74号楼",
+      "source_position": [
+        19770,
+        8828
+      ],
+      "position": [
+        4359.6,
+        2191.84
+      ],
+      "footprint": [
+        39,
+        18
+      ],
+      "kind": "dorm",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p17954",
+      "source_pid": "17954",
+      "label": "73号楼",
+      "source_label": "73号楼",
+      "source_position": [
+        19869,
+        8671
+      ],
+      "position": [
+        4387.32,
+        2147.88
+      ],
+      "footprint": [
+        38,
+        18
+      ],
+      "kind": "dorm",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p17955",
+      "source_pid": "17955",
+      "label": "72号楼",
+      "source_label": "72号楼",
+      "source_position": [
+        19964,
+        8532
+      ],
+      "position": [
+        4413.92,
+        2108.96
+      ],
+      "footprint": [
+        38,
+        18
+      ],
+      "kind": "dorm",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p17956",
+      "source_pid": "17956",
+      "label": "71号楼",
+      "source_label": "71号楼",
+      "source_position": [
+        20080,
+        8364
+      ],
+      "position": [
+        4446.4,
+        2061.92
+      ],
+      "footprint": [
+        39,
+        18
+      ],
+      "kind": "dorm",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p17957",
+      "source_pid": "17957",
+      "label": "62号楼",
+      "source_label": "62号楼",
+      "source_position": [
+        20460,
+        8451
+      ],
+      "position": [
+        4552.8,
+        2086.28
+      ],
+      "footprint": [
+        44,
+        21
+      ],
+      "kind": "dorm",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p17958",
+      "source_pid": "17958",
+      "label": "76号楼",
+      "source_label": "76号楼",
+      "source_position": [
+        20326,
+        8594
+      ],
+      "position": [
+        4515.28,
+        2126.32
+      ],
+      "footprint": [
+        43,
+        21
+      ],
+      "kind": "dorm",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10776",
+      "source_pid": "10776",
+      "label": "综合训练馆",
+      "source_label": "综合训练馆",
+      "source_position": [
+        13804,
+        5580
+      ],
+      "position": [
+        2689.12,
+        1282.4
+      ],
+      "footprint": [
+        100,
+        46
+      ],
+      "kind": "hall",
+      "course": "",
+      "district": "middle",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10777",
+      "source_pid": "10777",
+      "label": "综合体育中心",
+      "source_label": "综合体育中心",
+      "source_position": [
+        14496,
+        5665
+      ],
+      "position": [
+        2882.88,
+        1306.2
+      ],
+      "footprint": [
+        79,
+        38
+      ],
+      "kind": "building",
+      "course": "",
+      "district": "middle",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10778",
+      "source_pid": "10778",
+      "label": "游泳馆",
+      "source_label": "游泳馆",
+      "source_position": [
+        14780,
+        5453
+      ],
+      "position": [
+        2962.4,
+        1246.84
+      ],
+      "footprint": [
+        79,
+        38
+      ],
+      "kind": "hall",
+      "course": "",
+      "district": "middle",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p15877",
+      "source_pid": "15877",
+      "label": "图书馆扩建",
+      "source_label": "图书馆扩建",
+      "source_position": [
+        10712,
+        3676
+      ],
+      "position": [
+        1823.36,
+        749.28
+      ],
+      "footprint": [
+        100,
+        46
+      ],
+      "kind": "hall",
+      "course": "",
+      "district": "west",
+      "interactive": false,
+      "major": true,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10660",
+      "source_pid": "10660",
+      "label": "学生服务中心",
+      "source_label": "学生服务中心",
+      "source_position": [
+        16935,
+        8381
+      ],
+      "position": [
+        3565.8,
+        2066.68
+      ],
+      "footprint": [
+        34,
+        16
+      ],
+      "kind": "building",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10759",
+      "source_pid": "10759",
+      "label": "学生生活服务中心",
+      "source_label": "学生生活服务中心",
+      "source_position": [
+        12667,
+        4931
+      ],
+      "position": [
+        2370.76,
+        1100.68
+      ],
+      "footprint": [
+        92,
+        44
+      ],
+      "kind": "building",
+      "course": "",
+      "district": "west",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10792",
+      "source_pid": "10792",
+      "label": "西区学生活动中心",
+      "source_label": "西区学生活动中心",
+      "source_position": [
+        7379,
+        2840
+      ],
+      "position": [
+        890.12,
+        515.2
+      ],
+      "footprint": [
+        73,
+        34
+      ],
+      "kind": "building",
+      "course": "",
+      "district": "west",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p17890",
+      "source_pid": "17890",
+      "label": "中心变电所",
+      "source_label": "中心变电所",
+      "source_position": [
+        17003,
+        8243
+      ],
+      "position": [
+        3584.84,
+        2028.04
+      ],
+      "footprint": [
+        34,
+        16
+      ],
+      "kind": "building",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p17927",
+      "source_pid": "17927",
+      "label": "医学前沿科学和计算智能前沿技术研究中心",
+      "source_label": "医学前沿科学和计算智能前沿技术研究中心",
+      "source_position": [
+        7009,
+        1402
+      ],
+      "position": [
+        786.52,
+        112.56
+      ],
+      "footprint": [
+        100,
+        46
+      ],
+      "kind": "lab",
+      "course": "",
+      "district": "west",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p17942",
+      "source_pid": "17942",
+      "label": "AI中心",
+      "source_label": "AI中心",
+      "source_position": [
+        16794,
+        5863
+      ],
+      "position": [
+        3526.32,
+        1361.64
+      ],
+      "footprint": [
+        88,
+        42
+      ],
+      "kind": "building",
+      "course": "",
+      "district": "middle",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p17949",
+      "source_pid": "17949",
+      "label": "地球和空间科学前沿研究中心",
+      "source_label": "地球和空间科学前沿研究中心",
+      "source_position": [
+        18687,
+        10101
+      ],
+      "position": [
+        4056.36,
+        2548.28
+      ],
+      "footprint": [
+        100,
+        46
+      ],
+      "kind": "lab",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p12868",
+      "source_pid": "12868",
+      "label": "可再生洁净能源实验室",
+      "source_label": "可再生洁净能源实验室",
+      "source_position": [
+        16342,
+        7942
+      ],
+      "position": [
+        3399.76,
+        1943.76
+      ],
+      "footprint": [
+        100,
+        46
+      ],
+      "kind": "lab",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p12878",
+      "source_pid": "12878",
+      "label": "固态量子芯片实验室",
+      "source_label": "固态量子芯片实验室",
+      "source_position": [
+        22700,
+        6192
+      ],
+      "position": [
+        5180.0,
+        1453.76
+      ],
+      "footprint": [
+        23,
+        14
+      ],
+      "kind": "lab",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p13886",
+      "source_pid": "13886",
+      "label": "加速器光学元件实验室",
+      "source_label": "加速器光学元件实验室",
+      "source_position": [
+        6363,
+        4632
+      ],
+      "position": [
+        605.64,
+        1016.96
+      ],
+      "footprint": [
+        34,
+        16
+      ],
+      "kind": "lab",
+      "course": "",
+      "district": "west",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p13887",
+      "source_pid": "13887",
+      "label": "加速器新调试间",
+      "source_label": "加速器新调试间",
+      "source_position": [
+        6282,
+        4761
+      ],
+      "position": [
+        582.96,
+        1053.08
+      ],
+      "footprint": [
+        34,
+        16
+      ],
+      "kind": "building",
+      "course": "",
+      "district": "west",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p13889",
+      "source_pid": "13889",
+      "label": "加速器实验室综合用房",
+      "source_label": "加速器实验室综合用房",
+      "source_position": [
+        7050,
+        5102
+      ],
+      "position": [
+        798.0,
+        1148.56
+      ],
+      "footprint": [
+        32,
+        15
+      ],
+      "kind": "lab",
+      "course": "",
+      "district": "west",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p13890",
+      "source_pid": "13890",
+      "label": "加速器软物质实验室",
+      "source_label": "加速器软物质实验室",
+      "source_position": [
+        7078,
+        4963
+      ],
+      "position": [
+        805.84,
+        1109.64
+      ],
+      "footprint": [
+        32,
+        15
+      ],
+      "kind": "lab",
+      "course": "",
+      "district": "west",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p17894",
+      "source_pid": "17894",
+      "label": "加速器核磁实验室",
+      "source_label": "加速器核磁实验室",
+      "source_position": [
+        5150,
+        4289
+      ],
+      "position": [
+        266.0,
+        920.92
+      ],
+      "footprint": [
+        96,
+        45
+      ],
+      "kind": "lab",
+      "course": "",
+      "district": "west",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p17932",
+      "source_pid": "17932",
+      "label": "KTX实验室",
+      "source_label": "KTX实验室",
+      "source_position": [
+        6002,
+        3749
+      ],
+      "position": [
+        504.56,
+        769.72
+      ],
+      "footprint": [
+        52,
+        25
+      ],
+      "kind": "lab",
+      "course": "",
+      "district": "west",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10654",
+      "source_pid": "10654",
+      "label": "学生公寓323",
+      "source_label": "学生公寓323",
+      "source_position": [
+        17087,
+        7726
+      ],
+      "position": [
+        3608.36,
+        1883.28
+      ],
+      "footprint": [
+        45,
+        21
+      ],
+      "kind": "dorm",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10655",
+      "source_pid": "10655",
+      "label": "学生公寓322",
+      "source_label": "学生公寓322",
+      "source_position": [
+        17200,
+        7559
+      ],
+      "position": [
+        3640.0,
+        1836.52
+      ],
+      "footprint": [
+        45,
+        21
+      ],
+      "kind": "dorm",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10656",
+      "source_pid": "10656",
+      "label": "学生公寓321",
+      "source_label": "学生公寓321",
+      "source_position": [
+        17279,
+        7365
+      ],
+      "position": [
+        3662.12,
+        1782.2
+      ],
+      "footprint": [
+        47,
+        22
+      ],
+      "kind": "dorm",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10657",
+      "source_pid": "10657",
+      "label": "学生公寓320",
+      "source_label": "学生公寓320",
+      "source_position": [
+        17416,
+        7140
+      ],
+      "position": [
+        3700.48,
+        1719.2
+      ],
+      "footprint": [
+        59,
+        28
+      ],
+      "kind": "dorm",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10813",
+      "source_pid": "10813",
+      "label": "学生公寓7",
+      "source_label": "学生公寓7",
+      "source_position": [
+        9221,
+        6050
+      ],
+      "position": [
+        1405.88,
+        1414.0
+      ],
+      "footprint": [
+        69,
+        33
+      ],
+      "kind": "dorm",
+      "course": "",
+      "district": "west",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p16878",
+      "source_pid": "16878",
+      "label": "研究生公寓",
+      "source_label": "研究生公寓",
+      "source_position": [
+        15217,
+        7924
+      ],
+      "position": [
+        3084.76,
+        1938.72
+      ],
+      "footprint": [
+        99,
+        46
+      ],
+      "kind": "dorm",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10773",
+      "source_pid": "10773",
+      "label": "西区食堂",
+      "source_label": "西区食堂",
+      "source_position": [
+        8224,
+        2172
+      ],
+      "position": [
+        1126.72,
+        328.16
+      ],
+      "footprint": [
+        82,
+        39
+      ],
+      "kind": "canteen",
+      "course": "",
+      "district": "west",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10797",
+      "source_pid": "10797",
+      "label": "西区新学生食堂",
+      "source_label": "西区新学生食堂",
+      "source_position": [
+        10562,
+        5223
+      ],
+      "position": [
+        1781.36,
+        1182.44
+      ],
+      "footprint": [
+        64,
+        30
+      ],
+      "kind": "canteen",
+      "course": "",
+      "district": "west",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p13872",
+      "source_pid": "13872",
+      "label": "幼儿园食堂",
+      "source_label": "幼儿园食堂",
+      "source_position": [
+        21919,
+        7555
+      ],
+      "position": [
+        4961.32,
+        1835.4
+      ],
+      "footprint": [
+        50,
+        24
+      ],
+      "kind": "canteen",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p16890",
+      "source_pid": "16890",
+      "label": "仓库（原教工食堂）",
+      "source_label": "仓库（原教工食堂）",
+      "source_position": [
+        20067,
+        3659
+      ],
+      "position": [
+        4442.76,
+        744.52
+      ],
+      "footprint": [
+        61,
+        29
+      ],
+      "kind": "canteen",
+      "course": "",
+      "district": "north",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p12872",
+      "source_pid": "12872",
+      "label": "高科技广场北二座",
+      "source_label": "高科技广场北二座",
+      "source_position": [
+        19118,
+        5464
+      ],
+      "position": [
+        4177.04,
+        1249.92
+      ],
+      "footprint": [
+        100,
+        46
+      ],
+      "kind": "building",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p12873",
+      "source_pid": "12873",
+      "label": "高科技广场北一座",
+      "source_label": "高科技广场北一座",
+      "source_position": [
+        17926,
+        5984
+      ],
+      "position": [
+        3843.28,
+        1395.52
+      ],
+      "footprint": [
+        100,
+        46
+      ],
+      "kind": "building",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p12874",
+      "source_pid": "12874",
+      "label": "高科技广场南一座",
+      "source_label": "高科技广场南一座",
+      "source_position": [
+        16182,
+        6836
+      ],
+      "position": [
+        3354.96,
+        1634.08
+      ],
+      "footprint": [
+        100,
+        46
+      ],
+      "kind": "building",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p17943",
+      "source_pid": "17943",
+      "label": "高科技广场南二座",
+      "source_label": "高科技广场南二座",
+      "source_position": [
+        15314,
+        7414
+      ],
+      "position": [
+        3111.92,
+        1795.92
+      ],
+      "footprint": [
+        69,
+        33
+      ],
+      "kind": "building",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10677",
+      "source_pid": "10677",
+      "label": "金寨路大门",
+      "source_label": "金寨路大门",
+      "source_position": [
+        17211,
+        6344
+      ],
+      "position": [
+        3643.08,
+        1496.32
+      ],
+      "footprint": [
+        38,
+        12
+      ],
+      "kind": "gate",
+      "course": "",
+      "district": "middle",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10769",
+      "source_pid": "10769",
+      "label": "中区北门",
+      "source_label": "中区北门",
+      "source_position": [
+        16108,
+        3985
+      ],
+      "position": [
+        3334.24,
+        835.8
+      ],
+      "footprint": [
+        38,
+        12
+      ],
+      "kind": "gate",
+      "course": "",
+      "district": "middle",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10786",
+      "source_pid": "10786",
+      "label": "西区南门",
+      "source_label": "西区南门",
+      "source_position": [
+        7196,
+        5716
+      ],
+      "position": [
+        838.88,
+        1320.48
+      ],
+      "footprint": [
+        38,
+        12
+      ],
+      "kind": "gate",
+      "course": "",
+      "district": "west",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10787",
+      "source_pid": "10787",
+      "label": "西区北门",
+      "source_label": "西区北门",
+      "source_position": [
+        10481,
+        2670
+      ],
+      "position": [
+        1758.68,
+        467.6
+      ],
+      "footprint": [
+        38,
+        12
+      ],
+      "kind": "gate",
+      "course": "",
+      "district": "west",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10839",
+      "source_pid": "10839",
+      "label": "老校门",
+      "source_label": "老校门",
+      "source_position": [
+        19744,
+        5401
+      ],
+      "position": [
+        4352.32,
+        1232.28
+      ],
+      "footprint": [
+        38,
+        12
+      ],
+      "kind": "gate",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10845",
+      "source_pid": "10845",
+      "label": "黄山路大门",
+      "source_label": "黄山路大门",
+      "source_position": [
+        20917,
+        5206
+      ],
+      "position": [
+        4680.76,
+        1177.68
+      ],
+      "footprint": [
+        38,
+        12
+      ],
+      "kind": "gate",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10846",
+      "source_pid": "10846",
+      "label": "西门西区",
+      "source_label": "西门西区",
+      "source_position": [
+        5036,
+        3878
+      ],
+      "position": [
+        234.08,
+        805.84
+      ],
+      "footprint": [
+        38,
+        12
+      ],
+      "kind": "gate",
+      "course": "",
+      "district": "west",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10850",
+      "source_pid": "10850",
+      "label": "西区东门",
+      "source_label": "西区东门",
+      "source_position": [
+        11817,
+        4554
+      ],
+      "position": [
+        2132.76,
+        995.12
+      ],
+      "footprint": [
+        38,
+        12
+      ],
+      "kind": "gate",
+      "course": "",
+      "district": "west",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10851",
+      "source_pid": "10851",
+      "label": "中区西门",
+      "source_label": "中区西门",
+      "source_position": [
+        12264,
+        4611
+      ],
+      "position": [
+        2257.92,
+        1011.08
+      ],
+      "footprint": [
+        38,
+        12
+      ],
+      "kind": "gate",
+      "course": "",
+      "district": "west",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10852",
+      "source_pid": "10852",
+      "label": "东区小南门",
+      "source_label": "东区小南门",
+      "source_position": [
+        15065,
+        9190
+      ],
+      "position": [
+        3042.2,
+        2293.2
+      ],
+      "footprint": [
+        38,
+        12
+      ],
+      "kind": "gate",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p12867",
+      "source_pid": "12867",
+      "label": "热交换站（东区）",
+      "source_label": "热交换站（东区）",
+      "source_position": [
+        16880,
+        7958
+      ],
+      "position": [
+        3550.4,
+        1948.24
+      ],
+      "footprint": [
+        61,
+        29
+      ],
+      "kind": "building",
+      "course": "",
+      "district": "east",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10774",
+      "source_pid": "10774",
+      "label": "教工餐厅（西区）",
+      "source_label": "教工餐厅（西区）",
+      "source_position": [
+        11598,
+        4594
+      ],
+      "position": [
+        2071.44,
+        1006.32
+      ],
+      "footprint": [
+        50,
+        24
+      ],
+      "kind": "canteen",
+      "course": "",
+      "district": "west",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10791",
+      "source_pid": "10791",
+      "label": "浴室（西区）",
+      "source_label": "浴室（西区）",
+      "source_position": [
+        8650,
+        2233
+      ],
+      "position": [
+        1246.0,
+        345.24
+      ],
+      "footprint": [
+        76,
+        36
+      ],
+      "kind": "building",
+      "course": "",
+      "district": "west",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p10827",
+      "source_pid": "10827",
+      "label": "热交换站（西区）",
+      "source_label": "热交换站（西区）",
+      "source_position": [
+        5258,
+        3733
+      ],
+      "position": [
+        296.24,
+        765.24
+      ],
+      "footprint": [
+        59,
+        28
+      ],
+      "kind": "building",
+      "course": "",
+      "district": "west",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p12884",
+      "source_pid": "12884",
+      "label": "火灾厅实验厅",
+      "source_label": "火灾厅实验厅",
+      "source_position": [
+        6932,
+        3982
+      ],
+      "position": [
+        764.96,
+        834.96
+      ],
+      "footprint": [
+        60,
+        28
+      ],
+      "kind": "lab",
+      "course": "",
+      "district": "west",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "p13884",
+      "source_pid": "13884",
+      "label": "加速器核物理大厅",
+      "source_label": "加速器核物理大厅",
+      "source_position": [
+        5809,
+        4425
+      ],
+      "position": [
+        450.52,
+        959.0
+      ],
+      "footprint": [
+        100,
+        46
+      ],
+      "kind": "building",
+      "course": "",
+      "district": "west",
+      "interactive": false,
+      "major": false,
+      "evidence": "official_poi",
+      "verified_on": "cached_source"
+    },
+    {
+      "id": "tunnel",
+      "label": "东区地下通道",
+      "position": [
+        3703.28,
+        1490.72
+      ],
+      "source_position": [
+        17426,
+        6324
+      ],
+      "kind": "tunnel",
+      "footprint": [
+        42,
+        20
+      ],
+      "interactive": true,
+      "major": true,
+      "evidence": "official_poi",
+      "district": "east",
+      "source_pid": "10000277"
+    },
+    {
+      "id": "tunnel_mid",
+      "label": "中区地下通道",
+      "position": [
+        3437.84,
+        1355.2
+      ],
+      "source_position": [
+        16478,
+        5840
+      ],
+      "kind": "tunnel",
+      "footprint": [
+        42,
+        20
+      ],
+      "interactive": true,
+      "major": true,
+      "evidence": "official_poi",
+      "district": "middle",
+      "source_pid": "10000278"
+    },
+    {
+      "id": "feixi",
+      "label": "肥西路 · 流星招募",
+      "position": [
+        2217.6,
+        1218.0
+      ],
+      "source_position": [
+        12120,
+        5350
+      ],
+      "kind": "recruit",
+      "footprint": [
+        42,
+        20
+      ],
+      "interactive": true,
+      "major": true,
+      "evidence": "gameplay_overlay",
+      "district": "middle",
+      "source_pid": ""
+    },
+    {
+      "id": "dragon",
+      "label": "星轨试炼 · 虚构入口",
+      "position": [
+        3626.0,
+        2458.4
+      ],
+      "source_position": [
+        17150,
+        9780
+      ],
+      "kind": "battle",
+      "footprint": [
+        42,
+        20
+      ],
+      "interactive": true,
+      "major": true,
+      "evidence": "gameplay_overlay",
+      "district": "east",
+      "source_pid": ""
+    }
+  ],
+  "landmarks": [
+    {
+      "name": "郭沫若广场",
+      "position": [
+        4061.68,
+        1703.8
+      ]
+    },
+    {
+      "name": "黄山路大门",
+      "position": [
+        4680.76,
+        1177.68
+      ]
+    },
+    {
+      "name": "老校门",
+      "position": [
+        4352.32,
+        1232.28
+      ]
+    }
+  ]
+}

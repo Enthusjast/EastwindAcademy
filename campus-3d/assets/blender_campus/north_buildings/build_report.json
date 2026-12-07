@@ -1,0 +1,444 @@
+{
+  "blender_version": "4.5.14 LTS",
+  "buildings": [
+    {
+      "id": "p10826",
+      "label": "北区综合楼",
+      "blend": "art/blender/north_buildings/p10826.blend",
+      "glb": "assets/blender_campus/north_buildings/p10826.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 4,
+      "parts": 1,
+      "features": [
+        "白色主体",
+        "红色竖向窗框",
+        "底层蓝色商业带",
+        "浅灰坡屋顶"
+      ]
+    },
+    {
+      "id": "p10780",
+      "label": "北区融合楼",
+      "blend": "art/blender/north_buildings/p10780.blend",
+      "glb": "assets/blender_campus/north_buildings/p10780.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 4,
+      "parts": 1,
+      "features": [
+        "黄褐竖柱",
+        "三层融合楼",
+        "深灰人字坡屋面",
+        "两端浅灰坡面"
+      ]
+    },
+    {
+      "id": "north_front_brick",
+      "label": "北区南侧红砖楼（外形编号 N01）",
+      "blend": "art/blender/north_buildings/north_front_brick.blend",
+      "glb": "assets/blender_campus/north_buildings/north_front_brick.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 4,
+      "parts": 1,
+      "features": [
+        "连续红砖外墙",
+        "白色窗套与细层间线",
+        "灰色浅坡屋顶"
+      ]
+    },
+    {
+      "id": "north_center_twin",
+      "label": "北区中央双排楼（外形编号 N02）",
+      "blend": "art/blender/north_buildings/north_center_twin.blend",
+      "glb": "assets/blender_campus/north_buildings/north_center_twin.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 10,
+      "parts": 2,
+      "features": [
+        "两排独立平行体量",
+        "白色水平窗带",
+        "深蓝连续窗组",
+        "阶梯屋顶机房"
+      ]
+    },
+    {
+      "id": "north_north_slab",
+      "label": "北区北排住宅 N03（名称待核对）",
+      "blend": "art/blender/north_buildings/north_north_slab.blend",
+      "glb": "assets/blender_campus/north_buildings/north_north_slab.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 8,
+      "parts": 2,
+      "features": [
+        "粉色竖向楼梯墙",
+        "米黄横向阳台",
+        "灰色平顶",
+        "五组屋顶梯间"
+      ]
+    },
+    {
+      "id": "north_north_slab02",
+      "label": "北区北排住宅 N04（同型）",
+      "blend": "art/blender/north_buildings/north_north_slab.blend",
+      "glb": "assets/blender_campus/north_buildings/north_north_slab02.glb",
+      "clone_of": "north_north_slab",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+      "mesh_objects": 8,
+      "parts": 2,
+      "features": []
+    },
+    {
+      "id": "north_cream_slab",
+      "label": "北区中央北侧米色楼 N05（名称待核对）",
+      "blend": "art/blender/north_buildings/north_cream_slab.blend",
+      "glb": "assets/blender_campus/north_buildings/north_cream_slab.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 5,
+      "parts": 1,
+      "features": [
+        "米色板楼",
+        "成组蓝窗",
+        "灰色平顶",
+        "三组明显屋顶梯间"
+      ]
+    },
+    {
+      "id": "north_cream_slab02",
+      "label": "北区中央米色楼 N06（同型）",
+      "blend": "art/blender/north_buildings/north_cream_slab.blend",
+      "glb": "assets/blender_campus/north_buildings/north_cream_slab02.glb",
+      "clone_of": "north_cream_slab",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+      "mesh_objects": 5,
+      "parts": 1,
+      "features": []
+    },
+    {
+      "id": "north_east_tower",
+      "label": "北区东北米色高楼 N07（名称待核对）",
+      "blend": "art/blender/north_buildings/north_east_tower.blend",
+      "glb": "assets/blender_campus/north_buildings/north_east_tower.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 10,
+      "parts": 2,
+      "features": [
+        "主塔与低一层侧翼",
+        "米黄墙面",
+        "凹入阳台与浅色挑檐",
+        "独立屋顶方形梯间"
+      ]
+    },
+    {
+      "id": "north_east_tower02",
+      "label": "北区东北米色高楼 N08（同型）",
+      "blend": "art/blender/north_buildings/north_east_tower.blend",
+      "glb": "assets/blender_campus/north_buildings/north_east_tower02.glb",
+      "clone_of": "north_east_tower",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+      "mesh_objects": 10,
+      "parts": 2,
+      "features": []
+    },
+    {
+      "id": "north_east_tower03",
+      "label": "北区东侧米色高楼 N09（名称待核对）",
+      "blend": "art/blender/north_buildings/north_east_tower03.blend",
+      "glb": "assets/blender_campus/north_buildings/north_east_tower03.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 5,
+      "parts": 1,
+      "features": [
+        "窄米色独立高楼",
+        "楼角蓝窗",
+        "平顶独立机房"
+      ]
+    },
+    {
+      "id": "north_east_tower04",
+      "label": "北区东侧米色高楼 N10（同型）",
+      "blend": "art/blender/north_buildings/north_east_tower03.blend",
+      "glb": "assets/blender_campus/north_buildings/north_east_tower04.glb",
+      "clone_of": "north_east_tower03",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+      "mesh_objects": 5,
+      "parts": 1,
+      "features": []
+    },
+    {
+      "id": "north_east_tower05",
+      "label": "北区东侧米色高楼 N11（同型）",
+      "blend": "art/blender/north_buildings/north_east_tower03.blend",
+      "glb": "assets/blender_campus/north_buildings/north_east_tower05.glb",
+      "clone_of": "north_east_tower03",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+      "mesh_objects": 5,
+      "parts": 1,
+      "features": []
+    },
+    {
+      "id": "north_east_white",
+      "label": "北区东侧浅灰楼 N12（名称待核对）",
+      "blend": "art/blender/north_buildings/north_east_white.blend",
+      "glb": "assets/blender_campus/north_buildings/north_east_white.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 10,
+      "parts": 2,
+      "features": [
+        "浅灰白双翼高低错层",
+        "深蓝横向阳台条带",
+        "白色层间板",
+        "梯间屋顶凹凸"
+      ]
+    },
+    {
+      "id": "north_east_white02",
+      "label": "北区东侧浅灰楼 N13（同型）",
+      "blend": "art/blender/north_buildings/north_east_white.blend",
+      "glb": "assets/blender_campus/north_buildings/north_east_white02.glb",
+      "clone_of": "north_east_white",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+      "mesh_objects": 10,
+      "parts": 2,
+      "features": []
+    },
+    {
+      "id": "north_southeast_small",
+      "label": "北区东南白色独立楼 N14（名称待核对）",
+      "blend": "art/blender/north_buildings/north_southeast_small.blend",
+      "glb": "assets/blender_campus/north_buildings/north_southeast_small.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 5,
+      "parts": 1,
+      "features": [
+        "白色独立板式住宅",
+        "蓝灰凸窗",
+        "外露窄白柱",
+        "屋顶单机房"
+      ]
+    },
+    {
+      "id": "north_southeast_small02",
+      "label": "北区东南白色独立楼 N15（同型）",
+      "blend": "art/blender/north_buildings/north_southeast_small.blend",
+      "glb": "assets/blender_campus/north_buildings/north_southeast_small02.glb",
+      "clone_of": "north_southeast_small",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+      "mesh_objects": 5,
+      "parts": 1,
+      "features": []
+    },
+    {
+      "id": "north_southeast_small03",
+      "label": "北区东南白色独立楼 N16（同型）",
+      "blend": "art/blender/north_buildings/north_southeast_small.blend",
+      "glb": "assets/blender_campus/north_buildings/north_southeast_small03.glb",
+      "clone_of": "north_southeast_small",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+      "mesh_objects": 5,
+      "parts": 1,
+      "features": []
+    },
+    {
+      "id": "north_west_small01",
+      "label": "北区西侧低层楼 N17（名称待核对）",
+      "blend": "art/blender/north_buildings/north_west_small01.blend",
+      "glb": "assets/blender_campus/north_buildings/north_west_small01.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 4,
+      "parts": 1,
+      "features": [
+        "短米色四层楼",
+        "两段凹凸梯间",
+        "浅灰屋面"
+      ]
+    },
+    {
+      "id": "north_west_small02",
+      "label": "北区西侧独立楼 N18（名称待核对）",
+      "blend": "art/blender/north_buildings/north_west_small02.blend",
+      "glb": "assets/blender_campus/north_buildings/north_west_small02.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 4,
+      "parts": 1,
+      "features": [
+        "长米色五层楼",
+        "三段楼梯立面",
+        "灰白屋面与梯间凸出"
+      ]
+    },
+    {
+      "id": "north_west_small03",
+      "label": "北区西侧独立楼 N19（名称待核对）",
+      "blend": "art/blender/north_buildings/north_west_small03.blend",
+      "glb": "assets/blender_campus/north_buildings/north_west_small03.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 4,
+      "parts": 1,
+      "features": [
+        "长米色四层楼",
+        "五组阶梯立面",
+        "屋顶浅灰平顶"
+      ]
+    },
+    {
+      "id": "north_service01",
+      "label": "北区中央低层服务楼 N20（名称待核对）",
+      "blend": "art/blender/north_buildings/north_service01.blend",
+      "glb": "assets/blender_campus/north_buildings/north_service01.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 9,
+      "parts": 2,
+      "features": [
+        "两个错位低层服务翼",
+        "浅灰坡屋顶",
+        "后部白色金属顶设备房"
+      ]
+    },
+    {
+      "id": "north_west_warehouse",
+      "label": "北区西侧蓝顶库房（名称待核对）",
+      "blend": "art/blender/north_buildings/north_west_warehouse.blend",
+      "glb": "assets/blender_campus/north_buildings/north_west_warehouse.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 4,
+      "parts": 1,
+      "features": [
+        "狭长低库房",
+        "两侧不同浅灰和蓝色坡顶",
+        "低矮窄窗"
+      ]
+    },
+    {
+      "id": "north_inner_lowhall",
+      "label": "北区内侧低层服务楼",
+      "blend": "art/blender/north_buildings/north_inner_lowhall.blend",
+      "glb": "assets/blender_campus/north_buildings/north_inner_lowhall.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 9,
+      "parts": 2,
+      "features": [
+        "真实十字低厅",
+        "窄翼与侧附楼",
+        "灰色平顶",
+        "蓝色小附屋"
+      ],
+      "trace_refinement": {
+        "reason": "The official north_04 source clearly shows a cross-shaped low hall; the former quad was an envelope. Recesses refined from visible roof silhouette, without moving the envelope.",
+        "source_part": 0,
+        "envelope_is_collider": false,
+        "trace_envelopes": [
+          [
+            [
+              389.0,
+              385.0
+            ],
+            [
+              403.0,
+              365.0
+            ],
+            [
+              448.0,
+              376.0
+            ],
+            [
+              435.0,
+              400.0
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "north_blue_hall",
+      "label": "北区北侧折线蓝顶附楼",
+      "blend": "art/blender/north_buildings/north_blue_hall.blend",
+      "glb": "assets/blender_campus/north_buildings/north_blue_hall.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 8,
+      "parts": 2,
+      "features": [
+        "后部折线蓝顶附厅",
+        "前部弯曲蓝顶厅",
+        "灰白不对称女儿墙",
+        "条形高窗"
+      ]
+    }
+  ],
+  "unique_buildings": 17,
+  "residential_copies": 8,
+  "all_mesh_objects": 160,
+  "vertices": 303736,
+  "faces": 75933,
+  "parts": 35,
+  "image_textures": 0,
+  "generated_sources": {
+    "art/blender/north_buildings/p10826.blend": "c622abab691156bcbb3dad71d7b03285820a4950d55d09d416e375d79746b36c",
+    "art/blender/north_buildings/p10780.blend": "a37de1a7604d8b0a230590f1ab8fb6886bdc981e29845f5abc40a4e3a9d866f4",
+    "art/blender/north_buildings/north_front_brick.blend": "718482bcb5fc7637d790741a2fd96f4668270296cda77ba491e3d2656bc5fed9",
+    "art/blender/north_buildings/north_center_twin.blend": "92dc8671e4c1891226a349b3d65db75eb14b9ff11f7c56d5a3914cbb9e0608e9",
+    "art/blender/north_buildings/north_north_slab.blend": "d30959b6f15038d214ca15f9f8bd8a5b3dcaa1d62e026b349aa157aaa6d5616e",
+    "art/blender/north_buildings/north_cream_slab.blend": "ffbd3b63956fbe76a00b84841c271952ef522de28d5a85d8c5b924c9c105809f",
+    "art/blender/north_buildings/north_east_tower.blend": "115dd7114300581f19774d9347faa4b6c43a664225980bf28a77487fd10954c3",
+    "art/blender/north_buildings/north_east_tower03.blend": "edde8067defa235b6206b16405617f6f5c3b31248eab4e45ce619a53deb3a68e",
+    "art/blender/north_buildings/north_east_white.blend": "42849edd097d22337c92bc36b093eee1e1e47a0937a42733c44f285f4b60e84c",
+    "art/blender/north_buildings/north_southeast_small.blend": "475d0ba999b2764be2b50c265742a796c441132f06bf9ddf501604e7d62edb6b",
+    "art/blender/north_buildings/north_west_small01.blend": "26104fb8488804253928a5afda3aebe73fcddb174243fbe9fc647f6674d85b47",
+    "art/blender/north_buildings/north_west_small02.blend": "77686fa71d0cae2ec6dd1ecac2e04f4c2f4b9cde05fb34ef5763cbb754a7b293",
+    "art/blender/north_buildings/north_west_small03.blend": "0cb868d1be9b1ebcf17a37d7b6c45a889324d9488cf292b7c30d8e26b6b7f8ed",
+    "art/blender/north_buildings/north_service01.blend": "c1321ec34e860666aaf6c334eab68710f08116b5a54a691ca29ace8f991c54d2",
+    "art/blender/north_buildings/north_west_warehouse.blend": "1816ac17804976c169050ea2f1dc11d084d41325f49926a2f55d5d1953549993",
+    "art/blender/north_buildings/north_inner_lowhall.blend": "f755b2acbab0558c7e875cef470ae9a3eb25d6cf961275f7ea948cc81f933527",
+    "art/blender/north_buildings/north_blue_hall.blend": "c136d9bc1acd6f3551d1c2f21fd2736fe8e16d600418571b9e4dbbe5556d3539",
+    "art/blender/north_buildings/north_buildings_group.blend": "24714d781f4fb8ed1c3f92ef957d66fcccddff63194061beb5d095139091728d"
+  },
+  "authoring": "data/blender_models/north_buildings_authored.json",
+  "known_limits": [
+    "屋顶及可见立面按官方斜视图解释；隐藏立面、层高与设备尺寸未实测。",
+    "25条既有独立记录完整保留，8个住宅复制严格沿用显式prototype和平移坐标；不按POI臆造额外建筑。",
+    "西侧低层楼梯凹槽与内侧十字服务楼按官方可见轮廓作局部细化，旧追踪四边形保留作证据；不用于回避道路碰撞。",
+    "北附楼曲面蓝顶和中央双排楼的通行间隙有独立实体；参考遮挡处的连接细节仍待现场核验。",
+    "本批不含地景与道路，等待校区组装后做实际Godot同坐标检查。"
+  ],
+  "status": "actual_blender_exports_pending_godot_visual_review"
+}

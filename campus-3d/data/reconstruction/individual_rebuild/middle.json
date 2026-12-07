@@ -1,0 +1,654 @@
+{
+ "schema_version": 1,
+ "region": "middle",
+ "coordinate_space": "overview_1280x760",
+ "source_revision": "d79269f",
+ "policy": "每栋独特楼体独立场景；只允许已声明的同型住宅/宿舍复用；不做自动挪楼、缩楼或以POI类型补盒子。",
+ "buildings": [
+  {
+   "id": "p10756",
+   "label": "理化科学实验中心",
+   "wall_color": "#d3bb86",
+   "parts": [
+    {
+     "floors": 4,
+     "roof_type": "gable",
+     "footprint": [
+      [
+       279,
+       166
+      ],
+      [
+       289,
+       150
+      ],
+      [
+       380,
+       174
+      ],
+      [
+       370,
+       195
+      ]
+     ]
+    },
+    {
+     "floors": 3,
+     "roof_type": "gable",
+     "footprint": [
+      [
+       249,
+       194
+      ],
+      [
+       270,
+       155
+      ],
+      [
+       288,
+       161
+      ],
+      [
+       268,
+       200
+      ]
+     ]
+    },
+    {
+     "floors": 3,
+     "roof_type": "gable",
+     "footprint": [
+      [
+       190,
+       171
+      ],
+      [
+       199,
+       157
+      ],
+      [
+       246,
+       168
+      ],
+      [
+       237,
+       189
+      ]
+     ]
+    }
+   ],
+   "asset_kind": "unique",
+   "source_reference": "res://assets/reconstruction/references/full_middle/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "middle_north_hall",
+   "label": "中区北侧阶梯楼（外形编号 M01）",
+   "wall_color": "#c27e50",
+   "parts": [
+    {
+     "floors": 3,
+     "roof_type": "gable",
+     "footprint": [
+      [
+       397,
+       162
+      ],
+      [
+       410,
+       141
+      ],
+      [
+       487,
+       162
+      ],
+      [
+       474,
+       182
+      ]
+     ]
+    }
+   ],
+   "asset_kind": "unique",
+   "source_reference": "res://assets/reconstruction/references/full_middle/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "p10777",
+   "label": "中区综合体育馆 · 曲面红屋顶与中央采光顶",
+   "status": "manual_reference_trace",
+   "parts": [
+    {
+     "footprint": [
+      [
+       453,
+       397
+      ],
+      [
+       496,
+       335
+      ],
+      [
+       621,
+       368
+      ],
+      [
+       577,
+       431
+      ]
+     ],
+     "floors": 2,
+     "height_overview": 33,
+     "roof_type": "saddle",
+     "wall_color": "#c9cebf",
+     "roof_color": "#c46143",
+     "trim_color": "#e5e8dd",
+     "window_color": "#3d5869",
+     "facade_style": "sports_arena",
+     "roof_rise_overview": 8
+    }
+   ],
+   "asset_kind": "unique",
+   "source_reference": "res://assets/reconstruction/references/full_middle/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "middle_red_slab_01",
+   "label": "中区红砖楼 M01（名称待核对）",
+   "status": "manual_reference_trace",
+   "parts": [
+    {
+     "footprint": [
+      [
+       437,
+       225
+      ],
+      [
+       452,
+       203
+      ],
+      [
+       530,
+       225
+      ],
+      [
+       516,
+       249
+      ]
+     ],
+     "floors": 11,
+     "wall_color": "#b65d43",
+     "roof_color": "#bcc6bc",
+     "facade_style": "balcony",
+     "window_pitch": 24,
+     "roof_type": "gable"
+    },
+    {
+     "footprint": [
+      [
+       502,
+       241
+      ],
+      [
+       511,
+       229
+      ],
+      [
+       531,
+       235
+      ],
+      [
+       523,
+       249
+      ]
+     ],
+     "floors": 11,
+     "wall_color": "#b65d43",
+     "roof_color": "#bac3b7",
+     "windows": 2,
+     "roof_type": "gable",
+     "facade_style": "balcony"
+    }
+   ],
+   "previous_inferred_label": "学生公寓3号楼",
+   "asset_kind": "dormitory",
+   "source_reference": "res://assets/reconstruction/references/full_middle/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "middle_red_slab_02",
+   "label": "中区红砖楼 M02（同型楼）",
+   "clone_of": "middle_red_slab_01",
+   "offset": [
+    116,
+    31
+   ],
+   "status": "manual_reference_repeated_type",
+   "previous_inferred_label": "中区红砖公寓 M02（楼号待核验）",
+   "asset_kind": "dormitory",
+   "reuse_kind": "dormitory",
+   "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+   "source_reference": "res://assets/reconstruction/references/full_middle/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "middle_red_slab_03",
+   "label": "中区红砖楼 M03（同型楼）",
+   "clone_of": "middle_red_slab_01",
+   "offset": [
+    233,
+    69
+   ],
+   "status": "manual_reference_repeated_type",
+   "previous_inferred_label": "学生公寓1号楼",
+   "asset_kind": "dormitory",
+   "reuse_kind": "dormitory",
+   "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+   "source_reference": "res://assets/reconstruction/references/full_middle/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "middle_red_slab_04",
+   "label": "中区北排红砖楼 M04（名称待核对）",
+   "status": "manual_reference_trace",
+   "parts": [
+    {
+     "footprint": [
+      [
+       591,
+       199
+      ],
+      [
+       604,
+       180
+      ],
+      [
+       674,
+       199
+      ],
+      [
+       661,
+       220
+      ]
+     ],
+     "floors": 11,
+     "wall_color": "#be664c",
+     "roof_color": "#c1cabd",
+     "facade_style": "balcony",
+     "window_pitch": 24,
+     "roof_type": "gable"
+    }
+   ],
+   "previous_inferred_label": "学生公寓2、4号楼",
+   "asset_kind": "dormitory",
+   "source_reference": "res://assets/reconstruction/references/full_middle/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "middle_red_slab_05",
+   "label": "中区北排红砖楼 M05（同型楼）",
+   "clone_of": "middle_red_slab_04",
+   "offset": [
+    125,
+    35
+   ],
+   "status": "manual_reference_repeated_type",
+   "asset_kind": "dormitory",
+   "reuse_kind": "dormitory",
+   "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+   "source_reference": "res://assets/reconstruction/references/full_middle/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "middle_red_slab_06",
+   "label": "中区东北红砖楼 M06（名称待核对）",
+   "status": "manual_reference_trace",
+   "parts": [
+    {
+     "footprint": [
+      [
+       751,
+       178
+      ],
+      [
+       763,
+       159
+      ],
+      [
+       825,
+       177
+      ],
+      [
+       813,
+       198
+      ]
+     ],
+     "floors": 10,
+     "wall_color": "#b9644a",
+     "roof_color": "#c5cbbe",
+     "facade_style": "balcony",
+     "window_pitch": 24,
+     "roof_type": "gable"
+    }
+   ],
+   "previous_inferred_label": "学生公寓5、6号楼",
+   "asset_kind": "unique",
+   "source_reference": "res://assets/reconstruction/references/full_middle/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "middle_white_court",
+   "label": "中区西南折线楼 M07（名称待核对）",
+   "status": "manual_reference_trace",
+   "parts": [
+    {
+     "footprint": [
+      [
+       201,
+       249
+      ],
+      [
+       214,
+       231
+      ],
+      [
+       259,
+       246
+      ],
+      [
+       246,
+       266
+      ]
+     ],
+     "floors": 5,
+     "wall_color": "#c3d2cf",
+     "roof_color": "#c4d3d1",
+     "windows": 6,
+     "roof_feature": "vents"
+    },
+    {
+     "footprint": [
+      [
+       247,
+       265
+      ],
+      [
+       260,
+       246
+      ],
+      [
+       302,
+       237
+      ],
+      [
+       315,
+       248
+      ],
+      [
+       287,
+       260
+      ],
+      [
+       267,
+       273
+      ]
+     ],
+     "floors": 5,
+     "wall_color": "#c3d2cf",
+     "roof_color": "#c4d3d1",
+     "windows": 6
+    },
+    {
+     "footprint": [
+      [
+       209,
+       230
+      ],
+      [
+       221,
+       211
+      ],
+      [
+       239,
+       217
+      ],
+      [
+       230,
+       239
+      ]
+     ],
+     "floors": 4,
+     "wall_color": "#c3d2cf",
+     "roof_color": "#c0ccca",
+     "windows": 3,
+     "roof_feature": "vents"
+    }
+   ],
+   "previous_inferred_label": "食堂",
+   "asset_kind": "unique",
+   "source_reference": "res://assets/reconstruction/references/full_middle/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "middle_south_office",
+   "label": "中区东南白色独立楼 M08（名称待核对）",
+   "status": "manual_reference_trace",
+   "parts": [
+    {
+     "footprint": [
+      [
+       668,
+       370
+      ],
+      [
+       681,
+       350
+      ],
+      [
+       749,
+       369
+      ],
+      [
+       735,
+       389
+      ]
+     ],
+     "floors": 4,
+     "wall_color": "#d5d4bc",
+     "roof_color": "#bdc9be",
+     "window_pitch": 24,
+     "roof_feature": "vents"
+    }
+   ],
+   "previous_inferred_label": "能源保障站房",
+   "asset_kind": "unique",
+   "source_reference": "res://assets/reconstruction/references/full_middle/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "p10776",
+   "label": "中区西侧训练厅 · 圆鼓采光顶",
+   "status": "manual_reference_trace",
+   "parts": [
+    {
+     "footprint": [
+      [
+       348,
+       374
+      ],
+      [
+       380,
+       315
+      ],
+      [
+       475,
+       342
+      ],
+      [
+       445,
+       400
+      ]
+     ],
+     "floors": 2,
+     "height_overview": 14,
+     "roof_type": "flat",
+     "wall_color": "#d0d5cf",
+     "roof_color": "#c6d0ce",
+     "trim_color": "#e5e8dd",
+     "window_color": "#3d5869",
+     "facade_style": "sports_glass",
+     "roof_feature": "round_drum",
+     "feature_center": [
+      424,
+      352
+     ],
+     "feature_radius": [
+      32,
+      17
+     ],
+     "roof_rise_overview": 7
+    }
+   ],
+   "asset_kind": "unique",
+   "source_reference": "res://assets/reconstruction/references/full_middle/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "p10778",
+   "label": "中区北侧体育厅 · 锯齿采光屋面",
+   "status": "manual_reference_trace",
+   "parts": [
+    {
+     "footprint": [
+      [
+       512,
+       337
+      ],
+      [
+       533,
+       309
+      ],
+      [
+       643,
+       339
+      ],
+      [
+       623,
+       366
+      ]
+     ],
+     "floors": 2,
+     "height_overview": 27,
+     "roof_type": "sawtooth",
+     "wall_color": "#d0d5cf",
+     "roof_color": "#e0e4dc",
+     "trim_color": "#e5e8dd",
+     "window_color": "#3d5869",
+     "facade_style": "sports_glass",
+     "roof_rise_overview": 4
+    }
+   ],
+   "asset_kind": "unique",
+   "source_reference": "res://assets/reconstruction/references/full_middle/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  },
+  {
+   "id": "middle_east_pavilion",
+   "label": "中区东侧圆形小厅（名称待核对）",
+   "status": "manual_reference_trace",
+   "parts": [
+    {
+     "footprint": [
+      [
+       885,
+       380
+      ],
+      [
+       890,
+       372
+      ],
+      [
+       903,
+       367
+      ],
+      [
+       918,
+       370
+      ],
+      [
+       927,
+       378
+      ],
+      [
+       922,
+       386
+      ],
+      [
+       908,
+       390
+      ],
+      [
+       895,
+       387
+      ]
+     ],
+     "floors": 1,
+     "roof_type": "dome",
+     "roof_rise": 13,
+     "wall_color": "#bfc6b0",
+     "roof_color": "#adbdb3",
+     "windows": 1
+    }
+   ],
+   "asset_kind": "unique",
+   "source_reference": "res://assets/reconstruction/references/full_middle/official_zoom2.png",
+   "geometry_revision": "d79269f",
+   "reference_status": "restored_reference_shape_not_surveyed",
+   "height_status": "interpreted_from_oblique_reference_not_measured",
+   "geometry_locked_to_reference": true
+  }
+ ],
+ "review_notes": [
+  "已恢复参考轮廓；细部立面及全部楼名尚未完成现场核验。",
+  "灰色未绘制建筑与遮挡背立面不从POI猜测补造。"
+ ]
+}

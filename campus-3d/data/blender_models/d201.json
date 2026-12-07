@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "d201",
+  "label": "第一教学楼 · Blender 像素风样板",
+  "source_reference": "assets/reconstruction/references/d201_map_zoom1.png",
+  "accuracy": "Reference-interpreted proportions, not surveyed dimensions. Hidden facades are provisional.",
+  "units": "design_metres_relative_to_1.7m_person",
+  "floors": 3,
+  "floor_height": 3.2,
+  "window_pitch": 2.65,
+  "parts": [
+    {"id":"WestMain","polygon":[[-60,0],[-17,0],[-17,11],[-60,11]],"floors":3,"door_edges":[]},
+    {"id":"EntranceMain","polygon":[[-17,-3],[16,-3],[16,11],[-17,11]],"floors":3,"door_edges":[0]},
+    {"id":"EastMain","polygon":[[16,0],[60,0],[60,11],[16,11]],"floors":3,"door_edges":[]},
+    {"id":"WestWing","polygon":[[-60,-28],[-49,-28],[-49,0],[-60,0]],"floors":3,"door_edges":[1]},
+    {"id":"WestEnd","polygon":[[-60,-34],[-44,-34],[-44,-28],[-60,-28]],"floors":3,"door_edges":[0]},
+    {"id":"EastWing","polygon":[[49,-28],[60,-28],[60,0],[49,0]],"floors":3,"door_edges":[3]},
+    {"id":"EastEnd","polygon":[[44,-34],[60,-34],[60,-28],[44,-28]],"floors":3,"door_edges":[0]}
+  ],
+  "entrance": [-0.5,-3],
+  "spawn": [-0.5,-24],
+  "bounds": [-76,-61,76,28],
+  "roads": [
+    {"id":"MainEntranceWalk","points":[[-0.5,-4],[-0.5,-43],[-0.5,-60]],"width":3.2},
+    {"id":"QinfenRoad","points":[[-75,-41],[75,-41]],"width":4.0},
+    {"id":"WestCourtyardWalk","points":[[-34,-3],[-34,-41]],"width":2.0},
+    {"id":"EastCourtyardWalk","points":[[32,-3],[32,-41]],"width":2.0},
+    {"id":"NorthRoad","points":[[-75,17],[75,17]],"width":5.0},
+    {"id":"WestRoad","points":[[-69,-60],[-69,27]],"width":5.0},
+    {"id":"EastRoad","points":[[69,-60],[69,27]],"width":5.0}
+  ],
+  "trees": [
+    [-40,-13,6.5],[-24,-14,6.0],[-13,-15,6.4],[-39,-25,5.8],[-23,-30,6.2],[-12,-29,5.8],
+    [13,-14,6.1],[24,-13,6.4],[40,-12,5.9],[12,-28,6.1],[24,-29,6.6],[40,-25,5.7],
+    [-54,-49,6.5],[-39,-50,6.1],[-23,-50,6.2],[15,-51,6.4],[30,-49,6.1],[48,-50,6.5]
+  ],
+  "benches": [[-30,-8],[-8,-9],[10,-9],[38,-8]],
+  "palette": {
+    "brick":"#b86c49","brick_light":"#cb8156","brick_shadow":"#8d4f3d","mortar":"#a7664b",
+    "roof":"#b1b2a7","roof_light":"#b9baaf","roof_dark":"#a5a79c","trim":"#f0deb7",
+    "window":"#365762","window_light":"#72958f","window_shadow":"#263f49",
+    "wood":"#875135","wood_light":"#bb8950","grass":"#739744","grass_light":"#8ba653","grass_dark":"#54753c",
+    "path":"#c5a575","path_light":"#dbc08f","path_dark":"#ab895e","trunk":"#78503a",
+    "leaf_dark":"#365b37","leaf":"#5e813e","leaf_light":"#88a64d","leaf_tip":"#b0bd63",
+    "flower":"#d7a779","metal":"#555f50"
+  }
+}

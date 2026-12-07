@@ -1,0 +1,908 @@
+{
+ "region": "north",
+ "base": "traced_v1",
+ "coordinate_space": "overview_1280x760",
+ "source": "assets/reconstruction/references/full_north/official_zoom2.png",
+ "notice": "北区 23 栋按官方点位重排：6 层住宅板楼、平屋面、阳台立面；融合楼/等离子体楼/25号公寓/仓库按用途给体量。位置用官方 POI，轮廓为 44x16 m 的近似板楼，不是测绘。",
+ "buildings": [
+  {
+   "id": "poi_north_10780",
+   "label": "融合楼（成教院教学楼B24）",
+   "status": "estimated_by_poi_projection",
+   "parts": [
+    {
+     "footprint": [
+      [
+       433.0,
+       536.0
+      ],
+      [
+       506.2,
+       400.1
+      ],
+      [
+       558.5,
+       428.2
+      ],
+      [
+       485.3,
+       564.2
+      ]
+     ],
+     "floors": 5,
+     "roof_type": "flat",
+     "roof_feature": "vents",
+     "wall_color": "#dcd5c2",
+     "roof_color": "#b9c0bb",
+     "trim_color": "#e9e2cf",
+     "facade_style": "balcony",
+     "windows": 8
+    }
+   ]
+  },
+  {
+   "id": "poi_north_10781",
+   "label": "等离子体楼（B27）",
+   "status": "estimated_by_poi_projection",
+   "parts": [
+    {
+     "footprint": [
+      [
+       700.6812500000001,
+       370.5
+      ],
+      [
+       835.38125,
+       407.2
+      ],
+      [
+       820.98125,
+       460.2
+      ],
+      [
+       686.28125,
+       423.4
+      ]
+     ],
+     "floors": 4,
+     "roof_type": "flat",
+     "roof_feature": "vents",
+     "wall_color": "#dcd5c2",
+     "roof_color": "#b9c0bb",
+     "trim_color": "#e9e2cf",
+     "facade_style": "balcony",
+     "windows": 8
+    }
+   ]
+  },
+  {
+   "id": "poi_north_10826",
+   "label": "学生公寓25号楼（成教院综合楼）",
+   "status": "estimated_by_poi_projection",
+   "parts": [
+    {
+     "footprint": [
+      [
+       364.8,
+       513.18125
+      ],
+      [
+       423.4,
+       438.78124999999994
+      ],
+      [
+       448.9,
+       458.78124999999994
+      ],
+      [
+       390.3,
+       533.28125
+      ]
+     ],
+     "floors": 6,
+     "roof_type": "flat",
+     "roof_feature": "vents",
+     "wall_color": "#dcd5c2",
+     "roof_color": "#b9c0bb",
+     "trim_color": "#e9e2cf",
+     "facade_style": "balcony",
+     "windows": 8
+    }
+   ],
+   "enabled": false,
+   "disabled_reason": "与道路重叠且无处可挪"
+  },
+  {
+   "id": "poi_north_11863",
+   "label": "21号公寓楼",
+   "status": "estimated_by_poi_projection",
+   "parts": [
+    {
+     "footprint": [
+      [
+       212.3,
+       463.9
+      ],
+      [
+       321.3,
+       492.7
+      ],
+      [
+       311.4,
+       530.1
+      ],
+      [
+       202.4,
+       501.2
+      ]
+     ],
+     "floors": 6,
+     "roof_type": "flat",
+     "roof_feature": "vents",
+     "wall_color": "#dcd5c2",
+     "roof_color": "#b9c0bb",
+     "trim_color": "#e9e2cf",
+     "facade_style": "balcony",
+     "windows": 8
+    }
+   ]
+  },
+  {
+   "id": "poi_north_16890",
+   "label": "仓库（原教工食堂）",
+   "status": "estimated_by_poi_projection",
+   "parts": [
+    {
+     "footprint": [
+      [
+       461.5,
+       355.6
+      ],
+      [
+       489.6,
+       303.3
+      ],
+      [
+       523.6,
+       321.6
+      ],
+      [
+       495.4,
+       373.9
+      ]
+     ],
+     "floors": 2,
+     "roof_type": "flat",
+     "roof_feature": "",
+     "wall_color": "#c9c2ae",
+     "roof_color": "#b6bdb8",
+     "trim_color": "#e9e2cf",
+     "facade_style": "punched",
+     "windows": 8
+    }
+   ],
+   "enabled": false,
+   "disabled_reason": "与复查层「北区北侧折线蓝顶附楼」重复"
+  },
+  {
+   "id": "poi_north_16897",
+   "label": "1号楼",
+   "status": "estimated_by_poi_projection",
+   "parts": [
+    {
+     "footprint": [
+      [
+       693.0,
+       191.8
+      ],
+      [
+       779.7,
+       119.5
+      ],
+      [
+       804.4,
+       149.2
+      ],
+      [
+       717.7,
+       221.4
+      ]
+     ],
+     "floors": 6,
+     "roof_type": "flat",
+     "roof_feature": "vents",
+     "wall_color": "#dcd5c2",
+     "roof_color": "#b9c0bb",
+     "trim_color": "#e9e2cf",
+     "facade_style": "balcony",
+     "windows": 8
+    }
+   ]
+  },
+  {
+   "id": "poi_north_16898",
+   "label": "2号楼",
+   "status": "estimated_by_poi_projection",
+   "parts": [
+    {
+     "footprint": [
+      [
+       607.7,
+       211.3
+      ],
+      [
+       694.3,
+       139.1
+      ],
+      [
+       719.0,
+       168.7
+      ],
+      [
+       632.4,
+       240.9
+      ]
+     ],
+     "floors": 6,
+     "roof_type": "flat",
+     "roof_feature": "vents",
+     "wall_color": "#dcd5c2",
+     "roof_color": "#b9c0bb",
+     "trim_color": "#e9e2cf",
+     "facade_style": "balcony",
+     "windows": 8
+    }
+   ]
+  },
+  {
+   "id": "poi_north_16899",
+   "label": "3号楼",
+   "status": "estimated_by_poi_projection",
+   "parts": [
+    {
+     "footprint": [
+      [
+       606.5,
+       266.5
+      ],
+      [
+       693.2,
+       194.3
+      ],
+      [
+       717.9,
+       223.9
+      ],
+      [
+       631.2,
+       296.2
+      ]
+     ],
+     "floors": 6,
+     "roof_type": "flat",
+     "roof_feature": "vents",
+     "wall_color": "#dcd5c2",
+     "roof_color": "#b9c0bb",
+     "trim_color": "#e9e2cf",
+     "facade_style": "balcony",
+     "windows": 8
+    }
+   ]
+  },
+  {
+   "id": "poi_north_16900",
+   "label": "4号楼",
+   "status": "estimated_by_poi_projection",
+   "parts": [
+    {
+     "footprint": [
+      [
+       602.8,
+       325.0
+      ],
+      [
+       689.4,
+       252.8
+      ],
+      [
+       714.1,
+       282.4
+      ],
+      [
+       627.5,
+       354.6
+      ]
+     ],
+     "floors": 6,
+     "roof_type": "flat",
+     "roof_feature": "vents",
+     "wall_color": "#dcd5c2",
+     "roof_color": "#b9c0bb",
+     "trim_color": "#e9e2cf",
+     "facade_style": "balcony",
+     "windows": 8
+    }
+   ]
+  },
+  {
+   "id": "poi_north_16901",
+   "label": "5号楼",
+   "status": "estimated_by_poi_projection",
+   "parts": [
+    {
+     "footprint": [
+      [
+       820.0,
+       263.4
+      ],
+      [
+       877.2,
+       215.7
+      ],
+      [
+       893.5,
+       235.3
+      ],
+      [
+       836.3,
+       283.0
+      ]
+     ],
+     "floors": 6,
+     "roof_type": "flat",
+     "roof_feature": "vents",
+     "wall_color": "#dcd5c2",
+     "roof_color": "#b9c0bb",
+     "trim_color": "#e9e2cf",
+     "facade_style": "balcony",
+     "windows": 8
+    }
+   ]
+  },
+  {
+   "id": "poi_north_16902",
+   "label": "6号楼",
+   "status": "estimated_by_poi_projection",
+   "parts": [
+    {
+     "footprint": [
+      [
+       749.4,
+       248.9
+      ],
+      [
+       836.1,
+       176.6
+      ],
+      [
+       860.8,
+       206.3
+      ],
+      [
+       774.1,
+       278.5
+      ]
+     ],
+     "floors": 6,
+     "roof_type": "flat",
+     "roof_feature": "vents",
+     "wall_color": "#dcd5c2",
+     "roof_color": "#b9c0bb",
+     "trim_color": "#e9e2cf",
+     "facade_style": "balcony",
+     "windows": 8
+    }
+   ]
+  },
+  {
+   "id": "poi_north_16903",
+   "label": "7号楼",
+   "status": "estimated_by_poi_projection",
+   "parts": [
+    {
+     "footprint": [
+      [
+       794.3,
+       318.3
+      ],
+      [
+       867.1,
+       257.6
+      ],
+      [
+       887.8,
+       282.5
+      ],
+      [
+       815.0,
+       343.2
+      ]
+     ],
+     "floors": 6,
+     "roof_type": "flat",
+     "roof_feature": "vents",
+     "wall_color": "#dcd5c2",
+     "roof_color": "#b9c0bb",
+     "trim_color": "#e9e2cf",
+     "facade_style": "balcony",
+     "windows": 8
+    }
+   ]
+  },
+  {
+   "id": "poi_north_16904",
+   "label": "8号楼",
+   "status": "estimated_by_poi_projection",
+   "parts": [
+    {
+     "footprint": [
+      [
+       735.2,
+       313.2
+      ],
+      [
+       808.0,
+       252.6
+      ],
+      [
+       828.7,
+       277.5
+      ],
+      [
+       755.9,
+       338.2
+      ]
+     ],
+     "floors": 6,
+     "roof_type": "flat",
+     "roof_feature": "vents",
+     "wall_color": "#dcd5c2",
+     "roof_color": "#b9c0bb",
+     "trim_color": "#e9e2cf",
+     "facade_style": "balcony",
+     "windows": 8
+    }
+   ]
+  },
+  {
+   "id": "poi_north_16905",
+   "label": "9号楼",
+   "status": "estimated_by_poi_projection",
+   "parts": [
+    {
+     "footprint": [
+      [
+       664.2,
+       327.2
+      ],
+      [
+       737.0,
+       266.6
+      ],
+      [
+       757.7,
+       291.5
+      ],
+      [
+       684.9,
+       352.1
+      ]
+     ],
+     "floors": 6,
+     "roof_type": "flat",
+     "roof_feature": "vents",
+     "wall_color": "#dcd5c2",
+     "roof_color": "#b9c0bb",
+     "trim_color": "#e9e2cf",
+     "facade_style": "balcony",
+     "windows": 8
+    }
+   ],
+   "enabled": false,
+   "disabled_reason": "与道路重叠且无处可挪"
+  },
+  {
+   "id": "poi_north_16906",
+   "label": "10号楼",
+   "status": "estimated_by_poi_projection",
+   "parts": [
+    {
+     "footprint": [
+      [
+       800.1,
+       351.6
+      ],
+      [
+       902.3,
+       303.9
+      ],
+      [
+       918.6,
+       338.9
+      ],
+      [
+       816.4,
+       386.6
+      ]
+     ],
+     "floors": 6,
+     "roof_type": "flat",
+     "roof_feature": "vents",
+     "wall_color": "#dcd5c2",
+     "roof_color": "#b9c0bb",
+     "trim_color": "#e9e2cf",
+     "facade_style": "balcony",
+     "windows": 8
+    }
+   ]
+  },
+  {
+   "id": "poi_north_16907",
+   "label": "11号楼",
+   "status": "estimated_by_poi_projection",
+   "parts": [
+    {
+     "footprint": [
+      [
+       741.6,
+       370.8
+      ],
+      [
+       790.1,
+       330.4
+      ],
+      [
+       803.9,
+       347.0
+      ],
+      [
+       755.4,
+       387.4
+      ]
+     ],
+     "floors": 6,
+     "roof_type": "flat",
+     "roof_feature": "vents",
+     "wall_color": "#dcd5c2",
+     "roof_color": "#b9c0bb",
+     "trim_color": "#e9e2cf",
+     "facade_style": "balcony",
+     "windows": 8
+    }
+   ],
+   "trace_note": "2026-10-31 避让描摹楼平移(+1,+0)ov"
+  },
+  {
+   "id": "poi_north_16908",
+   "label": "14号楼",
+   "status": "estimated_by_poi_projection",
+   "parts": [
+    {
+     "footprint": [
+      [
+       175.8,
+       398.2
+      ],
+      [
+       276.2,
+       424.8
+      ],
+      [
+       267.1,
+       459.1
+      ],
+      [
+       166.8,
+       432.6
+      ]
+     ],
+     "floors": 6,
+     "roof_type": "flat",
+     "roof_feature": "vents",
+     "wall_color": "#dcd5c2",
+     "roof_color": "#b9c0bb",
+     "trim_color": "#e9e2cf",
+     "facade_style": "balcony",
+     "windows": 8
+    }
+   ]
+  },
+  {
+   "id": "poi_north_16909",
+   "label": "15号楼",
+   "status": "estimated_by_poi_projection",
+   "parts": [
+    {
+     "footprint": [
+      [
+       197.5,
+       385.0
+      ],
+      [
+       247.6,
+       398.2
+      ],
+      [
+       243.1,
+       415.4
+      ],
+      [
+       192.9,
+       402.1
+      ]
+     ],
+     "floors": 6,
+     "roof_type": "flat",
+     "roof_feature": "vents",
+     "wall_color": "#dcd5c2",
+     "roof_color": "#b9c0bb",
+     "trim_color": "#e9e2cf",
+     "facade_style": "balcony",
+     "windows": 8
+    }
+   ]
+  },
+  {
+   "id": "poi_north_16910",
+   "label": "19号楼",
+   "status": "estimated_by_poi_projection",
+   "parts": [
+    {
+     "footprint": [
+      [
+       277.2,
+       439.4
+      ],
+      [
+       388.4,
+       458.3
+      ],
+      [
+       381.9,
+       496.4
+      ],
+      [
+       270.7,
+       477.4
+      ]
+     ],
+     "floors": 6,
+     "roof_type": "flat",
+     "roof_feature": "vents",
+     "wall_color": "#dcd5c2",
+     "roof_color": "#b9c0bb",
+     "trim_color": "#e9e2cf",
+     "facade_style": "balcony",
+     "windows": 8
+    }
+   ]
+  },
+  {
+   "id": "poi_north_16911",
+   "label": "22号楼",
+   "status": "estimated_by_poi_projection",
+   "parts": [
+    {
+     "footprint": [
+      [
+       511.4,
+       316.4
+      ],
+      [
+       562.8,
+       216.0
+      ],
+      [
+       597.2,
+       233.60000000000002
+      ],
+      [
+       545.7,
+       334.0
+      ]
+     ],
+     "floors": 6,
+     "roof_type": "flat",
+     "roof_feature": "vents",
+     "wall_color": "#dcd5c2",
+     "roof_color": "#b9c0bb",
+     "trim_color": "#e9e2cf",
+     "facade_style": "balcony",
+     "windows": 8
+    }
+   ]
+  },
+  {
+   "id": "poi_north_16912",
+   "label": "23号楼",
+   "status": "estimated_by_poi_projection",
+   "parts": [
+    {
+     "footprint": [
+      [
+       472.4,
+       416.8
+      ],
+      [
+       502.3,
+       361.2
+      ],
+      [
+       521.4,
+       371.4
+      ],
+      [
+       491.4,
+       427.0
+      ]
+     ],
+     "floors": 6,
+     "roof_type": "flat",
+     "roof_feature": "vents",
+     "wall_color": "#dcd5c2",
+     "roof_color": "#b9c0bb",
+     "trim_color": "#e9e2cf",
+     "facade_style": "balcony",
+     "windows": 8
+    }
+   ],
+   "trace_note": "2026-10-31 避让描摹楼平移(-2,+4)ov"
+  },
+  {
+   "id": "poi_north_16913",
+   "label": "28号楼",
+   "status": "estimated_by_poi_projection",
+   "parts": [
+    {
+     "footprint": [
+      [
+       652.4,
+       490.93750000000006
+      ],
+      [
+       743.8,
+       515.9375
+      ],
+      [
+       735.2,
+       547.1375
+      ],
+      [
+       643.8,
+       522.2375000000001
+      ]
+     ],
+     "floors": 6,
+     "roof_type": "flat",
+     "roof_feature": "vents",
+     "wall_color": "#dcd5c2",
+     "roof_color": "#b9c0bb",
+     "trim_color": "#e9e2cf",
+     "facade_style": "balcony",
+     "windows": 8
+    }
+   ]
+  },
+  {
+   "id": "poi_north_16915",
+   "label": "30号楼",
+   "status": "estimated_by_poi_projection",
+   "parts": [
+    {
+     "footprint": [
+      [
+       569.0,
+       471.01875
+      ],
+      [
+       601.6,
+       404.11875000000003
+      ],
+      [
+       624.5,
+       415.21875
+      ],
+      [
+       591.9,
+       482.21875000000006
+      ]
+     ],
+     "floors": 6,
+     "roof_type": "flat",
+     "roof_feature": "vents",
+     "wall_color": "#dcd5c2",
+     "roof_color": "#b9c0bb",
+     "trim_color": "#e9e2cf",
+     "facade_style": "balcony",
+     "windows": 8
+    }
+   ]
+  }
+ ],
+ "groves": [
+  {
+   "id": "north_inner_west_belt",
+   "boundary": [
+    [
+     317,
+     412
+    ],
+    [
+     338,
+     403
+    ],
+    [
+     390,
+     414
+    ],
+    [
+     383,
+     442
+    ],
+    [
+     347,
+     433
+    ]
+   ],
+   "spacing": 17,
+   "height": 63,
+   "clearance": 3
+  },
+  {
+   "id": "north_southeast_belt",
+   "boundary": [
+    [
+     525,
+     551
+    ],
+    [
+     554,
+     539
+    ],
+    [
+     581,
+     549
+    ],
+    [
+     560,
+     576
+    ],
+    [
+     528,
+     587
+    ],
+    [
+     513,
+     577
+    ]
+   ],
+   "spacing": 16,
+   "height": 64,
+   "clearance": 3
+  }
+ ],
+ "replace_ids": [
+  "north_center_twin",
+  "north_cream_slab",
+  "north_cream_slab02",
+  "north_east_tower",
+  "north_east_tower02",
+  "north_east_tower03",
+  "north_east_tower04",
+  "north_east_tower05",
+  "north_east_white",
+  "north_east_white02",
+  "north_front_brick",
+  "north_north_slab",
+  "north_north_slab02",
+  "north_service01",
+  "north_southeast_small",
+  "north_southeast_small02",
+  "north_southeast_small03",
+  "north_west_small01",
+  "north_west_small02",
+  "north_west_small03",
+  "p10780",
+  "p10826"
+ ]
+}

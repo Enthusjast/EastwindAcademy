@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "taihu_chem_c",
+  "study_look_ground": [-213.2,-121.9],
+  "label": "太湖路园区 · 化学材料 C 楼",
+  "walking_hint": "WASD 步行 · 红砖端墙根据实景起样；端墙朝向、屋顶及总高待核",
+  "source_reference": "assets/reconstruction/references/full_taihu/shuttle_figure2_original_20260824.png",
+  "source_trace": "assets/reconstruction/references/full_taihu/trace_20260824.json",
+  "facade_reference": "assets/reconstruction/references/full_taihu/facade_evidence_20261120.json",
+  "layout_resource": "res://data/blender_models/taihu_chem_c_layout.json",
+  "reference_projection": {"type":"euclidean_top_down","origin":[695,370],"unit":0.61,"blender_xy":"x=(px-695)*0.61; y=(370-py)*0.61","godot_xz":"x=(px-695)*0.61; z=(py-370)*0.61"},
+  "source_crop_px": [196,484,379,619],
+  "assets": [
+    "res://assets/blender_campus/taihu_chem_c/taihu_chem_c.glb",
+    "res://assets/blender_campus/taihu_chem_c/taihu_chem_c_study_base.glb"
+  ],
+  "buildings": [{"id":"chem_c","label":"化学材料 C 楼","reuse_kind":"unique","asset":"res://assets/blender_campus/taihu_chem_c/taihu_chem_c.glb"}],
+  "trees": [],
+  "floor_height": 3.2,
+  "entrance_label": "端墙观察点（非实测入口）",
+  "design": {
+    "shell_height_m": 15.2,
+    "coping_height_m": 0.3,
+    "photo_end_edge_px": [[354,577],[337,563]],
+    "projection_columns_u": [0.053,0.211],
+    "reveal_u": [0.821,0.974],
+    "spawn_px": [356,562],
+    "review_stops_px": [
+      {"label":"红砖端墙","point":[360,562]},
+      {"label":"L 形内角","point":[276,554]},
+      {"label":"西翼外侧","point":[212,551]}
+    ]
+  },
+  "accuracy": {
+    "plan":"完整使用图二 C 楼全部 18 个折点，含内角、斜切翼梢和外缘小台阶；坐标和运动区一致，不是测绘米制图。",
+    "photo_end":"校方转载的现场照片可辨 C 楼蓝牌、大片红砖墙、两列浅色分段凸柱、浅色封边及狭窄三角阴影。只在一个端面建模，暂以朝图示进车道的斜短面承载；可移动独立端墙组，定位是推断，并非确认。",
+    "unseen_faces":"背面及内角无可靠门窗照片，不复制另一栋楼的窗列、入口、空调或屋顶设备。未知表面仅用简化材质与无设备的示意屋面。",
+    "vertical":"15.2 米是表现用体量高度，不是楼层数或实测高度。所有构件沿用同一个 1.70 米角色。无实证楼层数。",
+    "base":"独立中性展台只供站立和比对；未描绘相邻建筑、绿化、校门或未证实的道路。楼本身的 GLB 不含展台。"
+  }
+}

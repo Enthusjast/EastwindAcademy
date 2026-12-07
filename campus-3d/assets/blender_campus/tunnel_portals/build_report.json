@@ -1,0 +1,26 @@
+{
+  "blender_version": "4.5.14 LTS",
+  "accuracy": "Two separate, editable portals for the East–Middle campus road and pedestrian underpass. Placement and travel use the existing mapped gameplay gate anchors. Entrance materials, lane allocation, dimensions and unseen facades are an illustrative game interpretation, not a survey.",
+  "models": {
+    "east": {
+      "mesh_objects": 10,
+      "faces": 411,
+      "source": "art/blender/tunnel_portals/east_tunnel.blend",
+      "asset": "res://assets/blender_campus/tunnel_portals/east_tunnel.glb",
+      "image_textures": 0
+    },
+    "middle": {
+      "mesh_objects": 10,
+      "faces": 433,
+      "source": "art/blender/tunnel_portals/middle_tunnel.blend",
+      "asset": "res://assets/blender_campus/tunnel_portals/middle_tunnel.glb",
+      "image_textures": 0
+    }
+  },
+  "generated_sources": {
+    "art/blender/tunnel_portals/east_tunnel.blend": "284d589b5d9d2d5baf1ad8b4be6e14327d08a57d29a1d0556cb0ce7d7ee897c6",
+    "art/blender/tunnel_portals/middle_tunnel.blend": "bf8ae93522c9b76412472c581784099792d65cb361346ec67eae21f9b4e412e9",
+    "assets/blender_campus/tunnel_portals/east_tunnel.glb": "5357560932017ec9641bbcee37797bfbac7684b0dd40c03543a72c5c76861729",
+    "assets/blender_campus/tunnel_portals/middle_tunnel.glb": "a241061efd5dfa96f02baaa0499430428d5411bbd6383ee62ac63ab93b66805c"
+  }
+}

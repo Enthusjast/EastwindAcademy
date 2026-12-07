@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "description": "Two separate, editable portals for the East–Middle campus road and pedestrian underpass. Placement and travel use the existing mapped gameplay gate anchors. Entrance materials, lane allocation, dimensions and unseen facades are an illustrative game interpretation, not a survey.",
+  "frame": "Godot: X across the mouth; +Z towards the approach pavement and -Z into the underpass; Y up. Blender: +Y into the underpass, Z up. Lengths in world metres.",
+  "geometry": {
+    "half_width": 3.0,
+    "mouth_z": 0.0,
+    "ramp_length": 4.0,
+    "end_depth": 5.5,
+    "drop": 1.2,
+    "wall_center_x": 3.16,
+    "wall_width": 0.32,
+    "wall_front_z": 0.2,
+    "wall_back_z": -5.6,
+    "roof_front_z": -4.0,
+    "roof_underside_y": 1.65
+  },
+  "assets": {
+    "east": "res://assets/blender_campus/tunnel_portals/east_tunnel.glb",
+    "middle": "res://assets/blender_campus/tunnel_portals/middle_tunnel.glb"
+  },
+  "portals": {
+    "east": {
+      "gate_id": "east_middle_tunnel",
+      "source": "art/blender/tunnel_portals/east_tunnel.blend",
+      "label": "东区 · 金寨路地下通道"
+    },
+    "middle": {
+      "gate_id": "middle_east_tunnel",
+      "source": "art/blender/tunnel_portals/middle_tunnel.blend",
+      "label": "中区 · 金寨路地下通道"
+    }
+  }
+}

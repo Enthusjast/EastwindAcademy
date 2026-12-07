@@ -1,0 +1,48 @@
+{
+  "region": "west",
+  "source": "https://map.ustc.edu.cn/",
+  "source_image": "assets/reconstruction/references/full_west/official_zoom2.png",
+  "coordinates": "Map illustration rescaled to a height of 760, origin at upper left. at is the trunk at the ground; crown marks a visible part of the same crown for checking against the illustration.",
+  "scope": "Counts cover individual illustrated tree bases in the marked plot, not a survey of the whole campus. Tree kinds describe the illustrated silhouettes; they do not identify a botanical species.",
+  "areas": [
+    {
+      "id": "west_southeast_research_lawn_front",
+      "polygon": [[619.3,505.8],[624.4,499.9],[629.9,500.6],[644.0,505.6],[644.3,511.1],[622.2,510.2]],
+      "notes": "Front edge of the shaded stand between the southeast research wing and the open lawn north of Huanyu South Road. Four exposed brown stems are distinguishable on the grass. The taller, overlapping crowns touching the building are behind the counting polygon; their obscured bases were not extrapolated. The two pale objects beside the fourth stem are rocks.",
+      "trees": [
+        {"id":"W_ResearchLawn_01","at":[622.2,506.5],"crown":[622.1,502.3],"kind":"broadleaf","height":7.0},
+        {"id":"W_ResearchLawn_02","at":[627.4,503.4],"crown":[627.5,498.3],"kind":"broadleaf","height":8.3},
+        {"id":"W_ResearchLawn_03","at":[634.6,505.5],"crown":[634.7,500.7],"kind":"broadleaf","height":7.6},
+        {"id":"W_ResearchLawn_04","at":[639.7,508.7],"crown":[639.8,502.6],"kind":"broadleaf","height":9.1}
+      ]
+    },
+    {
+      "id":"west_north_gate_lawn_front_planters",
+      "polygon":[[640.2,278],[652,279.3],[652,283.1],[640.2,281.1]],
+      "notes":"Lawn southwest of the north gate: two upright trees at the front of the flower bed. Yellow and pink mounds around their bases are low shrubs and not counted. Clumps behind this narrow strip have obscured roots.",
+      "trees":[
+        {"id":"W_NorthGateFront_01","at":[642.4,280.5],"crown":[641.9,275.8],"kind":"broadleaf","height":6.2},
+        {"id":"W_NorthGateFront_02","at":[650.9,281.6],"crown":[650.6,275],"kind":"columnar","height":8.5}
+      ]
+    },
+    {
+      "id":"west_north_gate_lawn_corner",
+      "polygon":[[679.4,287.2],[688.7,284.6],[688,288.4],[680.5,290.4]],
+      "notes":"The two clearly visible trunks just behind the yellow flower mound where the lawn meets the side street. The broad overlapping crown farther up the street is outside the plot.",
+      "trees":[
+        {"id":"W_NorthGateCorner_01","at":[681.2,289.2],"crown":[681.3,282.4],"kind":"columnar","height":8.8},
+        {"id":"W_NorthGateCorner_02","at":[686.9,287.0],"crown":[686.0,281.3],"kind":"broadleaf","height":6.7}
+      ]
+    },
+    {
+      "id":"west_south_ballcourt_lawn_poplar_group",
+      "polygon":[[465.8,551.9],[471.6,552.4],[476.9,553.6],[480.1,553.4],[480.3,557.4],[465.6,556.6]],
+      "notes":"Three separate upright crowns with exposed stems at the small ballcourt lawn's front edge; the pale objects between stems are boulders, not extra crowns.",
+      "trees":[
+        {"id":"W_BallLawn_01","at":[467.6,555.0],"crown":[467.8,549.4],"kind":"columnar","height":7.8},
+        {"id":"W_BallLawn_02","at":[469.9,555.6],"crown":[469.4,551.1],"kind":"broadleaf","height":6.4},
+        {"id":"W_BallLawn_03","at":[478.4,556.0],"crown":[479.0,549.8],"kind":"columnar","height":8.5}
+      ]
+    }
+  ]
+}

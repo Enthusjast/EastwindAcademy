@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "source_reference": "assets/reconstruction/references/full_hightech/official_zoom2.png",
+  "scale_policy": "Shared hightech_living inverse projection. Visible footprints are map illustration traces, not surveyed dimensions; physical doors 2.4 and character 1.7 retain one common scale.",
+  "buildings": [
+    {"id":"p18006","label":"高新体育馆","kind":"vaulted_gym","parts":[
+      {"id":"front_podium","footprint":[[354,240],[373,218],[438,239],[420,263]],"floors":3,"height":9.2},
+      {"id":"main_hall","footprint":[[374,217],[400,190],[470,213],[444,244]],"floors":5,"height":15.34,"roof_rise":4.1}
+    ],"reference_status":"Orange curved diamond-lattice roof, blue skylight cells, silver clerestory and red podium interpreted from official map; interior and hidden walls unverified."},
+    {"id":"p17996","label":"图书教育中心","kind":"ring_library","actual_storeys_source":"https://5b2.cscec.com/xwzx/gsyw/201810/3061130.html","parts":[
+      {"id":"tower_west","footprint":[[440,359],[454,342],[466,347],[453,365]],"floors":13,"height":52.15,"tower":true},
+      {"id":"tower_south","footprint":[[452,365],[465,347],[511,362],[499,381]],"floors":13,"height":52.15,"tower":true},
+      {"id":"tower_east","footprint":[[500,380],[511,362],[526,337],[540,342],[516,386]],"floors":13,"height":52.15,"tower":true},
+      {"id":"tower_north","footprint":[[454,342],[469,323],[539,345],[528,363],[514,356],[520,347],[479,335],[471,347]],"floors":13,"height":52.15,"tower":true},
+      {"id":"podium_front","footprint":[[455,412],[468,395],[548,422],[534,441]],"floors":2,"height":6.14},
+      {"id":"podium_west","footprint":[[455,411],[482,374],[497,380],[470,416]],"floors":2,"height":6.14},
+      {"id":"podium_east","footprint":[[534,441],[550,420],[579,380],[592,385],[551,446]],"floors":2,"height":6.14},
+      {"id":"podium_north","footprint":[[494,380],[505,367],[581,392],[571,406]],"floors":2,"height":6.14}
+    ],"reference_status":"13 storeys documented by the builder. Horizontal grey louvers, red inner courtyard, rooftop white perimeter trusses and planted podium reconstructed from visible reference. Height follows map silhouette, not measured metres."},
+    {"id":"hightech_stadium_stand","label":"高新田径场看台","kind":"tiered_stand","parts":[
+      {"id":"stand","footprint":[[225,192],[269,142],[279,145],[235,196]],"floors":2,"height":5}
+    ],"reference_status":"Long stand trace retained; six seating terraces and segmented silver canopy modeled. Hidden support rooms unverified."}
+  ]
+}

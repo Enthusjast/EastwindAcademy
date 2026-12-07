@@ -1,0 +1,16 @@
+{
+  "mesh_objects": 24,
+  "image_textures": 0,
+  "generated_sources": {
+    "art/blender/taihu_athletics/taihu_athletics.blend": "11fc3b1810fe5406b5d7be8f1104b67a38e6517c804339774a49becb2a6e6646",
+    "assets/blender_campus/taihu_athletics/taihu_athletics.glb": "37139018a36fa47661a7183d45e3221fa95834418a5c5c13d7497fd717ccb4fb"
+  },
+  "center_px": [
+    695.9829976362678,
+    426.4698815185736
+  ],
+  "half_straight_m": 42.01603853110775,
+  "radius_m": 45.2544875237994,
+  "tilt_radians": 0.06767112875175671,
+  "max_trace_error_px": 2.2334258451325013
+}

@@ -1,0 +1,1581 @@
+{
+ "east": {
+  "notice": "复查补充原图明确可辨的小楼与运动场；遮挡部分和灰色示意体块不作为已核准建筑。",
+  "buildings": [
+   {
+    "id": "east_kindergarten_wing",
+    "label": "东区幼儿园东侧小楼（边线待核对）",
+    "status": "manual_reference_trace_occluded",
+    "parts": [
+     {
+      "footprint": [
+       [
+        865,
+        363
+       ],
+       [
+        876,
+        347
+       ],
+       [
+        909,
+        355
+       ],
+       [
+        897,
+        374
+       ]
+      ],
+      "floors": 2,
+      "wall_color": "#c7ceb6",
+      "roof_color": "#d6d7b9",
+      "windows": 4
+     }
+    ]
+   },
+   {
+    "id": "east_kindergarten_wing_b",
+    "label": "东区幼儿园南侧小楼（边线待核对）",
+    "status": "manual_reference_trace_occluded",
+    "parts": [
+     {
+      "footprint": [
+       [
+        856,
+        384
+       ],
+       [
+        868,
+        367
+       ],
+       [
+        895,
+        375
+       ],
+       [
+        883,
+        393
+       ]
+      ],
+      "floors": 2,
+      "wall_color": "#cbd0b6",
+      "roof_color": "#cad2bd",
+      "windows": 4
+     }
+    ]
+   },
+   {
+    "id": "east_sports_annex",
+    "label": "东区操场南侧低层附楼",
+    "status": "manual_reference_trace",
+    "parts": [
+     {
+      "footprint": [
+       [
+        227,
+        415
+       ],
+       [
+        240,
+        395
+       ],
+       [
+        260,
+        401
+       ],
+       [
+        248,
+        421
+       ]
+      ],
+      "floors": 2,
+      "wall_color": "#d8c9ab",
+      "roof_color": "#bb6950",
+      "roof_type": "gable",
+      "windows": 3
+     }
+    ]
+   }
+  ],
+  "patches": [
+   {
+    "id": "east_track",
+    "kind": "track",
+    "points": [
+     [
+      193,
+      355
+     ],
+     [
+      216,
+      306
+     ],
+     [
+      246,
+      282
+     ],
+     [
+      278,
+      280
+     ],
+     [
+      323,
+      291
+     ],
+     [
+      339,
+      311
+     ],
+     [
+      326,
+      345
+     ],
+     [
+      302,
+      388
+     ],
+     [
+      277,
+      400
+     ],
+     [
+      238,
+      390
+     ],
+     [
+      209,
+      377
+     ]
+    ],
+    "track": {
+     "center": [
+      266,
+      341
+     ],
+     "radius_axis": [
+      18,
+      -25
+     ],
+     "radius_cross": [
+      48,
+      13
+     ],
+     "straight_ratio": 1.16,
+     "lanes": 8,
+     "lane_fraction": 0.025
+    },
+    "review_note": "相同地平面投影：等半径两半圆+平行直道；参照图描形，不代表已测量认证400米。"
+   },
+   {
+    "id": "east_tennis",
+    "kind": "court",
+    "points": [
+     [
+      208,
+      439
+     ],
+     [
+      232,
+      400
+     ],
+     [
+      293,
+      415
+     ],
+     [
+      269,
+      454
+     ]
+    ],
+    "color": "#3f6f6b"
+   },
+   {
+    "id": "east_north_courts",
+    "kind": "court",
+    "points": [
+     [
+      667,
+      72
+     ],
+     [
+      693,
+      43
+     ],
+     [
+      795,
+      69
+     ],
+     [
+      772,
+      101
+     ]
+    ],
+    "color": "#41756f"
+   }
+  ],
+  "groves": [
+   {
+    "id": "east_track_perimeter",
+    "boundary": [
+     [
+      171,
+      329
+     ],
+     [
+      187,
+      319
+     ],
+     [
+      174,
+      366
+     ],
+     [
+      159,
+      397
+     ],
+     [
+      141,
+      391
+     ]
+    ],
+    "spacing": 12,
+    "height": 65,
+    "clearance": 2
+   }
+  ]
+ },
+ "west": {
+  "part_updates": [
+   {
+    "building_id": "p10785",
+    "part_index": 0,
+    "properties": {
+     "roof_type": "dome",
+     "roof_rise": 17
+    }
+   },
+   {
+    "building_id": "west_north_tower",
+    "part_index": 0,
+    "properties": {
+     "facade_style": "curtain"
+    }
+   }
+  ],
+  "buildings": [
+   {
+    "id": "west_octagonal_hall",
+    "label": "西区八角形小厅（外形核对稿）",
+    "status": "manual_reference_trace",
+    "parts": [
+     {
+      "footprint": [
+       [
+        238,
+        412
+       ],
+       [
+        244,
+        401
+       ],
+       [
+        258,
+        399
+       ],
+       [
+        272,
+        406
+       ],
+       [
+        275,
+        416
+       ],
+       [
+        267,
+        424
+       ],
+       [
+        253,
+        425
+       ],
+       [
+        241,
+        420
+       ]
+      ],
+      "floors": 2,
+      "roof_type": "dome",
+      "roof_rise": 15,
+      "wall_color": "#c9bd96",
+      "roof_color": "#c2bd99",
+      "windows": 1
+     }
+    ]
+   },
+   {
+    "id": "west_blue_hall",
+    "label": "西区蓝顶实验附楼（名称待核对）",
+    "status": "manual_reference_trace",
+    "parts": [
+     {
+      "footprint": [
+       [
+        339,
+        435
+       ],
+       [
+        355,
+        412
+       ],
+       [
+        383,
+        420
+       ],
+       [
+        368,
+        447
+       ]
+      ],
+      "floors": 2,
+      "roof_type": "gable",
+      "wall_color": "#bfbda3",
+      "roof_color": "#4c839c",
+      "windows": 3
+     }
+    ]
+   },
+   {
+    "id": "west_west_warehouse",
+    "label": "西区西门北侧库房",
+    "status": "manual_reference_trace",
+    "parts": [
+     {
+      "footprint": [
+       [
+        134,
+        356
+       ],
+       [
+        147,
+        336
+       ],
+       [
+        171,
+        341
+       ],
+       [
+        158,
+        362
+       ]
+      ],
+      "floors": 2,
+      "roof_type": "gable",
+      "wall_color": "#bac5b8",
+      "roof_color": "#9aaba1",
+      "windows": 3
+     }
+    ]
+   },
+   {
+    "id": "west_north_east_hall",
+    "label": "西区北侧独立小厅 W15",
+    "status": "manual_reference_trace",
+    "parts": [
+     {
+      "footprint": [
+       [
+        769,
+        283
+       ],
+       [
+        782,
+        263
+       ],
+       [
+        811,
+        271
+       ],
+       [
+        798,
+        294
+       ]
+      ],
+      "floors": 2,
+      "roof_type": "gable",
+      "wall_color": "#d0d5c3",
+      "roof_color": "#b6c7c1",
+      "windows": 4
+     }
+    ]
+   },
+   {
+    "id": "west_southwest_small",
+    "label": "西区西南独立平房 W16",
+    "status": "manual_reference_trace",
+    "parts": [
+     {
+      "footprint": [
+       [
+        220,
+        551
+       ],
+       [
+        230,
+        538
+       ],
+       [
+        276,
+        550
+       ],
+       [
+        267,
+        565
+       ]
+      ],
+      "floors": 1,
+      "roof_type": "gable",
+      "wall_color": "#d0c7aa",
+      "roof_color": "#b2c2b9",
+      "windows": 5
+     }
+    ]
+   },
+   {
+    "id": "west_lakeside_small",
+    "label": "西区湖畔南侧小楼 W17",
+    "status": "manual_reference_trace",
+    "parts": [
+     {
+      "footprint": [
+       [
+        335,
+        516
+       ],
+       [
+        345,
+        502
+       ],
+       [
+        367,
+        508
+       ],
+       [
+        357,
+        524
+       ]
+      ],
+      "floors": 2,
+      "roof_type": "gable",
+      "wall_color": "#c4c7ae",
+      "roof_color": "#aebfb4",
+      "windows": 3
+     }
+    ]
+   },
+   {
+    "id": "west_south_gate_office",
+    "label": "西区南门旁小楼 W18",
+    "status": "manual_reference_trace",
+    "parts": [
+     {
+      "footprint": [
+       [
+        389,
+        598
+       ],
+       [
+        401,
+        581
+       ],
+       [
+        429,
+        589
+       ],
+       [
+        418,
+        608
+       ]
+      ],
+      "floors": 3,
+      "wall_color": "#bcb797",
+      "roof_color": "#b5c2ae",
+      "windows": 4
+     }
+    ]
+   },
+   {
+    "id": "west_south_dining",
+    "label": "西区南部食堂组团补充（名称待核对）",
+    "status": "manual_reference_trace",
+    "parts": [
+     {
+      "footprint": [
+       [
+        712,
+        548
+       ],
+       [
+        728,
+        526
+       ],
+       [
+        760,
+        535
+       ],
+       [
+        744,
+        559
+       ]
+      ],
+      "floors": 3,
+      "wall_color": "#c4c7ae",
+      "roof_color": "#b9c5b4",
+      "windows": 5
+     },
+     {
+      "footprint": [
+       [
+        742,
+        559
+       ],
+       [
+        754,
+        540
+       ],
+       [
+        773,
+        545
+       ],
+       [
+        760,
+        568
+       ]
+      ],
+      "floors": 4,
+      "wall_color": "#c4c7ae",
+      "roof_color": "#b9c5b4",
+      "windows": 3
+     }
+    ]
+   }
+  ],
+  "patches": [
+   {
+    "id": "west_track",
+    "kind": "track",
+    "points": [
+     [
+      211,
+      261
+     ],
+     [
+      236,
+      222
+     ],
+     [
+      264,
+      207
+     ],
+     [
+      299,
+      205
+     ],
+     [
+      335,
+      216
+     ],
+     [
+      345,
+      238
+     ],
+     [
+      326,
+      272
+     ],
+     [
+      300,
+      309
+     ],
+     [
+      271,
+      319
+     ],
+     [
+      237,
+      306
+     ],
+     [
+      214,
+      287
+     ]
+    ],
+    "track": {
+     "center": [
+      278,
+      261
+     ],
+     "radius_axis": [
+      18,
+      -25
+     ],
+     "radius_cross": [
+      43,
+      11.7
+     ],
+     "straight_ratio": 1.16,
+     "lanes": 8,
+     "lane_fraction": 0.025
+    },
+    "review_note": "相同地平面投影：等半径两半圆+平行直道；参照图描形，不代表已测量认证400米。"
+   },
+   {
+    "id": "west_courts",
+    "kind": "court",
+    "points": [
+     [
+      180,
+      338
+     ],
+     [
+      194,
+      316
+     ],
+     [
+      255,
+      332
+     ],
+     [
+      241,
+      355
+     ]
+    ],
+    "color": "#3f6f6b"
+   }
+  ],
+  "groves": [
+   {
+    "id": "west_central_park",
+    "boundary": [
+     [
+      546,
+      317
+     ],
+     [
+      567,
+      304
+     ],
+     [
+      591,
+      318
+     ],
+     [
+      610,
+      332
+     ],
+     [
+      610,
+      352
+     ],
+     [
+      589,
+      352
+     ],
+     [
+      570,
+      337
+     ],
+     [
+      551,
+      337
+     ]
+    ],
+    "spacing": 12,
+    "height": 67,
+    "clearance": 2
+   },
+   {
+    "id": "west_south_edge",
+    "boundary": [
+     [
+      60,
+      520
+     ],
+     [
+      201,
+      555
+     ],
+     [
+      276,
+      580
+     ],
+     [
+      264,
+      594
+     ],
+     [
+      134,
+      562
+     ],
+     [
+      57,
+      539
+     ]
+    ],
+    "spacing": 18,
+    "height": 65,
+    "clearance": 2
+   }
+  ]
+ },
+ "middle": {
+  "part_updates": [],
+  "buildings": [
+   {
+    "id": "middle_east_pavilion",
+    "label": "中区东侧圆形小厅（名称待核对）",
+    "status": "manual_reference_trace",
+    "parts": [
+     {
+      "footprint": [
+       [
+        885,
+        380
+       ],
+       [
+        890,
+        372
+       ],
+       [
+        903,
+        367
+       ],
+       [
+        918,
+        370
+       ],
+       [
+        927,
+        378
+       ],
+       [
+        922,
+        386
+       ],
+       [
+        908,
+        390
+       ],
+       [
+        895,
+        387
+       ]
+      ],
+      "floors": 1,
+      "roof_type": "dome",
+      "roof_rise": 13,
+      "wall_color": "#bfc6b0",
+      "roof_color": "#adbdb3",
+      "windows": 1
+     }
+    ]
+   }
+  ],
+  "patches": [
+   {
+    "id": "middle_courts",
+    "kind": "court",
+    "points": [
+     [
+      376,
+      299
+     ],
+     [
+      407,
+      257
+     ],
+     [
+      490,
+      280
+     ],
+     [
+      458,
+      326
+     ]
+    ],
+    "color": "#3f6f6b"
+   },
+   {
+    "id": "middle_track",
+    "kind": "track",
+    "color": "#ad594c",
+    "position": [
+     0,
+     0
+    ],
+    "points": [
+     [
+      995.6,
+      653.9
+     ],
+     [
+      963.7,
+      680.9
+     ],
+     [
+      909.9,
+      685.9
+     ],
+     [
+      848.8,
+      667.5
+     ],
+     [
+      796.7,
+      630.6
+     ],
+     [
+      767.5,
+      585.2
+     ],
+     [
+      769.1,
+      543.5
+     ],
+     [
+      801.1,
+      516.5
+     ],
+     [
+      854.8,
+      511.5
+     ],
+     [
+      915.9,
+      529.9
+     ],
+     [
+      968.1,
+      566.7
+     ],
+     [
+      997.2,
+      612.1
+     ]
+    ]
+   }
+  ]
+ },
+ "north": {
+  "buildings": [
+   {
+    "id": "north_west_warehouse",
+    "label": "北区西侧蓝顶库房（名称待核对）",
+    "status": "manual_reference_trace",
+    "parts": [
+     {
+      "footprint": [
+       [
+        282,
+        404
+       ],
+       [
+        301,
+        376
+       ],
+       [
+        333,
+        387
+       ],
+       [
+        314,
+        415
+       ]
+      ],
+      "floors": 2,
+      "wall_color": "#bfc3ac",
+      "roof_color": "#4d8391",
+      "roof_type": "gable",
+      "windows": 3
+     }
+    ]
+   },
+   {
+    "id": "north_inner_lowhall",
+    "label": "北区内侧低层服务楼",
+    "status": "manual_reference_trace",
+    "parts": [
+     {
+      "footprint": [
+       [
+        389,
+        385
+       ],
+       [
+        403,
+        365
+       ],
+       [
+        448,
+        376
+       ],
+       [
+        435,
+        400
+       ]
+      ],
+      "floors": 3,
+      "wall_color": "#bdc2ab",
+      "roof_color": "#b8c5b5",
+      "windows": 5
+     },
+     {
+      "footprint": [
+       [
+        440,
+        383
+       ],
+       [
+        455,
+        363
+       ],
+       [
+        481,
+        370
+       ],
+       [
+        467,
+        392
+       ]
+      ],
+      "floors": 2,
+      "wall_color": "#bdc2ab",
+      "roof_color": "#4e8998",
+      "windows": 3
+     }
+    ]
+   },
+   {
+    "id": "north_blue_hall",
+    "label": "北区北侧折线蓝顶附楼",
+    "status": "manual_reference_trace",
+    "parts": [
+     {
+      "footprint": [
+       [
+        466,
+        353
+       ],
+       [
+        478,
+        331
+       ],
+       [
+        519,
+        341
+       ],
+       [
+        509,
+        364
+       ]
+      ],
+      "floors": 2,
+      "wall_color": "#bec5ae",
+      "roof_color": "#44869a",
+      "windows": 5
+     },
+     {
+      "footprint": [
+       [
+        510,
+        362
+       ],
+       [
+        518,
+        344
+       ],
+       [
+        549,
+        352
+       ],
+       [
+        541,
+        372
+       ]
+      ],
+      "floors": 2,
+      "wall_color": "#bec5ae",
+      "roof_color": "#44869a",
+      "windows": 4
+     }
+    ]
+   }
+  ],
+  "patches": [
+   {
+    "id": "north_parking",
+    "kind": "plaza",
+    "points": [
+     [
+      279,
+      436
+     ],
+     [
+      298,
+      416
+     ],
+     [
+      405,
+      444
+     ],
+     [
+      390,
+      467
+     ]
+    ],
+    "color": "#b9b4a5"
+   }
+  ],
+  "groves": [
+   {
+    "id": "north_west_wood",
+    "boundary": [
+     [
+      86,
+      440
+     ],
+     [
+      162,
+      408
+     ],
+     [
+      181,
+      414
+     ],
+     [
+      168,
+      446
+     ],
+     [
+      112,
+      470
+     ],
+     [
+      85,
+      460
+     ]
+    ],
+    "spacing": 14,
+    "height": 67,
+    "clearance": 2
+   }
+  ]
+ },
+ "south": {
+  "part_updates": [
+   {
+    "building_id": "p10782",
+    "part_index": 0,
+    "properties": {
+     "roof_feature": "circular_skylight"
+    }
+   }
+  ],
+  "buildings": [
+   {
+    "id": "south_central_hall_wing",
+    "label": "南区教学组团东侧圆端附翼",
+    "status": "manual_reference_trace",
+    "parts": [
+     {
+      "footprint": [
+       [
+        543,
+        406
+       ],
+       [
+        557,
+        383
+       ],
+       [
+        577,
+        386
+       ],
+       [
+        589,
+        397
+       ],
+       [
+        586,
+        410
+       ],
+       [
+        574,
+        421
+       ]
+      ],
+      "floors": 3,
+      "wall_color": "#c99b79",
+      "roof_color": "#c2cbb7",
+      "windows": 3
+     }
+    ]
+   },
+   {
+    "id": "south_stadium_stand",
+    "label": "南区运动场西看台",
+    "status": "manual_reference_trace",
+    "parts": [
+     {
+      "footprint": [
+       [
+        587,
+        481
+       ],
+       [
+        620,
+        442
+       ],
+       [
+        652,
+        453
+       ],
+       [
+        622,
+        492
+       ]
+      ],
+      "floors": 2,
+      "wall_color": "#cbd2c5",
+      "roof_color": "#becdca",
+      "windows": 4
+     },
+     {
+      "footprint": [
+       [
+        625,
+        493
+       ],
+       [
+        656,
+        455
+       ],
+       [
+        679,
+        461
+       ],
+       [
+        650,
+        501
+       ]
+      ],
+      "floors": 2,
+      "wall_color": "#d0d5c9",
+      "roof_color": "#c8d5ce",
+      "windows": 4
+     }
+    ]
+   },
+   {
+    "id": "south_west_central_small",
+    "label": "南区西侧小型宿舍附楼",
+    "status": "manual_reference_trace",
+    "parts": [
+     {
+      "footprint": [
+       [
+        223,
+        300
+       ],
+       [
+        236,
+        282
+       ],
+       [
+        272,
+        292
+       ],
+       [
+        258,
+        313
+       ]
+      ],
+      "floors": 5,
+      "wall_color": "#cfc9b2",
+      "roof_color": "#bec8b7",
+      "windows": 4
+     }
+    ]
+   }
+  ],
+  "patches": [
+   {
+    "id": "south_track",
+    "kind": "track",
+    "points": [
+     [
+      630,
+      554
+     ],
+     [
+      666,
+      493
+     ],
+     [
+      698,
+      462
+     ],
+     [
+      730,
+      456
+     ],
+     [
+      782,
+      468
+     ],
+     [
+      825,
+      486
+     ],
+     [
+      834,
+      513
+     ],
+     [
+      805,
+      559
+     ],
+     [
+      769,
+      607
+     ],
+     [
+      741,
+      624
+     ],
+     [
+      695,
+      605
+     ],
+     [
+      653,
+      586
+     ]
+    ],
+    "track": {
+     "center": [
+      731,
+      539
+     ],
+     "radius_axis": [
+      25,
+      -35
+     ],
+     "radius_cross": [
+      63,
+      21
+     ],
+     "straight_ratio": 1.16,
+     "lanes": 8,
+     "lane_fraction": 0.025
+    },
+    "review_note": "相同地平面投影：等半径两半圆+平行直道；参照图描形，不代表已测量认证400米。"
+   },
+   {
+    "id": "south_courts",
+    "kind": "court",
+    "points": [
+     [
+      631,
+      441
+     ],
+     [
+      667,
+      385
+     ],
+     [
+      845,
+      433
+     ],
+     [
+      808,
+      488
+     ]
+    ],
+    "color": "#3d6f68"
+   }
+  ],
+  "groves": [
+   {
+    "id": "south_field_border",
+    "boundary": [
+     [
+      806,
+      516
+     ],
+     [
+      831,
+      489
+     ],
+     [
+      852,
+      501
+     ],
+     [
+      827,
+      545
+     ],
+     [
+      791,
+      597
+     ],
+     [
+      772,
+      609
+     ],
+     [
+      762,
+      594
+     ]
+    ],
+    "spacing": 15,
+    "height": 65,
+    "clearance": 2
+   }
+  ]
+ },
+ "hightech": {
+  "part_updates": [
+   {
+    "building_id": "p18006",
+    "part_index": 1,
+    "properties": {
+     "roof_feature": "glass_crown"
+    }
+   }
+  ],
+  "buildings": [
+   {
+    "id": "hightech_stadium_stand",
+    "label": "高新区运动场西北看台",
+    "status": "manual_reference_trace",
+    "parts": [
+     {
+      "footprint": [
+       [
+        240,
+        135.0
+       ],
+       [
+        275,
+        95.0
+       ],
+       [
+        301,
+        103.0
+       ],
+       [
+        267,
+        146.0
+       ]
+      ],
+      "floors": 2,
+      "wall_color": "#c8cdba",
+      "roof_color": "#c2cbbd",
+      "windows": 4
+     }
+    ],
+    "trace_note": "2026-10-31 环体重拟合后整体北移50ov脱离跑道环（原四边形拖入草场）"
+   }
+  ],
+  "patches": [
+   {
+    "id": "hightech_track",
+    "kind": "track",
+    "points": [
+     [
+      346.0,
+      148.5
+     ],
+     [
+      364.2,
+      158.1
+     ],
+     [
+      375.4,
+      183.4
+     ],
+     [
+      375.4,
+      214.6
+     ],
+     [
+      364.2,
+      239.9
+     ],
+     [
+      346.0,
+      249.5
+     ],
+     [
+      274.0,
+      249.5
+     ],
+     [
+      255.8,
+      239.9
+     ],
+     [
+      244.6,
+      214.6
+     ],
+     [
+      244.6,
+      183.4
+     ],
+     [
+      255.8,
+      158.1
+     ],
+     [
+      274.0,
+      148.5
+     ]
+    ],
+    "track": {
+     "center": [
+      310.0,
+      199.0
+     ],
+     "radius_axis": [
+      31.0,
+      0.0
+     ],
+     "radius_cross": [
+      0.0,
+      50.5
+     ],
+     "straight_ratio": 1.16,
+     "lanes": 8,
+     "lane_fraction": 0.025
+    },
+    "review_note": "2026-10-31 按官方图像素重拟合：环带(含奶油跑道线)外沿 x[1214,1916] y[750,1259]px → 胶囊中心(310,199)ov、半长66.96×半宽50.5ov（东端 377ov 与体育馆描摹西缘钳位联合定标）；体育场POI距环心5.6ov、草场质心互证。描形不代表已测量认证400米。"
+   },
+   {
+    "id": "hightech_west_courts",
+    "kind": "court",
+    "points": [
+     [
+      176,
+      413
+     ],
+     [
+      189,
+      392
+     ],
+     [
+      260,
+      431
+     ],
+     [
+      260,
+      452
+     ]
+    ],
+    "color": "#3f6f6b"
+   },
+   {
+    "id": "hightech_north_courts",
+    "kind": "court",
+    "color": "#41756f",
+    "position": [
+     0,
+     0
+    ],
+    "points": [
+     [
+      162.3,
+      232.6
+     ],
+     [
+      254.3,
+      231.6
+     ],
+     [
+      255.3,
+      270.2
+     ],
+     [
+      163.3,
+      271.2
+     ]
+    ]
+   }
+  ],
+  "groves": [
+   {
+    "id": "hightech_central_green",
+    "boundary": [
+     [
+      548,
+      291
+     ],
+     [
+      568,
+      279
+     ],
+     [
+      595,
+      292
+     ],
+     [
+      585,
+      318
+     ],
+     [
+      562,
+      325
+     ],
+     [
+      545,
+      311
+     ]
+    ],
+    "spacing": 15,
+    "height": 63,
+    "clearance": 2
+   },
+   {
+    "id": "hightech_east_courtyard",
+    "boundary": [
+     [
+      797,
+      448
+     ],
+     [
+      817,
+      438
+     ],
+     [
+      845,
+      448
+     ],
+     [
+      830,
+      472
+     ],
+     [
+      807,
+      485
+     ],
+     [
+      789,
+      471
+     ]
+    ],
+    "spacing": 16,
+    "height": 62,
+    "clearance": 2
+   }
+  ]
+ }
+}

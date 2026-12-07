@@ -1,0 +1,2762 @@
+{
+  "schema_version": 1,
+  "id": "east_buildings",
+  "label": "东区 · 全量独立建筑建模稿",
+  "source_reference": "assets/reconstruction/references/full_east/official_zoom2.png",
+  "footprint_source": "data/reconstruction/individual_rebuild/east.json",
+  "accuracy": "Official oblique illustration interpretation with per-campus floor calibration (3.2 units); hidden facades and exact dimensions are provisional, not surveyed.",
+  "calibration": {
+    "source_height": 3072,
+    "units_per_source_pixel": 2,
+    "height_factor": 8.08421052631579,
+    "floor_height": 3.2,
+    "avatar_height": 1.7,
+    "door_height": 2.4
+  },
+  "reviewed_reference_pages": [
+    "tools/qa/individual_20261103/east_01.png",
+    "tools/qa/individual_20261103/east_02.png",
+    "tools/qa/individual_20261103/east_03.png",
+    "tools/qa/individual_20261103/east_04.png",
+    "tools/qa/individual_20261103/east_05.png",
+    "tools/qa/individual_20261103/east_06.png",
+    "tools/qa/individual_20261103/east_07.png",
+    "tools/qa/individual_20261103/east_08.png",
+    "tools/qa/individual_20261103/east_09.png",
+    "tools/qa/individual_20261103/east_10.png",
+    "tools/qa/individual_20261103/east_11.png",
+    "tools/qa/individual_20261103/east_12.png",
+    "tools/qa/individual_20261103/east_13.png",
+    "tools/qa/individual_20261103/east_14.png",
+    "tools/qa/individual_20261103/east_15.png",
+    "tools/qa/individual_20261103/east_16.png"
+  ],
+  "fidelity_gaps": [
+    "背立面不可见，依照同栋建筑可见窗格延续，未宣称实测一致。",
+    "原有住宅clone声明保留；例如320组、229/230、47号连接翼存在细节差异，尚未逐个变体细化。",
+    "D201复用已验原生模型，XY仿射匹配三个官方描摹锚点，竖向9.6不缩放；翼端与不规则主楼尚有轮廓差异。",
+    "行政双塔实际灰橙分区和立面细节以斜视图解释，未逐窗核对。",
+    "未通过单一斜视图判定室内结构；屋顶庭院为高层开孔而非底层可通行洞口。",
+    "附楼和幼儿园待核对的原描摹轮廓已保留；未用挪移/缩楼消除相交。",
+    "当前是建筑批次，不包含道路/水体/绿化，待root统一接入Godot并进行同视角检查。",
+    "本轮实际对照已修：专家楼两翼由旧两层改为参考三层；物质三塔屋顶核心开槽；活动中心采光井；历史门廊柱。其余复杂顶层、门厅曲线与每扇窗仍需细化。"
+  ],
+  "buildings": [
+    {
+      "id": "p10620",
+      "reviewed_native_source": "art/blender/d201/d201_pixel_courtyard.blend",
+      "affine_anchors_overview": [
+        [
+          540.42,
+          199.11
+        ],
+        [
+          670.88,
+          230.74
+        ],
+        [
+          546.93,
+          189
+        ]
+      ],
+      "features": [
+        "复用已验收一教七分件原生网格",
+        "地面平面仿射配准",
+        "竖向层高保持3.2"
+      ]
+    },
+    {
+      "id": "p10621",
+      "features": [
+        "分体橙色专家楼",
+        "灰色坡屋顶",
+        "中部玻璃入口"
+      ],
+      "parts": [
+        {
+          "source_part": 0,
+          "name": "west_guest_block",
+          "profile": "guest_piers",
+          "wall": "#c99162",
+          "roof": "hip",
+          "roof_color": "#87908a",
+          "pitch": 2.5,
+          "doors": [
+            0
+          ],
+          "rise": 1.1,
+          "floors": 3
+        },
+        {
+          "source_part": 1,
+          "name": "east_guest_block",
+          "profile": "guest_piers",
+          "wall": "#c99162",
+          "roof": "hip",
+          "roof_color": "#87908a",
+          "pitch": 2.5,
+          "doors": [
+            0
+          ],
+          "rise": 1.1,
+          "floors": 3
+        },
+        {
+          "source_part": 2,
+          "name": "entrance_lantern",
+          "profile": "curtain_blue",
+          "wall": "#c99162",
+          "roof": "hip",
+          "roof_color": "#87908a",
+          "pitch": 2.6,
+          "doors": [
+            0
+          ],
+          "rise": 0.65,
+          "floors": 2
+        }
+      ]
+    },
+    {
+      "id": "p10622",
+      "features": [
+        "橙灰双色高层",
+        "白色顶部框带",
+        "底层门厅与侧裙房"
+      ],
+      "parts": [
+        {
+          "source_part": 0,
+          "name": "orange_admin_tower",
+          "profile": "admin_orange_grey",
+          "wall": "#b96648",
+          "roof": "flat",
+          "roof_color": "#b6c0bd",
+          "pitch": 2.6,
+          "doors": [
+            0
+          ],
+          "rise": 0.85,
+          "edge_profiles": {
+            "0": "admin_orange_grey",
+            "1": "grey_fins"
+          },
+          "plant": [
+            [
+              0.22,
+              0.35,
+              0.64,
+              0.67,
+              1.4
+            ]
+          ],
+          "edge_walls": {
+            "1": "#85898d",
+            "2": "#85898d"
+          },
+          "grey_sections": [
+            [
+              3,
+              0,
+              0.3
+            ]
+          ]
+        },
+        {
+          "source_part": 1,
+          "name": "entry_podium",
+          "profile": "curtain_dark",
+          "wall": "#b96648",
+          "roof": "flat",
+          "roof_color": "#b6c0bd",
+          "pitch": 2.6,
+          "doors": [
+            0
+          ],
+          "rise": 0.85
+        }
+      ]
+    },
+    {
+      "id": "p10623",
+      "features": [
+        "科研双塔中的灰橙分区塔楼",
+        "顶层白色窗带"
+      ],
+      "parts": [
+        {
+          "source_part": 0,
+          "name": "management_tower",
+          "profile": "admin_orange_grey",
+          "wall": "#b86448",
+          "roof": "flat",
+          "roof_color": "#b6c0bd",
+          "pitch": 2.6,
+          "doors": [
+            0
+          ],
+          "rise": 0.85,
+          "edge_profiles": {
+            "1": "grey_fins",
+            "2": "grey_fins"
+          },
+          "plant": [
+            [
+              0.12,
+              0.36,
+              0.56,
+              0.67,
+              1.4
+            ]
+          ],
+          "edge_walls": {
+            "1": "#85898d",
+            "2": "#85898d"
+          },
+          "grey_sections": [
+            [
+              3,
+              0,
+              0.3
+            ]
+          ]
+        },
+        {
+          "source_part": 1,
+          "name": "research_base",
+          "profile": "white_lab",
+          "wall": "#b86448",
+          "roof": "flat",
+          "roof_color": "#b6c0bd",
+          "pitch": 2.6,
+          "doors": [
+            0
+          ],
+          "rise": 0.85
+        }
+      ]
+    },
+    {
+      "id": "p10624",
+      "features": [
+        "三段独立灰坡屋顶",
+        "白蓝横向窗带",
+        "连接低翼"
+      ],
+      "parts": [
+        {
+          "source_part": 0,
+          "name": "west_teaching_block",
+          "profile": "blue_lab_ribbons",
+          "wall": "#bcc7c6",
+          "roof": "hip",
+          "roof_color": "#b6c0bd",
+          "pitch": 2.6,
+          "doors": [
+            0
+          ],
+          "rise": 1.15
+        },
+        {
+          "source_part": 1,
+          "name": "central_teaching_block",
+          "profile": "blue_lab_ribbons",
+          "wall": "#bcc7c6",
+          "roof": "hip",
+          "roof_color": "#b6c0bd",
+          "pitch": 2.6,
+          "doors": [
+            0
+          ],
+          "rise": 1.15
+        },
+        {
+          "source_part": 2,
+          "name": "east_teaching_block",
+          "profile": "blue_lab_ribbons",
+          "wall": "#bcc7c6",
+          "roof": "hip",
+          "roof_color": "#b6c0bd",
+          "pitch": 2.6,
+          "doors": [
+            0
+          ],
+          "rise": 1.15
+        },
+        {
+          "source_part": 3,
+          "name": "rear_link",
+          "profile": "cream_windows",
+          "wall": "#bcc7c6",
+          "roof": "flat",
+          "roof_color": "#b6c0bd",
+          "pitch": 2.6,
+          "doors": [
+            0
+          ],
+          "rise": 0.85
+        }
+      ]
+    },
+    {
+      "id": "p10625",
+      "features": [
+        "灰白横带科研楼",
+        "竖向玻璃楼梯",
+        "低高翼连接"
+      ],
+      "parts": [
+        {
+          "source_part": 0,
+          "name": "west_research_wing",
+          "profile": "blue_lab_ribbons",
+          "wall": "#c5cfc9",
+          "roof": "flat",
+          "roof_color": "#b6c0bd",
+          "pitch": 2.6,
+          "doors": [
+            0
+          ],
+          "rise": 0.85,
+          "vertical_stair": [
+            0.19,
+            0.72
+          ]
+        },
+        {
+          "source_part": 1,
+          "name": "east_research_wing",
+          "profile": "blue_lab_ribbons",
+          "wall": "#c5cfc9",
+          "roof": "flat",
+          "roof_color": "#b6c0bd",
+          "pitch": 2.6,
+          "doors": [
+            0
+          ],
+          "rise": 0.85,
+          "vertical_stair": [
+            0.48
+          ]
+        },
+        {
+          "source_part": 2,
+          "name": "rear_research_wing",
+          "profile": "white_lab",
+          "wall": "#c5cfc9",
+          "roof": "flat",
+          "roof_color": "#b6c0bd",
+          "pitch": 2.6,
+          "doors": [
+            0
+          ],
+          "rise": 0.85,
+          "plant": [
+            [
+              0.36,
+              0.32,
+              0.6,
+              0.65,
+              1.1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p10626",
+      "features": [
+        "橙色长窗带公寓",
+        "白色竖向柱",
+        "真实分段灰坡顶"
+      ],
+      "parts": [
+        {
+          "source_part": 0,
+          "name": "south_guest_apartment",
+          "profile": "guest_piers",
+          "wall": "#c88c64",
+          "roof": "hip",
+          "roof_color": "#b6c0bd",
+          "pitch": 2.6,
+          "doors": [
+            0
+          ],
+          "rise": 1.1
+        },
+        {
+          "source_part": 1,
+          "name": "north_guest_apartment",
+          "profile": "guest_piers",
+          "wall": "#c88c64",
+          "roof": "hip",
+          "roof_color": "#b6c0bd",
+          "pitch": 2.6,
+          "doors": [
+            0
+          ],
+          "rise": 1.1
+        }
+      ]
+    },
+    {
+      "id": "p10627",
+      "clone_of": "p10626",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。"
+    },
+    {
+      "id": "p10630",
+      "features": [
+        "教二白橙主立面",
+        "中心白钢架屋顶亭",
+        "橙色端厅"
+      ],
+      "parts": [
+        {
+          "source_part": 0,
+          "name": "main_teaching_block",
+          "profile": "white_lab",
+          "wall": "#d2d8ce",
+          "roof": "flat",
+          "roof_color": "#b6c0bd",
+          "pitch": 2.6,
+          "doors": [
+            0
+          ],
+          "rise": 0.85,
+          "steel_lantern": [
+            0.45,
+            0.52
+          ],
+          "edge_profiles": {
+            "1": "solid_orange"
+          },
+          "plant": [
+            [
+              0.82,
+              0.16,
+              0.95,
+              0.83,
+              1
+            ]
+          ]
+        },
+        {
+          "source_part": 1,
+          "name": "east_teaching_wing",
+          "profile": "curtain_dark",
+          "wall": "#d2d8ce",
+          "roof": "flat",
+          "roof_color": "#b6c0bd",
+          "pitch": 2.6,
+          "doors": [
+            0
+          ],
+          "rise": 0.85,
+          "orange_end": [
+            1
+          ]
+        },
+        {
+          "source_part": 2,
+          "name": "west_teaching_wing",
+          "profile": "solid_orange",
+          "wall": "#d2d8ce",
+          "roof": "flat",
+          "roof_color": "#b6c0bd",
+          "pitch": 2.6,
+          "doors": [
+            0
+          ],
+          "rise": 0.85
+        }
+      ]
+    },
+    {
+      "id": "p10631",
+      "features": [
+        "少年班白色凹窗格",
+        "橙色端墙",
+        "平屋顶"
+      ],
+      "parts": [
+        {
+          "source_part": 0,
+          "name": "young_class_slab",
+          "profile": "d204_white_orange",
+          "wall": "#d5d4bd",
+          "roof": "flat",
+          "roof_color": "#b6c0bd",
+          "pitch": 2.6,
+          "doors": [
+            0
+          ],
+          "rise": 0.85,
+          "orange_end": [
+            1
+          ],
+          "plant": [
+            [
+              0.66,
+              0.2,
+              0.92,
+              0.8,
+              1.2
+            ]
+          ],
+          "solid_sections": [
+            [
+              0,
+              0.76,
+              1,
+              "#c96c3f"
+            ],
+            [
+              2,
+              0,
+              0.24,
+              "#c96c3f"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p10632",
+      "features": [
+        "水上低厅",
+        "浅灰平缓屋面",
+        "真实白色钢架"
+      ],
+      "parts": [
+        {
+          "source_part": 0,
+          "name": "water_lecture_hall",
+          "profile": "auditorium_clerestory",
+          "wall": "#d3c9a9",
+          "roof": "flat",
+          "roof_color": "#b6c0bd",
+          "pitch": 2.6,
+          "doors": [
+            0
+          ],
+          "rise": 0.85,
+          "steel_lantern": [
+            0.3,
+            0.56
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p16877",
+      "features": [
+        "教二南侧折线附楼",
+        "橙色低入口端墙",
+        "玻璃门厅"
+      ],
+      "parts": [
+        {
+          "source_part": 0,
+          "name": "dogleg_annex",
+          "profile": "white_lab",
+          "wall": "#dbd8bd",
+          "roof": "flat",
+          "roof_color": "#b6c0bd",
+          "pitch": 2.6,
+          "doors": [
+            0
+          ],
+          "rise": 0.85,
+          "edge_profiles": {
+            "1": "solid_orange",
+            "3": "white_ribbon"
+          }
+        }
+      ]
+    },
+    {
+      "id": "p10662",
+      "features": [
+        "橙色图书馆组团",
+        "前侧两座大窗格厅",
+        "中部门厅与独立翼"
+      ],
+      "parts": [
+        {
+          "source_part": 0,
+          "name": "north_west_archive",
+          "profile": "orange_library",
+          "wall": "#cc8958",
+          "roof": "flat",
+          "roof_color": "#b6c0bd",
+          "pitch": 2.6,
+          "doors": [
+            0
+          ],
+          "rise": 0.85
+        },
+        {
+          "source_part": 1,
+          "name": "north_east_archive",
+          "profile": "orange_library",
+          "wall": "#cc8958",
+          "roof": "flat",
+          "roof_color": "#b6c0bd",
+          "pitch": 2.6,
+          "doors": [
+            0
+          ],
+          "rise": 0.85
+        },
+        {
+          "source_part": 2,
+          "name": "west_reading_hall",
+          "profile": "white_ribbon",
+          "wall": "#cc8958",
+          "roof": "flat",
+          "roof_color": "#b6c0bd",
+          "pitch": 2.6,
+          "doors": [
+            0
+          ],
+          "rise": 0.85,
+          "plant": [
+            [
+              0.17,
+              0.17,
+              0.35,
+              0.49,
+              0.8
+            ]
+          ]
+        },
+        {
+          "source_part": 3,
+          "name": "east_reading_hall",
+          "profile": "white_ribbon",
+          "wall": "#cc8958",
+          "roof": "flat",
+          "roof_color": "#b6c0bd",
+          "pitch": 2.6,
+          "doors": [
+            0
+          ],
+          "rise": 0.85,
+          "plant": [
+            [
+              0.66,
+              0.2,
+              0.88,
+              0.52,
+              0.8
+            ]
+          ]
+        },
+        {
+          "source_part": 4,
+          "name": "central_glazed_atrium",
+          "profile": "curtain_dark",
+          "wall": "#cc8958",
+          "roof": "flat",
+          "roof_color": "#b6c0bd",
+          "pitch": 2.6,
+          "doors": [
+            0
+          ],
+          "rise": 0.85
+        },
+        {
+          "source_part": 5,
+          "name": "front_entrance_portal",
+          "profile": "curtain_blue",
+          "wall": "#cc8958",
+          "roof": "flat",
+          "roof_color": "#b6c0bd",
+          "pitch": 2.6,
+          "doors": [
+            0
+          ],
+          "rise": 0.85
+        }
+      ]
+    },
+    {
+      "id": "p17946",
+      "features": [
+        "红瓦行政长楼",
+        "中央白色立柱门廊",
+        "三角山墙"
+      ],
+      "parts": [
+        {
+          "source_part": 0,
+          "name": "historic_admin_bar",
+          "profile": "historic_white",
+          "wall": "#dbd0b3",
+          "roof": "gable",
+          "roof_color": "#ad6a4c",
+          "pitch": 2.6,
+          "doors": [
+            0
+          ],
+          "rise": 1.75
+        },
+        {
+          "source_part": 1,
+          "name": "projecting_admin_entrance",
+          "profile": "historic_white",
+          "wall": "#dbd0b3",
+          "roof": "gable",
+          "roof_color": "#ad6a4c",
+          "pitch": 2.6,
+          "doors": [
+            0
+          ],
+          "rise": 1.1,
+          "column_porches": [
+            [
+              3,
+              0.05,
+              0.95,
+              4
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p17947",
+      "features": [
+        "红瓦校史馆",
+        "中央凸厅",
+        "传统白色窗框"
+      ],
+      "parts": [
+        {
+          "source_part": 0,
+          "name": "museum_bar",
+          "profile": "historic_white",
+          "wall": "#dbd1b9",
+          "roof": "gable",
+          "roof_color": "#ad6a4c",
+          "pitch": 2.6,
+          "doors": [
+            0
+          ],
+          "rise": 1.65
+        },
+        {
+          "source_part": 1,
+          "name": "museum_front_hall",
+          "profile": "historic_white",
+          "wall": "#dbd1b9",
+          "roof": "gable",
+          "roof_color": "#ad6a4c",
+          "pitch": 2.6,
+          "doors": [
+            0
+          ],
+          "rise": 1.2,
+          "column_porches": [
+            [
+              3,
+              0.05,
+              0.95,
+              4
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p10633",
+      "features": [
+        "浅灰平顶食堂",
+        "橙色入口厅",
+        "蓝色雨棚与屋顶设备"
+      ],
+      "parts": [
+        {
+          "source_part": 0,
+          "name": "west_dining_bar",
+          "profile": "service_white",
+          "wall": "#bfa58e",
+          "roof": "flat",
+          "roof_color": "#b6c0bd",
+          "pitch": 2.6,
+          "doors": [
+            0
+          ],
+          "rise": 0.85,
+          "edge_profiles": {
+            "0": "solid_orange"
+          }
+        },
+        {
+          "source_part": 1,
+          "name": "east_dining_bar",
+          "profile": "orange_library",
+          "wall": "#bfa58e",
+          "roof": "flat",
+          "roof_color": "#b6c0bd",
+          "pitch": 2.6,
+          "doors": [
+            0
+          ],
+          "rise": 0.85
+        }
+      ]
+    },
+    {
+      "id": "p10636",
+      "features": [
+        "活动中心错层体量",
+        "蓝色露台连廊",
+        "集中屋顶设备"
+      ],
+      "parts": [
+        {
+          "source_part": 0,
+          "name": "activity_main",
+          "profile": "blue_lab_ribbons",
+          "wall": "#c0cbc6",
+          "roof": "flat",
+          "roof_color": "#b6c0bd",
+          "pitch": 2.6,
+          "doors": [
+            0
+          ],
+          "rise": 0.85,
+          "air_units": [
+            [
+              0.24,
+              0.25
+            ],
+            [
+              0.31,
+              0.25
+            ],
+            [
+              0.38,
+              0.25
+            ],
+            [
+              0.24,
+              0.4
+            ],
+            [
+              0.31,
+              0.4
+            ]
+          ],
+          "roof_void": [
+            0.17,
+            0.28,
+            0.6,
+            0.72
+          ],
+          "roof_color_panels": [
+            [
+              0.66,
+              0.04,
+              0.96,
+              0.33,
+              0.08,
+              "#528aa8"
+            ]
+          ]
+        },
+        {
+          "source_part": 1,
+          "name": "activity_low_west",
+          "profile": "curtain_blue",
+          "wall": "#c0cbc6",
+          "roof": "flat",
+          "roof_color": "#b6c0bd",
+          "pitch": 2.6,
+          "doors": [
+            0
+          ],
+          "rise": 0.85
+        },
+        {
+          "source_part": 2,
+          "name": "activity_low_east",
+          "profile": "white_ribbon",
+          "wall": "#c0cbc6",
+          "roof": "flat",
+          "roof_color": "#b6c0bd",
+          "pitch": 2.6,
+          "doors": [
+            0
+          ],
+          "rise": 0.85,
+          "plant": [
+            [
+              0.12,
+              0.2,
+              0.35,
+              0.65,
+              0.85
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p10637",
+      "features": [
+        "狭长低层服务楼",
+        "白框小窗",
+        "低坡浅灰屋顶"
+      ],
+      "parts": [
+        {
+          "source_part": 0,
+          "name": "service_slab",
+          "profile": "cream_windows",
+          "wall": "#ccd0bc",
+          "roof": "hip",
+          "roof_color": "#b6c0bd",
+          "pitch": 2.6,
+          "doors": [
+            0
+          ],
+          "rise": 0.55
+        }
+      ]
+    },
+    {
+      "id": "p10638",
+      "features": [
+        "档案馆黑色横窗带",
+        "白色横梁和侧端窗"
+      ],
+      "parts": [
+        {
+          "source_part": 0,
+          "name": "archive_block",
+          "profile": "white_ribbon",
+          "wall": "#c7c9b5",
+          "roof": "flat",
+          "roof_color": "#b6c0bd",
+          "pitch": 2.6,
+          "doors": [
+            0
+          ],
+          "rise": 0.85
+        }
+      ]
+    },
+    {
+      "id": "p10667",
+      "features": [
+        "灰色物质A楼",
+        "白色端部几何格栅",
+        "屋顶钢架"
+      ],
+      "parts": [
+        {
+          "source_part": 0,
+          "name": "material_science_A",
+          "profile": "grey_fins",
+          "wall": "#868b91",
+          "roof": "flat",
+          "roof_color": "#b6c0bd",
+          "pitch": 2.6,
+          "doors": [
+            0
+          ],
+          "rise": 0.85,
+          "white_lattice": [
+            0.05,
+            0.27
+          ],
+          "pergola": [
+            0.16,
+            0.3,
+            0.85,
+            0.7
+          ]
+        },
+        {
+          "source_part": 1,
+          "name": "A_rear_core",
+          "profile": "curtain_dark",
+          "wall": "#868b91",
+          "roof": "flat",
+          "roof_color": "#b6c0bd",
+          "pitch": 2.6,
+          "doors": [
+            0
+          ],
+          "rise": 0.85,
+          "roof_void": [
+            0.14,
+            0.24,
+            0.88,
+            0.76
+          ],
+          "pergola": [
+            0.17,
+            0.27,
+            0.85,
+            0.73
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p10640",
+      "features": [
+        "独立B塔和低核心",
+        "白格栅与灰色竖窗",
+        "屋顶框架"
+      ],
+      "parts": [
+        {
+          "source_part": 0,
+          "name": "material_science_B",
+          "profile": "grey_fins",
+          "wall": "#868b91",
+          "roof": "flat",
+          "roof_color": "#b6c0bd",
+          "pitch": 2.6,
+          "doors": [
+            0
+          ],
+          "rise": 0.85,
+          "white_lattice": [
+            0.05,
+            0.27
+          ],
+          "pergola": [
+            0.16,
+            0.3,
+            0.85,
+            0.7
+          ]
+        },
+        {
+          "source_part": 1,
+          "name": "B_rear_core",
+          "profile": "curtain_dark",
+          "wall": "#868b91",
+          "roof": "flat",
+          "roof_color": "#b6c0bd",
+          "pitch": 2.6,
+          "doors": [
+            0
+          ],
+          "rise": 0.85,
+          "roof_void": [
+            0.14,
+            0.24,
+            0.88,
+            0.76
+          ],
+          "pergola": [
+            0.17,
+            0.27,
+            0.85,
+            0.73
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p17948",
+      "features": [
+        "最高C塔",
+        "深灰幕墙与白格栅",
+        "屋顶连排框架"
+      ],
+      "parts": [
+        {
+          "source_part": 0,
+          "name": "material_science_C",
+          "profile": "grey_fins",
+          "wall": "#868b91",
+          "roof": "flat",
+          "roof_color": "#b6c0bd",
+          "pitch": 2.6,
+          "doors": [
+            0
+          ],
+          "rise": 0.85,
+          "white_lattice": [
+            0.05,
+            0.27
+          ],
+          "pergola": [
+            0.16,
+            0.3,
+            0.85,
+            0.7
+          ]
+        },
+        {
+          "source_part": 1,
+          "name": "C_rear_core",
+          "profile": "curtain_dark",
+          "wall": "#868b91",
+          "roof": "flat",
+          "roof_color": "#b6c0bd",
+          "pitch": 2.6,
+          "doors": [
+            0
+          ],
+          "rise": 0.85,
+          "roof_void": [
+            0.14,
+            0.24,
+            0.88,
+            0.76
+          ],
+          "pergola": [
+            0.17,
+            0.27,
+            0.85,
+            0.73
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p10652",
+      "features": [
+        "基础实验高楼密集灰窗",
+        "顶层阶梯设备房",
+        "白色雷达球与低裙房"
+      ],
+      "parts": [
+        {
+          "source_part": 0,
+          "name": "foundation_experiment_tower",
+          "profile": "white_lab",
+          "wall": "#c4cbc8",
+          "roof": "flat",
+          "roof_color": "#b6c0bd",
+          "pitch": 2.2,
+          "doors": [
+            0
+          ],
+          "rise": 0.85,
+          "plant": [
+            [
+              0.16,
+              0.25,
+              0.78,
+              0.65,
+              1.2
+            ]
+          ],
+          "roof_dish": [
+            0.2,
+            0.78
+          ],
+          "round_stairs": [
+            [
+              0.04,
+              0,
+              1.35
+            ],
+            [
+              0.96,
+              0,
+              1.35
+            ]
+          ]
+        },
+        {
+          "source_part": 1,
+          "name": "low_experiment_podium",
+          "profile": "white_ribbon",
+          "wall": "#c4cbc8",
+          "roof": "flat",
+          "roof_color": "#b6c0bd",
+          "pitch": 2.6,
+          "doors": [
+            0
+          ],
+          "rise": 0.85
+        }
+      ]
+    },
+    {
+      "id": "p10651",
+      "features": [
+        "新数学楼窄条高窗",
+        "浅色顶部设备层"
+      ],
+      "parts": [
+        {
+          "source_part": 0,
+          "name": "mathematics_long_hall",
+          "profile": "cream_windows",
+          "wall": "#d0d7ca",
+          "roof": "flat",
+          "roof_color": "#b6c0bd",
+          "pitch": 1.75,
+          "doors": [
+            0
+          ],
+          "rise": 0.85,
+          "plant": [
+            [
+              0.14,
+              0.27,
+              0.84,
+              0.63,
+              0.9
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p17949",
+      "features": [
+        "地空蓝色玻璃主塔",
+        "橙色低裙房",
+        "屋顶白色球天线"
+      ],
+      "parts": [
+        {
+          "source_part": 0,
+          "name": "space_science_front",
+          "profile": "orange_library",
+          "wall": "#c98d65",
+          "roof": "flat",
+          "roof_color": "#b6c0bd",
+          "pitch": 2.6,
+          "doors": [
+            0
+          ],
+          "rise": 0.85,
+          "plant": [
+            [
+              0.31,
+              0.3,
+              0.62,
+              0.6,
+              0.8
+            ]
+          ]
+        },
+        {
+          "source_part": 1,
+          "name": "space_science_blue_tower",
+          "profile": "curtain_blue",
+          "wall": "#c98d65",
+          "roof": "flat",
+          "roof_color": "#b6c0bd",
+          "pitch": 2.6,
+          "doors": [
+            0
+          ],
+          "rise": 0.85,
+          "roof_dish": [
+            0.32,
+            0.47
+          ],
+          "plant": [
+            [
+              0.65,
+              0.25,
+              0.88,
+              0.65,
+              0.8
+            ]
+          ]
+        },
+        {
+          "source_part": 2,
+          "name": "space_science_east_podium",
+          "profile": "orange_library",
+          "wall": "#c98d65",
+          "roof": "flat",
+          "roof_color": "#b6c0bd",
+          "pitch": 2.6,
+          "doors": [
+            0
+          ],
+          "rise": 0.85
+        }
+      ]
+    },
+    {
+      "id": "p10649",
+      "features": [
+        "大礼堂大跨度低屋顶",
+        "侧向折线端厅",
+        "底层成排入口"
+      ],
+      "parts": [
+        {
+          "source_part": 0,
+          "name": "grand_auditorium",
+          "profile": "auditorium_clerestory",
+          "wall": "#c7c9b6",
+          "roof": "gable",
+          "roof_color": "#b6c0bd",
+          "pitch": 2,
+          "doors": [
+            0
+          ],
+          "rise": 0.65
+        }
+      ]
+    },
+    {
+      "id": "p10643",
+      "features": [
+        "单分子实验白色长楼",
+        "蓝灰窗格",
+        "低连接翼"
+      ],
+      "parts": [
+        {
+          "source_part": 0,
+          "name": "single_molecule_main",
+          "profile": "white_lab",
+          "wall": "#d3d9cd",
+          "roof": "flat",
+          "roof_color": "#b6c0bd",
+          "pitch": 2.6,
+          "doors": [
+            0
+          ],
+          "rise": 0.85
+        },
+        {
+          "source_part": 1,
+          "name": "single_molecule_annex",
+          "profile": "white_lab",
+          "wall": "#d3d9cd",
+          "roof": "flat",
+          "roof_color": "#b6c0bd",
+          "pitch": 2.6,
+          "doors": [
+            0
+          ],
+          "rise": 0.85
+        }
+      ]
+    },
+    {
+      "id": "p10642",
+      "features": [
+        "计算小楼方窗",
+        "浅灰平顶"
+      ],
+      "parts": [
+        {
+          "source_part": 0,
+          "name": "computation_small_hall",
+          "profile": "white_lab",
+          "wall": "#d6d5bd",
+          "roof": "flat",
+          "roof_color": "#b6c0bd",
+          "pitch": 2.6,
+          "doors": [
+            0
+          ],
+          "rise": 0.85
+        }
+      ]
+    },
+    {
+      "id": "p10644",
+      "features": [
+        "近代物理白色长楼",
+        "端部蓝玻璃楼梯",
+        "屋顶成排通风井"
+      ],
+      "parts": [
+        {
+          "source_part": 0,
+          "name": "modern_physics_main",
+          "profile": "blue_lab_ribbons",
+          "wall": "#d4d9c9",
+          "roof": "flat",
+          "roof_color": "#b6c0bd",
+          "pitch": 2.6,
+          "doors": [
+            0
+          ],
+          "rise": 0.85,
+          "vertical_stair": [
+            0.1,
+            0.88
+          ],
+          "stair_boxes": 9,
+          "round_stairs": [
+            [
+              0.07,
+              0,
+              1.15
+            ],
+            [
+              0.91,
+              0,
+              1.15
+            ]
+          ]
+        },
+        {
+          "source_part": 1,
+          "name": "physics_low_link",
+          "profile": "curtain_blue",
+          "wall": "#d4d9c9",
+          "roof": "flat",
+          "roof_color": "#b6c0bd",
+          "pitch": 2.6,
+          "doors": [
+            0
+          ],
+          "rise": 0.85
+        }
+      ]
+    },
+    {
+      "id": "p10645",
+      "features": [
+        "化学实验楼石色外墙",
+        "大方窗"
+      ],
+      "parts": [
+        {
+          "source_part": 0,
+          "name": "chemistry_laboratory",
+          "profile": "cream_windows",
+          "wall": "#d6dccd",
+          "roof": "flat",
+          "roof_color": "#b6c0bd",
+          "pitch": 2.7,
+          "doors": [
+            0
+          ],
+          "rise": 0.85
+        }
+      ]
+    },
+    {
+      "id": "p10646",
+      "features": [
+        "材料小楼",
+        "平屋顶与白色竖向楼梯"
+      ],
+      "parts": [
+        {
+          "source_part": 0,
+          "name": "materials_small",
+          "profile": "white_lab",
+          "wall": "#d5d9c9",
+          "roof": "flat",
+          "roof_color": "#b6c0bd",
+          "pitch": 2.6,
+          "doors": [
+            0
+          ],
+          "rise": 0.85,
+          "plant": [
+            [
+              0.6,
+              0.34,
+              0.88,
+              0.7,
+              1.1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p10648",
+      "features": [
+        "环境资源三段灰色楼",
+        "真实高低转折",
+        "栏杆设备与竖向白端墙"
+      ],
+      "parts": [
+        {
+          "source_part": 0,
+          "name": "environment_west_bar",
+          "profile": "blue_lab_ribbons",
+          "wall": "#adb5b8",
+          "roof": "flat",
+          "roof_color": "#b6c0bd",
+          "pitch": 2.6,
+          "doors": [
+            0
+          ],
+          "rise": 0.85,
+          "stair_boxes": 4
+        },
+        {
+          "source_part": 1,
+          "name": "environment_central_link",
+          "profile": "grey_fins",
+          "wall": "#adb5b8",
+          "roof": "flat",
+          "roof_color": "#b6c0bd",
+          "pitch": 2.6,
+          "doors": [
+            0
+          ],
+          "rise": 0.85
+        },
+        {
+          "source_part": 2,
+          "name": "environment_east_tower",
+          "profile": "grey_fins",
+          "wall": "#adb5b8",
+          "roof": "flat",
+          "roof_color": "#b6c0bd",
+          "pitch": 2.6,
+          "doors": [
+            0
+          ],
+          "rise": 0.85,
+          "plant": [
+            [
+              0.22,
+              0.28,
+              0.7,
+              0.66,
+              1.1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p11862",
+      "features": [
+        "化材行政独立双翼",
+        "屋顶白框护栏"
+      ],
+      "parts": [
+        {
+          "source_part": 0,
+          "name": "chem_admin_west",
+          "profile": "grey_fins",
+          "wall": "#bbc3be",
+          "roof": "flat",
+          "roof_color": "#b6c0bd",
+          "pitch": 2.6,
+          "doors": [
+            0
+          ],
+          "rise": 0.85
+        },
+        {
+          "source_part": 1,
+          "name": "chem_admin_east",
+          "profile": "grey_fins",
+          "wall": "#bbc3be",
+          "roof": "flat",
+          "roof_color": "#b6c0bd",
+          "pitch": 2.6,
+          "doors": [
+            0
+          ],
+          "rise": 0.85
+        }
+      ]
+    },
+    {
+      "id": "p11867",
+      "features": [
+        "校医院白色玻璃门诊",
+        "屋顶天窗和格栅"
+      ],
+      "parts": [
+        {
+          "source_part": 0,
+          "name": "hospital_main",
+          "profile": "white_ribbon",
+          "wall": "#cdd8d0",
+          "roof": "flat",
+          "roof_color": "#b6c0bd",
+          "pitch": 2.6,
+          "doors": [
+            0
+          ],
+          "rise": 0.85,
+          "pergola": [
+            0.1,
+            0.2,
+            0.85,
+            0.7
+          ]
+        },
+        {
+          "source_part": 1,
+          "name": "hospital_low_clinic",
+          "profile": "curtain_blue",
+          "wall": "#cdd8d0",
+          "roof": "flat",
+          "roof_color": "#b6c0bd",
+          "pitch": 2.6,
+          "doors": [
+            0
+          ],
+          "rise": 0.85,
+          "plant": [
+            [
+              0.32,
+              0.3,
+              0.67,
+              0.6,
+              0.55
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p10664",
+      "features": [
+        "国际学院橙色端框",
+        "深色横窗带",
+        "开放屋顶庭院"
+      ],
+      "parts": [
+        {
+          "source_part": 0,
+          "name": "international_main",
+          "profile": "curtain_dark",
+          "wall": "#c88b5d",
+          "roof": "lightwell",
+          "roof_color": "#b6c0bd",
+          "pitch": 2.6,
+          "doors": [
+            0
+          ],
+          "rise": 0.85,
+          "roof_void": [
+            0.24,
+            0.24,
+            0.75,
+            0.74
+          ],
+          "solid_sections": [
+            [
+              0,
+              0,
+              0.14,
+              "#bd7951"
+            ],
+            [
+              3,
+              0.1,
+              0.24,
+              "#bd7951"
+            ],
+            [
+              3,
+              0.74,
+              0.9,
+              "#bd7951"
+            ]
+          ],
+          "roof_color_panels": [
+            [
+              0.13,
+              0.12,
+              0.87,
+              0.22,
+              0.05,
+              "#8f9b67"
+            ]
+          ]
+        },
+        {
+          "source_part": 1,
+          "name": "international_rear_wing",
+          "profile": "orange_library",
+          "wall": "#c88b5d",
+          "roof": "flat",
+          "roof_color": "#b6c0bd",
+          "pitch": 2.6,
+          "doors": [
+            0
+          ],
+          "rise": 0.85
+        }
+      ]
+    },
+    {
+      "id": "p10660",
+      "features": [
+        "学生服务中心水平窄窗",
+        "独立侧厅和高楼梯"
+      ],
+      "parts": [
+        {
+          "source_part": 0,
+          "name": "student_service_main",
+          "profile": "white_ribbon",
+          "wall": "#d0d9ce",
+          "roof": "flat",
+          "roof_color": "#b6c0bd",
+          "pitch": 2.6,
+          "doors": [
+            0
+          ],
+          "rise": 0.85
+        },
+        {
+          "source_part": 1,
+          "name": "student_service_stair",
+          "profile": "curtain_dark",
+          "wall": "#d0d9ce",
+          "roof": "flat",
+          "roof_color": "#b6c0bd",
+          "pitch": 2.6,
+          "doors": [
+            0
+          ],
+          "rise": 0.85,
+          "plant": [
+            [
+              0.2,
+              0.3,
+              0.64,
+              0.67,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p17945",
+      "features": [
+        "机械工房双长翼",
+        "竖向橙色窗间柱",
+        "灰色平屋顶"
+      ],
+      "parts": [
+        {
+          "source_part": 0,
+          "name": "machine_west_hall",
+          "profile": "grey_fins",
+          "wall": "#c1bda7",
+          "roof": "flat",
+          "roof_color": "#b6c0bd",
+          "pitch": 2.6,
+          "doors": [
+            0
+          ],
+          "rise": 0.85
+        },
+        {
+          "source_part": 1,
+          "name": "machine_east_hall",
+          "profile": "grey_fins",
+          "wall": "#c1bda7",
+          "roof": "flat",
+          "roof_color": "#b6c0bd",
+          "pitch": 2.6,
+          "doors": [
+            0
+          ],
+          "rise": 0.85,
+          "edge_profiles": {
+            "0": "orange_library"
+          }
+        }
+      ]
+    },
+    {
+      "id": "east_visual_west_lab",
+      "features": [
+        "西侧橙墙实验楼",
+        "多重设备房和烟囱"
+      ],
+      "parts": [
+        {
+          "source_part": 0,
+          "name": "west_orange_lab_main",
+          "profile": "orange_library",
+          "wall": "#c88f62",
+          "roof": "flat",
+          "roof_color": "#b6c0bd",
+          "pitch": 2.6,
+          "doors": [
+            0
+          ],
+          "rise": 0.85,
+          "plant": [
+            [
+              0.1,
+              0.16,
+              0.3,
+              0.33,
+              0.9
+            ],
+            [
+              0.64,
+              0.6,
+              0.9,
+              0.8,
+              1.1
+            ]
+          ],
+          "air_units": [
+            [
+              0.42,
+              0.28
+            ],
+            [
+              0.56,
+              0.28
+            ]
+          ]
+        },
+        {
+          "source_part": 1,
+          "name": "west_orange_lab_annex",
+          "profile": "orange_library",
+          "wall": "#c88f62",
+          "roof": "flat",
+          "roof_color": "#b6c0bd",
+          "pitch": 2.6,
+          "doors": [
+            0
+          ],
+          "rise": 0.85,
+          "plant": [
+            [
+              0.3,
+              0.3,
+              0.6,
+              0.6,
+              0.8
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p10657",
+      "features": [
+        "长条六层公寓原型",
+        "双向成排窗格",
+        "低矮浅灰屋顶"
+      ],
+      "parts": [
+        {
+          "source_part": 0,
+          "name": "dorm320_prototype",
+          "profile": "grey_dorm",
+          "wall": "#c6cdb7",
+          "roof": "flat",
+          "roof_color": "#b6c0bd",
+          "pitch": 2.3,
+          "doors": [
+            0
+          ],
+          "rise": 0.85
+        }
+      ]
+    },
+    {
+      "id": "p10656",
+      "clone_of": "p10657",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。"
+    },
+    {
+      "id": "p10655",
+      "clone_of": "p10657",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。"
+    },
+    {
+      "id": "p10654",
+      "clone_of": "p10657",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。"
+    },
+    {
+      "id": "p10666",
+      "features": [
+        "砖色229住宅原型",
+        "浅色底层",
+        "灰色平顶"
+      ],
+      "parts": [
+        {
+          "source_part": 0,
+          "name": "residence229_prototype",
+          "profile": "brick_dorm",
+          "wall": "#b88c72",
+          "roof": "flat",
+          "roof_color": "#b6c0bd",
+          "pitch": 2.4,
+          "doors": [
+            0
+          ],
+          "rise": 0.85
+        }
+      ]
+    },
+    {
+      "id": "p10665",
+      "clone_of": "p10666",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。"
+    },
+    {
+      "id": "p10670",
+      "features": [
+        "221砖色公寓",
+        "中部白色楼梯间与凸机房"
+      ],
+      "parts": [
+        {
+          "source_part": 0,
+          "name": "residence221",
+          "profile": "brick_dorm",
+          "wall": "#b99073",
+          "roof": "flat",
+          "roof_color": "#b6c0bd",
+          "pitch": 2.6,
+          "doors": [
+            0
+          ],
+          "rise": 0.85,
+          "vertical_stair": [
+            0.5
+          ],
+          "plant": [
+            [
+              0.35,
+              0.2,
+              0.53,
+              0.8,
+              0.9
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p10672",
+      "features": [
+        "366白灰宿舍原型",
+        "两端楼梯机房",
+        "浅色窗框"
+      ],
+      "parts": [
+        {
+          "source_part": 0,
+          "name": "residence366_prototype",
+          "profile": "grey_dorm",
+          "wall": "#d0d6c8",
+          "roof": "flat",
+          "roof_color": "#b6c0bd",
+          "pitch": 2.6,
+          "doors": [
+            0
+          ],
+          "rise": 0.85,
+          "plant": [
+            [
+              0.04,
+              0.2,
+              0.15,
+              0.8,
+              0.8
+            ],
+            [
+              0.8,
+              0.2,
+              0.94,
+              0.8,
+              0.8
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p10671",
+      "clone_of": "p10672",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。"
+    },
+    {
+      "id": "p10678",
+      "features": [
+        "7号住宅原型",
+        "深色阳台凹槽",
+        "实心侧墙"
+      ],
+      "parts": [
+        {
+          "source_part": 0,
+          "name": "residence7_prototype",
+          "profile": "cream_balconies",
+          "wall": "#d3ceb1",
+          "roof": "flat",
+          "roof_color": "#b6c0bd",
+          "pitch": 2.7,
+          "doors": [
+            0
+          ],
+          "rise": 0.85
+        }
+      ]
+    },
+    {
+      "id": "p10679",
+      "clone_of": "p10678",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。"
+    },
+    {
+      "id": "p10680",
+      "clone_of": "p10678",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。"
+    },
+    {
+      "id": "p10682",
+      "features": [
+        "17号独立住宅",
+        "中间双排玻璃阳台",
+        "两端浅墙"
+      ],
+      "parts": [
+        {
+          "source_part": 0,
+          "name": "residence17",
+          "profile": "stair_bands",
+          "wall": "#d5d1b8",
+          "roof": "flat",
+          "roof_color": "#b6c0bd",
+          "pitch": 2.7,
+          "doors": [
+            0
+          ],
+          "rise": 0.85,
+          "bay_phase": 2
+        }
+      ]
+    },
+    {
+      "id": "p10683",
+      "features": [
+        "12号粉灰住宅原型",
+        "一排独立楼梯屋面盒",
+        "竖向粉色墙带"
+      ],
+      "parts": [
+        {
+          "source_part": 0,
+          "name": "residence12_prototype",
+          "profile": "pink_dorm",
+          "wall": "#c5b1b0",
+          "roof": "flat",
+          "roof_color": "#b6c0bd",
+          "pitch": 2.3,
+          "doors": [
+            0
+          ],
+          "rise": 0.85,
+          "stair_boxes": 8
+        }
+      ]
+    },
+    {
+      "id": "p10685",
+      "clone_of": "p10683",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。"
+    },
+    {
+      "id": "p10687",
+      "clone_of": "p10683",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。"
+    },
+    {
+      "id": "p10684",
+      "features": [
+        "19号独立粉灰住宅原型",
+        "楼梯盒与白色阳台"
+      ],
+      "parts": [
+        {
+          "source_part": 0,
+          "name": "residence19_prototype",
+          "profile": "pink_dorm",
+          "wall": "#c8b3b1",
+          "roof": "flat",
+          "roof_color": "#b6c0bd",
+          "pitch": 2.25,
+          "doors": [
+            0
+          ],
+          "rise": 0.85,
+          "stair_boxes": 8
+        }
+      ]
+    },
+    {
+      "id": "p10686",
+      "clone_of": "p10684",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。"
+    },
+    {
+      "id": "p10688",
+      "clone_of": "p10684",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。"
+    },
+    {
+      "id": "p10711",
+      "features": [
+        "23号住宅独立原型",
+        "白墙深凹阳台",
+        "侧附楼"
+      ],
+      "parts": [
+        {
+          "source_part": 0,
+          "name": "residence23_main",
+          "profile": "cream_balconies",
+          "wall": "#d0d6c8",
+          "roof": "flat",
+          "roof_color": "#b6c0bd",
+          "pitch": 2.7,
+          "doors": [
+            0
+          ],
+          "rise": 0.85
+        },
+        {
+          "source_part": 1,
+          "name": "residence23_side",
+          "profile": "white_balcony_towers",
+          "wall": "#d0d6c8",
+          "roof": "flat",
+          "roof_color": "#b6c0bd",
+          "pitch": 2.6,
+          "doors": [
+            0
+          ],
+          "rise": 0.85
+        }
+      ]
+    },
+    {
+      "id": "p10710",
+      "features": [
+        "24号窄住宅原型",
+        "白色楼梯与窗带"
+      ],
+      "parts": [
+        {
+          "source_part": 0,
+          "name": "residence24_prototype",
+          "profile": "white_balcony_towers",
+          "wall": "#cad4c8",
+          "roof": "flat",
+          "roof_color": "#b6c0bd",
+          "pitch": 2.6,
+          "doors": [
+            0
+          ],
+          "rise": 0.85,
+          "vertical_stair": [
+            0.48
+          ],
+          "plant": [
+            [
+              0.38,
+              0.2,
+              0.57,
+              0.72,
+              0.65
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p10712",
+      "clone_of": "p10711",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。"
+    },
+    {
+      "id": "p10713",
+      "clone_of": "p10710",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。"
+    },
+    {
+      "id": "p10715",
+      "clone_of": "p10711",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。"
+    },
+    {
+      "id": "p10714",
+      "clone_of": "p10710",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。"
+    },
+    {
+      "id": "p10717",
+      "clone_of": "p10711",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。"
+    },
+    {
+      "id": "p10716",
+      "clone_of": "p10710",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。"
+    },
+    {
+      "id": "p10718",
+      "features": [
+        "30号金褐住宅",
+        "深色坡屋顶",
+        "前侧连续阳台"
+      ],
+      "parts": [
+        {
+          "source_part": 0,
+          "name": "residence30",
+          "profile": "cream_balconies",
+          "wall": "#b39c6b",
+          "roof": "gable",
+          "roof_color": "#626e6d",
+          "pitch": 2.6,
+          "doors": [
+            0
+          ],
+          "rise": 1
+        }
+      ]
+    },
+    {
+      "id": "p10719",
+      "clone_of": "p10710",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。"
+    },
+    {
+      "id": "p10835",
+      "features": [
+        "老干部中心低楼",
+        "浅灰低坡屋顶"
+      ],
+      "parts": [
+        {
+          "source_part": 0,
+          "name": "retired_activity_hall",
+          "profile": "service_white",
+          "wall": "#d3d6b8",
+          "roof": "hip",
+          "roof_color": "#b6c0bd",
+          "pitch": 2.6,
+          "doors": [
+            0
+          ],
+          "rise": 0.5
+        }
+      ]
+    },
+    {
+      "id": "p10834",
+      "features": [
+        "41号独立住宅",
+        "中间深阳台",
+        "两端实墙"
+      ],
+      "parts": [
+        {
+          "source_part": 0,
+          "name": "residence41",
+          "profile": "cream_balconies",
+          "wall": "#d7d9bd",
+          "roof": "flat",
+          "roof_color": "#b6c0bd",
+          "pitch": 2.9,
+          "doors": [
+            0
+          ],
+          "rise": 0.85
+        }
+      ]
+    },
+    {
+      "id": "p10690",
+      "features": [
+        "42号原型折线阳台",
+        "白灰宽楼梯窗",
+        "灰色屋顶"
+      ],
+      "parts": [
+        {
+          "source_part": 0,
+          "name": "residence42_prototype",
+          "profile": "stair_bands",
+          "wall": "#d6d8bb",
+          "roof": "flat",
+          "roof_color": "#b6c0bd",
+          "pitch": 2.75,
+          "doors": [
+            0
+          ],
+          "rise": 0.85,
+          "bay_phase": 1
+        }
+      ]
+    },
+    {
+      "id": "p10691",
+      "clone_of": "p10690",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。"
+    },
+    {
+      "id": "p10692",
+      "clone_of": "p10690",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。"
+    },
+    {
+      "id": "p13866",
+      "features": [
+        "35号幼儿园蓝色立面",
+        "蓝色屋顶侧塔",
+        "独立低附翼"
+      ],
+      "parts": [
+        {
+          "source_part": 0,
+          "name": "kindergarten35_main",
+          "profile": "kindergarten_pastel",
+          "wall": "#84a9c3",
+          "roof": "flat",
+          "roof_color": "#b6c0bd",
+          "pitch": 2.6,
+          "doors": [
+            0
+          ],
+          "rise": 0.85,
+          "plant": [
+            [
+              0.04,
+              0.08,
+              0.14,
+              0.95,
+              1.2
+            ],
+            [
+              0.83,
+              0.08,
+              0.95,
+              0.95,
+              1.2
+            ]
+          ]
+        },
+        {
+          "source_part": 1,
+          "name": "kindergarten35_annex",
+          "profile": "curtain_blue",
+          "wall": "#84a9c3",
+          "roof": "flat",
+          "roof_color": "#6094ad",
+          "pitch": 2.6,
+          "doors": [
+            0
+          ],
+          "rise": 0.85
+        }
+      ]
+    },
+    {
+      "id": "p13867",
+      "features": [
+        "36号蓝色幼儿园",
+        "粉色窗套"
+      ],
+      "parts": [
+        {
+          "source_part": 0,
+          "name": "kindergarten36",
+          "profile": "kindergarten_pastel",
+          "wall": "#9db9c5",
+          "roof": "flat",
+          "roof_color": "#b6c0bd",
+          "pitch": 2.6,
+          "doors": [
+            0
+          ],
+          "rise": 0.85
+        }
+      ]
+    },
+    {
+      "id": "p13869",
+      "features": [
+        "37号独立灰白园舍",
+        "端部粉色立墙"
+      ],
+      "parts": [
+        {
+          "source_part": 0,
+          "name": "kindergarten37",
+          "profile": "white_ribbon",
+          "wall": "#c1bfbc",
+          "roof": "flat",
+          "roof_color": "#b6c0bd",
+          "pitch": 2.6,
+          "doors": [
+            0
+          ],
+          "rise": 0.85,
+          "edge_profiles": {
+            "1": "kindergarten_pastel"
+          }
+        }
+      ]
+    },
+    {
+      "id": "p13870",
+      "features": [
+        "38号独立蓝灰幼儿园",
+        "粉色窗套"
+      ],
+      "parts": [
+        {
+          "source_part": 0,
+          "name": "kindergarten38",
+          "profile": "kindergarten_pastel",
+          "wall": "#9bb6c0",
+          "roof": "flat",
+          "roof_color": "#b6c0bd",
+          "pitch": 2.6,
+          "doors": [
+            0
+          ],
+          "rise": 0.85
+        }
+      ]
+    },
+    {
+      "id": "p13871",
+      "features": [
+        "39号独立园舍",
+        "平顶与粉色窗套"
+      ],
+      "parts": [
+        {
+          "source_part": 0,
+          "name": "kindergarten39",
+          "profile": "kindergarten_pastel",
+          "wall": "#a4b8be",
+          "roof": "flat",
+          "roof_color": "#b6c0bd",
+          "pitch": 2.6,
+          "doors": [
+            0
+          ],
+          "rise": 0.85
+        }
+      ]
+    },
+    {
+      "id": "p10675",
+      "features": [
+        "47号独立红白住宅",
+        "水平阳台与低翼"
+      ],
+      "parts": [
+        {
+          "source_part": 0,
+          "name": "residence47_main",
+          "profile": "stair_bands",
+          "wall": "#a68b80",
+          "roof": "flat",
+          "roof_color": "#b6c0bd",
+          "pitch": 2.6,
+          "doors": [
+            0
+          ],
+          "rise": 0.85,
+          "edge_profiles": {
+            "0": "cream_balconies"
+          }
+        },
+        {
+          "source_part": 1,
+          "name": "residence47_low_link",
+          "profile": "brick_dorm",
+          "wall": "#a68b80",
+          "roof": "flat",
+          "roof_color": "#b6c0bd",
+          "pitch": 2.6,
+          "doors": [
+            0
+          ],
+          "rise": 0.85
+        }
+      ]
+    },
+    {
+      "id": "p10708",
+      "features": [
+        "67号独立住宅",
+        "成组凸窗塔"
+      ],
+      "parts": [
+        {
+          "source_part": 0,
+          "name": "residence67",
+          "profile": "white_balcony_towers",
+          "wall": "#ced0bc",
+          "roof": "flat",
+          "roof_color": "#b6c0bd",
+          "pitch": 2.8,
+          "doors": [
+            0
+          ],
+          "rise": 0.85
+        }
+      ]
+    },
+    {
+      "id": "p10706",
+      "features": [
+        "68号住宅原型",
+        "中部高楼梯窗带"
+      ],
+      "parts": [
+        {
+          "source_part": 0,
+          "name": "residence68_prototype",
+          "profile": "white_balcony_towers",
+          "wall": "#ccd0ba",
+          "roof": "flat",
+          "roof_color": "#b6c0bd",
+          "pitch": 2.8,
+          "doors": [
+            0
+          ],
+          "rise": 0.85,
+          "vertical_stair": [
+            0.5
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p10707",
+      "clone_of": "p10706",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。"
+    },
+    {
+      "id": "p10704",
+      "features": [
+        "59号住宅原型",
+        "重复白色凸阳台与实墙"
+      ],
+      "parts": [
+        {
+          "source_part": 0,
+          "name": "residence59_prototype",
+          "profile": "white_balcony_towers",
+          "wall": "#cdd3c2",
+          "roof": "flat",
+          "roof_color": "#b6c0bd",
+          "pitch": 2.85,
+          "doors": [
+            0
+          ],
+          "rise": 0.85
+        }
+      ]
+    },
+    {
+      "id": "p10705",
+      "clone_of": "p10704",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。"
+    },
+    {
+      "id": "p10709",
+      "clone_of": "p10704",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。"
+    },
+    {
+      "id": "p10722",
+      "features": [
+        "78号红坡顶住宅原型",
+        "白色凸阳台",
+        "多段屋顶老虎窗"
+      ],
+      "parts": [
+        {
+          "source_part": 0,
+          "name": "residence78_prototype",
+          "profile": "red_mansard",
+          "wall": "#ad8170",
+          "roof": "red_mansard",
+          "roof_color": "#ab675e",
+          "pitch": 2.8,
+          "doors": [
+            0
+          ],
+          "rise": 1.65
+        }
+      ]
+    },
+    {
+      "id": "p10725",
+      "clone_of": "p10722",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。"
+    },
+    {
+      "id": "p10728",
+      "clone_of": "p10722",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。"
+    },
+    {
+      "id": "p17956",
+      "features": [
+        "71号独立住宅原型",
+        "蓝灰连续楼梯窗",
+        "浅灰平屋顶"
+      ],
+      "parts": [
+        {
+          "source_part": 0,
+          "name": "residence71_prototype",
+          "profile": "white_balcony_towers",
+          "wall": "#cbd0b7",
+          "roof": "flat",
+          "roof_color": "#b6c0bd",
+          "pitch": 2.7,
+          "doors": [
+            0
+          ],
+          "rise": 0.85,
+          "vertical_stair": [
+            0.25,
+            0.75
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p17955",
+      "clone_of": "p17956",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。"
+    },
+    {
+      "id": "p17954",
+      "clone_of": "p17956",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。"
+    },
+    {
+      "id": "p17953",
+      "clone_of": "p17956",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。"
+    },
+    {
+      "id": "p17952",
+      "clone_of": "p17956",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。"
+    },
+    {
+      "id": "east_kindergarten_wing",
+      "features": [
+        "幼儿园独立东侧低翼",
+        "保留原有待核对轮廓"
+      ],
+      "parts": [
+        {
+          "source_part": 0,
+          "name": "kindergarten_east_annex",
+          "profile": "kindergarten_pastel",
+          "wall": "#a2b9c5",
+          "roof": "flat",
+          "roof_color": "#b6c0bd",
+          "pitch": 2.6,
+          "doors": [
+            0
+          ],
+          "rise": 0.85
+        }
+      ]
+    },
+    {
+      "id": "east_kindergarten_wing_b",
+      "features": [
+        "幼儿园南侧独立低翼",
+        "保留原有待核对轮廓"
+      ],
+      "parts": [
+        {
+          "source_part": 0,
+          "name": "kindergarten_south_annex",
+          "profile": "stair_bands",
+          "wall": "#cdd0be",
+          "roof": "flat",
+          "roof_color": "#b6c0bd",
+          "pitch": 2.6,
+          "doors": [
+            0
+          ],
+          "rise": 0.85
+        }
+      ]
+    },
+    {
+      "id": "east_sports_annex",
+      "features": [
+        "操场南侧低层附楼",
+        "灰色平顶和红色封边"
+      ],
+      "parts": [
+        {
+          "source_part": 0,
+          "name": "sports_south_annex",
+          "profile": "service_white",
+          "wall": "#c5b7a8",
+          "roof": "flat",
+          "roof_color": "#b8bebe",
+          "pitch": 2.6,
+          "doors": [
+            0
+          ],
+          "rise": 0.85
+        }
+      ]
+    }
+  ]
+}

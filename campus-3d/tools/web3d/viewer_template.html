@@ -1,0 +1,835 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>校园建筑 · 可拆解 3D 模型</title>
+<style>
+  :root{
+    --ink:#1c1a17; --ink2:#4a443c; --paper:#efe6d3; --paper2:#e3d7bf;
+    --line:#cbb994; --accent:#c0603c; --accent2:#3f6b4a; --sky:#8cbbf0;
+  }
+  *{box-sizing:border-box}
+  html,body{height:100%;margin:0}
+  body{
+    font-family:"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+    color:var(--ink); background:var(--paper); overflow:hidden;
+  }
+  #app{display:flex;flex-direction:column;height:100%}
+  header{
+    display:flex;align-items:baseline;gap:14px;padding:10px 16px;
+    background:linear-gradient(#f6efdd,#e9dfc8);border-bottom:2px solid var(--line);
+    flex:0 0 auto; z-index:5;
+  }
+  header h1{font-size:16px;margin:0;letter-spacing:.04em}
+  header .sub{font-size:12px;color:var(--ink2)}
+  header .stat{margin-left:auto;font-size:12px;color:var(--ink2);font-variant-numeric:tabular-nums}
+  main{display:flex;flex:1;min-height:0}
+
+  aside{
+    width:308px;flex:0 0 auto;display:flex;flex-direction:column;
+    background:#f3ead7;border-right:2px solid var(--line);min-height:0;
+  }
+  .tabs{display:flex;flex-wrap:wrap;gap:4px;padding:8px;border-bottom:1px solid var(--line)}
+  .tab{
+    font-size:12px;padding:5px 9px;border:1px solid var(--line);border-radius:3px;
+    background:#fbf5e6;cursor:pointer;color:var(--ink2);
+  }
+  .tab:hover{background:#fffdf4}
+  .tab.on{background:var(--accent2);border-color:var(--accent2);color:#f6f1e3}
+  .search{padding:8px;border-bottom:1px solid var(--line)}
+  .search input{
+    width:100%;padding:6px 8px;font-size:12px;border:1px solid var(--line);
+    border-radius:3px;background:#fffdf4;color:var(--ink);outline:none;
+  }
+  .search input:focus{border-color:var(--accent)}
+  .list{flex:1;overflow:auto;padding:6px 8px 20px}
+  .item{
+    display:flex;gap:8px;align-items:center;padding:6px 8px;border-radius:3px;
+    cursor:pointer;font-size:12.5px;line-height:1.3;border:1px solid transparent;
+  }
+  .item:hover{background:#fbf5e6;border-color:var(--line)}
+  .item.on{background:#e6d3b0;border-color:#bfa77c}
+  .item .id{font-family:Consolas,monospace;font-size:10.5px;color:#8a7c63;min-width:52px}
+  .item .nm{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .item .fl{font-size:10.5px;color:#8a7c63;font-variant-numeric:tabular-nums}
+  .empty{font-size:12px;color:#8a7c63;padding:16px 8px;text-align:center}
+
+  #stage{position:relative;flex:1;min-width:0;background:var(--sky);overflow:hidden}
+  #stage canvas{display:block;width:100%;height:100%;image-rendering:pixelated;image-rendering:crisp-edges}
+  #info{
+    position:absolute;top:12px;right:12px;width:232px;padding:10px 12px;
+    background:rgba(246,239,221,.93);border:2px solid var(--line);border-radius:4px;
+    font-size:12px;line-height:1.55;box-shadow:0 6px 18px rgba(0,0,0,.14);
+  }
+  #info h2{font-size:14px;margin:0 0 4px;letter-spacing:.03em}
+  #info .k{color:#8a7c63}
+  #info .row{display:flex;justify-content:space-between;gap:8px}
+  #info .hint{margin-top:6px;padding-top:6px;border-top:1px dashed var(--line);color:#8a7c63;font-size:11px}
+
+  #hud{
+    position:absolute;left:50%;bottom:14px;transform:translateX(-50%);
+    width:min(92%,720px);padding:10px 14px;border-radius:5px;
+    background:rgba(246,239,221,.94);border:2px solid var(--line);
+    box-shadow:0 8px 22px rgba(0,0,0,.16);font-size:12px;
+  }
+  .hudRow{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+  .hudRow + .hudRow{margin-top:8px;padding-top:8px;border-top:1px dashed var(--line)}
+  .lbl{color:#8a7c63;white-space:nowrap}
+  input[type=range]{flex:1;min-width:120px;accent-color:var(--accent)}
+  .val{font-variant-numeric:tabular-nums;min-width:38px;text-align:right;color:var(--ink2)}
+  .chip{
+    font-size:11.5px;padding:3px 8px;border:1px solid var(--line);border-radius:999px;
+    background:#fbf5e6;color:var(--ink2);cursor:pointer;user-select:none;
+  }
+  .chip.on{background:var(--accent2);border-color:var(--accent2);color:#f6f1e3}
+  .btn{
+    font-size:11.5px;padding:4px 9px;border:1px solid var(--line);border-radius:3px;
+    background:#fbf5e6;color:var(--ink2);cursor:pointer;
+  }
+  .btn:hover{background:#fffdf4}
+  #tip{
+    position:absolute;pointer-events:none;padding:3px 7px;font-size:11px;border-radius:3px;
+    background:rgba(28,26,23,.86);color:#f6f1e3;opacity:0;transition:opacity .12s;white-space:nowrap;
+  }
+  #boot{
+    position:absolute;inset:0;display:flex;align-items:center;justify-content:center;
+    font-size:13px;color:#4a443c;background:var(--sky);z-index:9;
+  }
+  @media (max-width:860px){
+    aside{width:210px}
+    #info{width:180px;font-size:11px}
+    header .sub{display:none}
+  }
+</style>
+</head>
+<body>
+<div id="app">
+  <header>
+    <h1>校园建筑 · 可拆解 3D 模型</h1>
+    <span class="sub">逐层拆解 · 构件独立 · 鼠标拖拽旋转</span>
+    <span class="stat" id="stat"></span>
+  </header>
+  <main>
+    <aside>
+      <div class="tabs" id="tabs"></div>
+      <div class="search"><input id="q" placeholder="搜索楼名或编号…"></div>
+      <div class="list" id="list"></div>
+    </aside>
+    <div id="stage">
+      <div id="boot">正在初始化 3D 视图…</div>
+      <div id="info"></div>
+      <div id="hud">
+        <div class="hudRow">
+          <span class="lbl">拆解</span>
+          <input type="range" id="explode" min="0" max="100" value="0">
+          <span class="val" id="explodeVal">0%</span>
+          <button class="btn" id="btnFit">适应视图</button>
+          <button class="btn" id="btnSpin">自动旋转</button>
+          <button class="btn" id="btnPixel">像素模式</button>
+        </div>
+        <div class="hudRow" id="cats"></div>
+      </div>
+      <div id="tip"></div>
+    </div>
+  </main>
+</div>
+<script>__THREE__</script>
+<script>
+"use strict";
+const DATA = __DATA__;
+const FLOOR = DATA.floor;
+const COL = {
+  trim:"#f2e7c9", trim2:"#e3d3b0", stone:"#9aa08e", metal:"#8d968c",
+  glass:"#4a6d7c", glassLight:"#7ea3ac", door:"#7a5236", frame:"#efe4c6"
+};
+const CAT_LABEL = {base:"基座", wall:"墙体", window:"窗户", door:"门", band:"线脚", roof:"屋顶", prop:"屋顶设备"};
+const CAT_ORDER = ["base","wall","window","door","band","roof","prop"];
+
+function h01(str){
+  let h=2166136261;
+  for(let i=0;i<str.length;i++){ h^=str.charCodeAt(i); h=Math.imul(h,16777619)>>>0; }
+  return (h%100000)/100000;
+}
+function shade(hex, k){
+  const c = parseInt(hex.replace("#",""),16);
+  const r = Math.min(255,Math.max(0,Math.round(((c>>16)&255)*k)));
+  const g = Math.min(255,Math.max(0,Math.round(((c>>8)&255)*k)));
+  const b = Math.min(255,Math.max(0,Math.round((c&255)*k)));
+  return (r<<16)|(g<<8)|b;
+}
+function shadeHex(hex, k){
+  return "#"+shade(hex, k).toString(16).padStart(6,"0");
+}
+function polyCentroid(fp){
+  let x=0,z=0;
+  for(const p of fp){ x+=p[0]; z+=p[1]; }
+  return [x/fp.length, z/fp.length];
+}
+function polyArea(fp){
+  let s=0;
+  for(let i=0;i<fp.length;i++){
+    const a=fp[i], b=fp[(i+1)%fp.length];
+    s += a[0]*b[1]-b[0]*a[1];
+  }
+  return Math.abs(s)/2;
+}
+function pointInPoly(x,z,fp){
+  let inside=false;
+  for(let i=0,j=fp.length-1;i<fp.length;j=i++){
+    const xi=fp[i][0], zi=fp[i][1], xj=fp[j][0], zj=fp[j][1];
+    if(((zi>z)!==(zj>z)) && (x < (xj-xi)*(z-zi)/(zj-zi)+xi)) inside=!inside;
+  }
+  return inside;
+}
+
+// ---------- geometry builders (raw triangle arrays) ----------
+function tri(out,a,b,c){ out.push(a[0],a[1],a[2], b[0],b[1],b[2], c[0],c[1],c[2]); }
+function quad(out,a,b,c,d){ tri(out,a,b,c); tri(out,a,c,d); }
+function quadOut(out,a,b,c,d,ref){
+  const ux=b[0]-a[0],uy=b[1]-a[1],uz=b[2]-a[2];
+  const vx=c[0]-a[0],vy=c[1]-a[1],vz=c[2]-a[2];
+  const nx=uy*vz-uz*vy, ny=uz*vx-ux*vz, nz=ux*vy-uy*vx;
+  if(nx*ref[0]+ny*ref[1]+nz*ref[2] < 0) quad(out,a,d,c,b);
+  else quad(out,a,b,c,d);
+}
+function triOut(out,a,b,c,ref){
+  const ux=b[0]-a[0],uy=b[1]-a[1],uz=b[2]-a[2];
+  const vx=c[0]-a[0],vy=c[1]-a[1],vz=c[2]-a[2];
+  const nx=uy*vz-uz*vy, ny=uz*vx-ux*vz, nz=ux*vy-uy*vx;
+  if(nx*ref[0]+ny*ref[1]+nz*ref[2] < 0) tri(out,a,c,b);
+  else tri(out,a,b,c);
+}
+function prism(out, fp, z0, z1, outset){
+  const c = polyCentroid(fp);
+  const pts = fp.map(p=>[c[0]+(p[0]-c[0])*outset, c[1]+(p[1]-c[1])*outset]);
+  for(let i=0;i<pts.length;i++){
+    const a=pts[i], b=pts[(i+1)%pts.length];
+    const mx=(a[0]+b[0])/2-c[0], mz=(a[1]+b[1])/2-c[1];
+    quadOut(out,[a[0],z0,a[1]],[b[0],z0,b[1]],[b[0],z1,b[1]],[a[0],z1,a[1]],[mx,0,mz]);
+  }
+  // top cap
+  const top = pts.map(p=>[p[0],z1,p[1]]);
+  for(let i=1;i<top.length-1;i++) triOut(out, top[0], top[i], top[i+1], [0,1,0]);
+  return out;
+}
+function flatCap(out, fp, z, refY){
+  const pts = fp.map(p=>[p[0], z, p[1]]);
+  for(let i=1;i<pts.length-1;i++) triOut(out, pts[0], pts[i], pts[i+1], [0,refY,0]);
+  return out;
+}
+function box(out, cx, cy, cz, sx, sy, sz, rotY){
+  const hx=sx/2, hy=sy/2, hz=sz/2;
+  const co=Math.cos(rotY||0), si=Math.sin(rotY||0);
+  const P=(px,py,pz)=>[cx+px*co+pz*si, cy+py, cz-px*si+pz*co];
+  const a=P(-hx,-hy,-hz), b=P(hx,-hy,-hz), c=P(hx,-hy,hz), d=P(-hx,-hy,hz);
+  const e=P(-hx,hy,-hz), f=P(hx,hy,-hz), g=P(hx,hy,hz), h=P(-hx,hy,hz);
+  quadOut(out,a,b,f,e,[0,0,-1]);
+  quadOut(out,c,d,h,g,[0,0,1]);
+  quadOut(out,b,c,g,f,[1,0,0]);
+  quadOut(out,d,a,e,h,[-1,0,0]);
+  quadOut(out,e,f,g,h,[0,1,0]);
+  quadOut(out,d,c,b,a,[0,-1,0]);
+  return out;
+}
+
+let scene, camera, renderer, raycaster, pointerNDC, tipEl;
+let rootGroup=null, pieces=[], pickables=[];
+let hoverMat, hoverPrev=null;
+let buildingBounds=null;
+const matCache=new Map();
+const state={region:null, building:null, explode:0, spin:true, pixel:true,
+             cats:Object.fromEntries(CAT_ORDER.map(c=>[c,true]))};
+
+function material(hex){
+  const key = hex;
+  if(matCache.has(key)) return matCache.get(key);
+  const col = new THREE.Color(hex);
+  if(col.convertSRGBToLinear) col.convertSRGBToLinear();
+  const m = new THREE.MeshPhongMaterial({color:col, flatShading:true,
+    shininess:0, specular:0x000000});
+  matCache.set(key,m);
+  return m;
+}
+function addPiece(arr, cat, floor, dir, colorHex, liftBase){
+  if(!arr.length) return null;
+  const geo = new THREE.BufferGeometry();
+  geo.setAttribute("position", new THREE.Float32BufferAttribute(arr,3));
+  geo.computeVertexNormals();
+  const mesh = new THREE.Mesh(geo, material(colorHex));
+  mesh.castShadow = true;
+  mesh.receiveShadow = true;
+  mesh.userData = {cat, floor, dir, liftBase: liftBase||0, color: colorHex};
+  mesh.visible = !!state.cats[cat];
+  rootGroup.add(mesh);
+  pieces.push(mesh);
+  pickables.push(mesh);
+  return mesh;
+}
+
+// ---------- roof ----------
+function buildRoof(part, fp, H, seed){
+  const arr=[], dark=[];
+  const fpN = fp.length;
+  const roofHex = part.roof || "#8a8f88";
+  const type = part.type || "flat";
+  const rise = 1.9 + h01(seed+"rise")*1.5;
+  const isQuad = fpN===4;
+  if(type==="gable" && isQuad){
+    const p=[fp[0],fp[1],fp[2],fp[3]];
+    const e01=Math.hypot(p[1][0]-p[0][0],p[1][1]-p[0][1]);
+    const e12=Math.hypot(p[2][0]-p[1][0],p[2][1]-p[1][1]);
+    let ra,rb;
+    if(e01>=e12){ ra=[(p[0][0]+p[3][0])/2,(p[0][1]+p[3][1])/2]; rb=[(p[1][0]+p[2][0])/2,(p[1][1]+p[2][1])/2]; }
+    else { ra=[(p[0][0]+p[1][0])/2,(p[0][1]+p[1][1])/2]; rb=[(p[3][0]+p[2][0])/2,(p[3][1]+p[2][1])/2]; }
+    const A=[p[0][0],H,p[0][1]], B=[p[1][0],H,p[1][1]], C=[p[2][0],H,p[2][1]], D=[p[3][0],H,p[3][1]];
+    const RA=[ra[0],H+rise,ra[1]], RB=[rb[0],H+rise,rb[1]];
+    quadOut(arr,A,B,RB,RA,[0,1,0]);
+    quadOut(dark,D,C,RB,RA,[0,1,0]);
+    triOut(arr,A,RA,D,[(A[0]+D[0]+RA[0])/3, H+rise*0.4, (A[2]+D[2]+RA[2])/3]);
+    triOut(dark,B,C,RB,[(B[0]+C[0]+RB[0])/3, H+rise*0.4, (B[2]+C[2]+RB[2])/3]);
+    // eave board
+    const lip=0.22;
+    for(const [a,b,mx,mz] of [[A,B,ra[0],ra[1]],[B,C,rb[0],rb[1]],[C,D,ra[0],ra[1]],[D,A,rb[0],rb[1]]]){
+      const ref=[mx-a[0],0,mz-a[2]];
+      quadOut(arr,a,b,[b[0],b[1]-lip,b[2]],[a[0],a[1]-lip,a[2]],ref);
+    }
+    return {main:arr, dark:dark};
+  }
+  if(type==="hip" && isQuad){
+    const p=fp;
+    const c=polyCentroid(fp);
+    const dirv=[p[1][0]-p[0][0], p[1][1]-p[0][1]];
+    const len=Math.hypot(dirv[0],dirv[1])||1;
+    const dx=dirv[0]/len, dz=dirv[1]/len;
+    const half=Math.min(len, Math.hypot(p[2][0]-p[1][0],p[2][1]-p[1][1]))*0.26;
+    const R1=[c[0]-dx*half, H+rise, c[1]-dz*half];
+    const R2=[c[0]+dx*half, H+rise, c[1]+dz*half];
+    const P=fp.map(q=>[q[0],H,q[1]]);
+    const up=[0,1,0];
+    quadOut(arr,P[0],P[1],R2,R1,up);
+    quadOut(dark,P[1],P[2],R2,R1,up);
+    quadOut(dark,P[2],P[3],R1,R2,up);
+    quadOut(arr,P[3],P[0],R1,R2,up);
+    return {main:arr, dark:dark};
+  }
+  // flat roof: cap + parapet + soffit
+  flatCap(arr,fp,H+0.02,1);
+  flatCap(arr,fp,H-0.02,-1);
+  const parapet=0.34;
+  const c=polyCentroid(fp);
+  for(let i=0;i<fp.length;i++){
+    const a=fp[i], b=fp[(i+1)%fp.length];
+    const mx=(a[0]+b[0])/2-c[0], mz=(a[1]+b[1])/2-c[1];
+    quadOut(arr,[a[0],H,a[1]],[b[0],H,b[1]],[b[0],H+parapet,b[1]],[a[0],H+parapet,a[1]],[mx,0,mz]);
+    quadOut(arr,[a[0],H+parapet,a[1]],[b[0],H+parapet,b[1]],[b[0],H+0.02,b[1]],[a[0],H+0.02,a[1]],[mx,0,mz]);
+  }
+  return {main:arr, dark:dark};
+}
+function roofColor(part){
+  let hex = part.roof || "#8a8f88";
+  const c = parseInt(hex.replace("#",""), 16);
+  const mx = Math.max((c>>16)&255, (c>>8)&255, c&255)/255;
+  if(mx > 0.84) hex = shadeHex(hex, 0.86);   // 过亮的屋面压一档，避免糊成白板
+  return hex;
+}
+
+function buildRoofSeams(fp, H){
+  const arr=[];
+  if(fp.length<3) return arr;
+  const c=polyCentroid(fp);
+  let li=0, bl=0;
+  for(let i=0;i<fp.length;i++){
+    const a=fp[i], b=fp[(i+1)%fp.length];
+    const l=Math.hypot(b[0]-a[0],b[1]-a[1]);
+    if(l>bl){ bl=l; li=i; }
+  }
+  const a=fp[li], b=fp[(li+1)%fp.length];
+  const ex=b[0]-a[0], ez=b[1]-a[1];
+  const el=Math.hypot(ex,ez);
+  if(el<0.5) return arr;
+  const dx=ex/el, dz=ez/el, px=-dz, pz=dx;
+  let ext=0, halfr=0;
+  for(const q of fp){
+    ext=Math.max(ext, Math.abs((q[0]-c[0])*px+(q[1]-c[1])*pz));
+    halfr=Math.max(halfr, Math.abs((q[0]-c[0])*dx+(q[1]-c[1])*dz));
+  }
+  const z=H+0.028;
+  for(let off=2.2; off<ext-0.4; off+=2.2){
+    for(const sgn of [1,-1]){
+      const bx=c[0]+px*off*sgn, bz=c[1]+pz*off*sgn;
+      let e1=null, e2=null;
+      for(const sd of [1,-1]){
+        let last=null;
+        for(let t=0;t<halfr+1;t+=0.5){
+          const qx=bx+dx*sd*t, qz=bz+dz*sd*t;
+          if(!pointInPoly(qx,qz,fp)) break;
+          last=[qx,qz];
+        }
+        if(sd>0) e2=last; else e1=last;
+      }
+      if(e1 && e2 && Math.hypot(e2[0]-e1[0],e2[1]-e1[1])>1.2){
+        quadOut(arr,[e1[0],z,e1[1]],[e2[0],z,e2[1]],
+                   [e2[0]+px*0.26,z,e2[1]+pz*0.26],[e1[0]+px*0.26,z,e1[1]+pz*0.26],[0,1,0]);
+      }
+    }
+  }
+  return arr;
+}
+
+// ---------- one building ----------
+function clearGroup(){
+  if(rootGroup){
+    rootGroup.traverse(o=>{
+      if(o.geometry) o.geometry.dispose();
+    });
+    scene.remove(rootGroup);
+  }
+  rootGroup=new THREE.Group();
+  scene.add(rootGroup);
+  pieces=[]; pickables=[];
+}
+function buildBuilding(b){
+  clearGroup();
+  const seedBase=b.id;
+  let maxFloors=1, totalArea=0, roofTypes=new Set();
+  for(const part of b.parts){
+    maxFloors=Math.max(maxFloors, part.floors);
+    totalArea += polyArea(part.fp);        // fp 已是米制，面积即 m²
+    roofTypes.add(part.type||"flat");
+  }
+  // 让最长足迹边对齐 X 轴，默认视角看正面
+  let bestLen=0, bestAng=0;
+  for(const part of b.parts){
+    for(let i=0;i<part.fp.length;i++){
+      const a=part.fp[i], c=part.fp[(i+1)%part.fp.length];
+      const l=Math.hypot(c[0]-a[0],c[1]-a[1]);
+      if(l>bestLen){ bestLen=l; bestAng=Math.atan2(c[0]-a[0], c[1]-a[1]); }
+    }
+  }
+  rootGroup.rotation.y = -(bestAng - Math.PI/2);
+  const wallHex = b.wall || "#c9b38a";
+  const trimHex = COL.trim, stoneHex = COL.stone;
+
+  b.parts.forEach((part, pi)=>{
+    const fp=part.fp, H=part.floors*FLOOR, seed=seedBase+"_"+pi;
+    // base plinth
+    addPiece(prism([], fp, -0.35, 0.8, 1.025), "base", 0, [0,0], stoneHex);
+    // per-floor walls + windows + bands
+    for(let f=0; f<part.floors; f++){
+      const z0=f*FLOOR, z1=z0+FLOOR;
+      addPiece(prism([], fp, z0, z1, 1.0), "wall", f, [0,0], wallHex);
+      // floor band
+      if(f>0){
+        addPiece(prism([], fp, z0-0.07, z0+0.07, 1.012), "band", f, [0,0], trimHex);
+      }
+      // windows per edge
+      for(let i=0;i<fp.length;i++){
+        const a=fp[i], bb=fp[(i+1)%fp.length];
+        const ex=bb[0]-a[0], ez=bb[1]-a[1];
+        const len=Math.hypot(ex,ez);
+        if(len<3.2) continue;
+        const ux=ex/len, uz=ez/len;
+        let nx=uz, nz=-ux;                     // candidate normal
+        const mx=(a[0]+bb[0])/2 - polyCentroid(fp)[0];
+        const mz=(a[1]+bb[1])/2 - polyCentroid(fp)[1];
+        if(nx*mx+nz*mz<0){ nx=-nx; nz=-nz; }
+        const count=Math.max(2, Math.floor(len/3.4));
+        const cell=len/count;
+        const w=Math.max(1.0, Math.min(cell*0.58, 2.6));
+        const wh=FLOOR*0.50;
+        const zc=z0+FLOOR*0.30+wh/2;
+        const arr=[];
+        for(let k=0;k<count;k++){
+          const t=(k+0.5)*cell;
+          const px=a[0]+ux*t+nx*0.16, pz=a[1]+uz*t+nz*0.16;
+          const rot=Math.atan2(ux,uz);
+          box(arr, px, zc, pz, w, wh, 0.26, rot);
+        }
+        addPiece(arr, "window", f, [nx,nz], COL.glass);
+      }
+    }
+    // door on longest ground edge
+    let best=null;
+    for(let i=0;i<fp.length;i++){
+      const a=fp[i], bb=fp[(i+1)%fp.length];
+      const len=Math.hypot(bb[0]-a[0],bb[1]-a[1]);
+      if(!best || len>best.len){
+        const mx=(a[0]+bb[0])/2-polyCentroid(fp)[0], mz=(a[1]+bb[1])/2-polyCentroid(fp)[1];
+        let nx=(bb[1]-a[1])/Math.max(len,1e-6), nz=-(bb[0]-a[0])/Math.max(len,1e-6);
+        if(nx*mx+nz*mz<0){ nx=-nx; nz=-nz; }
+        best={len,a,bb,nx,nz,ux:(bb[0]-a[0])/Math.max(len,1e-6),uz:(bb[1]-a[1])/Math.max(len,1e-6)};
+      }
+    }
+    if(best && best.len>=2.6){
+      const t=best.len*0.5;
+      const px=best.a[0]+best.ux*t+best.nx*0.1, pz=best.a[1]+best.uz*t+best.nz*0.1;
+      const rot=Math.atan2(best.ux,best.uz);
+      const arr=[];
+      box(arr, px, 1.25, pz, 1.9, 2.5, 0.26, rot);
+      addPiece(arr, "door", 0, [best.nx,best.nz], COL.door);
+      const lint=[];
+      box(lint, px, 2.62, pz, 2.35, 0.22, 0.5, rot);
+      addPiece(lint, "door", 0, [best.nx,best.nz], COL.trim);
+    }
+    // cornice
+    addPiece(prism([], fp, H-0.34, H, 1.03), "band", part.floors, [0,0], trimHex);
+    // roof
+    const roofParts=buildRoof(part, fp, H, seed);
+    addPiece(roofParts.main, "roof", 0, [0,0], roofColor(part), part.floors);
+    addPiece(roofParts.dark, "roof", 0, [0,0], shadeHex(roofColor(part), 0.86), part.floors);
+    if((part.type||"flat")==="flat"){
+      addPiece(buildRoofSeams(fp, H), "roof", 0, [0,0], shadeHex(roofColor(part), 0.78), part.floors);
+    }
+    // roof props (flat only, big enough)
+    const areaM=polyArea(fp);
+    if((part.type||"flat")==="flat" && areaM>220){
+      const c=polyCentroid(fp);
+      const pArr=[];
+      const big=areaM>620;
+      if(big){
+        box(pArr, c[0]-1.0, H+0.9, c[1]+0.7, 2.6, 1.8, 2.2, 0);
+        const cap=[];
+        flatCap(cap, [[c[0]-2.3,c[1]-0.4],[c[0]+0.3,c[1]-0.4],[c[0]+0.3,c[1]+1.8],[c[0]-2.3,c[1]+1.8]], H+1.8, 1);
+        addPiece(cap, "prop", 0, [0,0], COL.trim2, part.floors);
+      }
+      if(h01(seed+"tank")>0.45){
+        box(pArr, c[0]+1.7, H+1.1, c[1]-0.9, 1.1, 1.7, 1.1, 0);
+        box(pArr, c[0]+1.7, H+2.02, c[1]-0.9, 1.3, 0.16, 1.3, 0);
+      }
+      for(let k=0;k<(big?2:1);k++){
+        const ox=(h01(seed+"v"+k)-0.5)*3.0, oz=(h01(seed+"w"+k)-0.5)*2.2;
+        box(pArr, c[0]+ox, H+0.32, c[1]+oz, 0.55, 0.5, 0.55, 0);
+      }
+      addPiece(pArr, "prop", 0, [0,0], COL.metal, part.floors);
+    }
+  });
+
+  // 切片基座：草皮 + 土层，让孤立的模型有"沙盘"参照
+  let bminx=1e9,bmaxx=-1e9,bminz=1e9,bmaxz=-1e9;
+  for(const part of b.parts) for(const p of part.fp){
+    bminx=Math.min(bminx,p[0]); bmaxx=Math.max(bmaxx,p[0]);
+    bminz=Math.min(bminz,p[1]); bmaxz=Math.max(bmaxz,p[1]);
+  }
+  const pad=4.0;
+  const bw=Math.max(10,bmaxx-bminx+pad*2), bd=Math.max(10,bmaxz-bminz+pad*2);
+  const bcx=(bminx+bmaxx)/2, bcz=(bminz+bmaxz)/2;
+  const dirt=new THREE.Mesh(new THREE.BoxGeometry(bw,1.5,bd), material("#8a6a45"));
+  dirt.position.set(bcx,-0.79,bcz);
+  dirt.receiveShadow=true; dirt.castShadow=true;
+  rootGroup.add(dirt);
+  const cap=new THREE.Mesh(new THREE.BoxGeometry(bw+0.7,0.22,bd+0.7), material("#79a94a"));
+  cap.position.set(bcx,-0.04,bcz);
+  cap.receiveShadow=true; cap.castShadow=true;
+  rootGroup.add(cap);
+
+  const info={floors:maxFloors, area:totalArea, roofs:[...roofTypes]};
+  fitView(true);
+  updateCatCounts();
+  updateExplode();
+  renderInfo(b, info);
+  window.__lastInfo=info;
+}
+
+function updateExplode(){
+  const t=state.explode/100;
+  const gap=2.35;
+  let maxF=1;
+  for(const p of pieces){ if(p.userData.cat==="wall") maxF=Math.max(maxF,p.userData.floor+1); }
+  for(const mesh of pieces){
+    const u=mesh.userData;
+    let lift=0, out=0;
+    switch(u.cat){
+      case "base": lift=-0.7*t; break;
+      case "wall": lift=u.floor*gap*t; break;
+      case "band": lift=u.floor*gap*t; break;
+      case "window": lift=u.floor*gap*t; out=2.3*t; break;
+      case "door": out=2.0*t; break;
+      case "roof": lift=(u.liftBase*gap+0.9)*t; break;
+      case "prop": lift=(u.liftBase*gap+3.1)*t; break;
+    }
+    mesh.position.set(u.dir[0]*out, lift, u.dir[1]*out);
+  }
+}
+function updateCatCounts(){
+  const counts={};
+  for(const p of pieces) counts[p.userData.cat]=(counts[p.userData.cat]||0)+1;
+  document.querySelectorAll("#cats .chip").forEach(el=>{
+    const n=counts[el.dataset.c]||0;
+    const b=el.querySelector(".n");
+    if(b){
+      b.textContent=n?(" "+n):"";
+      b.style.cssText="font-weight:400;opacity:.72;font-variant-numeric:tabular-nums";
+    }
+    el.style.opacity=n?1:0.42;
+  });
+}
+function applyVisibility(){
+  for(const mesh of pieces) mesh.visible=!!state.cats[mesh.userData.cat];
+}
+
+// ---------- camera ----------
+const cam={theta:0.72, phi:0.92, dist:42, target:new THREE.Vector3(0,4,0)};
+function updateCamera(){
+  const sp=Math.sin(cam.phi), cp=Math.cos(cam.phi);
+  camera.position.set(
+    Math.sin(cam.theta)*sp*cam.dist,
+    cp*cam.dist,
+    Math.cos(cam.theta)*sp*cam.dist
+  ).add(cam.target);
+  camera.lookAt(cam.target);
+}
+function fitView(reset){
+  const box=new THREE.Box3().setFromObject(rootGroup);
+  if(box.isEmpty()) return;
+  const size=box.getSize(new THREE.Vector3());
+  const center=box.getCenter(new THREE.Vector3());
+  const radius=Math.max(size.x, size.z, size.y*1.3)*0.5;
+  const fov=camera.fov*Math.PI/180;
+  const aspect=camera.aspect||1.6;
+  let dist=radius/Math.tan(fov/2);
+  if(aspect<1) dist/=aspect;
+  cam.target.set(center.x, Math.max(center.y*0.72, 1.4), center.z);
+  cam.dist=Math.max(9, dist*1.24);
+  if(reset){ cam.theta=0.62; cam.phi=1.02; }
+  updateCamera();
+}
+
+// ---------- info ----------
+function renderInfo(b, info){
+  const el=document.getElementById("info");
+  const floors=b.parts.reduce((m,p)=>Math.max(m,p.floors),1);
+  const roofNames={"flat":"平屋顶",gable:"双坡",hip:"四坡"};
+  el.innerHTML =
+    "<h2>"+escapeHtml(b.label||b.id)+"</h2>"+
+    "<div class='row'><span class='k'>编号</span><span>"+b.id+"</span></div>"+
+    "<div class='row'><span class='k'>层数</span><span>"+floors+" 层 / "+ (floors*FLOOR).toFixed(1) +" m</span></div>"+
+    "<div class='row'><span class='k'>体块</span><span>"+b.parts.length+" 个</span></div>"+
+    "<div class='row'><span class='k'>屋顶</span><span>"+info.roofs.map(t=>roofNames[t]||t).join(" / ")+"</span></div>"+
+    "<div class='row'><span class='k'>建筑占地</span><span>"+Math.round(info.area)+" m²</span></div>"+
+    "<div class='hint'>拖拽旋转 · 滚轮缩放 · Shift+拖拽平移<br>悬停构件可查看名称</div>";
+}
+function escapeHtml(s){ return String(s).replace(/[&<>"']/g, c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c])); }
+
+// ---------- list ----------
+function regionData(id){ return DATA.regions.find(r=>r.id===id); }
+function currentRegion(){ return regionData(state.region); }
+function renderList(){
+  const listEl=document.getElementById("list");
+  const q=document.getElementById("q").value.trim().toLowerCase();
+  const reg=currentRegion();
+  const items=reg.buildings.filter(b=>!q || (b.label||"").toLowerCase().includes(q) || b.id.toLowerCase().includes(q));
+  if(!items.length){ listEl.innerHTML="<div class='empty'>没有匹配的建筑</div>"; return; }
+  listEl.innerHTML=items.map(b=>{
+    const fl=b.parts.reduce((m,p)=>Math.max(m,p.floors),1);
+    return "<div class='item"+(state.building===b.id?" on":"")+"' data-id='"+b.id+"'>"+
+      "<span class='id'>"+b.id+"</span>"+
+      "<span class='nm'>"+escapeHtml(b.label||"未命名")+"</span>"+
+      "<span class='fl'>"+fl+"F</span></div>";
+  }).join("");
+  listEl.querySelectorAll(".item").forEach(el=>{
+    el.addEventListener("click",()=>selectBuilding(el.dataset.id));
+  });
+}
+function selectBuilding(id){
+  const b=currentRegion().buildings.find(x=>x.id===id);
+  if(!b) return;
+  state.building=id;
+  renderList();
+  buildBuilding(b);
+}
+
+// ---------- boot ----------
+function init(){
+  const stage=document.getElementById("stage");
+  scene=new THREE.Scene();
+  scene.background=new THREE.Color(0x8cbbf0);
+  scene.fog=new THREE.Fog(0x8cbbf0, 220, 520);
+
+  camera=new THREE.PerspectiveCamera(38, 1, 0.5, 2000);
+  renderer=new THREE.WebGLRenderer({antialias:false, alpha:false});
+  renderer.setPixelRatio(1);
+  renderer.shadowMap.enabled=true;
+  renderer.shadowMap.type=THREE.PCFShadowMap;
+  renderer.outputEncoding=THREE.sRGBEncoding;
+  stage.appendChild(renderer.domElement);
+
+  const hemi=new THREE.HemisphereLight(0xf6f1e3, 0x5c6b40, 0.60);
+  scene.add(hemi);
+  const sun=new THREE.DirectionalLight(0xfff2d8, 1.0);
+  sun.position.set(48, 78, 32);
+  sun.castShadow=true;
+  sun.shadow.mapSize.set(2048,2048);
+  sun.shadow.camera.near=1; sun.shadow.camera.far=400;
+  sun.shadow.camera.left=-70; sun.shadow.camera.right=70;
+  sun.shadow.camera.top=70; sun.shadow.camera.bottom=-70;
+  sun.shadow.bias=-0.0006;
+  scene.add(sun);
+  scene.add(new THREE.AmbientLight(0xffffff, 0.12));
+
+  const ground=new THREE.Mesh(
+    new THREE.CircleGeometry(260, 56),
+    new THREE.MeshLambertMaterial({color:0x5f8a3f})
+  );
+  ground.rotation.x=-Math.PI/2;
+  ground.position.y=-1.62;
+  ground.receiveShadow=true;
+  scene.add(ground);
+
+
+  raycaster=new THREE.Raycaster();
+  pointerNDC=new THREE.Vector2(-10,-10);
+  tipEl=document.getElementById("tip");
+  hoverMat=new THREE.MeshPhongMaterial({color:0xffd27a, emissive:0x8a5a10, flatShading:true, shininess:0});
+
+  bindUI();
+  resize();
+  window.addEventListener("resize", resize);
+
+  // first region + first building
+  state.region=DATA.regions[0].id;
+  renderTabs();
+  renderList();
+  if(currentRegion().buildings.length) selectBuilding(currentRegion().buildings[0].id);
+  document.getElementById("boot").style.display="none";
+  document.getElementById("stat").textContent =
+    DATA.regions.reduce((s,r)=>s+r.buildings.length,0)+" 栋 / "+
+    DATA.regions.reduce((s,r)=>s+r.buildings.reduce((n,b)=>n+b.parts.length,0),0)+" 个体块";
+  animate();
+}
+function renderTabs(){
+  const tabs=document.getElementById("tabs");
+  tabs.innerHTML=DATA.regions.map(r=>
+    "<div class='tab"+(r.id===state.region?" on":"")+"' data-r='"+r.id+"'>"+r.label+
+    " <span style='opacity:.6'>"+r.buildings.length+"</span></div>").join("");
+  tabs.querySelectorAll(".tab").forEach(el=>{
+    el.addEventListener("click",()=>{
+      state.region=el.dataset.r;
+      renderTabs(); renderList();
+      const first=currentRegion().buildings[0];
+      if(first) selectBuilding(first.id);
+    });
+  });
+}
+function resize(){
+  const stage=document.getElementById("stage");
+  const w=stage.clientWidth, h=stage.clientHeight;
+  const scale=state.pixel?0.62:1;
+  renderer.setSize(Math.max(2,Math.floor(w*scale)), Math.max(2,Math.floor(h*scale)), false);
+  renderer.domElement.style.width="100%";
+  renderer.domElement.style.height="100%";
+  camera.aspect=w/Math.max(h,1);
+  camera.updateProjectionMatrix();
+}
+function bindUI(){
+  const el=document.getElementById("explode");
+  const val=document.getElementById("explodeVal");
+  el.addEventListener("input",()=>{
+    state.explode=+el.value; val.textContent=el.value+"%";
+    updateExplode(); fitView(false);
+  });
+  document.getElementById("btnFit").addEventListener("click",()=>fitView(true));
+  const spinBtn=document.getElementById("btnSpin");
+  spinBtn.classList.add("on");
+  spinBtn.addEventListener("click",()=>{
+    state.spin=!state.spin; spinBtn.classList.toggle("on",state.spin);
+  });
+  const pxBtn=document.getElementById("btnPixel");
+  pxBtn.classList.add("on");
+  pxBtn.addEventListener("click",()=>{
+    state.pixel=!state.pixel; pxBtn.classList.toggle("on",state.pixel); resize();
+  });
+  const cats=document.getElementById("cats");
+  cats.innerHTML=CAT_ORDER.map(c=>"<span class='chip on' data-c='"+c+"'>"+CAT_LABEL[c]+"<b class='n'></b></span>").join("");
+  cats.querySelectorAll(".chip").forEach(el=>{
+    el.addEventListener("click",()=>{
+      const c=el.dataset.c;
+      state.cats[c]=!state.cats[c];
+      el.classList.toggle("on",state.cats[c]);
+      applyVisibility();
+    });
+  });
+  document.getElementById("q").addEventListener("input",renderList);
+
+  const dom=renderer.domElement;
+  let drag=null;
+  dom.addEventListener("pointerdown",e=>{
+    dom.setPointerCapture(e.pointerId);
+    drag={x:e.clientX,y:e.clientY,pan:e.shiftKey||e.button===2,startX:e.clientX,startY:e.clientY,moved:false};
+  });
+  dom.addEventListener("pointermove",e=>{
+    if(drag){
+      const dx=e.clientX-drag.x, dy=e.clientY-drag.y;
+      drag.x=e.clientX; drag.y=e.clientY;
+      if(Math.abs(e.clientX-drag.startX)+Math.abs(e.clientY-drag.startY)>3) drag.moved=true;
+      if(drag.pan){
+        const right=new THREE.Vector3().setFromMatrixColumn(camera.matrixWorld,0);
+        const up=new THREE.Vector3().setFromMatrixColumn(camera.matrixWorld,1);
+        cam.target.addScaledVector(right,-dx*cam.dist*0.0016);
+        cam.target.addScaledVector(up,dy*cam.dist*0.0016);
+      }else{
+        cam.theta-=dx*0.006;
+        cam.phi=Math.min(1.52,Math.max(0.16,cam.phi+dy*0.005));
+      }
+      updateCamera();
+      return;
+    }
+    const rect=dom.getBoundingClientRect();
+    pointerNDC.x=((e.clientX-rect.left)/rect.width)*2-1;
+    pointerNDC.y=-((e.clientY-rect.top)/rect.height)*2+1;
+    tipEl.style.left=(e.clientX-rect.left+14)+"px";
+    tipEl.style.top=(e.clientY-rect.top+12)+"px";
+  });
+  dom.addEventListener("pointerup",e=>{
+    if(drag && !drag.moved && e.button===0) pickAt();
+    drag=null;
+  });
+  dom.addEventListener("pointerleave",()=>{ drag=null; pointerNDC.set(-10,-10); setHover(null); });
+  dom.addEventListener("wheel",e=>{
+    e.preventDefault();
+    cam.dist=Math.min(400,Math.max(6,cam.dist*Math.exp(e.deltaY*0.0012)));
+    updateCamera();
+  },{passive:false});
+  dom.addEventListener("contextmenu",e=>e.preventDefault());
+}
+function setHover(mesh){
+  if(hoverPrev===mesh) return;
+  if(hoverPrev && hoverPrev.userData.baseMat) hoverPrev.material=hoverPrev.userData.baseMat;
+  hoverPrev=mesh;
+  if(mesh){
+    mesh.userData.baseMat=mesh.material;
+    mesh.material=hoverMat;
+    const u=mesh.userData;
+    tipEl.textContent=CAT_LABEL[u.cat]+(u.cat==="wall"||u.cat==="window"||u.cat==="band"?" · "+(u.floor+1)+"F":"");
+    tipEl.style.opacity="1";
+  }else{
+    tipEl.style.opacity="0";
+  }
+}
+function pickAt(){
+  raycaster.setFromCamera(pointerNDC,camera);
+  const hit=raycaster.intersectObjects(pickables.filter(o=>o.visible),false)[0];
+  setHover(hit?hit.object:null);
+}
+
+let last=performance.now();
+function animate(){
+  requestAnimationFrame(animate);
+  const now=performance.now();
+  const dt=Math.min(0.05,(now-last)/1000);
+  last=now;
+  if(state.spin){
+    cam.theta+=dt*0.28;
+    updateCamera();
+  }
+  if(pointerNDC.x>-2){
+    raycaster.setFromCamera(pointerNDC,camera);
+    const hit=raycaster.intersectObjects(pickables.filter(o=>o.visible),false)[0];
+    setHover(hit?hit.object:null);
+  }
+  renderer.render(scene,camera);
+}
+init();
+</script>
+</body>
+</html>

@@ -1,0 +1,2162 @@
+[
+ {
+  "name": "第一教学楼",
+  "sprite": "f2_10620_第一教学楼.png",
+  "w": 128,
+  "h": 158,
+  "logical_w": 62,
+  "logical_h": 36
+ },
+ {
+  "name": "专家楼（东区）",
+  "sprite": "f2_10621_专家楼_东区_.png",
+  "w": 74,
+  "h": 282,
+  "logical_w": 35,
+  "logical_h": 109
+ },
+ {
+  "name": "教学行政楼",
+  "sprite": "f2_10622_教学行政楼.png",
+  "w": 52,
+  "h": 258,
+  "logical_w": 25,
+  "logical_h": 86
+ },
+ {
+  "name": "管理科学教学科研楼",
+  "sprite": "f2_10623_管理科学教学科研楼.png",
+  "w": 46,
+  "h": 112,
+  "logical_w": 21,
+  "logical_h": 25
+ },
+ {
+  "name": "第五教学楼",
+  "sprite": "f2_10624_第五教学楼.png",
+  "w": 126,
+  "h": 276,
+  "logical_w": 62,
+  "logical_h": 96
+ },
+ {
+  "name": "科研楼",
+  "sprite": "f2_10625_科研楼.png",
+  "w": 90,
+  "h": 234,
+  "logical_w": 43,
+  "logical_h": 85
+ },
+ {
+  "name": "所系结合专家公寓2",
+  "sprite": "f2_10626_所系结合专家公寓2.png",
+  "w": 186,
+  "h": 174,
+  "logical_w": 91,
+  "logical_h": 45
+ },
+ {
+  "name": "所系结合专家公寓1",
+  "sprite": "f2_10627_所系结合专家公寓1.png",
+  "w": 122,
+  "h": 122,
+  "logical_w": 59,
+  "logical_h": 19
+ },
+ {
+  "name": "办公楼（老图书馆）",
+  "sprite": "f2_10628_办公楼_老图书馆_.png",
+  "w": 102,
+  "h": 274,
+  "logical_w": 49,
+  "logical_h": 106
+ },
+ {
+  "name": "第二教学楼",
+  "sprite": "f2_10630_第二教学楼.png",
+  "w": 90,
+  "h": 258,
+  "logical_w": 44,
+  "logical_h": 86
+ },
+ {
+  "name": "少年班",
+  "sprite": "f2_10631_少年班.png",
+  "w": 122,
+  "h": 108,
+  "logical_w": 60,
+  "logical_h": 22
+ },
+ {
+  "name": "水上报告厅",
+  "sprite": "f2_10632_水上报告厅.png",
+  "w": 124,
+  "h": 90,
+  "logical_w": 61,
+  "logical_h": 24
+ },
+ {
+  "name": "东区学生食堂",
+  "sprite": "f2_10633_东区学生食堂.png",
+  "w": 128,
+  "h": 144,
+  "logical_w": 62,
+  "logical_h": 51
+ },
+ {
+  "name": "师生活动中心（东区）",
+  "sprite": "f2_10636_师生活动中心_东区_.png",
+  "w": 124,
+  "h": 118,
+  "logical_w": 61,
+  "logical_h": 27
+ },
+ {
+  "name": "服务楼",
+  "sprite": "f2_10637_服务楼.png",
+  "w": 128,
+  "h": 116,
+  "logical_w": 62,
+  "logical_h": 27
+ },
+ {
+  "name": "档案馆",
+  "sprite": "f2_10638_档案馆.png",
+  "w": 178,
+  "h": 166,
+  "logical_w": 87,
+  "logical_h": 51
+ },
+ {
+  "name": "物质科学教研B楼",
+  "sprite": "f2_10640_物质科学教研B楼.png",
+  "w": 118,
+  "h": 184,
+  "logical_w": 57,
+  "logical_h": 62
+ },
+ {
+  "name": "计算小楼",
+  "sprite": "f2_10642_计算小楼.png",
+  "w": 130,
+  "h": 178,
+  "logical_w": 63,
+  "logical_h": 57
+ },
+ {
+  "name": "单分子实验楼（结构中心）",
+  "sprite": "f2_10643_单分子实验楼_结构中心_.png",
+  "w": 64,
+  "h": 144,
+  "logical_w": 31,
+  "logical_h": 40
+ },
+ {
+  "name": "近代物理楼",
+  "sprite": "f2_10644_近代物理楼.png",
+  "w": 134,
+  "h": 212,
+  "logical_w": 65,
+  "logical_h": 74
+ },
+ {
+  "name": "化学实验楼",
+  "sprite": "f2_10645_化学实验楼.png",
+  "w": 180,
+  "h": 252,
+  "logical_w": 88,
+  "logical_h": 95
+ },
+ {
+  "name": "材料楼",
+  "sprite": "f2_10646_材料楼.png",
+  "w": 154,
+  "h": 168,
+  "logical_w": 76,
+  "logical_h": 52
+ },
+ {
+  "name": "环境与资源楼",
+  "sprite": "f2_10648_环境与资源楼.png",
+  "w": 128,
+  "h": 118,
+  "logical_w": 62,
+  "logical_h": 28
+ },
+ {
+  "name": "东区礼堂",
+  "sprite": "f2_10649_东区礼堂.png",
+  "w": 150,
+  "h": 158,
+  "logical_w": 73,
+  "logical_h": 59
+ },
+ {
+  "name": "新数学楼（物理楼）",
+  "sprite": "f2_10651_新数学楼_物理楼_.png",
+  "w": 54,
+  "h": 114,
+  "logical_w": 25,
+  "logical_h": 26
+ },
+ {
+  "name": "基础科学教学实验中心",
+  "sprite": "f2_10652_基础科学教学实验中心.png",
+  "w": 122,
+  "h": 170,
+  "logical_w": 61,
+  "logical_h": 53
+ },
+ {
+  "name": "图书馆楼（东区）",
+  "sprite": "f2_10662_图书馆楼_东区_.png",
+  "w": 116,
+  "h": 150,
+  "logical_w": 57,
+  "logical_h": 43
+ },
+ {
+  "name": "国际学院",
+  "sprite": "f2_10664_国际学院.png",
+  "w": 128,
+  "h": 188,
+  "logical_w": 62,
+  "logical_h": 62
+ },
+ {
+  "name": "物质科学教研A楼",
+  "sprite": "f2_10667_物质科学教研A楼.png",
+  "w": 164,
+  "h": 146,
+  "logical_w": 80,
+  "logical_h": 42
+ },
+ {
+  "name": "学生公寓215",
+  "sprite": "f2_10668_学生公寓215.png",
+  "w": 128,
+  "h": 194,
+  "logical_w": 62,
+  "logical_h": 54
+ },
+ {
+  "name": "学生公寓222",
+  "sprite": "f2_10669_学生公寓222.png",
+  "w": 134,
+  "h": 136,
+  "logical_w": 65,
+  "logical_h": 26
+ },
+ {
+  "name": "学生公寓221",
+  "sprite": "f2_10670_学生公寓221.png",
+  "w": 94,
+  "h": 276,
+  "logical_w": 45,
+  "logical_h": 96
+ },
+ {
+  "name": "学生公寓367",
+  "sprite": "f2_10671_学生公寓367.png",
+  "w": 166,
+  "h": 178,
+  "logical_w": 82,
+  "logical_h": 46
+ },
+ {
+  "name": "学生公寓366",
+  "sprite": "f2_10672_学生公寓366.png",
+  "w": 178,
+  "h": 274,
+  "logical_w": 87,
+  "logical_h": 95
+ },
+ {
+  "name": "学生公寓47",
+  "sprite": "f2_10675_学生公寓47.png",
+  "w": 128,
+  "h": 210,
+  "logical_w": 62,
+  "logical_h": 62
+ },
+ {
+  "name": "7号楼",
+  "sprite": "f2_10678_7号楼.png",
+  "w": 216,
+  "h": 240,
+  "logical_w": 106,
+  "logical_h": 77
+ },
+ {
+  "name": "15号楼",
+  "sprite": "f2_10679_15号楼.png",
+  "w": 120,
+  "h": 168,
+  "logical_w": 59,
+  "logical_h": 42
+ },
+ {
+  "name": "8号楼",
+  "sprite": "f2_10680_8号楼.png",
+  "w": 60,
+  "h": 180,
+  "logical_w": 28,
+  "logical_h": 48
+ },
+ {
+  "name": "17号楼",
+  "sprite": "f2_10682_17号楼.png",
+  "w": 76,
+  "h": 110,
+  "logical_w": 37,
+  "logical_h": 12
+ },
+ {
+  "name": "12号楼",
+  "sprite": "f2_10683_12号楼.png",
+  "w": 126,
+  "h": 174,
+  "logical_w": 61,
+  "logical_h": 44
+ },
+ {
+  "name": "19号楼",
+  "sprite": "f2_10684_19号楼.png",
+  "w": 88,
+  "h": 270,
+  "logical_w": 43,
+  "logical_h": 93
+ },
+ {
+  "name": "13号楼",
+  "sprite": "f2_10685_13号楼.png",
+  "w": 128,
+  "h": 210,
+  "logical_w": 62,
+  "logical_h": 62
+ },
+ {
+  "name": "20号楼",
+  "sprite": "f2_10686_20号楼.png",
+  "w": 138,
+  "h": 286,
+  "logical_w": 67,
+  "logical_h": 101
+ },
+ {
+  "name": "14号楼",
+  "sprite": "f2_10687_14号楼.png",
+  "w": 190,
+  "h": 334,
+  "logical_w": 93,
+  "logical_h": 124
+ },
+ {
+  "name": "21号楼",
+  "sprite": "f2_10688_21号楼.png",
+  "w": 128,
+  "h": 210,
+  "logical_w": 62,
+  "logical_h": 62
+ },
+ {
+  "name": "42号楼",
+  "sprite": "f2_10690_42号楼.png",
+  "w": 114,
+  "h": 152,
+  "logical_w": 55,
+  "logical_h": 33
+ },
+ {
+  "name": "44号楼",
+  "sprite": "f2_10691_44号楼.png",
+  "w": 162,
+  "h": 178,
+  "logical_w": 80,
+  "logical_h": 47
+ },
+ {
+  "name": "45号楼",
+  "sprite": "f2_10692_45号楼.png",
+  "w": 98,
+  "h": 162,
+  "logical_w": 47,
+  "logical_h": 39
+ },
+ {
+  "name": "48号楼",
+  "sprite": "f2_10693_48号楼.png",
+  "w": 186,
+  "h": 208,
+  "logical_w": 92,
+  "logical_h": 62
+ },
+ {
+  "name": "49号楼",
+  "sprite": "f2_10694_49号楼.png",
+  "w": 128,
+  "h": 188,
+  "logical_w": 62,
+  "logical_h": 51
+ },
+ {
+  "name": "50号楼",
+  "sprite": "f2_10695_50号楼.png",
+  "w": 166,
+  "h": 158,
+  "logical_w": 81,
+  "logical_h": 36
+ },
+ {
+  "name": "53号楼",
+  "sprite": "f2_10696_53号楼.png",
+  "w": 88,
+  "h": 124,
+  "logical_w": 42,
+  "logical_h": 20
+ },
+ {
+  "name": "51号楼",
+  "sprite": "f2_10697_51号楼.png",
+  "w": 128,
+  "h": 210,
+  "logical_w": 62,
+  "logical_h": 62
+ },
+ {
+  "name": "52号楼",
+  "sprite": "f2_10698_52号楼.png",
+  "w": 178,
+  "h": 334,
+  "logical_w": 87,
+  "logical_h": 124
+ },
+ {
+  "name": "57号楼",
+  "sprite": "f2_10699_57号楼.png",
+  "w": 88,
+  "h": 250,
+  "logical_w": 42,
+  "logical_h": 83
+ },
+ {
+  "name": "63号楼",
+  "sprite": "f2_10700_63号楼.png",
+  "w": 144,
+  "h": 106,
+  "logical_w": 72,
+  "logical_h": 10
+ },
+ {
+  "name": "58号楼",
+  "sprite": "f2_10701_58号楼.png",
+  "w": 46,
+  "h": 132,
+  "logical_w": 22,
+  "logical_h": 24
+ },
+ {
+  "name": "64号楼",
+  "sprite": "f2_10702_64号楼.png",
+  "w": 128,
+  "h": 124,
+  "logical_w": 62,
+  "logical_h": 19
+ },
+ {
+  "name": "65号楼",
+  "sprite": "f2_10703_65号楼.png",
+  "w": 128,
+  "h": 210,
+  "logical_w": 62,
+  "logical_h": 62
+ },
+ {
+  "name": "59号楼",
+  "sprite": "f2_10704_59号楼.png",
+  "w": 128,
+  "h": 178,
+  "logical_w": 62,
+  "logical_h": 47
+ },
+ {
+  "name": "60号楼",
+  "sprite": "f2_10705_60号楼.png",
+  "w": 170,
+  "h": 160,
+  "logical_w": 83,
+  "logical_h": 37
+ },
+ {
+  "name": "68号楼",
+  "sprite": "f2_10706_68号楼.png",
+  "w": 128,
+  "h": 162,
+  "logical_w": 62,
+  "logical_h": 38
+ },
+ {
+  "name": "69号楼",
+  "sprite": "f2_10707_69号楼.png",
+  "w": 178,
+  "h": 174,
+  "logical_w": 88,
+  "logical_h": 44
+ },
+ {
+  "name": "67号楼",
+  "sprite": "f2_10708_67号楼.png",
+  "w": 126,
+  "h": 210,
+  "logical_w": 61,
+  "logical_h": 62
+ },
+ {
+  "name": "61号楼",
+  "sprite": "f2_10709_61号楼.png",
+  "w": 116,
+  "h": 334,
+  "logical_w": 57,
+  "logical_h": 124
+ },
+ {
+  "name": "24号楼",
+  "sprite": "f2_10710_24号楼.png",
+  "w": 146,
+  "h": 334,
+  "logical_w": 72,
+  "logical_h": 124
+ },
+ {
+  "name": "23号楼",
+  "sprite": "f2_10711_23号楼.png",
+  "w": 190,
+  "h": 136,
+  "logical_w": 94,
+  "logical_h": 25
+ },
+ {
+  "name": "27号楼",
+  "sprite": "f2_10712_27号楼.png",
+  "w": 58,
+  "h": 148,
+  "logical_w": 28,
+  "logical_h": 31
+ },
+ {
+  "name": "25号楼",
+  "sprite": "f2_10713_25号楼.png",
+  "w": 120,
+  "h": 218,
+  "logical_w": 58,
+  "logical_h": 66
+ },
+ {
+  "name": "26号楼",
+  "sprite": "f2_10714_26号楼.png",
+  "w": 90,
+  "h": 198,
+  "logical_w": 44,
+  "logical_h": 56
+ },
+ {
+  "name": "28号楼",
+  "sprite": "f2_10715_28号楼.png",
+  "w": 122,
+  "h": 154,
+  "logical_w": 59,
+  "logical_h": 34
+ },
+ {
+  "name": "33号楼",
+  "sprite": "f2_10716_33号楼.png",
+  "w": 96,
+  "h": 166,
+  "logical_w": 46,
+  "logical_h": 40
+ },
+ {
+  "name": "29号楼",
+  "sprite": "f2_10717_29号楼.png",
+  "w": 156,
+  "h": 252,
+  "logical_w": 76,
+  "logical_h": 83
+ },
+ {
+  "name": "30号楼",
+  "sprite": "f2_10718_30号楼.png",
+  "w": 118,
+  "h": 196,
+  "logical_w": 57,
+  "logical_h": 56
+ },
+ {
+  "name": "34号楼",
+  "sprite": "f2_10719_34号楼.png",
+  "w": 76,
+  "h": 116,
+  "logical_w": 36,
+  "logical_h": 15
+ },
+ {
+  "name": "78号楼",
+  "sprite": "f2_10722_78号楼.png",
+  "w": 42,
+  "h": 152,
+  "logical_w": 20,
+  "logical_h": 33
+ },
+ {
+  "name": "79号楼",
+  "sprite": "f2_10725_79号楼.png",
+  "w": 128,
+  "h": 210,
+  "logical_w": 62,
+  "logical_h": 62
+ },
+ {
+  "name": "77号楼",
+  "sprite": "f2_10727_77号楼.png",
+  "w": 44,
+  "h": 136,
+  "logical_w": 20,
+  "logical_h": 25
+ },
+ {
+  "name": "80号楼",
+  "sprite": "f2_10728_80号楼.png",
+  "w": 128,
+  "h": 196,
+  "logical_w": 62,
+  "logical_h": 56
+ },
+ {
+  "name": "力二楼",
+  "sprite": "f2_10758_力二楼.png",
+  "w": 44,
+  "h": 86,
+  "logical_w": 21,
+  "logical_h": 11
+ },
+ {
+  "name": "电二楼",
+  "sprite": "f2_10763_电二楼.png",
+  "w": 62,
+  "h": 82,
+  "logical_w": 30,
+  "logical_h": 9
+ },
+ {
+  "name": "力三楼",
+  "sprite": "f2_10764_力三楼.png",
+  "w": 88,
+  "h": 118,
+  "logical_w": 43,
+  "logical_h": 27
+ },
+ {
+  "name": "医学中心楼",
+  "sprite": "f2_10779_医学中心楼.png",
+  "w": 42,
+  "h": 112,
+  "logical_w": 19,
+  "logical_h": 24
+ },
+ {
+  "name": "融合楼",
+  "sprite": "f2_10780_融合楼.png",
+  "w": 168,
+  "h": 174,
+  "logical_w": 82,
+  "logical_h": 56
+ },
+ {
+  "name": "等离子体楼",
+  "sprite": "f2_10781_等离子体楼.png",
+  "w": 128,
+  "h": 130,
+  "logical_w": 62,
+  "logical_h": 33
+ },
+ {
+  "name": "学生公寓1",
+  "sprite": "f2_10801_学生公寓1.png",
+  "w": 26,
+  "h": 120,
+  "logical_w": 12,
+  "logical_h": 19
+ },
+ {
+  "name": "学生公寓3",
+  "sprite": "f2_10806_学生公寓3.png",
+  "w": 172,
+  "h": 334,
+  "logical_w": 85,
+  "logical_h": 124
+ },
+ {
+  "name": "学生公寓2",
+  "sprite": "f2_10808_学生公寓2.png",
+  "w": 36,
+  "h": 122,
+  "logical_w": 18,
+  "logical_h": 18
+ },
+ {
+  "name": "学生公寓6",
+  "sprite": "f2_10810_学生公寓6.png",
+  "w": 58,
+  "h": 120,
+  "logical_w": 27,
+  "logical_h": 17
+ },
+ {
+  "name": "学生公寓10",
+  "sprite": "f2_10816_学生公寓10.png",
+  "w": 70,
+  "h": 126,
+  "logical_w": 34,
+  "logical_h": 20
+ },
+ {
+  "name": "学生公寓25号楼（成教院综合楼）",
+  "sprite": "f2_10826_学生公寓25号楼_成教院综合楼_.png",
+  "w": 180,
+  "h": 180,
+  "logical_w": 88,
+  "logical_h": 49
+ },
+ {
+  "name": "USTC1958",
+  "sprite": "f2_10833_USTC1958.png",
+  "w": 128,
+  "h": 188,
+  "logical_w": 62,
+  "logical_h": 62
+ },
+ {
+  "name": "41号楼",
+  "sprite": "f2_10834_41号楼.png",
+  "w": 212,
+  "h": 288,
+  "logical_w": 104,
+  "logical_h": 101
+ },
+ {
+  "name": "老干部活动中心",
+  "sprite": "f2_10835_老干部活动中心.png",
+  "w": 182,
+  "h": 252,
+  "logical_w": 90,
+  "logical_h": 94
+ },
+ {
+  "name": "出版社楼",
+  "sprite": "f2_10836_出版社楼.png",
+  "w": 134,
+  "h": 192,
+  "logical_w": 65,
+  "logical_h": 64
+ },
+ {
+  "name": "学生公寓2、4（仲英书院）",
+  "sprite": "f2_10857_学生公寓2_4_仲英书院_.png",
+  "w": 124,
+  "h": 210,
+  "logical_w": 60,
+  "logical_h": 62
+ },
+ {
+  "name": "学生公寓5、6",
+  "sprite": "f2_10858_学生公寓5_6.png",
+  "w": 126,
+  "h": 120,
+  "logical_w": 62,
+  "logical_h": 18
+ },
+ {
+  "name": "化材院行政楼",
+  "sprite": "f2_11862_化材院行政楼.png",
+  "w": 100,
+  "h": 154,
+  "logical_w": 49,
+  "logical_h": 35
+ },
+ {
+  "name": "21号公寓楼",
+  "sprite": "f2_11863_21号公寓楼.png",
+  "w": 100,
+  "h": 190,
+  "logical_w": 49,
+  "logical_h": 52
+ },
+ {
+  "name": "校医院综合楼",
+  "sprite": "f2_11866_校医院综合楼.png",
+  "w": 128,
+  "h": 122,
+  "logical_w": 62,
+  "logical_h": 30
+ },
+ {
+  "name": "校医院门诊楼",
+  "sprite": "f2_11867_校医院门诊楼.png",
+  "w": 74,
+  "h": 174,
+  "logical_w": 36,
+  "logical_h": 56
+ },
+ {
+  "name": "幼儿园37号楼",
+  "sprite": "f2_13869_幼儿园37号楼.png",
+  "w": 128,
+  "h": 146,
+  "logical_w": 62,
+  "logical_h": 30
+ },
+ {
+  "name": "幼儿园38号楼",
+  "sprite": "f2_13870_幼儿园38号楼.png",
+  "w": 128,
+  "h": 196,
+  "logical_w": 62,
+  "logical_h": 55
+ },
+ {
+  "name": "幼儿园39号楼",
+  "sprite": "f2_13871_幼儿园39号楼.png",
+  "w": 118,
+  "h": 164,
+  "logical_w": 57,
+  "logical_h": 39
+ },
+ {
+  "name": "教二楼南",
+  "sprite": "f2_16877_教二楼南.png",
+  "w": 128,
+  "h": 164,
+  "logical_w": 62,
+  "logical_h": 50
+ },
+ {
+  "name": "北区住宅3号楼",
+  "sprite": "f2_16899_北区住宅3号楼.png",
+  "w": 88,
+  "h": 136,
+  "logical_w": 43,
+  "logical_h": 25
+ },
+ {
+  "name": "北区住宅4号楼",
+  "sprite": "f2_16900_北区住宅4号楼.png",
+  "w": 202,
+  "h": 136,
+  "logical_w": 100,
+  "logical_h": 26
+ },
+ {
+  "name": "北区住宅7号楼",
+  "sprite": "f2_16903_北区住宅7号楼.png",
+  "w": 66,
+  "h": 120,
+  "logical_w": 33,
+  "logical_h": 18
+ },
+ {
+  "name": "北区住宅8号楼",
+  "sprite": "f2_16904_北区住宅8号楼.png",
+  "w": 66,
+  "h": 122,
+  "logical_w": 31,
+  "logical_h": 19
+ },
+ {
+  "name": "北区住宅9号楼",
+  "sprite": "f2_16905_北区住宅9号楼.png",
+  "w": 128,
+  "h": 128,
+  "logical_w": 62,
+  "logical_h": 21
+ },
+ {
+  "name": "北区住宅10号楼",
+  "sprite": "f2_16906_北区住宅10号楼.png",
+  "w": 180,
+  "h": 132,
+  "logical_w": 89,
+  "logical_h": 23
+ },
+ {
+  "name": "北区住宅11号楼",
+  "sprite": "f2_16907_北区住宅11号楼.png",
+  "w": 128,
+  "h": 148,
+  "logical_w": 62,
+  "logical_h": 31
+ },
+ {
+  "name": "北区住宅14号楼",
+  "sprite": "f2_16908_北区住宅14号楼.png",
+  "w": 118,
+  "h": 142,
+  "logical_w": 57,
+  "logical_h": 28
+ },
+ {
+  "name": "北区住宅15号楼",
+  "sprite": "f2_16909_北区住宅15号楼.png",
+  "w": 106,
+  "h": 212,
+  "logical_w": 52,
+  "logical_h": 64
+ },
+ {
+  "name": "北区住宅19号楼",
+  "sprite": "f2_16910_北区住宅19号楼.png",
+  "w": 98,
+  "h": 192,
+  "logical_w": 48,
+  "logical_h": 53
+ },
+ {
+  "name": "北区住宅22号楼",
+  "sprite": "f2_16911_北区住宅22号楼.png",
+  "w": 128,
+  "h": 210,
+  "logical_w": 62,
+  "logical_h": 62
+ },
+ {
+  "name": "北区住宅23号楼",
+  "sprite": "f2_16912_北区住宅23号楼.png",
+  "w": 128,
+  "h": 210,
+  "logical_w": 62,
+  "logical_h": 62
+ },
+ {
+  "name": "北区住宅28号楼",
+  "sprite": "f2_16913_北区住宅28号楼.png",
+  "w": 128,
+  "h": 186,
+  "logical_w": 62,
+  "logical_h": 50
+ },
+ {
+  "name": "北区住宅29号楼",
+  "sprite": "f2_16914_北区住宅29号楼.png",
+  "w": 128,
+  "h": 210,
+  "logical_w": 62,
+  "logical_h": 62
+ },
+ {
+  "name": "北区住宅30号楼",
+  "sprite": "f2_16915_北区住宅30号楼.png",
+  "w": 202,
+  "h": 232,
+  "logical_w": 100,
+  "logical_h": 73
+ },
+ {
+  "name": "人文学院楼",
+  "sprite": "f2_17944_人文学院楼.png",
+  "w": 128,
+  "h": 188,
+  "logical_w": 62,
+  "logical_h": 62
+ },
+ {
+  "name": "羽毛球馆",
+  "sprite": "f2_17945_羽毛球馆.png",
+  "w": 50,
+  "h": 128,
+  "logical_w": 24,
+  "logical_h": 33
+ },
+ {
+  "name": "行政楼",
+  "sprite": "f2_17946_行政楼.png",
+  "w": 176,
+  "h": 118,
+  "logical_w": 87,
+  "logical_h": 16
+ },
+ {
+  "name": "校史馆楼",
+  "sprite": "f2_17947_校史馆楼.png",
+  "w": 128,
+  "h": 188,
+  "logical_w": 62,
+  "logical_h": 62
+ },
+ {
+  "name": "物质科学教研C楼",
+  "sprite": "f2_17948_物质科学教研C楼.png",
+  "w": 168,
+  "h": 124,
+  "logical_w": 82,
+  "logical_h": 30
+ },
+ {
+  "name": "75号楼",
+  "sprite": "f2_17952_75号楼.png",
+  "w": 112,
+  "h": 154,
+  "logical_w": 55,
+  "logical_h": 35
+ },
+ {
+  "name": "74号楼",
+  "sprite": "f2_17953_74号楼.png",
+  "w": 52,
+  "h": 142,
+  "logical_w": 24,
+  "logical_h": 29
+ },
+ {
+  "name": "73号楼",
+  "sprite": "f2_17954_73号楼.png",
+  "w": 60,
+  "h": 166,
+  "logical_w": 29,
+  "logical_h": 41
+ },
+ {
+  "name": "72号楼",
+  "sprite": "f2_17955_72号楼.png",
+  "w": 38,
+  "h": 124,
+  "logical_w": 17,
+  "logical_h": 19
+ },
+ {
+  "name": "71号楼",
+  "sprite": "f2_17956_71号楼.png",
+  "w": 30,
+  "h": 130,
+  "logical_w": 13,
+  "logical_h": 23
+ },
+ {
+  "name": "62号楼",
+  "sprite": "f2_17957_62号楼.png",
+  "w": 128,
+  "h": 210,
+  "logical_w": 62,
+  "logical_h": 62
+ },
+ {
+  "name": "76号楼",
+  "sprite": "f2_17958_76号楼.png",
+  "w": 164,
+  "h": 196,
+  "logical_w": 81,
+  "logical_h": 56
+ },
+ {
+  "name": "化学与材料科学学院",
+  "sprite": "f2_10000116_化学与材料科学学院.png",
+  "w": 144,
+  "h": 302,
+  "logical_w": 71,
+  "logical_h": 119
+ },
+ {
+  "name": "环境与资源楼停车场",
+  "sprite": "f2_10000172_环境与资源楼停车场.png",
+  "w": 138,
+  "h": 174,
+  "logical_w": 67,
+  "logical_h": 55
+ },
+ {
+  "name": "物理楼停车场",
+  "sprite": "f2_10000174_物理楼停车场.png",
+  "w": 130,
+  "h": 176,
+  "logical_w": 63,
+  "logical_h": 56
+ },
+ {
+  "name": "教一楼停车场",
+  "sprite": "f2_10000175_教一楼停车场.png",
+  "w": 110,
+  "h": 166,
+  "logical_w": 53,
+  "logical_h": 51
+ },
+ {
+  "name": "力四楼停车场",
+  "sprite": "f2_10000177_力四楼停车场.png",
+  "w": 52,
+  "h": 100,
+  "logical_w": 24,
+  "logical_h": 18
+ },
+ {
+  "name": "生命科学楼停车场",
+  "sprite": "f2_10000180_生命科学楼停车场.png",
+  "w": 80,
+  "h": 116,
+  "logical_w": 39,
+  "logical_h": 26
+ },
+ {
+  "name": "物质科学科研楼地下停车场",
+  "sprite": "f2_10000184_物质科学科研楼地下停车场.png",
+  "w": 128,
+  "h": 186,
+  "logical_w": 62,
+  "logical_h": 61
+ },
+ {
+  "name": "电二楼AED",
+  "sprite": "f2_10000202_电二楼AED.png",
+  "w": 62,
+  "h": 84,
+  "logical_w": 30,
+  "logical_h": 11
+ },
+ {
+  "name": "环资楼AED",
+  "sprite": "f2_10000224_环资楼AED.png",
+  "w": 110,
+  "h": 226,
+  "logical_w": 54,
+  "logical_h": 81
+ },
+ {
+  "name": "材料楼AED",
+  "sprite": "f2_10000225_材料楼AED.png",
+  "w": 156,
+  "h": 168,
+  "logical_w": 77,
+  "logical_h": 52
+ },
+ {
+  "name": "办公楼AED",
+  "sprite": "f2_10000228_办公楼AED.png",
+  "w": 154,
+  "h": 168,
+  "logical_w": 76,
+  "logical_h": 52
+ },
+ {
+  "name": "近代物理楼AED",
+  "sprite": "f2_10000230_近代物理楼AED.png",
+  "w": 110,
+  "h": 170,
+  "logical_w": 54,
+  "logical_h": 53
+ },
+ {
+  "name": "教学行政楼AED",
+  "sprite": "f2_10000232_教学行政楼AED.png",
+  "w": 68,
+  "h": 188,
+  "logical_w": 32,
+  "logical_h": 51
+ },
+ {
+  "name": "第五教学楼AED",
+  "sprite": "f2_10000234_第五教学楼AED.png",
+  "w": 154,
+  "h": 316,
+  "logical_w": 76,
+  "logical_h": 115
+ },
+ {
+  "name": "融合楼AED",
+  "sprite": "f2_10000238_融合楼AED.png",
+  "w": 128,
+  "h": 152,
+  "logical_w": 62,
+  "logical_h": 45
+ },
+ {
+  "name": "师生活动中心1楼AED",
+  "sprite": "f2_10000239_师生活动中心1楼AED.png",
+  "w": 188,
+  "h": 108,
+  "logical_w": 93,
+  "logical_h": 23
+ },
+ {
+  "name": "师生活动中心4楼AED",
+  "sprite": "f2_10000240_师生活动中心4楼AED.png",
+  "w": 60,
+  "h": 234,
+  "logical_w": 28,
+  "logical_h": 85
+ },
+ {
+  "name": "科研楼AED",
+  "sprite": "f2_10000241_科研楼AED.png",
+  "w": 86,
+  "h": 150,
+  "logical_w": 41,
+  "logical_h": 43
+ },
+ {
+  "name": "管理科学科研楼AED",
+  "sprite": "f2_10000242_管理科学科研楼AED.png",
+  "w": 154,
+  "h": 172,
+  "logical_w": 75,
+  "logical_h": 55
+ },
+ {
+  "name": "第一教学楼AED",
+  "sprite": "f2_10000243_第一教学楼AED.png",
+  "w": 140,
+  "h": 208,
+  "logical_w": 68,
+  "logical_h": 61
+ },
+ {
+  "name": "第二教学楼AED",
+  "sprite": "f2_10000244_第二教学楼AED.png",
+  "w": 52,
+  "h": 144,
+  "logical_w": 24,
+  "logical_h": 29
+ },
+ {
+  "name": "单分子实验楼AED",
+  "sprite": "f2_10000262_单分子实验楼AED.png",
+  "w": 128,
+  "h": 182,
+  "logical_w": 62,
+  "logical_h": 60
+ },
+ {
+  "name": "理化大楼AED",
+  "sprite": "f2_10000263_理化大楼AED.png",
+  "w": 64,
+  "h": 138,
+  "logical_w": 31,
+  "logical_h": 39
+ },
+ {
+  "name": "物理楼AED",
+  "sprite": "f2_10000336_物理楼AED.png",
+  "w": 94,
+  "h": 132,
+  "logical_w": 46,
+  "logical_h": 34
+ },
+ {
+  "name": "第五教学楼报警点",
+  "sprite": "f2_10000348_第五教学楼报警点.png",
+  "w": 128,
+  "h": 210,
+  "logical_w": 62,
+  "logical_h": 62
+ },
+ {
+  "name": "第一教学楼报警点",
+  "sprite": "f2_10000349_第一教学楼报警点.png",
+  "w": 128,
+  "h": 142,
+  "logical_w": 62,
+  "logical_h": 29
+ },
+ {
+  "name": "教学二楼阶梯教室",
+  "sprite": "f2_10002356_教学二楼阶梯教室.png",
+  "w": 62,
+  "h": 126,
+  "logical_w": 29,
+  "logical_h": 31
+ },
+ {
+  "name": "一号实验楼B区（计算中心）",
+  "sprite": "f2_10002365_一号实验楼B区_计算中心_.png",
+  "w": 96,
+  "h": 184,
+  "logical_w": 46,
+  "logical_h": 61
+ },
+ {
+  "name": "一号实验楼C区（冷冻机房）",
+  "sprite": "f2_10002366_一号实验楼C区_冷冻机房_.png",
+  "w": 116,
+  "h": 152,
+  "logical_w": 57,
+  "logical_h": 44
+ },
+ {
+  "name": "行政楼AED",
+  "sprite": "f2_10002390_行政楼AED.png",
+  "w": 128,
+  "h": 148,
+  "logical_w": 62,
+  "logical_h": 32
+ },
+ {
+  "name": "教学行政楼停车场",
+  "sprite": "f2_10002395_教学行政楼停车场.png",
+  "w": 134,
+  "h": 148,
+  "logical_w": 65,
+  "logical_h": 31
+ },
+ {
+  "name": "综合训练馆",
+  "sprite": "f2_10776_综合训练馆.png",
+  "w": 128,
+  "h": 166,
+  "logical_w": 62,
+  "logical_h": 62
+ },
+ {
+  "name": "综合体育中心",
+  "sprite": "f2_10777_综合体育中心.png",
+  "w": 116,
+  "h": 188,
+  "logical_w": 57,
+  "logical_h": 62
+ },
+ {
+  "name": "游泳馆",
+  "sprite": "f2_10778_游泳馆.png",
+  "w": 130,
+  "h": 246,
+  "logical_w": 64,
+  "logical_h": 103
+ },
+ {
+  "name": "图书馆扩建",
+  "sprite": "f2_15877_图书馆扩建.png",
+  "w": 72,
+  "h": 106,
+  "logical_w": 35,
+  "logical_h": 21
+ },
+ {
+  "name": "图书馆",
+  "sprite": "f2_10000106_图书馆.png",
+  "w": 128,
+  "h": 180,
+  "logical_w": 62,
+  "logical_h": 58
+ },
+ {
+  "name": "档案馆（校史馆）",
+  "sprite": "f2_10000108_档案馆_校史馆_.png",
+  "w": 116,
+  "h": 114,
+  "logical_w": 56,
+  "logical_h": 25
+ },
+ {
+  "name": "博物馆",
+  "sprite": "f2_10000109_博物馆.png",
+  "w": 198,
+  "h": 180,
+  "logical_w": 97,
+  "logical_h": 59
+ },
+ {
+  "name": "体育馆地下停车场",
+  "sprite": "f2_10000182_体育馆地下停车场.png",
+  "w": 168,
+  "h": 290,
+  "logical_w": 83,
+  "logical_h": 124
+ },
+ {
+  "name": "图书馆AED",
+  "sprite": "f2_10000253_图书馆AED.png",
+  "w": 124,
+  "h": 188,
+  "logical_w": 61,
+  "logical_h": 62
+ },
+ {
+  "name": "校史馆",
+  "sprite": "f2_10002392_校史馆.png",
+  "w": 128,
+  "h": 188,
+  "logical_w": 62,
+  "logical_h": 62
+ },
+ {
+  "name": "档案馆",
+  "sprite": "f2_10002393_档案馆.png",
+  "w": 206,
+  "h": 312,
+  "logical_w": 101,
+  "logical_h": 124
+ },
+ {
+  "name": "博物馆",
+  "sprite": "f2_10002394_博物馆.png",
+  "w": 126,
+  "h": 188,
+  "logical_w": 62,
+  "logical_h": 62
+ },
+ {
+  "name": "学生服务中心",
+  "sprite": "f2_10660_学生服务中心.png",
+  "w": 214,
+  "h": 312,
+  "logical_w": 106,
+  "logical_h": 124
+ },
+ {
+  "name": "学生生活服务中心",
+  "sprite": "f2_10759_学生生活服务中心.png",
+  "w": 46,
+  "h": 72,
+  "logical_w": 21,
+  "logical_h": 6
+ },
+ {
+  "name": "中心变电所",
+  "sprite": "f2_17890_中心变电所.png",
+  "w": 128,
+  "h": 188,
+  "logical_w": 62,
+  "logical_h": 62
+ },
+ {
+  "name": "AI中心",
+  "sprite": "f2_17942_AI中心.png",
+  "w": 48,
+  "h": 144,
+  "logical_w": 23,
+  "logical_h": 42
+ },
+ {
+  "name": "地球和空间科学前沿研究中心",
+  "sprite": "f2_17949_地球和空间科学前沿研究中心.png",
+  "w": 112,
+  "h": 188,
+  "logical_w": 55,
+  "logical_h": 62
+ },
+ {
+  "name": "网络信息中心",
+  "sprite": "f2_10000107_网络信息中心.png",
+  "w": 154,
+  "h": 230,
+  "logical_w": 75,
+  "logical_h": 83
+ },
+ {
+  "name": "物理学院（基础科学教学实验中心）",
+  "sprite": "f2_10000115_物理学院_基础科学教学实验中心_.png",
+  "w": 48,
+  "h": 130,
+  "logical_w": 22,
+  "logical_h": 34
+ },
+ {
+  "name": "合肥微尺度物质科学国家研究中心地下停车场",
+  "sprite": "f2_10000183_合肥微尺度物质科学国家研究中心地下停车场.png",
+  "w": 50,
+  "h": 122,
+  "logical_w": 23,
+  "logical_h": 30
+ },
+ {
+  "name": "活动中心圈存机、补卡机、现金充值机",
+  "sprite": "f2_10000200_活动中心圈存机_补卡机_现金充值机.png",
+  "w": 196,
+  "h": 106,
+  "logical_w": 97,
+  "logical_h": 22
+ },
+ {
+  "name": "学生服务中心AED",
+  "sprite": "f2_10000212_学生服务中心AED.png",
+  "w": 112,
+  "h": 188,
+  "logical_w": 54,
+  "logical_h": 62
+ },
+ {
+  "name": "电信服务中心",
+  "sprite": "f2_10000316_电信服务中心.png",
+  "w": 186,
+  "h": 306,
+  "logical_w": 91,
+  "logical_h": 121
+ },
+ {
+  "name": "学生服务中心报警点",
+  "sprite": "f2_10000345_学生服务中心报警点.png",
+  "w": 218,
+  "h": 310,
+  "logical_w": 107,
+  "logical_h": 124
+ },
+ {
+  "name": "师生活动中心报警点",
+  "sprite": "f2_10000347_师生活动中心报警点.png",
+  "w": 128,
+  "h": 162,
+  "logical_w": 62,
+  "logical_h": 49
+ },
+ {
+  "name": "网络中心服务大厅",
+  "sprite": "f2_10002362_网络中心服务大厅.png",
+  "w": 128,
+  "h": 164,
+  "logical_w": 62,
+  "logical_h": 51
+ },
+ {
+  "name": "能源中心",
+  "sprite": "f2_10002370_能源中心.png",
+  "w": 194,
+  "h": 312,
+  "logical_w": 96,
+  "logical_h": 124
+ },
+ {
+  "name": "少年班学院",
+  "sprite": "f2_10000113_少年班学院.png",
+  "w": 80,
+  "h": 158,
+  "logical_w": 39,
+  "logical_h": 49
+ },
+ {
+  "name": "数学科学学院",
+  "sprite": "f2_10000114_数学科学学院.png",
+  "w": 182,
+  "h": 200,
+  "logical_w": 89,
+  "logical_h": 68
+ },
+ {
+  "name": "地球和空间科学学院",
+  "sprite": "f2_10000119_地球和空间科学学院.png",
+  "w": 128,
+  "h": 108,
+  "logical_w": 62,
+  "logical_h": 22
+ },
+ {
+  "name": "计算机科学与技术学院",
+  "sprite": "f2_10000121_计算机科学与技术学院.png",
+  "w": 196,
+  "h": 198,
+  "logical_w": 96,
+  "logical_h": 67
+ },
+ {
+  "name": "管理学院",
+  "sprite": "f2_10000122_管理学院.png",
+  "w": 92,
+  "h": 260,
+  "logical_w": 44,
+  "logical_h": 98
+ },
+ {
+  "name": "公共管理学院",
+  "sprite": "f2_10000123_公共管理学院.png",
+  "w": 134,
+  "h": 170,
+  "logical_w": 65,
+  "logical_h": 53
+ },
+ {
+  "name": "人文与社会科学学院",
+  "sprite": "f2_10000124_人文与社会科学学院.png",
+  "w": 74,
+  "h": 116,
+  "logical_w": 36,
+  "logical_h": 26
+ },
+ {
+  "name": "马克思主义学院",
+  "sprite": "f2_10000128_马克思主义学院.png",
+  "w": 110,
+  "h": 312,
+  "logical_w": 53,
+  "logical_h": 124
+ },
+ {
+  "name": "可再生洁净能源实验室",
+  "sprite": "f2_12868_可再生洁净能源实验室.png",
+  "w": 138,
+  "h": 214,
+  "logical_w": 67,
+  "logical_h": 76
+ },
+ {
+  "name": "固态量子芯片实验室",
+  "sprite": "f2_12878_固态量子芯片实验室.png",
+  "w": 72,
+  "h": 180,
+  "logical_w": 34,
+  "logical_h": 58
+ },
+ {
+  "name": "学生公寓323",
+  "sprite": "f2_10654_学生公寓323.png",
+  "w": 44,
+  "h": 334,
+  "logical_w": 20,
+  "logical_h": 124
+ },
+ {
+  "name": "学生公寓322",
+  "sprite": "f2_10655_学生公寓322.png",
+  "w": 156,
+  "h": 334,
+  "logical_w": 77,
+  "logical_h": 124
+ },
+ {
+  "name": "学生公寓321",
+  "sprite": "f2_10656_学生公寓321.png",
+  "w": 194,
+  "h": 334,
+  "logical_w": 95,
+  "logical_h": 124
+ },
+ {
+  "name": "学生公寓320",
+  "sprite": "f2_10657_学生公寓320.png",
+  "w": 94,
+  "h": 326,
+  "logical_w": 45,
+  "logical_h": 121
+ },
+ {
+  "name": "研究生公寓",
+  "sprite": "f2_16878_研究生公寓.png",
+  "w": 128,
+  "h": 210,
+  "logical_w": 62,
+  "logical_h": 62
+ },
+ {
+  "name": "学生公寓216",
+  "sprite": "f2_10000075_学生公寓216.png",
+  "w": 94,
+  "h": 144,
+  "logical_w": 45,
+  "logical_h": 29
+ },
+ {
+  "name": "中校区学生公寓地下停车场",
+  "sprite": "f2_10000185_中校区学生公寓地下停车场.png",
+  "w": 88,
+  "h": 130,
+  "logical_w": 43,
+  "logical_h": 22
+ },
+ {
+  "name": "学生公寓10AED",
+  "sprite": "f2_10000211_学生公寓10AED.png",
+  "w": 58,
+  "h": 130,
+  "logical_w": 28,
+  "logical_h": 23
+ },
+ {
+  "name": "学生公寓D221AED",
+  "sprite": "f2_10000213_学生公寓D221AED.png",
+  "w": 42,
+  "h": 156,
+  "logical_w": 21,
+  "logical_h": 37
+ },
+ {
+  "name": "学生公寓D215AED",
+  "sprite": "f2_10000226_学生公寓D215AED.png",
+  "w": 128,
+  "h": 182,
+  "logical_w": 62,
+  "logical_h": 48
+ },
+ {
+  "name": "学生公寓D321AED",
+  "sprite": "f2_10000229_学生公寓D321AED.png",
+  "w": 128,
+  "h": 208,
+  "logical_w": 62,
+  "logical_h": 62
+ },
+ {
+  "name": "所系结合专家公寓1AED",
+  "sprite": "f2_10000233_所系结合专家公寓1AED.png",
+  "w": 152,
+  "h": 132,
+  "logical_w": 74,
+  "logical_h": 24
+ },
+ {
+  "name": "学生公寓D322AED",
+  "sprite": "f2_10000246_学生公寓D322AED.png",
+  "w": 112,
+  "h": 210,
+  "logical_w": 54,
+  "logical_h": 62
+ },
+ {
+  "name": "学生公寓6AED",
+  "sprite": "f2_10000249_学生公寓6AED.png",
+  "w": 74,
+  "h": 132,
+  "logical_w": 37,
+  "logical_h": 23
+ },
+ {
+  "name": "学生公寓216AED",
+  "sprite": "f2_10000256_学生公寓216AED.png",
+  "w": 116,
+  "h": 178,
+  "logical_w": 57,
+  "logical_h": 47
+ },
+ {
+  "name": "学生公寓1AED",
+  "sprite": "f2_10000270_学生公寓1AED.png",
+  "w": 34,
+  "h": 120,
+  "logical_w": 16,
+  "logical_h": 17
+ },
+ {
+  "name": "学生公寓4报警点",
+  "sprite": "f2_10000352_学生公寓4报警点.png",
+  "w": 112,
+  "h": 166,
+  "logical_w": 55,
+  "logical_h": 40
+ },
+ {
+  "name": "幼儿园食堂",
+  "sprite": "f2_13872_幼儿园食堂.png",
+  "w": 128,
+  "h": 96,
+  "logical_w": 62,
+  "logical_h": 27
+ },
+ {
+  "name": "仓库（原教工食堂）",
+  "sprite": "f2_16890_仓库_原教工食堂_.png",
+  "w": 128,
+  "h": 150,
+  "logical_w": 62,
+  "logical_h": 54
+ },
+ {
+  "name": "食堂",
+  "sprite": "f2_10000187_食堂.png",
+  "w": 64,
+  "h": 60,
+  "logical_w": 32,
+  "logical_h": 10
+ },
+ {
+  "name": "学生食堂圈存机",
+  "sprite": "f2_10000189_学生食堂圈存机.png",
+  "w": 128,
+  "h": 166,
+  "logical_w": 62,
+  "logical_h": 62
+ },
+ {
+  "name": "东苑食堂圈存机",
+  "sprite": "f2_10000191_东苑食堂圈存机.png",
+  "w": 128,
+  "h": 142,
+  "logical_w": 62,
+  "logical_h": 50
+ },
+ {
+  "name": "东苑餐厅",
+  "sprite": "f2_10000286_东苑餐厅.png",
+  "w": 128,
+  "h": 166,
+  "logical_w": 62,
+  "logical_h": 51
+ },
+ {
+  "name": "风味餐厅",
+  "sprite": "f2_10000287_风味餐厅.png",
+  "w": 126,
+  "h": 188,
+  "logical_w": 61,
+  "logical_h": 62
+ },
+ {
+  "name": "星座餐厅",
+  "sprite": "f2_10000288_星座餐厅.png",
+  "w": 128,
+  "h": 154,
+  "logical_w": 62,
+  "logical_h": 45
+ },
+ {
+  "name": "学生餐厅",
+  "sprite": "f2_10000289_学生餐厅.png",
+  "w": 128,
+  "h": 184,
+  "logical_w": 62,
+  "logical_h": 60
+ },
+ {
+  "name": "美食广场",
+  "sprite": "f2_10000290_美食广场.png",
+  "w": 168,
+  "h": 120,
+  "logical_w": 83,
+  "logical_h": 29
+ },
+ {
+  "name": "东区教工餐厅",
+  "sprite": "f2_10000291_东区教工餐厅.png",
+  "w": 172,
+  "h": 120,
+  "logical_w": 85,
+  "logical_h": 29
+ },
+ {
+  "name": "高科技广场北二座",
+  "sprite": "f2_12872_高科技广场北二座.png",
+  "w": 30,
+  "h": 90,
+  "logical_w": 14,
+  "logical_h": 14
+ },
+ {
+  "name": "高科技广场北一座",
+  "sprite": "f2_12873_高科技广场北一座.png",
+  "w": 184,
+  "h": 242,
+  "logical_w": 90,
+  "logical_h": 89
+ },
+ {
+  "name": "高科技广场南一座",
+  "sprite": "f2_12874_高科技广场南一座.png",
+  "w": 128,
+  "h": 188,
+  "logical_w": 62,
+  "logical_h": 62
+ },
+ {
+  "name": "运动场（东区）",
+  "sprite": "f2_16879_运动场_东区_.png",
+  "w": 124,
+  "h": 124,
+  "logical_w": 61,
+  "logical_h": 30
+ },
+ {
+  "name": "高科技广场南二座",
+  "sprite": "f2_17943_高科技广场南二座.png",
+  "w": 160,
+  "h": 212,
+  "logical_w": 79,
+  "logical_h": 75
+ },
+ {
+  "name": "礼堂东停车场",
+  "sprite": "f2_10000171_礼堂东停车场.png",
+  "w": 76,
+  "h": 238,
+  "logical_w": 36,
+  "logical_h": 99
+ },
+ {
+  "name": "美食广场圈存机",
+  "sprite": "f2_10000190_美食广场圈存机.png",
+  "w": 128,
+  "h": 160,
+  "logical_w": 62,
+  "logical_h": 48
+ },
+ {
+  "name": "郭沫若广场报警点",
+  "sprite": "f2_10000351_郭沫若广场报警点.png",
+  "w": 106,
+  "h": 256,
+  "logical_w": 51,
+  "logical_h": 96
+ },
+ {
+  "name": "美食广场",
+  "sprite": "f2_10002360_美食广场.png",
+  "w": 128,
+  "h": 138,
+  "logical_w": 62,
+  "logical_h": 38
+ },
+ {
+  "name": "东区中门停车场",
+  "sprite": "f2_10002398_东区中门停车场.png",
+  "w": 130,
+  "h": 226,
+  "logical_w": 63,
+  "logical_h": 82
+ },
+ {
+  "name": "眼镜湖",
+  "sprite": "f2_10842_眼镜湖.png",
+  "w": 128,
+  "h": 124,
+  "logical_w": 62,
+  "logical_h": 31
+ },
+ {
+  "name": "也西湖",
+  "sprite": "f2_17940_也西湖.png",
+  "w": 48,
+  "h": 102,
+  "logical_w": 22,
+  "logical_h": 19
+ },
+ {
+  "name": "金寨路大门",
+  "sprite": "f2_10677_金寨路大门.png",
+  "w": 178,
+  "h": 140,
+  "logical_w": 87,
+  "logical_h": 39
+ },
+ {
+  "name": "中区北门",
+  "sprite": "f2_10769_中区北门.png",
+  "w": 112,
+  "h": 224,
+  "logical_w": 54,
+  "logical_h": 80
+ },
+ {
+  "name": "老校门",
+  "sprite": "f2_10839_老校门.png",
+  "w": 102,
+  "h": 310,
+  "logical_w": 49,
+  "logical_h": 124
+ },
+ {
+  "name": "黄山路大门",
+  "sprite": "f2_10845_黄山路大门.png",
+  "w": 34,
+  "h": 98,
+  "logical_w": 15,
+  "logical_h": 17
+ },
+ {
+  "name": "东区小南门",
+  "sprite": "f2_10852_东区小南门.png",
+  "w": 128,
+  "h": 118,
+  "logical_w": 62,
+  "logical_h": 27
+ },
+ {
+  "name": "东区中门",
+  "sprite": "f2_10000161_东区中门.png",
+  "w": 166,
+  "h": 152,
+  "logical_w": 81,
+  "logical_h": 45
+ },
+ {
+  "name": "西区南门",
+  "sprite": "f2_10000164_西区南门.png",
+  "w": 44,
+  "h": 110,
+  "logical_w": 22,
+  "logical_h": 23
+ },
+ {
+  "name": "中区北门",
+  "sprite": "f2_10000168_中区北门.png",
+  "w": 68,
+  "h": 174,
+  "logical_w": 33,
+  "logical_h": 55
+ },
+ {
+  "name": "黄山路大门",
+  "sprite": "f2_10000170_黄山路大门.png",
+  "w": 58,
+  "h": 108,
+  "logical_w": 28,
+  "logical_h": 22
+ },
+ {
+  "name": "北区南门",
+  "sprite": "f2_10000279_北区南门.png",
+  "w": 112,
+  "h": 100,
+  "logical_w": 55,
+  "logical_h": 18
+ },
+ {
+  "name": "东区小南门",
+  "sprite": "f2_10000282_东区小南门.png",
+  "w": 128,
+  "h": 132,
+  "logical_w": 62,
+  "logical_h": 34
+ },
+ {
+  "name": "东区东门",
+  "sprite": "f2_10000283_东区东门.png",
+  "w": 128,
+  "h": 166,
+  "logical_w": 62,
+  "logical_h": 51
+ },
+ {
+  "name": "东区小西门",
+  "sprite": "f2_10000285_东区小西门.png",
+  "w": 138,
+  "h": 288,
+  "logical_w": 68,
+  "logical_h": 113
+ },
+ {
+  "name": "东区南门报警点",
+  "sprite": "f2_10000344_东区南门报警点.png",
+  "w": 86,
+  "h": 136,
+  "logical_w": 42,
+  "logical_h": 36
+ },
+ {
+  "name": "科大医院",
+  "sprite": "f2_10000354_科大医院.png",
+  "w": 126,
+  "h": 112,
+  "logical_w": 62,
+  "logical_h": 24
+ },
+ {
+  "name": "学生宿舍D320AED",
+  "sprite": "f2_10000231_学生宿舍D320AED.png",
+  "w": 138,
+  "h": 334,
+  "logical_w": 67,
+  "logical_h": 124
+ },
+ {
+  "name": "书店",
+  "sprite": "f2_10000312_书店.png",
+  "w": 120,
+  "h": 90,
+  "logical_w": 58,
+  "logical_h": 14
+ },
+ {
+  "name": "读者服务部书店",
+  "sprite": "f2_10000313_读者服务部书店.png",
+  "w": 200,
+  "h": 256,
+  "logical_w": 98,
+  "logical_h": 96
+ },
+ {
+  "name": "ATM机",
+  "sprite": "f2_10000314_ATM机.png",
+  "w": 128,
+  "h": 168,
+  "logical_w": 62,
+  "logical_h": 53
+ },
+ {
+  "name": "热交换站（东区）",
+  "sprite": "f2_12867_热交换站_东区_.png",
+  "w": 70,
+  "h": 110,
+  "logical_w": 35,
+  "logical_h": 23
+ },
+ {
+  "name": "东区治安点AED",
+  "sprite": "f2_10000261_东区治安点AED.png",
+  "w": 114,
+  "h": 188,
+  "logical_w": 55,
+  "logical_h": 62
+ },
+ {
+  "name": "东区地下通道",
+  "sprite": "f2_10000277_东区地下通道.png",
+  "w": 88,
+  "h": 142,
+  "logical_w": 43,
+  "logical_h": 39
+ },
+ {
+  "name": "中西面点（东区）",
+  "sprite": "f2_10000305_中西面点_东区_.png",
+  "w": 128,
+  "h": 186,
+  "logical_w": 62,
+  "logical_h": 61
+ },
+ {
+  "name": "邮箱（东区）",
+  "sprite": "f2_10000320_邮箱_东区_.png",
+  "w": 128,
+  "h": 150,
+  "logical_w": 62,
+  "logical_h": 43
+ },
+ {
+  "name": "快递收发点（东区）",
+  "sprite": "f2_10000322_快递收发点_东区_.png",
+  "w": 128,
+  "h": 188,
+  "logical_w": 62,
+  "logical_h": 62
+ },
+ {
+  "name": "东区校车点",
+  "sprite": "f2_10000343_东区校车点.png",
+  "w": 128,
+  "h": 92,
+  "logical_w": 62,
+  "logical_h": 14
+ },
+ {
+  "name": "中区地下通道",
+  "sprite": "f2_10000278_中区地下通道.png",
+  "w": 32,
+  "h": 98,
+  "logical_w": 16,
+  "logical_h": 17
+ },
+ {
+  "name": "北区校车点",
+  "sprite": "f2_10000326_北区校车点.png",
+  "w": 140,
+  "h": 126,
+  "logical_w": 68,
+  "logical_h": 31
+ },
+ {
+  "name": "中国科学技术大学近代物理系",
+  "sprite": "f2_10000136_中国科学技术大学近代物理系.png",
+  "w": 112,
+  "h": 178,
+  "logical_w": 55,
+  "logical_h": 57
+ },
+ {
+  "name": "环境科学与工程系",
+  "sprite": "f2_10000130_环境科学与工程系.png",
+  "w": 108,
+  "h": 280,
+  "logical_w": 52,
+  "logical_h": 109
+ }
+]

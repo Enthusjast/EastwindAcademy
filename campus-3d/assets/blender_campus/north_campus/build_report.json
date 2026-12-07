@@ -1,0 +1,38 @@
+{
+  "image_textures": 0,
+  "all_mesh_objects": 64,
+  "generated_sources": {
+    "art/blender/north_campus/north_landscape.blend": "3e7dc26cebe2058cbef3278ba784d07f54989527483233d8f340d1645684b0a2"
+  },
+  "assembled_assets": [
+    "assets/blender_campus/north_campus/north_landscape.glb",
+    "assets/blender_campus/north_buildings/p10826.glb",
+    "assets/blender_campus/north_buildings/p10780.glb",
+    "assets/blender_campus/north_buildings/north_front_brick.glb",
+    "assets/blender_campus/north_buildings/north_center_twin.glb",
+    "assets/blender_campus/north_buildings/north_north_slab.glb",
+    "assets/blender_campus/north_buildings/north_north_slab02.glb",
+    "assets/blender_campus/north_buildings/north_cream_slab.glb",
+    "assets/blender_campus/north_buildings/north_cream_slab02.glb",
+    "assets/blender_campus/north_buildings/north_east_tower.glb",
+    "assets/blender_campus/north_buildings/north_east_tower02.glb",
+    "assets/blender_campus/north_buildings/north_east_tower03.glb",
+    "assets/blender_campus/north_buildings/north_east_tower04.glb",
+    "assets/blender_campus/north_buildings/north_east_tower05.glb",
+    "assets/blender_campus/north_buildings/north_east_white.glb",
+    "assets/blender_campus/north_buildings/north_east_white02.glb",
+    "assets/blender_campus/north_buildings/north_southeast_small.glb",
+    "assets/blender_campus/north_buildings/north_southeast_small02.glb",
+    "assets/blender_campus/north_buildings/north_southeast_small03.glb",
+    "assets/blender_campus/north_buildings/north_west_small01.glb",
+    "assets/blender_campus/north_buildings/north_west_small02.glb",
+    "assets/blender_campus/north_buildings/north_west_small03.glb",
+    "assets/blender_campus/north_buildings/north_service01.glb",
+    "assets/blender_campus/north_buildings/north_west_warehouse.glb",
+    "assets/blender_campus/north_buildings/north_inner_lowhall.glb",
+    "assets/blender_campus/north_buildings/north_blue_hall.glb"
+  ],
+  "trees": 60,
+  "campus_building_instances": 25,
+  "status": "pending_geometry_and_gpu_review"
+}

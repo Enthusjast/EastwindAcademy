@@ -1,0 +1,41 @@
+{
+  "image_textures": 0,
+  "all_mesh_objects": 269,
+  "generated_sources": {
+    "art/blender/south_campus/south_landscape.blend": "e1c3d5759b80932726d4890425d5c9ce40b19dba139bef1fdb02746c6b3ce7f9"
+  },
+  "assembled_assets": [
+    "assets/blender_campus/south_campus/south_landscape.glb",
+    "assets/blender_campus/south_buildings/p10782.glb",
+    "assets/blender_campus/south_buildings/p10737.glb",
+    "assets/blender_campus/south_buildings/p10738.glb",
+    "assets/blender_campus/south_buildings/p10783.glb",
+    "assets/blender_campus/south_buildings/p10736.glb",
+    "assets/blender_campus/south_buildings/p10775.glb",
+    "assets/blender_campus/south_buildings/south_north_slab.glb",
+    "assets/blender_campus/south_buildings/south_north_slab02.glb",
+    "assets/blender_campus/south_buildings/south_north_slab03.glb",
+    "assets/blender_campus/south_buildings/south_north_slab04.glb",
+    "assets/blender_campus/south_buildings/south_west_slab.glb",
+    "assets/blender_campus/south_buildings/south_west_slab02.glb",
+    "assets/blender_campus/south_buildings/south_west_slab03.glb",
+    "assets/blender_campus/south_buildings/south_west_slab04.glb",
+    "assets/blender_campus/south_buildings/south_west_facility.glb",
+    "assets/blender_campus/south_buildings/p10734.glb",
+    "assets/blender_campus/south_buildings/p10733.glb",
+    "assets/blender_campus/south_buildings/south_southwest_l.glb",
+    "assets/blender_campus/south_buildings/south_northeast_hall.glb",
+    "assets/blender_campus/south_buildings/south_northeast_slab.glb",
+    "assets/blender_campus/south_buildings/south_northeast_slab02.glb",
+    "assets/blender_campus/south_buildings/south_east_lab.glb",
+    "assets/blender_campus/south_buildings/south_east_slab.glb",
+    "assets/blender_campus/south_buildings/south_east_court.glb",
+    "assets/blender_campus/south_buildings/south_east_white_l.glb",
+    "assets/blender_campus/south_buildings/south_central_hall_wing.glb",
+    "assets/blender_campus/south_buildings/south_stadium_stand.glb",
+    "assets/blender_campus/south_buildings/south_west_central_small.glb"
+  ],
+  "trees": 256,
+  "campus_building_instances": 28,
+  "status": "pending_geometry_and_gpu_review"
+}

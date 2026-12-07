@@ -1,0 +1,1546 @@
+{
+ "version": 3,
+ "title": "科大 · 星轨",
+ "dialogue": "你也听说了那个投蓝手的故事？这里有很多传奇。",
+ "school_song": "",
+ "unit": 32,
+ "world": [
+  64,
+  48
+ ],
+ "economy": {
+  "course_stars": 50,
+  "course_xp": 20,
+  "dragon_stars": 50,
+  "dragon_xp": 20,
+  "onboarding_stars": 1000
+ },
+ "combat": {
+  "stamina_max": 100,
+  "hp_max": 100,
+  "intel_start": 10,
+  "intel_max": 30,
+  "intel_min": 1,
+  "intel_wrong_penalty": 2,
+  "intel_right_gain": 1,
+  "time_per_question": 60,
+  "stamina_drain_per_minute": 1,
+  "dragon_damage_on_right": 25,
+  "hero_damage_on_wrong": 15,
+  "combo_bonus": 0.05,
+  "combo_cap": 5,
+  "tutorial": {
+   "name": "训练恶龙",
+   "hp": 100,
+   "atk": 15,
+   "def": 0
+  },
+  "standard": {
+   "name": "灼夜恶龙",
+   "hp": 140,
+   "atk": 18,
+   "def": 0
+  },
+  "reward_stars_win": 50,
+  "reward_stars_lose": 0,
+  "reward_intel_bonus": true
+ },
+ "gacha": {
+  "cost": 100,
+  "gold_rate": 0.02,
+  "purple_rate": 0.18,
+  "purple_pity": 10,
+  "gold_pity": 50
+ },
+ "experiment": {
+  "gravity": 9.8,
+  "angle": 5,
+  "lengths": [
+   0.4,
+   0.6,
+   0.8
+  ],
+  "cycles": 10,
+  "speed": 4,
+  "gpa": 3.3
+ },
+ "characters": [
+  {
+   "id": "lin",
+   "name": "林星",
+   "rarity": "blue",
+   "role": "观星者 · 稳定输出",
+   "hp": 120,
+   "atk": 24,
+   "def": 10,
+   "skill": "strike",
+   "color": "72c9ad",
+   "poster": "",
+   "sprite": ""
+  },
+  {
+   "id": "chen",
+   "name": "陈弦",
+   "rarity": "blue",
+   "role": "解题者 · 近战先锋",
+   "hp": 120,
+   "atk": 24,
+   "def": 10,
+   "skill": "strike",
+   "color": "73acf0",
+   "poster": "",
+   "sprite": ""
+  },
+  {
+   "id": "xu",
+   "name": "许墨",
+   "rarity": "blue",
+   "role": "记录者 · 魔法学徒",
+   "hp": 120,
+   "atk": 24,
+   "def": 10,
+   "skill": "strike",
+   "color": "e6ac8c",
+   "poster": "",
+   "sprite": ""
+  },
+  {
+   "id": "yue",
+   "name": "越青",
+   "rarity": "purple",
+   "role": "破晓者 · 强化攻击",
+   "hp": 126,
+   "atk": 25,
+   "def": 10,
+   "skill": "strike",
+   "color": "bc94e3",
+   "poster": "",
+   "sprite": ""
+  },
+  {
+   "id": "su",
+   "name": "苏澄",
+   "rarity": "purple",
+   "role": "守望者 · 全队护盾",
+   "hp": 126,
+   "atk": 25,
+   "def": 10,
+   "skill": "shield",
+   "color": "82cde1",
+   "poster": "",
+   "sprite": ""
+  },
+  {
+   "id": "lu",
+   "name": "陆昭",
+   "rarity": "gold",
+   "role": "追光者 · 攻击与治疗",
+   "hp": 132,
+   "atk": 26,
+   "def": 11,
+   "skill": "heal_strike",
+   "color": "f4cf7c",
+   "poster": "",
+   "sprite": ""
+  }
+ ],
+ "campus": [
+  {
+   "id": "west",
+   "name": "西校区",
+   "tile": [
+    0,
+    1,
+    20,
+    44
+   ]
+  },
+  {
+   "id": "mid",
+   "name": "中校区",
+   "tile": [
+    23,
+    1,
+    14,
+    44
+   ]
+  },
+  {
+   "id": "east",
+   "name": "东校区",
+   "tile": [
+    40,
+    1,
+    24,
+    44
+   ]
+  }
+ ],
+ "roads": [
+  {
+   "name": "黄山路",
+   "tile": [
+    0,
+    0,
+    64,
+    1
+   ],
+   "major": true
+  },
+  {
+   "name": "太湖路",
+   "tile": [
+    0,
+    45,
+    64,
+    3
+   ],
+   "major": true
+  },
+  {
+   "name": "肥西路",
+   "tile": [
+    21,
+    0,
+    2,
+    48
+   ],
+   "major": true
+  },
+  {
+   "name": "金寨路",
+   "tile": [
+    38,
+    0,
+    2,
+    48
+   ],
+   "major": true
+  },
+  {
+   "name": "",
+   "tile": [
+    0,
+    10,
+    21,
+    1
+   ]
+  },
+  {
+   "name": "",
+   "tile": [
+    0,
+    18,
+    21,
+    1
+   ]
+  },
+  {
+   "name": "",
+   "tile": [
+    0,
+    26,
+    21,
+    1
+   ]
+  },
+  {
+   "name": "",
+   "tile": [
+    0,
+    34,
+    21,
+    1
+   ]
+  },
+  {
+   "name": "",
+   "tile": [
+    6,
+    1,
+    1,
+    44
+   ]
+  },
+  {
+   "name": "",
+   "tile": [
+    12,
+    1,
+    1,
+    44
+   ]
+  },
+  {
+   "name": "",
+   "tile": [
+    17,
+    1,
+    1,
+    44
+   ]
+  },
+  {
+   "name": "",
+   "tile": [
+    23,
+    10,
+    14,
+    1
+   ]
+  },
+  {
+   "name": "",
+   "tile": [
+    23,
+    22,
+    14,
+    1
+   ]
+  },
+  {
+   "name": "",
+   "tile": [
+    23,
+    32,
+    14,
+    1
+   ]
+  },
+  {
+   "name": "",
+   "tile": [
+    29,
+    1,
+    1,
+    44
+   ]
+  },
+  {
+   "name": "",
+   "tile": [
+    34,
+    1,
+    1,
+    44
+   ]
+  },
+  {
+   "name": "",
+   "tile": [
+    40,
+    8,
+    24,
+    1
+   ]
+  },
+  {
+   "name": "",
+   "tile": [
+    40,
+    16,
+    24,
+    1
+   ]
+  },
+  {
+   "name": "",
+   "tile": [
+    40,
+    24,
+    24,
+    1
+   ]
+  },
+  {
+   "name": "",
+   "tile": [
+    40,
+    32,
+    24,
+    1
+   ]
+  },
+  {
+   "name": "",
+   "tile": [
+    40,
+    38,
+    24,
+    1
+   ]
+  },
+  {
+   "name": "",
+   "tile": [
+    46,
+    1,
+    1,
+    44
+   ]
+  },
+  {
+   "name": "",
+   "tile": [
+    52,
+    1,
+    1,
+    44
+   ]
+  },
+  {
+   "name": "",
+   "tile": [
+    58,
+    1,
+    1,
+    44
+   ]
+  }
+ ],
+ "terrain": [
+  {
+   "kind": "water",
+   "name": "也西湖",
+   "rects": [
+    [
+     2,
+     4,
+     6,
+     4
+    ],
+    [
+     1,
+     7,
+     3,
+     3
+    ]
+   ]
+  },
+  {
+   "kind": "water",
+   "name": "眼镜湖",
+   "rects": [
+    [
+     41,
+     3,
+     5,
+     3
+    ],
+    [
+     40,
+     6,
+     3,
+     3
+    ]
+   ]
+  },
+  {
+   "kind": "sport",
+   "name": "东区运动场",
+   "rects": [
+    [
+     52,
+     26,
+     8,
+     7
+    ]
+   ]
+  },
+  {
+   "kind": "sport",
+   "name": "西区体育场",
+   "rects": [
+    [
+     2,
+     36,
+     5,
+     5
+    ]
+   ]
+  },
+  {
+   "kind": "plaza",
+   "name": "郭沫若广场",
+   "rects": [
+    [
+     46,
+     10,
+     5,
+     3
+    ]
+   ]
+  }
+ ],
+ "buildings": [
+  {
+   "id": "w_lib",
+   "label": "图书馆",
+   "tile": [
+    9,
+    3,
+    3,
+    2
+   ],
+   "kind": "notes",
+   "sprite": "res://assets/sprites/b_notes.png",
+   "major": true
+  },
+  {
+   "id": "w_sci",
+   "label": "科技实验楼",
+   "tile": [
+    2,
+    1,
+    3,
+    2
+   ],
+   "kind": "building",
+   "sprite": "res://assets/sprites/b_building.png",
+   "major": true
+  },
+  {
+   "id": "w_chem",
+   "label": "理化科学实验中心",
+   "tile": [
+    13,
+    1,
+    3,
+    2
+   ],
+   "kind": "building",
+   "sprite": "res://assets/sprites/b_building.png",
+   "major": true
+  },
+  {
+   "id": "w_life",
+   "label": "生命科学楼",
+   "tile": [
+    9,
+    6,
+    3,
+    2
+   ],
+   "kind": "building",
+   "sprite": "res://assets/sprites/b_building.png"
+  },
+  {
+   "id": "w_micro",
+   "label": "微尺度物质科学",
+   "tile": [
+    13,
+    5,
+    3,
+    2
+   ],
+   "kind": "building",
+   "sprite": "res://assets/sprites/b_building.png"
+  },
+  {
+   "id": "w_li1",
+   "label": "力一楼",
+   "tile": [
+    2,
+    11,
+    2,
+    2
+   ],
+   "kind": "building",
+   "sprite": "res://assets/sprites/b_building.png"
+  },
+  {
+   "id": "w_li2",
+   "label": "力二楼",
+   "tile": [
+    6,
+    11,
+    2,
+    2
+   ],
+   "kind": "building",
+   "sprite": "res://assets/sprites/b_building.png"
+  },
+  {
+   "id": "w_li3",
+   "label": "力三楼",
+   "tile": [
+    9,
+    11,
+    2,
+    2
+   ],
+   "kind": "building",
+   "sprite": "res://assets/sprites/b_building.png"
+  },
+  {
+   "id": "w_li4",
+   "label": "力四楼",
+   "tile": [
+    13,
+    11,
+    2,
+    2
+   ],
+   "kind": "building",
+   "sprite": "res://assets/sprites/b_building.png"
+  },
+  {
+   "id": "w_dian1",
+   "label": "电一楼",
+   "tile": [
+    2,
+    14,
+    2,
+    2
+   ],
+   "kind": "building",
+   "sprite": "res://assets/sprites/b_building.png"
+  },
+  {
+   "id": "w_dian2",
+   "label": "电二楼",
+   "tile": [
+    6,
+    14,
+    2,
+    2
+   ],
+   "kind": "building",
+   "sprite": "res://assets/sprites/b_building.png"
+  },
+  {
+   "id": "w_dian3",
+   "label": "电三楼",
+   "tile": [
+    9,
+    14,
+    2,
+    2
+   ],
+   "kind": "building",
+   "sprite": "res://assets/sprites/b_building.png"
+  },
+  {
+   "id": "w_dian4",
+   "label": "电四楼",
+   "tile": [
+    13,
+    14,
+    2,
+    2
+   ],
+   "kind": "building",
+   "sprite": "res://assets/sprites/b_building.png"
+  },
+  {
+   "id": "w_canteen",
+   "label": "学生食堂",
+   "tile": [
+    2,
+    19,
+    3,
+    2
+   ],
+   "kind": "building",
+   "sprite": "res://assets/sprites/b_building.png",
+   "major": true
+  },
+  {
+   "id": "w_math",
+   "label": "第二教学楼",
+   "tile": [
+    2,
+    30,
+    4,
+    3
+   ],
+   "kind": "course",
+   "sprite": "res://assets/sprites/b_course.png",
+   "major": true,
+   "course": "math"
+  },
+  {
+   "id": "w_fire",
+   "label": "火灾实验室",
+   "tile": [
+    8,
+    30,
+    3,
+    2
+   ],
+   "kind": "building",
+   "sprite": "res://assets/sprites/b_building.png",
+   "major": true
+  },
+  {
+   "id": "w_hosp",
+   "label": "校医院",
+   "tile": [
+    13,
+    30,
+    2,
+    2
+   ],
+   "kind": "building",
+   "sprite": "res://assets/sprites/b_building.png",
+   "major": true
+  },
+  {
+   "id": "w_gym",
+   "label": "西区体育馆",
+   "tile": [
+    7,
+    36,
+    3,
+    3
+   ],
+   "kind": "building",
+   "sprite": "res://assets/sprites/b_building.png",
+   "major": true
+  },
+  {
+   "id": "w_oldgate",
+   "label": "老北门",
+   "tile": [
+    11,
+    44,
+    2,
+    1
+   ],
+   "kind": "landmark",
+   "major": true,
+   "landmark": "gate"
+  },
+  {
+   "id": "w_d1",
+   "label": "学生公寓",
+   "tile": [
+    9,
+    20,
+    2,
+    2
+   ],
+   "kind": "dorm",
+   "sprite": "res://assets/sprites/b_dorm.png"
+  },
+  {
+   "id": "w_d2",
+   "label": "学生公寓",
+   "tile": [
+    12,
+    20,
+    2,
+    2
+   ],
+   "kind": "dorm",
+   "sprite": "res://assets/sprites/b_dorm.png"
+  },
+  {
+   "id": "w_d3",
+   "label": "学生公寓",
+   "tile": [
+    15,
+    20,
+    2,
+    2
+   ],
+   "kind": "dorm",
+   "sprite": "res://assets/sprites/b_dorm.png"
+  },
+  {
+   "id": "w_d4",
+   "label": "学生公寓",
+   "tile": [
+    9,
+    23,
+    2,
+    2
+   ],
+   "kind": "dorm",
+   "sprite": "res://assets/sprites/b_dorm.png"
+  },
+  {
+   "id": "w_d5",
+   "label": "学生公寓",
+   "tile": [
+    12,
+    23,
+    2,
+    2
+   ],
+   "kind": "dorm",
+   "sprite": "res://assets/sprites/b_dorm.png"
+  },
+  {
+   "id": "w_d6",
+   "label": "学生公寓",
+   "tile": [
+    15,
+    23,
+    2,
+    2
+   ],
+   "kind": "dorm",
+   "sprite": "res://assets/sprites/b_dorm.png"
+  },
+  {
+   "id": "m_med",
+   "label": "医学中心楼",
+   "tile": [
+    25,
+    8,
+    3,
+    2
+   ],
+   "kind": "building",
+   "sprite": "res://assets/sprites/b_building.png",
+   "major": true
+  },
+  {
+   "id": "m_activity",
+   "label": "学生活动中心",
+   "tile": [
+    23,
+    11,
+    3,
+    2
+   ],
+   "kind": "building",
+   "sprite": "res://assets/sprites/b_building.png",
+   "major": true
+  },
+  {
+   "id": "m_train",
+   "label": "训练馆",
+   "tile": [
+    27,
+    13,
+    2,
+    2
+   ],
+   "kind": "building",
+   "sprite": "res://assets/sprites/b_building.png"
+  },
+  {
+   "id": "m_swim",
+   "label": "游泳馆",
+   "tile": [
+    30,
+    12,
+    2,
+    2
+   ],
+   "kind": "building",
+   "sprite": "res://assets/sprites/b_building.png",
+   "major": true
+  },
+  {
+   "id": "m_hall",
+   "label": "综合馆",
+   "tile": [
+    33,
+    11,
+    3,
+    3
+   ],
+   "kind": "building",
+   "sprite": "res://assets/sprites/b_building.png",
+   "major": true
+  },
+  {
+   "id": "youth",
+   "label": "少年班学院",
+   "tile": [
+    32,
+    17,
+    4,
+    3
+   ],
+   "kind": "dialogue",
+   "sprite": "res://assets/sprites/b_dialogue.png",
+   "major": true
+  },
+  {
+   "id": "m_cs",
+   "label": "第三教学楼",
+   "tile": [
+    25,
+    24,
+    4,
+    3
+   ],
+   "kind": "course",
+   "sprite": "res://assets/sprites/b_course.png",
+   "major": true,
+   "course": "coding"
+  },
+  {
+   "id": "m_teach4",
+   "label": "第四教学楼",
+   "tile": [
+    30,
+    24,
+    3,
+    2
+   ],
+   "kind": "building",
+   "sprite": "res://assets/sprites/b_building.png",
+   "major": true
+  },
+  {
+   "id": "m_tunnel_b",
+   "label": "东区中区隧道",
+   "tile": [
+    38,
+    20,
+    2,
+    3
+   ],
+   "kind": "tunnel",
+   "sprite": "res://assets/sprites/b_tunnel_arch.png",
+   "major": true
+  },
+  {
+   "id": "m_d1",
+   "label": "学生公寓",
+   "tile": [
+    23,
+    3,
+    2,
+    2
+   ],
+   "kind": "dorm",
+   "sprite": "res://assets/sprites/b_dorm.png"
+  },
+  {
+   "id": "m_d2",
+   "label": "学生公寓",
+   "tile": [
+    26,
+    3,
+    2,
+    2
+   ],
+   "kind": "dorm",
+   "sprite": "res://assets/sprites/b_dorm.png"
+  },
+  {
+   "id": "m_d3",
+   "label": "学生公寓",
+   "tile": [
+    29,
+    3,
+    2,
+    2
+   ],
+   "kind": "dorm",
+   "sprite": "res://assets/sprites/b_dorm.png"
+  },
+  {
+   "id": "m_d4",
+   "label": "学生公寓",
+   "tile": [
+    32,
+    3,
+    2,
+    2
+   ],
+   "kind": "dorm",
+   "sprite": "res://assets/sprites/b_dorm.png"
+  },
+  {
+   "id": "m_d5",
+   "label": "学生公寓",
+   "tile": [
+    35,
+    3,
+    2,
+    2
+   ],
+   "kind": "dorm",
+   "sprite": "res://assets/sprites/b_dorm.png"
+  },
+  {
+   "id": "m_d6",
+   "label": "学生公寓",
+   "tile": [
+    23,
+    6,
+    2,
+    2
+   ],
+   "kind": "dorm",
+   "sprite": "res://assets/sprites/b_dorm.png"
+  },
+  {
+   "id": "m_d7",
+   "label": "学生公寓",
+   "tile": [
+    26,
+    6,
+    2,
+    2
+   ],
+   "kind": "dorm",
+   "sprite": "res://assets/sprites/b_dorm.png"
+  },
+  {
+   "id": "m_d8",
+   "label": "学生公寓",
+   "tile": [
+    29,
+    6,
+    2,
+    2
+   ],
+   "kind": "dorm",
+   "sprite": "res://assets/sprites/b_dorm.png"
+  },
+  {
+   "id": "e_teach1",
+   "label": "第一教学楼",
+   "tile": [
+    48,
+    2,
+    3,
+    3
+   ],
+   "kind": "course",
+   "sprite": "res://assets/sprites/b_course.png",
+   "major": true,
+   "course": "physics"
+  },
+  {
+   "id": "e_teach2",
+   "label": "教二楼",
+   "tile": [
+    52,
+    2,
+    3,
+    2
+   ],
+   "kind": "building",
+   "sprite": "res://assets/sprites/b_building.png",
+   "major": true
+  },
+  {
+   "id": "e_teach5",
+   "label": "教五楼",
+   "tile": [
+    56,
+    2,
+    2,
+    2
+   ],
+   "kind": "building",
+   "sprite": "res://assets/sprites/b_building.png"
+  },
+  {
+   "id": "e_net",
+   "label": "网络中心",
+   "tile": [
+    59,
+    2,
+    2,
+    2
+   ],
+   "kind": "building",
+   "sprite": "res://assets/sprites/b_building.png"
+  },
+  {
+   "id": "e_physics",
+   "label": "物理学院",
+   "tile": [
+    41,
+    9,
+    3,
+    2
+   ],
+   "kind": "building",
+   "sprite": "res://assets/sprites/b_building.png",
+   "major": true
+  },
+  {
+   "id": "e_human",
+   "label": "人文学院",
+   "tile": [
+    41,
+    12,
+    3,
+    2
+   ],
+   "kind": "building",
+   "sprite": "res://assets/sprites/b_building.png",
+   "major": true
+  },
+  {
+   "id": "e_lib",
+   "label": "图书馆（东区）",
+   "tile": [
+    52,
+    9,
+    3,
+    3
+   ],
+   "kind": "notes",
+   "sprite": "res://assets/sprites/b_notes.png",
+   "major": true
+  },
+  {
+   "id": "e_admin",
+   "label": "行政楼",
+   "tile": [
+    56,
+    9,
+    3,
+    3
+   ],
+   "kind": "building",
+   "sprite": "res://assets/sprites/b_building.png",
+   "major": true
+  },
+  {
+   "id": "e_teach3",
+   "label": "教三楼",
+   "tile": [
+    60,
+    9,
+    2,
+    2
+   ],
+   "kind": "building",
+   "sprite": "res://assets/sprites/b_building.png"
+  },
+  {
+   "id": "e_hall",
+   "label": "东区礼堂",
+   "tile": [
+    56,
+    15,
+    3,
+    3
+   ],
+   "kind": "building",
+   "sprite": "res://assets/sprites/b_building.png",
+   "major": true
+  },
+  {
+   "id": "e_env",
+   "label": "环境与资源楼",
+   "tile": [
+    41,
+    19,
+    3,
+    2
+   ],
+   "kind": "building",
+   "sprite": "res://assets/sprites/b_building.png",
+   "major": true
+  },
+  {
+   "id": "e_chem",
+   "label": "化学与材料楼",
+   "tile": [
+    41,
+    23,
+    3,
+    2
+   ],
+   "kind": "building",
+   "sprite": "res://assets/sprites/b_building.png",
+   "major": true
+  },
+  {
+   "id": "e_science",
+   "label": "物质科学教研楼",
+   "tile": [
+    46,
+    27,
+    4,
+    3
+   ],
+   "kind": "building",
+   "sprite": "res://assets/sprites/b_building.png",
+   "major": true
+  },
+  {
+   "id": "e_earth",
+   "label": "地球与空间科学",
+   "tile": [
+    52,
+    27,
+    3,
+    2
+   ],
+   "kind": "building",
+   "sprite": "res://assets/sprites/b_building.png",
+   "major": true
+  },
+  {
+   "id": "e_nation",
+   "label": "国家实验室",
+   "tile": [
+    56,
+    30,
+    4,
+    3
+   ],
+   "kind": "building",
+   "sprite": "res://assets/sprites/b_building.png",
+   "major": true
+  },
+  {
+   "id": "e_star",
+   "label": "中科大星",
+   "tile": [
+    47,
+    9,
+    1,
+    1
+   ],
+   "kind": "landmark",
+   "major": true,
+   "landmark": "star"
+  },
+  {
+   "id": "e_museum",
+   "label": "校史馆",
+   "tile": [
+    48,
+    6,
+    2,
+    2
+   ],
+   "kind": "building",
+   "sprite": "res://assets/sprites/b_building.png",
+   "major": true
+  },
+  {
+   "id": "e_d1",
+   "label": "学生公寓",
+   "tile": [
+    45,
+    16,
+    2,
+    2
+   ],
+   "kind": "dorm",
+   "sprite": "res://assets/sprites/b_dorm.png"
+  },
+  {
+   "id": "e_d2",
+   "label": "学生公寓",
+   "tile": [
+    48,
+    16,
+    2,
+    2
+   ],
+   "kind": "dorm",
+   "sprite": "res://assets/sprites/b_dorm.png"
+  },
+  {
+   "id": "e_d3",
+   "label": "学生公寓",
+   "tile": [
+    45,
+    19,
+    2,
+    2
+   ],
+   "kind": "dorm",
+   "sprite": "res://assets/sprites/b_dorm.png"
+  },
+  {
+   "id": "e_d4",
+   "label": "学生公寓",
+   "tile": [
+    48,
+    19,
+    2,
+    2
+   ],
+   "kind": "dorm",
+   "sprite": "res://assets/sprites/b_dorm.png"
+  },
+  {
+   "id": "e_d5",
+   "label": "学生公寓",
+   "tile": [
+    45,
+    22,
+    2,
+    2
+   ],
+   "kind": "dorm",
+   "sprite": "res://assets/sprites/b_dorm.png"
+  },
+  {
+   "id": "e_d6",
+   "label": "学生公寓",
+   "tile": [
+    48,
+    22,
+    2,
+    2
+   ],
+   "kind": "dorm",
+   "sprite": "res://assets/sprites/b_dorm.png"
+  },
+  {
+   "id": "e_d7",
+   "label": "学生公寓",
+   "tile": [
+    51,
+    22,
+    2,
+    2
+   ],
+   "kind": "dorm",
+   "sprite": "res://assets/sprites/b_dorm.png"
+  },
+  {
+   "id": "feixi",
+   "label": "肥西路 · 流星招募",
+   "tile": [
+    21,
+    34,
+    2,
+    2
+   ],
+   "kind": "recruit",
+   "sprite": "res://assets/sprites/b_recruit.png",
+   "major": true
+  },
+  {
+   "id": "dragon",
+   "label": "星轨试炼（虚构）",
+   "tile": [
+    25,
+    40,
+    3,
+    2
+   ],
+   "kind": "battle",
+   "sprite": "res://assets/sprites/b_battle.png",
+   "major": true
+  }
+ ],
+ "courses": [
+  {
+   "id": "physics",
+   "title": "大学物理",
+   "building": "第一教学楼",
+   "summary": "示例课堂：小角度单摆的周期 T=2π√(L/g)。周期随摆长平方根增大，理想模型与摆球质量无关。多周期计时可降低单次计时反应误差占比。地球表面常用重力加速度约9.8 m/s²。",
+   "questions": [
+    {
+     "question": "小角度单摆的周期主要取决于什么？",
+     "options": [
+      "摆长与重力加速度",
+      "摆球颜色",
+      "摆球温度",
+      "绳子的颜色"
+     ],
+     "answer": 0,
+     "explanation": "T=2π√(L/g)。",
+     "source": "示例课堂：周期 T=2π√(L/g)。"
+    },
+    {
+     "question": "摆长变为原来的4倍，周期变为几倍？",
+     "options": [
+      "1倍",
+      "2倍",
+      "4倍",
+      "8倍"
+     ],
+     "answer": 1,
+     "explanation": "周期与摆长的平方根成正比。",
+     "source": "示例课堂：周期随摆长平方根增大。"
+    },
+    {
+     "question": "测量10个周期再除以10的主要目的是？",
+     "options": [
+      "改变重力",
+      "增大摆角",
+      "降低计时反应误差占比",
+      "改变摆球质量"
+     ],
+     "answer": 2,
+     "explanation": "较长时间测量可降低启停反应误差的相对影响。",
+     "source": "示例课堂：多周期计时可降低反应误差占比。"
+    },
+    {
+     "question": "小角度理想单摆周期与摆球质量有关吗？",
+     "options": [
+      "有关",
+      "无关"
+     ],
+     "answer": 1,
+     "explanation": "该理想公式不包含质量。",
+     "source": "示例课堂：理想模型与摆球质量无关。"
+    },
+    {
+     "question": "本实验使用的重力加速度是？",
+     "options": [
+      "0.98 m/s²",
+      "98 m/s²",
+      "9.8 m/s²",
+      "980 m/s²"
+     ],
+     "answer": 2,
+     "explanation": "本游戏模拟设置g=9.8 m/s²。",
+     "source": "示例课堂：重力加速度约9.8 m/s²。"
+    }
+   ]
+  },
+  {
+   "id": "math",
+   "title": "高等数学",
+   "building": "第二教学楼",
+   "summary": "示例课堂：导数表示瞬时变化率。x²的导数是2x，常数的导数是0。定积分可描述有向面积；在[a,b]上积分1的结果为b-a。函数可导必连续，连续不一定可导。",
+   "questions": [
+    {
+     "question": "x²的导数是？",
+     "options": [
+      "x",
+      "2x",
+      "x³",
+      "2"
+     ],
+     "answer": 1,
+     "explanation": "幂函数求导得到2x。",
+     "source": "示例课堂：x²的导数是2x。"
+    },
+    {
+     "question": "常数函数的导数是？",
+     "options": [
+      "0",
+      "1",
+      "常数本身",
+      "无穷大"
+     ],
+     "answer": 0,
+     "explanation": "常数不随自变量变化。",
+     "source": "示例课堂：常数的导数是0。"
+    },
+    {
+     "question": "导数表示什么？",
+     "options": [
+      "总路程",
+      "平均数",
+      "瞬时变化率",
+      "最大值"
+     ],
+     "answer": 2,
+     "explanation": "导数是局部瞬时变化率。",
+     "source": "示例课堂：导数表示瞬时变化率。"
+    },
+    {
+     "question": "在[2,5]上对1积分，结果是？",
+     "options": [
+      "2",
+      "3",
+      "5",
+      "7"
+     ],
+     "answer": 1,
+     "explanation": "5-2=3。",
+     "source": "示例课堂：积分1的结果为b-a。"
+    },
+    {
+     "question": "函数在一点可导，是否在该点连续？",
+     "options": [
+      "是",
+      "不一定"
+     ],
+     "answer": 0,
+     "explanation": "可导蕴含连续，反向不成立。",
+     "source": "示例课堂：可导必连续。"
+    }
+   ]
+  },
+  {
+   "id": "coding",
+   "title": "程序设计",
+   "building": "第三教学楼",
+   "summary": "示例课堂：数组用索引访问元素，常见语言从0开始。栈遵循后进先出，队列先进先出。二分查找要求序列有序，时间复杂度O(log n)。变量命名应清晰表达用途，测试需要覆盖边界情况。",
+   "questions": [
+    {
+     "question": "常见数组的第一个元素索引是？",
+     "options": [
+      "0",
+      "1",
+      "-1",
+      "10"
+     ],
+     "answer": 0,
+     "explanation": "许多语言采用从0起的索引。",
+     "source": "示例课堂：常见语言从0开始。"
+    },
+    {
+     "question": "栈的取出顺序是？",
+     "options": [
+      "先进先出",
+      "随机",
+      "后进先出",
+      "从小到大"
+     ],
+     "answer": 2,
+     "explanation": "栈为LIFO。",
+     "source": "示例课堂：栈遵循后进先出。"
+    },
+    {
+     "question": "二分查找的前提通常是？",
+     "options": [
+      "序列有序",
+      "所有数字相同",
+      "长度为1",
+      "数据是字符串"
+     ],
+     "answer": 0,
+     "explanation": "有序才能根据大小排除一半区间。",
+     "source": "示例课堂：二分查找要求序列有序。"
+    },
+    {
+     "question": "二分查找的时间复杂度是？",
+     "options": [
+      "O(n²)",
+      "O(n)",
+      "O(log n)",
+      "O(n!)"
+     ],
+     "answer": 2,
+     "explanation": "每次搜索范围大约减半。",
+     "source": "示例课堂：时间复杂度O(log n)。"
+    },
+    {
+     "question": "测试是否应包含边界情况？",
+     "options": [
+      "应该",
+      "不需要"
+     ],
+     "answer": 0,
+     "explanation": "边界是常见错误发生点。",
+     "source": "示例课堂：测试需要覆盖边界情况。"
+    }
+   ]
+  }
+ ],
+ "difficulty": {
+  "easy_at": 20,
+  "medium_at": 10
+ },
+ "battle_quiz": {
+  "use_course_questions": true,
+  "use_memo_questions": true,
+  "course_ids": [
+   "physics",
+   "math",
+   "coding"
+  ]
+ },
+ "spawn": [
+  32,
+  21
+ ]
+}

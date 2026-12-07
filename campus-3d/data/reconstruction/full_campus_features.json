@@ -1,0 +1,17 @@
+{
+  "bindings": {
+    "p10620":{"kind":"course","course":"physics","detail_scene":"res://scenes/CampusReconstruction.tscn","interaction_overview":[604,223]},
+    "p10624":{"kind":"course","course":"coding"},
+    "p10630":{"kind":"course","course":"math"},
+    "p10631":{"kind":"dialogue"},
+    "p10000113":{"kind":"dialogue"},
+    "p10662":{"kind":"notes"}
+  },
+  "game_markers": [
+    {"id":"tunnel","label":"东区地下通道 · 校歌奇遇","region":"east","source_position":[17426,6324],"kind":"tunnel","evidence":"gameplay_marker_unverified_entrance"},
+    {"id":"tunnel_mid","label":"中区地下通道 · 校歌奇遇","region":"middle","source_position":[16478,5840],"kind":"tunnel","evidence":"gameplay_marker_unverified_entrance"},
+    {"id":"feixi","label":"肥西路 · 流星招募","region":"middle","source_position":[12120,5350],"kind":"recruit","evidence":"gameplay_marker_not_real_facility"},
+    {"id":"dragon","label":"星轨恶龙试炼 · 虚构入口","region":"east","source_position":[17150,9780],"kind":"battle","evidence":"gameplay_marker_not_real_facility"}
+  ],
+  "detail_chunks":[{"id":"east_d201_v1","label":"教一精修区","region":"east","scene":"res://scenes/CampusReconstruction.tscn","data":"res://data/reconstruction/d201.json","status":"reference_redraw_sample"}]
+}

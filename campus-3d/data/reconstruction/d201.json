@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "id": "east_d201_v1",
+  "title": "教一 · 实景复刻样板",
+  "status": "reference_draft",
+  "world": [2048, 1536],
+  "source": {
+    "url": "https://map.ustc.edu.cn/",
+    "reference": "res://assets/reconstruction/references/d201_map_zoom1.png",
+    "origin": [18432, 5376],
+    "units_per_pixel": 1,
+    "coordinate_type": "official_oblique_scene_not_gps",
+    "checked_at": "2026-10-24",
+    "floor_plan": "https://www.teach.ustc.edu.cn/service/svc-resource/12388.html",
+    "facade_photo": "https://business.ustc.edu.cn/2010/1214/c28419a526438/page.htm",
+    "notice": "官网斜视底图人工描线；不是测绘尺寸。照片为2010年历史资料；当前外观和树木位置仍待实地核对。"
+  },
+  "scale": {
+    "player_scale": 0.75,
+    "player_visible_height_px": 18,
+    "assumed_person_height_m": 1.7,
+    "entrance_height_px": 25,
+    "floor_height_px_approx": 31,
+    "mode": "door_relative_visual_calibration_not_surveyed_meters",
+    "walk_speed": 76,
+    "zoom": 1.05
+  },
+  "spawn": [710, 1160],
+  "walk_boundary": [[76, 640], [1540, 850], [1710, 980], [1440, 1510], [60, 1510], [60, 1050]],
+  "building": {
+    "id": "p10620",
+    "source_pid": 10620,
+    "label": "第一教学楼（D201）",
+    "kind": "course",
+    "course": "physics",
+    "source_position": [19197, 6220],
+    "texture": "res://assets/reconstruction/d201_pixel_v2.png",
+    "texture_size": [1774, 887],
+    "rect": [155, 625, 1260, 630],
+    "entrance": [792, 1024],
+    "facade_floors": 3,
+    "review_status": "ai_reference_draft_needs_architectural_review",
+    "ground_polygons_texture_px": [
+      [[166, 305], [240, 190], [1725, 550], [1720, 590], [1630, 679], [1120, 565], [1070, 577], [955, 541], [820, 509], [692, 455], [339, 387]],
+      [[166, 305], [339, 387], [330, 550], [265, 654], [40, 590]],
+      [[1525, 650], [1720, 590], [1520, 866], [1308, 820], [1300, 731], [1360, 657], [1390, 661]]
+    ],
+    "occlusion_profile_texture_px": [[0, 590], [40, 590], [265, 654], [339, 387], [690, 455], [820, 509], [950, 540], [1070, 577], [1120, 565], [1300, 620], [1308, 820], [1520, 866], [1725, 590], [1774, 590]],
+    "note": "U形主楼/双翼/浅灰屋顶/红色墙面基于官方底图与楼层图；AI窗格细节未经逐窗验收。碰撞与贴图独立可修改。"
+  },
+  "roads": [
+    {"id": "north_connector", "label": "教一北侧连接路", "width": 48, "points": [[80, 610], [280, 684], [670, 756], [915, 800], [1240, 875], [1520, 941], [1810, 1000]]},
+    {"id": "guomoruo", "label": "郭沫若路", "width": 54, "points": [[245, 570], [174, 741], [100, 914], [48, 1020]]},
+    {"id": "tianshi", "label": "天使路", "width": 65, "points": [[1710, 780], [1585, 970], [1470, 1165], [1375, 1340], [1240, 1536]]},
+    {"id": "qianfen", "label": "勤奋路", "width": 21, "points": [[60, 1040], [430, 1150], [685, 1210], [1020, 1295], [1280, 1355], [1370, 1330]]},
+    {"id": "courtyard_center", "label": "教一正门步道", "width": 24, "points": [[792, 1024], [755, 1075], [710, 1160], [685, 1210], [675, 1240]]},
+    {"id": "courtyard_left", "label": "西侧院内步道", "width": 16, "points": [[455, 935], [412, 1025], [350, 1128]]},
+    {"id": "courtyard_right", "label": "东侧院内步道", "width": 16, "points": [[1115, 1080], [1067, 1165], [1020, 1295]]},
+    {"id": "plaza_axis", "label": "郭沫若广场步道", "width": 42, "points": [[650, 1280], [580, 1410], [510, 1536]]},
+    {"id": "yuquan", "label": "玉泉北路", "width": 62, "points": [[1320, 0], [1190, 250], [1070, 470], [950, 680], [915, 800]]}
+  ],
+  "water": [
+    {"id": "glasses_west", "points": [[511, 381], [560, 350], [670, 370], [750, 378], [814, 360], [907, 376], [936, 439], [910, 510], [875, 593], [856, 660], [790, 672], [683, 649], [617, 629], [561, 600], [511, 538], [496, 471]]},
+    {"id": "glasses_east", "points": [[1290, 440], [1360, 420], [1480, 411], [1565, 420], [1670, 435], [1735, 479], [1760, 534], [1710, 628], [1660, 740], [1610, 793], [1510, 810], [1450, 770], [1360, 746], [1235, 701], [1215, 646], [1255, 581], [1263, 503]]}
+  ],
+  "lawns": [
+    [[455, 950], [759, 1020], [668, 1190], [369, 1118]],
+    [[835, 1035], [1085, 1095], [997, 1265], [725, 1202]]
+  ],
+  "tree_rows": [
+    {"id": "west_road_allee", "points": [[205, 686], [114, 905], [85, 982]], "spacing": 61, "height": 70, "palette": "green"},
+    {"id": "qianfen_north", "points": [[109, 1037], [302, 1106], [601, 1178]], "spacing": 62, "height": 68, "palette": "green"},
+    {"id": "qianfen_east", "points": [[778, 1220], [1085, 1300], [1275, 1324]], "spacing": 62, "height": 65, "palette": "green"},
+    {"id": "courtyard_west", "points": [[486, 978], [438, 1060], [412, 1105]], "spacing": 48, "height": 63, "palette": "green"},
+    {"id": "courtyard_center", "points": [[672, 1033], [626, 1110], [608, 1148]], "spacing": 48, "height": 60, "palette": "green"},
+    {"id": "courtyard_east", "points": [[1027, 1110], [987, 1185], [964, 1235]], "spacing": 45, "height": 63, "palette": "green"},
+    {"id": "tianshi_east", "points": [[1545, 1045], [1450, 1200], [1390, 1300]], "spacing": 62, "height": 69, "palette": "green"},
+    {"id": "yuquan_west", "points": [[1185, 95], [1060, 350], [930, 593], [864, 731]], "spacing": 55, "height": 70, "palette": "pink"},
+    {"id": "yuquan_east", "points": [[1360, 100], [1230, 355], [1090, 610], [1014, 760]], "spacing": 55, "height": 70, "palette": "pink"}
+  ],
+  "groves": [
+    {"id": "courtyard_west_grove", "boundary": [[500, 972], [638, 1013], [559, 1150], [446, 1114]], "spacing": 50, "height": 58},
+    {"id": "courtyard_east_grove", "boundary": [[858, 1060], [997, 1096], [930, 1220], [778, 1180]], "spacing": 52, "height": 57},
+    {"id": "plaza_west_grove", "boundary": [[80, 1220], [485, 1290], [400, 1510], [75, 1510]], "spacing": 67, "height": 76},
+    {"id": "plaza_east_grove", "boundary": [[840, 1350], [1190, 1420], [1130, 1536], [745, 1536]], "spacing": 64, "height": 73},
+    {"id": "north_shore", "boundary": [[550, 670], [815, 710], [825, 745], [560, 703]], "spacing": 45, "height": 66}
+  ],
+  "vegetation_accuracy": "行道树带/绿地区域按官方图人工描摹，树数与单株位置为占位，未完成逐株核对。",
+  "next_chunks": ["教一周边入口与植被实景核对", "眼镜湖与玉泉北路", "第二教学楼与少年班学院", "东中区连接隧道"]
+}

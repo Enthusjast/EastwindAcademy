@@ -1,0 +1,58 @@
+{
+  "campus": "east",
+  "source_reference": "assets/reconstruction/references/full_east/official_zoom2.png",
+  "coordinate_frame": "Full official East map scaled uniformly to 760 units high. at is the visible trunk foot; crown is for visual review only.",
+  "coverage_note": "Local counts of illustrated trunks inside each contour. Tree forms describe the symbol on the map, not a botanical identification or a field survey.",
+  "areas": [
+    {
+      "id": "ceremony_garden_west_walk_south_two_beds",
+      "label": "礼仪花园西侧红砖步道南端两组行道树",
+      "polygon": [[477.8,290.7],[484.2,279.9],[488.4,280.6],[482.3,292.3]],
+      "trees": [
+        {"id":"east-ceremony-walk-01","at":[479.8,290.6],"crown":[478.8,284.4],"kind":"broadleaf"},
+        {"id":"east-ceremony-walk-02","at":[481.2,290.7],"crown":[481.4,284.8],"kind":"broadleaf"},
+        {"id":"east-ceremony-walk-03","at":[485.0,281.6],"crown":[484.6,275.5],"kind":"broadleaf"},
+        {"id":"east-ceremony-walk-04","at":[486.8,281.6],"crown":[486.9,276.0],"kind":"broadleaf"}
+      ]
+    },
+    {
+      "id":"ruziniu_front_west_tree_pits",
+      "label":"孺子牛路西侧斑马线至第三树穴",
+      "polygon":[[440.5,357.5],[472.6,364.6],[472.6,368.9],[440.5,362.2]],
+      "notes":"First three pavement pits east of the zebra crossing; two visibly separate stems in the first bed, then two single stems. The subsequent trees screened by crowns from across the street are outside this count.",
+      "trees":[
+        {"id":"east_rz_w_01","at":[442.9,360.9],"crown":[441.8,354.4],"height":8.2,"kind":"broadleaf"},
+        {"id":"east_rz_w_02","at":[444.6,360.8],"crown":[445.0,354.5],"height":8.0,"kind":"broadleaf"},
+        {"id":"east_rz_w_03","at":[458.7,364.6],"crown":[457.6,358.4],"height":8.4,"kind":"broadleaf"},
+        {"id":"east_rz_w_04","at":[470.7,366.9],"crown":[469.9,361.0],"height":8.4,"kind":"broadleaf"}
+      ]
+    },
+    {
+      "id":"ruziniu_front_east_tree_pits",
+      "label":"孺子牛路教学楼门廊东侧前三个树穴",
+      "polygon":[[526.2,376.9],[558.1,383.7],[558.5,388.1],[526.2,381.1]],
+      "notes":"Three unobstructed planting pits east of the entrance. Two distinct stems flank the first tree square. Beyond the third square, another crown hides behind an opposite roof, so its base is not included.",
+      "trees":[
+        {"id":"east_rz_e_01","at":[528.6,379.8],"crown":[528.6,373.9],"height":8.2,"kind":"broadleaf"},
+        {"id":"east_rz_e_02","at":[530.3,380.5],"crown":[530.6,374.5],"height":8.2,"kind":"broadleaf"},
+        {"id":"east_rz_e_03","at":[545.5,383.9],"crown":[544.4,377.9],"height":8.4,"kind":"broadleaf"},
+        {"id":"east_rz_e_04","at":[556.8,386.5],"crown":[556.0,380.5],"height":8.4,"kind":"broadleaf"}
+      ]
+    },
+    {
+      "id": "four_archways_parking_verge_west_end",
+      "label": "四牌楼路停车带西侧八株行道树",
+      "polygon": [[348.8,512.5],[395.3,521.7],[395.4,525.1],[348.5,515.6]],
+      "trees": [
+        {"id":"east-archways-verge-01","at":[350.8,514.9],"crown":[350.7,508.6],"kind":"golden","height":9.5},
+        {"id":"east-archways-verge-02","at":[356.6,516.6],"crown":[356.9,510.0],"kind":"columnar","height":9.5},
+        {"id":"east-archways-verge-03","at":[363.5,515.9],"crown":[363.6,509.7],"kind":"golden","height":9.3},
+        {"id":"east-archways-verge-04","at":[367.9,517.7],"crown":[368.0,511.0],"kind":"golden","height":10.0},
+        {"id":"east-archways-verge-05","at":[372.7,519.3],"crown":[372.6,512.9],"kind":"golden","height":9.5},
+        {"id":"east-archways-verge-06","at":[379.2,520.2],"crown":[379.1,513.8],"kind":"columnar","height":9.5},
+        {"id":"east-archways-verge-07","at":[387.6,522.7],"crown":[387.4,516.3],"kind":"golden","height":9.5},
+        {"id":"east-archways-verge-08","at":[394.1,522.7],"crown":[394.3,516.7],"kind":"columnar","height":8.7}
+      ]
+    }
+  ]
+}

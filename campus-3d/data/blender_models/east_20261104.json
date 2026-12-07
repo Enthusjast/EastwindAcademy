@@ -1,0 +1,347 @@
+{
+  "schema_version": 1,
+  "id": "east_20261104",
+  "label": "东校区 · Blender 像素风（首批 64 栋独特建筑）",
+  "accuracy": "Reference-inferred oblique geometry; not measured building dimensions",
+  "style": "warm low-resolution pixel art, original campus geometry",
+  "source_reference": "assets/reconstruction/references/full_east/official_zoom2.png",
+  "floor_height": 3.4,
+  "parts": [
+    {
+      "id": "p10621",
+      "floors": 2,
+      "height": 6.8
+    },
+    {
+      "id": "p10622",
+      "floors": 16,
+      "height": 54.4
+    },
+    {
+      "id": "p10623",
+      "floors": 15,
+      "height": 51.0
+    },
+    {
+      "id": "p10624",
+      "floors": 5,
+      "height": 17.0
+    },
+    {
+      "id": "p10625",
+      "floors": 7,
+      "height": 23.8
+    },
+    {
+      "id": "p10626",
+      "floors": 6,
+      "height": 20.4
+    },
+    {
+      "id": "p10630",
+      "floors": 9,
+      "height": 30.599999999999998
+    },
+    {
+      "id": "p10631",
+      "floors": 5,
+      "height": 17.0
+    },
+    {
+      "id": "p10632",
+      "floors": 1,
+      "height": 3.4
+    },
+    {
+      "id": "p16877",
+      "floors": 2,
+      "height": 6.8
+    },
+    {
+      "id": "p10662",
+      "floors": 5,
+      "height": 17.0
+    },
+    {
+      "id": "p17946",
+      "floors": 3,
+      "height": 10.2
+    },
+    {
+      "id": "p17947",
+      "floors": 3,
+      "height": 10.2
+    },
+    {
+      "id": "p10633",
+      "floors": 3,
+      "height": 10.2
+    },
+    {
+      "id": "p10636",
+      "floors": 6,
+      "height": 20.4
+    },
+    {
+      "id": "p10637",
+      "floors": 3,
+      "height": 10.2
+    },
+    {
+      "id": "p10638",
+      "floors": 3,
+      "height": 10.2
+    },
+    {
+      "id": "p10667",
+      "floors": 13,
+      "height": 44.199999999999996
+    },
+    {
+      "id": "p10640",
+      "floors": 14,
+      "height": 47.6
+    },
+    {
+      "id": "p17948",
+      "floors": 18,
+      "height": 61.199999999999996
+    },
+    {
+      "id": "p10652",
+      "floors": 18,
+      "height": 61.199999999999996
+    },
+    {
+      "id": "p10651",
+      "floors": 5,
+      "height": 17.0
+    },
+    {
+      "id": "p17949",
+      "floors": 10,
+      "height": 34.0
+    },
+    {
+      "id": "p10649",
+      "floors": 2,
+      "height": 6.8
+    },
+    {
+      "id": "p10643",
+      "floors": 5,
+      "height": 17.0
+    },
+    {
+      "id": "p10642",
+      "floors": 3,
+      "height": 10.2
+    },
+    {
+      "id": "p10644",
+      "floors": 5,
+      "height": 17.0
+    },
+    {
+      "id": "p10645",
+      "floors": 3,
+      "height": 10.2
+    },
+    {
+      "id": "p10646",
+      "floors": 3,
+      "height": 10.2
+    },
+    {
+      "id": "p10648",
+      "floors": 10,
+      "height": 34.0
+    },
+    {
+      "id": "p11862",
+      "floors": 4,
+      "height": 13.6
+    },
+    {
+      "id": "p11867",
+      "floors": 3,
+      "height": 10.2
+    },
+    {
+      "id": "p10664",
+      "floors": 4,
+      "height": 13.6
+    },
+    {
+      "id": "p10660",
+      "floors": 5,
+      "height": 17.0
+    },
+    {
+      "id": "p17945",
+      "floors": 5,
+      "height": 17.0
+    },
+    {
+      "id": "east_visual_west_lab",
+      "floors": 4,
+      "height": 13.6
+    },
+    {
+      "id": "p10657",
+      "floors": 6,
+      "height": 20.4
+    },
+    {
+      "id": "p10666",
+      "floors": 4,
+      "height": 13.6
+    },
+    {
+      "id": "p10670",
+      "floors": 4,
+      "height": 13.6
+    },
+    {
+      "id": "p10672",
+      "floors": 5,
+      "height": 17.0
+    },
+    {
+      "id": "p10678",
+      "floors": 4,
+      "height": 13.6
+    },
+    {
+      "id": "p10682",
+      "floors": 4,
+      "height": 13.6
+    },
+    {
+      "id": "p10683",
+      "floors": 6,
+      "height": 20.4
+    },
+    {
+      "id": "p10684",
+      "floors": 6,
+      "height": 20.4
+    },
+    {
+      "id": "p10711",
+      "floors": 6,
+      "height": 20.4
+    },
+    {
+      "id": "p10710",
+      "floors": 6,
+      "height": 20.4
+    },
+    {
+      "id": "p10718",
+      "floors": 5,
+      "height": 17.0
+    },
+    {
+      "id": "p10835",
+      "floors": 3,
+      "height": 10.2
+    },
+    {
+      "id": "p10834",
+      "floors": 5,
+      "height": 17.0
+    },
+    {
+      "id": "p10690",
+      "floors": 5,
+      "height": 17.0
+    },
+    {
+      "id": "p13866",
+      "floors": 3,
+      "height": 10.2
+    },
+    {
+      "id": "p13867",
+      "floors": 2,
+      "height": 6.8
+    },
+    {
+      "id": "p13869",
+      "floors": 3,
+      "height": 10.2
+    },
+    {
+      "id": "p13870",
+      "floors": 2,
+      "height": 6.8
+    },
+    {
+      "id": "p13871",
+      "floors": 2,
+      "height": 6.8
+    },
+    {
+      "id": "p10675",
+      "floors": 6,
+      "height": 20.4
+    },
+    {
+      "id": "p10708",
+      "floors": 5,
+      "height": 17.0
+    },
+    {
+      "id": "p10706",
+      "floors": 4,
+      "height": 13.6
+    },
+    {
+      "id": "p10704",
+      "floors": 6,
+      "height": 20.4
+    },
+    {
+      "id": "p10722",
+      "floors": 6,
+      "height": 20.4
+    },
+    {
+      "id": "p17956",
+      "floors": 5,
+      "height": 17.0
+    },
+    {
+      "id": "east_kindergarten_wing",
+      "floors": 2,
+      "height": 6.8
+    },
+    {
+      "id": "east_kindergarten_wing_b",
+      "floors": 2,
+      "height": 6.8
+    },
+    {
+      "id": "east_sports_annex",
+      "floors": 2,
+      "height": 6.8
+    }
+  ],
+  "bounds": [
+    -330.4599914550781,
+    -209.6768035888672,
+    329.8399963378906,
+    209.009033203125
+  ],
+  "entrance": [
+    -267.2200050354004,
+    -12.186628818511963
+  ],
+  "spawn": [
+    -267.2200050354004,
+    -21.186628818511963
+  ],
+  "glb_dir": "assets/blender_campus/east_20261104",
+  "group_glb": "assets/blender_campus/east_20261104/east_campus_group.glb"
+}

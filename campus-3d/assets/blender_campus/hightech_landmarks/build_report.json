@@ -1,0 +1,43 @@
+{
+  "blender_version": "4.5.14 LTS",
+  "buildings": [
+    {
+      "id": "p18006",
+      "label": "高新体育馆",
+      "blend": "art/blender/hightech_landmarks/p18006.blend",
+      "glb": "assets/blender_campus/hightech_landmarks/p18006.glb",
+      "mesh_objects": 3,
+      "clone_of": "",
+      "reference_status": "Orange curved diamond-lattice roof, blue skylight cells, silver clerestory and red podium interpreted from official map; interior and hidden walls unverified."
+    },
+    {
+      "id": "p17996",
+      "label": "图书教育中心",
+      "blend": "art/blender/hightech_landmarks/p17996.blend",
+      "glb": "assets/blender_campus/hightech_landmarks/p17996.glb",
+      "mesh_objects": 4,
+      "clone_of": "",
+      "reference_status": "13 storeys documented by the builder. Horizontal grey louvers, red inner courtyard, rooftop white perimeter trusses and planted podium reconstructed from visible reference. Height follows map silhouette, not measured metres."
+    },
+    {
+      "id": "hightech_stadium_stand",
+      "label": "高新田径场看台",
+      "blend": "art/blender/hightech_landmarks/hightech_stadium_stand.blend",
+      "glb": "assets/blender_campus/hightech_landmarks/hightech_stadium_stand.glb",
+      "mesh_objects": 2,
+      "clone_of": "",
+      "reference_status": "Long stand trace retained; six seating terraces and segmented silver canopy modeled. Hidden support rooms unverified."
+    }
+  ],
+  "unique_buildings": 3,
+  "all_mesh_objects": 9,
+  "image_textures": 0,
+  "generated_sources": {
+    "art/blender/hightech_landmarks/p18006.blend": "d8de99f2091fe7929625ad2590a80d760efe500fd7d926eaf78fa7fd5aec0dd7",
+    "art/blender/hightech_landmarks/p17996.blend": "e62c1484d66b74ec1ef77b36807438402a14eb98585f09ad99f46de77862746e",
+    "art/blender/hightech_landmarks/hightech_stadium_stand.blend": "e1a8ba5ebb36e4f0cbba0d4216aa78d4b8a5aa120fcf78cdfbb4a0747356f1e7",
+    "art/blender/hightech_landmarks/hightech_landmarks_group.blend": "6c41efee8d0ffbe6b4aa329e297e7f65f0885611e8822d5c29206cf0e4b7717f"
+  },
+  "authoring": "data\\blender_models\\hightech_landmarks_authored.json",
+  "status": "pending_same_camera_review"
+}

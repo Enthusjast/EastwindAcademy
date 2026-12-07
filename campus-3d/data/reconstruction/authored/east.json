@@ -1,0 +1,4310 @@
+{
+ "region": "east",
+ "coordinate_space": "overview_1280x760",
+ "source": "assets/reconstruction/references/full_east/official_zoom2.png",
+ "status": "manual_reference_trace_draft_not_surveyed",
+ "notice": "逐一观察官网斜视图描出的地面轮廓草稿；不是按POI用途生成方盒。屋顶投影反推落地轮廓，层数为图示视觉估计，需现场照片复核。多个单位共用同楼仅建一次。clone_of仅用于图上明确成排同型的住宅/宿舍，并保留各自ID。灰色半透明示意楼和被遮挡部分不冒充已测定建筑。",
+ "buildings": [
+  {
+   "id": "p10620",
+   "source_poi": "p10620",
+   "label": "第一教学楼 D201",
+   "chunk": "d201",
+   "status": "three_wing_footprint_from_reviewed_chunk"
+  },
+  {
+   "id": "p10621",
+   "source_poi": "p10621",
+   "label": "专家楼",
+   "status": "manual_reference_trace",
+   "wall_color": "#c99162",
+   "parts": [
+    {
+     "footprint": [
+      [
+       680,
+       130
+      ],
+      [
+       690,
+       113
+      ],
+      [
+       716,
+       120
+      ],
+      [
+       707,
+       137
+      ]
+     ],
+     "floors": 2,
+     "roof_type": "gable",
+     "roof_color": "#87908a"
+    },
+    {
+     "footprint": [
+      [
+       713,
+       137
+      ],
+      [
+       725,
+       120
+      ],
+      [
+       752,
+       127
+      ],
+      [
+       741,
+       145
+      ]
+     ],
+     "floors": 2,
+     "roof_type": "gable",
+     "roof_color": "#87908a"
+    },
+    {
+     "footprint": [
+      [
+       706,
+       147
+      ],
+      [
+       713,
+       136
+      ],
+      [
+       725,
+       139
+      ],
+      [
+       720,
+       152
+      ]
+     ],
+     "floors": 2,
+     "roof_type": "gable",
+     "roof_color": "#8c948e"
+    }
+   ]
+  },
+  {
+   "id": "p10622",
+   "source_poi": "p10622",
+   "label": "教学行政楼",
+   "status": "manual_reference_trace",
+   "wall_color": "#b96648",
+   "parts": [
+    {
+     "footprint": [
+      [
+       817,
+       104
+      ],
+      [
+       830,
+       87
+      ],
+      [
+       915,
+       109
+      ],
+      [
+       902,
+       128
+      ]
+     ],
+     "floors": 16,
+     "roof_type": "hip",
+     "roof_color": "#b9c0bc",
+     "window_pitch": 25
+    },
+    {
+     "footprint": [
+      [
+       819,
+       113
+      ],
+      [
+       827,
+       103
+      ],
+      [
+       848,
+       108
+      ],
+      [
+       842,
+       120
+      ]
+     ],
+     "floors": 2,
+     "roof_type": "hip",
+     "roof_color": "#b9c0bc"
+    }
+   ]
+  },
+  {
+   "id": "p10623",
+   "source_poi": "p10623",
+   "label": "管理科学教学科研楼",
+   "status": "manual_reference_trace",
+   "wall_color": "#b86448",
+   "parts": [
+    {
+     "footprint": [
+      [
+       951,
+       135
+      ],
+      [
+       966,
+       116
+      ],
+      [
+       1042,
+       137
+      ],
+      [
+       1028,
+       156
+      ]
+     ],
+     "floors": 15,
+     "roof_type": "hip",
+     "roof_color": "#b9c0bc",
+     "window_pitch": 25
+    },
+    {
+     "footprint": [
+      [
+       943,
+       142
+      ],
+      [
+       952,
+       128
+      ],
+      [
+       968,
+       133
+      ],
+      [
+       961,
+       149
+      ]
+     ],
+     "floors": 3,
+     "roof_type": "hip",
+     "roof_color": "#b9c0bc"
+    }
+   ]
+  },
+  {
+   "id": "p10624",
+   "source_poi": "p10624",
+   "label": "第五教学楼",
+   "status": "manual_reference_trace",
+   "wall_color": "#c7c3ae",
+   "parts": [
+    {
+     "footprint": [
+      [
+       895.1,
+       137.1
+      ],
+      [
+       872.1,
+       129.9
+      ],
+      [
+       857.8,
+       149.4
+      ],
+      [
+       881.6,
+       155.5
+      ]
+     ],
+     "floors": 5,
+     "roof_type": "hip",
+     "roof_color": "#b9c0bc"
+    },
+    {
+     "footprint": [
+      [
+       917.1,
+       169.0
+      ],
+      [
+       931.0,
+       146.0
+      ],
+      [
+       907.0,
+       139.0
+      ],
+      [
+       894.9,
+       159.0
+      ],
+      [
+       899.0,
+       160.0
+      ],
+      [
+       897.3,
+       163.2
+      ]
+     ],
+     "floors": 5,
+     "roof_type": "hip",
+     "roof_color": "#b9c0bc"
+    },
+    {
+     "footprint": [
+      [
+       955.9,
+       181.1
+      ],
+      [
+       970.0,
+       158.1
+      ],
+      [
+       947.0,
+       150.9
+      ],
+      [
+       931.9,
+       173.9
+      ]
+     ],
+     "floors": 5,
+     "roof_type": "hip",
+     "roof_color": "#b9c0bc"
+    },
+    {
+     "footprint": [
+      [
+       955.9,
+       167.0
+      ],
+      [
+       964.1,
+       153.9
+      ],
+      [
+       876.0,
+       131.1
+      ],
+      [
+       867.1,
+       144.0
+      ]
+     ],
+     "floors": 3,
+     "roof_type": "flat",
+     "roof_color": "#aab9b5"
+    }
+   ],
+   "trace_note": "2026-10-31 与邻楼重叠裁边（p10678）"
+  },
+  {
+   "id": "p10625",
+   "source_poi": "p10625",
+   "label": "东区科研楼",
+   "status": "manual_reference_trace",
+   "wall_color": "#c5cfc9",
+   "parts": [
+    {
+     "footprint": [
+      [
+       985,
+       173
+      ],
+      [
+       996,
+       157
+      ],
+      [
+       1041,
+       168
+      ],
+      [
+       1031,
+       186
+      ]
+     ],
+     "floors": 6,
+     "roof_type": "flat",
+     "window_pitch": 25,
+     "roof_feature": "vents"
+    },
+    {
+     "footprint": [
+      [
+       1031,
+       185
+      ],
+      [
+       1055,
+       151
+      ],
+      [
+       1072,
+       157
+      ],
+      [
+       1049,
+       192
+      ]
+     ],
+     "floors": 6,
+     "roof_type": "flat",
+     "window_pitch": 25,
+     "roof_feature": "vents"
+    },
+    {
+     "footprint": [
+      [
+       1039,
+       166
+      ],
+      [
+       1049,
+       153
+      ],
+      [
+       1068,
+       159
+      ],
+      [
+       1058,
+       173
+      ]
+     ],
+     "floors": 7,
+     "roof_type": "flat",
+     "window_pitch": 25,
+     "roof_feature": "vents"
+    }
+   ]
+  },
+  {
+   "id": "p10626",
+   "source_poi": "p10626",
+   "label": "所系结合专家公寓2",
+   "status": "manual_reference_trace",
+   "wall_color": "#d1ad79",
+   "parts": [
+    {
+     "footprint": [
+      [
+       752,
+       168
+      ],
+      [
+       765,
+       150
+      ],
+      [
+       831,
+       168
+      ],
+      [
+       818,
+       188
+      ]
+     ],
+     "floors": 5,
+     "roof_type": "gable",
+     "roof_color": "#bfc8bb",
+     "window_pitch": 23,
+     "wall_color": "#b0573f",
+     "facade_style": "balcony"
+    },
+    {
+     "footprint": [
+      [
+       758,
+       158
+      ],
+      [
+       769,
+       146
+      ],
+      [
+       821,
+       159
+      ],
+      [
+       814,
+       173
+      ]
+     ],
+     "floors": 6,
+     "roof_type": "gable",
+     "roof_color": "#c5cec0",
+     "windows": 8,
+     "wall_color": "#b0573f",
+     "facade_style": "balcony"
+    }
+   ]
+  },
+  {
+   "id": "p10627",
+   "source_poi": "p10627",
+   "label": "所系结合专家公寓1",
+   "status": "manual_reference_trace",
+   "clone_of": "p10626",
+   "offset": [
+    -22,
+    39
+   ]
+  },
+  {
+   "id": "p10630",
+   "source_poi": "p10630",
+   "label": "第二教学楼 D205",
+   "status": "manual_reference_trace",
+   "wall_color": "#d2d8ce",
+   "parts": [
+    {
+     "footprint": [
+      [
+       741.0,
+       348.1
+      ],
+      [
+       754.1,
+       327.1
+      ],
+      [
+       681.1,
+       308.0
+      ],
+      [
+       668.0,
+       327.1
+      ],
+      [
+       721.9,
+       342.6
+      ],
+      [
+       726.1,
+       338.9
+      ],
+      [
+       741.0,
+       345.1
+      ],
+      [
+       739.8,
+       347.8
+      ]
+     ],
+     "floors": 8,
+     "roof_type": "hip",
+     "roof_color": "#b9c0bc",
+     "window_pitch": 22
+    },
+    {
+     "footprint": [
+      [
+       681.1,
+       313.9
+      ],
+      [
+       693.0,
+       289.0
+      ],
+      [
+       678.1,
+       285.0
+      ],
+      [
+       664.0,
+       309.0
+      ]
+     ],
+     "floors": 8,
+     "roof_type": "hip",
+     "roof_color": "#b9c0bc",
+     "windows": 2
+    },
+    {
+     "footprint": [
+      [
+       745.9,
+       346.1
+      ],
+      [
+       758.0,
+       327.1
+      ],
+      [
+       745.9,
+       324.1
+      ],
+      [
+       735.0,
+       340.9
+      ]
+     ],
+     "floors": 9,
+     "roof_type": "hip",
+     "roof_color": "#b9c0bc",
+     "windows": 2
+    }
+   ],
+   "trace_note": "2026-10-31 与邻楼重叠裁边（p16877）"
+  },
+  {
+   "id": "p10631",
+   "source_poi": "p10631",
+   "label": "少年班学院 D204",
+   "status": "manual_reference_trace",
+   "wall_color": "#d5d4bd",
+   "parts": [
+    {
+     "footprint": [
+      [
+       642,
+       338
+      ],
+      [
+       656,
+       314
+      ],
+      [
+       668,
+       319
+      ],
+      [
+       655,
+       343
+      ]
+     ],
+     "floors": 5,
+     "roof_type": "flat",
+     "roof_color": "#d5d5c5",
+     "windows": 3,
+     "roof_feature": "vents"
+    }
+   ]
+  },
+  {
+   "id": "p10632",
+   "source_poi": "p10632",
+   "label": "水上报告厅 D203",
+   "status": "manual_reference_trace",
+   "wall_color": "#d3c9a9",
+   "parts": [
+    {
+     "footprint": [
+      [
+       676,
+       297
+      ],
+      [
+       682,
+       286
+      ],
+      [
+       734,
+       300
+      ],
+      [
+       727,
+       312
+      ]
+     ],
+     "floors": 1,
+     "roof_type": "gable",
+     "roof_color": "#a8563f",
+     "windows": 6
+    }
+   ]
+  },
+  {
+   "id": "p16877",
+   "source_poi": "p16877",
+   "label": "教二楼南侧附楼",
+   "status": "manual_reference_trace",
+   "wall_color": "#dbd8bd",
+   "parts": [
+    {
+     "footprint": [
+      [
+       690,
+       354
+      ],
+      [
+       700,
+       341
+      ],
+      [
+       718,
+       346
+      ],
+      [
+       726,
+       339
+      ],
+      [
+       741,
+       345
+      ],
+      [
+       735,
+       359
+      ],
+      [
+       718,
+       357
+      ],
+      [
+       711,
+       365
+      ]
+     ],
+     "floors": 2,
+     "roof_type": "flat",
+     "roof_color": "#bac4ba",
+     "windows": 2
+    }
+   ]
+  },
+  {
+   "id": "p10662",
+   "source_poi": "p10662",
+   "source_aliases": [
+    "p10628"
+   ],
+   "label": "东区图书馆与办公楼组团",
+   "status": "manual_reference_trace",
+   "wall_color": "#cc8958",
+   "parts": [
+    {
+     "footprint": [
+      [
+       476,
+       331
+      ],
+      [
+       486,
+       315
+      ],
+      [
+       560,
+       334
+      ],
+      [
+       550,
+       351
+      ]
+     ],
+     "floors": 3,
+     "roof_type": "flat",
+     "roof_color": "#b3beb7",
+     "window_pitch": 22
+    },
+    {
+     "footprint": [
+      [
+       557,
+       352
+      ],
+      [
+       567,
+       335
+      ],
+      [
+       601,
+       344
+      ],
+      [
+       591,
+       361
+      ]
+     ],
+     "floors": 3,
+     "roof_type": "flat",
+     "roof_color": "#b3beb7",
+     "window_pitch": 22
+    },
+    {
+     "footprint": [
+      [
+       460,
+       352
+      ],
+      [
+       473,
+       332
+      ],
+      [
+       512,
+       343
+      ],
+      [
+       500,
+       363
+      ]
+     ],
+     "floors": 5,
+     "roof_type": "flat",
+     "roof_color": "#b6c3b9",
+     "window_pitch": 21,
+     "roof_feature": "vents"
+    },
+    {
+     "footprint": [
+      [
+       532,
+       373
+      ],
+      [
+       543,
+       352
+      ],
+      [
+       583,
+       363
+      ],
+      [
+       573,
+       384
+      ]
+     ],
+     "floors": 5,
+     "roof_type": "flat",
+     "roof_color": "#b6c3b9",
+     "window_pitch": 21,
+     "roof_feature": "vents"
+    },
+    {
+     "footprint": [
+      [
+       503,
+       366
+      ],
+      [
+       515,
+       348
+      ],
+      [
+       542,
+       355
+      ],
+      [
+       531,
+       375
+      ]
+     ],
+     "floors": 4,
+     "roof_type": "flat",
+     "roof_color": "#b7c0b7",
+     "windows": 4,
+     "roof_feature": "vents"
+    },
+    {
+     "footprint": [
+      [
+       510,
+       373
+      ],
+      [
+       516,
+       362
+      ],
+      [
+       529,
+       366
+      ],
+      [
+       523,
+       378
+      ]
+     ],
+     "floors": 2,
+     "roof_type": "flat",
+     "roof_color": "#d2d5c5",
+     "windows": 1
+    }
+   ]
+  },
+  {
+   "id": "p17946",
+   "source_poi": "p17946",
+   "label": "行政楼 D218",
+   "status": "manual_reference_trace",
+   "wall_color": "#dbd0b3",
+   "parts": [
+    {
+     "footprint": [
+      [
+       524,
+       402
+      ],
+      [
+       534,
+       386
+      ],
+      [
+       599,
+       403
+      ],
+      [
+       589,
+       419
+      ]
+     ],
+     "floors": 3,
+     "roof_type": "gable",
+     "roof_color": "#b77552",
+     "window_pitch": 23
+    },
+    {
+     "footprint": [
+      [
+       550,
+       410
+      ],
+      [
+       556,
+       399
+      ],
+      [
+       570,
+       403
+      ],
+      [
+       564,
+       415
+      ]
+     ],
+     "floors": 3,
+     "roof_type": "gable",
+     "roof_color": "#a96347",
+     "windows": 2
+    }
+   ]
+  },
+  {
+   "id": "p17947",
+   "source_poi": "p17947",
+   "label": "校史馆 D219",
+   "status": "manual_reference_trace",
+   "wall_color": "#dbd1b9",
+   "parts": [
+    {
+     "footprint": [
+      [
+       496,
+       456
+      ],
+      [
+       506,
+       441
+      ],
+      [
+       571,
+       459
+      ],
+      [
+       561,
+       474
+      ]
+     ],
+     "floors": 3,
+     "roof_type": "gable",
+     "roof_color": "#b77652",
+     "window_pitch": 23
+    },
+    {
+     "footprint": [
+      [
+       523,
+       465
+      ],
+      [
+       528,
+       454
+      ],
+      [
+       543,
+       457
+      ],
+      [
+       538,
+       469
+      ]
+     ],
+     "floors": 3,
+     "roof_type": "gable",
+     "roof_color": "#a96347",
+     "windows": 2
+    }
+   ]
+  },
+  {
+   "id": "p10633",
+   "source_poi": "p10633",
+   "label": "东区食堂 D208",
+   "status": "manual_reference_trace",
+   "wall_color": "#c9d0c6",
+   "parts": [
+    {
+     "footprint": [
+      [
+       620,
+       408
+      ],
+      [
+       635,
+       387
+      ],
+      [
+       708,
+       406
+      ],
+      [
+       694,
+       429
+      ]
+     ],
+     "floors": 3,
+     "roof_type": "flat",
+     "roof_color": "#b4bfbc",
+     "window_pitch": 23,
+     "roof_feature": "ribbed"
+    },
+    {
+     "footprint": [
+      [
+       624,
+       397
+      ],
+      [
+       632,
+       384
+      ],
+      [
+       656,
+       390
+      ],
+      [
+       649,
+       404
+      ]
+     ],
+     "floors": 3,
+     "roof_type": "flat",
+     "roof_color": "#c1c9bf",
+     "windows": 3,
+     "roof_feature": "ribbed"
+    }
+   ]
+  },
+  {
+   "id": "p10636",
+   "source_poi": "p10636",
+   "label": "师生活动中心 D211",
+   "status": "manual_reference_trace",
+   "wall_color": "#c0cbc6",
+   "parts": [
+    {
+     "footprint": [
+      [
+       612,
+       450
+      ],
+      [
+       629,
+       423
+      ],
+      [
+       686,
+       439
+      ],
+      [
+       670,
+       465
+      ]
+     ],
+     "floors": 6,
+     "roof_type": "flat",
+     "roof_color": "#a8b9b8",
+     "window_pitch": 22,
+     "roof_feature": "vents"
+    },
+    {
+     "footprint": [
+      [
+       605,
+       441
+      ],
+      [
+       619,
+       420
+      ],
+      [
+       634,
+       424
+      ],
+      [
+       621,
+       447
+      ]
+     ],
+     "floors": 3,
+     "roof_type": "flat",
+     "roof_color": "#b9c5be",
+     "windows": 3
+    },
+    {
+     "footprint": [
+      [
+       653,
+       459
+      ],
+      [
+       663,
+       443
+      ],
+      [
+       679,
+       448
+      ],
+      [
+       670,
+       465
+      ]
+     ],
+     "floors": 4,
+     "roof_type": "flat",
+     "roof_color": "#b9c5be",
+     "windows": 3,
+     "roof_feature": "vents"
+    }
+   ]
+  },
+  {
+   "id": "p10637",
+   "source_poi": "p10637",
+   "label": "服务楼 D213",
+   "status": "manual_reference_trace",
+   "wall_color": "#ccd0bc",
+   "parts": [
+    {
+     "footprint": [
+      [
+       592,
+       477
+      ],
+      [
+       603,
+       462
+      ],
+      [
+       668,
+       480
+      ],
+      [
+       656,
+       496
+      ]
+     ],
+     "floors": 3,
+     "roof_type": "flat",
+     "roof_color": "#b5c0b5",
+     "window_pitch": 25
+    }
+   ]
+  },
+  {
+   "id": "p10638",
+   "source_poi": "p10638",
+   "label": "档案馆 D214",
+   "status": "manual_reference_trace",
+   "wall_color": "#c7c9b5",
+   "parts": [
+    {
+     "footprint": [
+      [
+       574,
+       497
+      ],
+      [
+       587,
+       479
+      ],
+      [
+       642,
+       494
+      ],
+      [
+       631,
+       512
+      ]
+     ],
+     "floors": 3,
+     "roof_type": "flat",
+     "roof_color": "#b6c2b6",
+     "window_pitch": 24
+    }
+   ]
+  },
+  {
+   "id": "p10667",
+   "source_poi": "p10667",
+   "label": "物质科学教研 A 楼",
+   "status": "manual_reference_trace",
+   "wall_color": "#a7b1b2",
+   "parts": [
+    {
+     "footprint": [
+      [
+       449,
+       552
+      ],
+      [
+       462,
+       533
+      ],
+      [
+       527,
+       551
+      ],
+      [
+       514,
+       571
+      ]
+     ],
+     "floors": 12,
+     "roof_type": "flat",
+     "roof_color": "#bcc6c5",
+     "window_pitch": 20,
+     "roof_feature": "vents"
+    },
+    {
+     "footprint": [
+      [
+       455,
+       544
+      ],
+      [
+       466,
+       529
+      ],
+      [
+       515,
+       542
+      ],
+      [
+       505,
+       559
+      ]
+     ],
+     "floors": 13,
+     "roof_type": "flat",
+     "roof_color": "#c5ccc6",
+     "window_pitch": 22,
+     "roof_feature": "vents"
+    }
+   ]
+  },
+  {
+   "id": "p10640",
+   "source_poi": "p10640",
+   "label": "物质科学教研 B 楼",
+   "status": "manual_reference_trace",
+   "wall_color": "#a8b3b3",
+   "parts": [
+    {
+     "footprint": [
+      [
+       538,
+       555
+      ],
+      [
+       553,
+       534
+      ],
+      [
+       613,
+       551
+      ],
+      [
+       598,
+       574
+      ]
+     ],
+     "floors": 13,
+     "roof_type": "flat",
+     "roof_color": "#c1cac5",
+     "window_pitch": 21,
+     "roof_feature": "vents"
+    },
+    {
+     "footprint": [
+      [
+       545,
+       542
+      ],
+      [
+       558,
+       524
+      ],
+      [
+       602,
+       537
+      ],
+      [
+       589,
+       555
+      ]
+     ],
+     "floors": 14,
+     "roof_type": "flat",
+     "roof_color": "#c6cfca",
+     "window_pitch": 22,
+     "roof_feature": "vents"
+    }
+   ]
+  },
+  {
+   "id": "p17948",
+   "source_poi": "p17948",
+   "label": "物质科学教研 C 楼",
+   "status": "manual_reference_trace",
+   "wall_color": "#a6b2b2",
+   "parts": [
+    {
+     "footprint": [
+      [
+       504,
+       623
+      ],
+      [
+       520,
+       599
+      ],
+      [
+       583,
+       617
+      ],
+      [
+       568,
+       644
+      ]
+     ],
+     "floors": 17,
+     "roof_type": "flat",
+     "roof_color": "#c2ccc6",
+     "window_pitch": 21,
+     "roof_feature": "vents"
+    },
+    {
+     "footprint": [
+      [
+       509,
+       610
+      ],
+      [
+       523,
+       590
+      ],
+      [
+       576,
+       605
+      ],
+      [
+       562,
+       626
+      ]
+     ],
+     "floors": 18,
+     "roof_type": "flat",
+     "roof_color": "#c9d0c8",
+     "window_pitch": 23,
+     "roof_feature": "vents"
+    }
+   ]
+  },
+  {
+   "id": "p10652",
+   "source_poi": "p10652",
+   "label": "基础科学教学实验中心（18层大楼）",
+   "status": "manual_reference_trace",
+   "wall_color": "#c4cbc8",
+   "parts": [
+    {
+     "footprint": [
+      [
+       332,
+       646
+      ],
+      [
+       346,
+       622
+      ],
+      [
+       394,
+       633
+      ],
+      [
+       382,
+       659
+      ]
+     ],
+     "floors": 18,
+     "roof_type": "flat",
+     "roof_color": "#bec8c4",
+     "window_pitch": 27,
+     "roof_feature": "vents"
+    },
+    {
+     "footprint": [
+      [
+       337,
+       656
+      ],
+      [
+       354,
+       640
+      ],
+      [
+       412,
+       655
+      ],
+      [
+       399,
+       674
+      ]
+     ],
+     "floors": 2,
+     "roof_type": "flat",
+     "roof_color": "#bdc7c1",
+     "window_pitch": 24
+    }
+   ]
+  },
+  {
+   "id": "p10651",
+   "source_poi": "p10651",
+   "label": "新数学楼 D224",
+   "status": "manual_reference_trace",
+   "wall_color": "#d0d7ca",
+   "parts": [
+    {
+     "footprint": [
+      [
+       351,
+       585
+      ],
+      [
+       363,
+       566
+      ],
+      [
+       434,
+       587
+      ],
+      [
+       424,
+       605
+      ]
+     ],
+     "floors": 5,
+     "roof_type": "flat",
+     "roof_color": "#bcc9c4",
+     "window_pitch": 23,
+     "roof_feature": "vents"
+    }
+   ]
+  },
+  {
+   "id": "p17949",
+   "source_poi": "p17949",
+   "label": "地球和空间科学前沿研究中心",
+   "status": "manual_reference_trace",
+   "wall_color": "#c98d65",
+   "parts": [
+    {
+     "footprint": [
+      [
+       488,
+       692
+      ],
+      [
+       505,
+       667
+      ],
+      [
+       557,
+       681
+      ],
+      [
+       542,
+       709
+      ]
+     ],
+     "floors": 4,
+     "roof_type": "flat",
+     "roof_color": "#b9c8c3",
+     "window_color": "#467d94",
+     "window_pitch": 20,
+     "roof_feature": "vents"
+    },
+    {
+     "footprint": [
+      [
+       495,
+       664
+      ],
+      [
+       507,
+       644
+      ],
+      [
+       546,
+       656
+      ],
+      [
+       533,
+       677
+      ]
+     ],
+     "floors": 10,
+     "roof_type": "flat",
+     "roof_color": "#b9c9c8",
+     "window_color": "#39768f",
+     "window_pitch": 18,
+     "roof_feature": "vents"
+    },
+    {
+     "footprint": [
+      [
+       543,
+       704
+      ],
+      [
+       558,
+       680
+      ],
+      [
+       583,
+       687
+      ],
+      [
+       569,
+       714
+      ]
+     ],
+     "floors": 4,
+     "roof_type": "flat",
+     "roof_color": "#becac5",
+     "windows": 4,
+     "roof_feature": "vents"
+    }
+   ]
+  },
+  {
+   "id": "p10649",
+   "source_poi": "p10649",
+   "label": "大礼堂 D331",
+   "status": "manual_reference_trace",
+   "wall_color": "#c7c9b6",
+   "parts": [
+    {
+     "footprint": [
+      [
+       230,
+       537
+      ],
+      [
+       244,
+       515
+      ],
+      [
+       318,
+       531
+      ],
+      [
+       303,
+       557
+      ]
+     ],
+     "floors": 2,
+     "roof_type": "gable",
+     "roof_color": "#bcc6bd",
+     "windows": 8
+    }
+   ]
+  },
+  {
+   "id": "p10643",
+   "source_poi": "p10643",
+   "label": "单分子实验楼 D232",
+   "status": "manual_reference_trace",
+   "wall_color": "#d3d9cd",
+   "parts": [
+    {
+     "footprint": [
+      [
+       260,
+       588
+      ],
+      [
+       279,
+       556
+      ],
+      [
+       293,
+       560
+      ],
+      [
+       274,
+       593
+      ]
+     ],
+     "floors": 5,
+     "roof_type": "flat",
+     "roof_color": "#bac8bf",
+     "windows": 3,
+     "roof_feature": "vents"
+    },
+    {
+     "footprint": [
+      [
+       274,
+       592
+      ],
+      [
+       288,
+       572
+      ],
+      [
+       320,
+       581
+      ],
+      [
+       307,
+       601
+      ]
+     ],
+     "floors": 3,
+     "roof_type": "flat",
+     "roof_color": "#bccbc1",
+     "windows": 5
+    }
+   ]
+  },
+  {
+   "id": "p10642",
+   "source_poi": "p10642",
+   "label": "计算小楼 D233",
+   "status": "manual_reference_trace",
+   "wall_color": "#d6d5bd",
+   "parts": [
+    {
+     "footprint": [
+      [
+       266,
+       610
+      ],
+      [
+       277,
+       595
+      ],
+      [
+       313,
+       605
+      ],
+      [
+       302,
+       621
+      ]
+     ],
+     "floors": 3,
+     "roof_type": "flat",
+     "roof_color": "#b8c3b8",
+     "windows": 5
+    }
+   ]
+  },
+  {
+   "id": "p10644",
+   "source_poi": "p10644",
+   "label": "近代物理楼 D234",
+   "status": "manual_reference_trace",
+   "wall_color": "#d4d9c9",
+   "parts": [
+    {
+     "footprint": [
+      [
+       203,
+       574
+      ],
+      [
+       221,
+       548
+      ],
+      [
+       239,
+       554
+      ],
+      [
+       221,
+       580
+      ]
+     ],
+     "floors": 5,
+     "roof_type": "flat",
+     "roof_color": "#b7c7bf",
+     "windows": 3,
+     "roof_feature": "vents"
+    },
+    {
+     "footprint": [
+      [
+       213,
+       580
+      ],
+      [
+       224,
+       565
+      ],
+      [
+       249,
+       572
+      ],
+      [
+       239,
+       588
+      ]
+     ],
+     "floors": 2,
+     "roof_type": "flat",
+     "roof_color": "#b7c7bf",
+     "windows": 4
+    }
+   ]
+  },
+  {
+   "id": "p10645",
+   "source_poi": "p10645",
+   "label": "化学实验楼 D347",
+   "status": "manual_reference_trace",
+   "wall_color": "#d6dccd",
+   "parts": [
+    {
+     "footprint": [
+      [
+       184,
+       595
+      ],
+      [
+       196,
+       576
+      ],
+      [
+       222,
+       583
+      ],
+      [
+       210,
+       603
+      ]
+     ],
+     "floors": 3,
+     "roof_type": "flat",
+     "roof_color": "#b8c7bb",
+     "windows": 4
+    }
+   ]
+  },
+  {
+   "id": "p10646",
+   "source_poi": "p10646",
+   "label": "材料楼 D345",
+   "status": "manual_reference_trace",
+   "wall_color": "#d5d9c9",
+   "parts": [
+    {
+     "footprint": [
+      [
+       147,
+       563
+      ],
+      [
+       161,
+       542
+      ],
+      [
+       182,
+       549
+      ],
+      [
+       168,
+       570
+      ]
+     ],
+     "floors": 3,
+     "roof_type": "flat",
+     "roof_color": "#b3c2b9",
+     "windows": 3
+    }
+   ]
+  },
+  {
+   "id": "p10648",
+   "source_poi": "p10648",
+   "label": "环境与资源楼",
+   "status": "manual_reference_trace",
+   "wall_color": "#c3cdc8",
+   "parts": [
+    {
+     "footprint": [
+      [
+       89,
+       497
+      ],
+      [
+       103,
+       475
+      ],
+      [
+       168,
+       492
+      ],
+      [
+       153,
+       515
+      ]
+     ],
+     "floors": 9,
+     "roof_type": "flat",
+     "roof_color": "#bdc9c4",
+     "window_pitch": 24,
+     "roof_feature": "vents"
+    },
+    {
+     "footprint": [
+      [
+       152,
+       514
+      ],
+      [
+       172,
+       484
+      ],
+      [
+       187,
+       489
+      ],
+      [
+       168,
+       521
+      ]
+     ],
+     "floors": 9,
+     "roof_type": "flat",
+     "roof_color": "#bdc9c4",
+     "windows": 4,
+     "roof_feature": "vents"
+    },
+    {
+     "footprint": [
+      [
+       173,
+       496
+      ],
+      [
+       191,
+       469
+      ],
+      [
+       219,
+       477
+      ],
+      [
+       201,
+       505
+      ]
+     ],
+     "floors": 10,
+     "roof_type": "flat",
+     "roof_color": "#c0cbc6",
+     "windows": 5,
+     "roof_feature": "vents"
+    }
+   ]
+  },
+  {
+   "id": "p11862",
+   "source_poi": "p11862",
+   "label": "化材院行政楼 D336",
+   "status": "manual_reference_trace",
+   "wall_color": "#cbd2c8",
+   "parts": [
+    {
+     "footprint": [
+      [
+       140,
+       466
+      ],
+      [
+       155,
+       442
+      ],
+      [
+       174,
+       447
+      ],
+      [
+       159,
+       472
+      ]
+     ],
+     "floors": 4,
+     "roof_type": "flat",
+     "roof_color": "#bbc8bf",
+     "windows": 3,
+     "roof_feature": "vents"
+    },
+    {
+     "footprint": [
+      [
+       159,
+       472
+      ],
+      [
+       171,
+       454
+      ],
+      [
+       191,
+       459
+      ],
+      [
+       179,
+       478
+      ]
+     ],
+     "floors": 4,
+     "roof_type": "flat",
+     "roof_color": "#bbc8bf",
+     "windows": 3,
+     "roof_feature": "vents"
+    }
+   ]
+  },
+  {
+   "id": "p11867",
+   "source_poi": "p11867",
+   "label": "校医院门诊楼",
+   "status": "manual_reference_trace",
+   "wall_color": "#cdd8d0",
+   "parts": [
+    {
+     "footprint": [
+      [
+       29,
+       540
+      ],
+      [
+       42,
+       521
+      ],
+      [
+       93,
+       535
+      ],
+      [
+       79,
+       557
+      ]
+     ],
+     "floors": 3,
+     "roof_type": "flat",
+     "roof_color": "#b6c8c0",
+     "window_pitch": 24
+    },
+    {
+     "footprint": [
+      [
+       81,
+       558
+      ],
+      [
+       96,
+       534
+      ],
+      [
+       116,
+       540
+      ],
+      [
+       101,
+       565
+      ]
+     ],
+     "floors": 3,
+     "roof_type": "flat",
+     "roof_color": "#bacbc3",
+     "windows": 3
+    }
+   ]
+  },
+  {
+   "id": "p10664",
+   "source_poi": "p10664",
+   "label": "国际学院 D325",
+   "status": "manual_reference_trace",
+   "wall_color": "#c88b5d",
+   "parts": [
+    {
+     "footprint": [
+      [
+       325,
+       435
+      ],
+      [
+       336,
+       420
+      ],
+      [
+       369,
+       429
+      ],
+      [
+       357,
+       445
+      ]
+     ],
+     "floors": 4,
+     "roof_type": "flat",
+     "roof_color": "#a9bcb5",
+     "windows": 5,
+     "roof_feature": "vents"
+    },
+    {
+     "footprint": [
+      [
+       328,
+       423
+      ],
+      [
+       334,
+       414
+      ],
+      [
+       361,
+       421
+      ],
+      [
+       355,
+       431
+      ]
+     ],
+     "floors": 3,
+     "roof_type": "flat",
+     "roof_color": "#b7c6bb",
+     "windows": 4
+    }
+   ]
+  },
+  {
+   "id": "p10660",
+   "source_poi": "p10660",
+   "label": "学生服务中心",
+   "status": "manual_reference_trace",
+   "wall_color": "#d0d9ce",
+   "parts": [
+    {
+     "footprint": [
+      [
+       299,
+       484
+      ],
+      [
+       312,
+       466
+      ],
+      [
+       342,
+       474
+      ],
+      [
+       330,
+       493
+      ]
+     ],
+     "floors": 4,
+     "roof_type": "flat",
+     "roof_color": "#b7c9bf",
+     "windows": 5,
+     "roof_feature": "vents"
+    },
+    {
+     "footprint": [
+      [
+       315,
+       471
+      ],
+      [
+       323,
+       459
+      ],
+      [
+       344,
+       464
+      ],
+      [
+       336,
+       478
+      ]
+     ],
+     "floors": 5,
+     "roof_type": "flat",
+     "roof_color": "#c3cec4",
+     "windows": 3,
+     "roof_feature": "vents"
+    }
+   ]
+  },
+  {
+   "id": "p17945",
+   "source_poi": "p17945",
+   "label": "机械厂平房 D357",
+   "status": "manual_reference_trace",
+   "wall_color": "#c1bda7",
+   "parts": [
+    {
+     "footprint": [
+      [
+       62,
+       420
+      ],
+      [
+       77,
+       395
+      ],
+      [
+       156,
+       416
+      ],
+      [
+       141,
+       442
+      ]
+     ],
+     "floors": 5,
+     "roof_type": "flat",
+     "roof_color": "#b6bfb8",
+     "window_pitch": 24,
+     "roof_feature": "vents"
+    },
+    {
+     "footprint": [
+      [
+       117,
+       406
+      ],
+      [
+       130,
+       387
+      ],
+      [
+       176,
+       400
+      ],
+      [
+       162,
+       419
+      ]
+     ],
+     "floors": 5,
+     "roof_type": "flat",
+     "roof_color": "#b8c1b8",
+     "window_pitch": 24,
+     "roof_feature": "vents"
+    }
+   ]
+  },
+  {
+   "id": "east_visual_west_lab",
+   "label": "西侧橙墙实验楼（外形 E36，名称待复核）",
+   "status": "manual_reference_trace",
+   "wall_color": "#c88f62",
+   "parts": [
+    {
+     "footprint": [
+      [
+       117,
+       371
+      ],
+      [
+       130,
+       352
+      ],
+      [
+       177,
+       364
+      ],
+      [
+       164,
+       385
+      ]
+     ],
+     "floors": 4,
+     "roof_type": "flat",
+     "roof_color": "#b9c2b8",
+     "windows": 6,
+     "roof_feature": "vents"
+    },
+    {
+     "footprint": [
+      [
+       141,
+       354
+      ],
+      [
+       154,
+       337
+      ],
+      [
+       184,
+       345
+      ],
+      [
+       172,
+       365
+      ]
+     ],
+     "floors": 4,
+     "roof_type": "flat",
+     "roof_color": "#c0c8bc",
+     "windows": 4,
+     "roof_feature": "vents"
+    }
+   ]
+  },
+  {
+   "id": "p10657",
+   "source_poi": "p10657",
+   "label": "学生公寓320",
+   "status": "manual_reference_trace",
+   "reuse_family": "east_student_dorm_320_323",
+   "wall_color": "#c6cdb7",
+   "parts": [
+    {
+     "footprint": [
+      [
+       340,
+       322
+      ],
+      [
+       352,
+       303
+      ],
+      [
+       430,
+       324
+      ],
+      [
+       417,
+       344
+      ]
+     ],
+     "floors": 6,
+     "roof_type": "gable",
+     "roof_color": "#b8c5ba",
+     "window_pitch": 23,
+     "wall_color": "#b0573f",
+     "facade_style": "balcony"
+    }
+   ]
+  },
+  {
+   "id": "p10656",
+   "source_poi": "p10656",
+   "label": "学生公寓321",
+   "status": "manual_reference_trace",
+   "clone_of": "p10657",
+   "offset": [
+    -16,
+    27
+   ]
+  },
+  {
+   "id": "p10655",
+   "source_poi": "p10655",
+   "label": "学生公寓322",
+   "status": "manual_reference_trace",
+   "clone_of": "p10657",
+   "offset": [
+    -30,
+    50
+   ]
+  },
+  {
+   "id": "p10654",
+   "source_poi": "p10654",
+   "label": "学生公寓323",
+   "status": "manual_reference_trace",
+   "clone_of": "p10657",
+   "offset": [
+    -42,
+    73
+   ]
+  },
+  {
+   "id": "p10666",
+   "source_poi": "p10666",
+   "label": "学生公寓229",
+   "status": "manual_reference_trace",
+   "reuse_family": "east_student_dorm_229_230",
+   "wall_color": "#b88c72",
+   "parts": [
+    {
+     "footprint": [
+      [
+       374,
+       483
+      ],
+      [
+       387,
+       464
+      ],
+      [
+       446,
+       480
+      ],
+      [
+       433,
+       499
+      ]
+     ],
+     "floors": 4,
+     "roof_type": "gable",
+     "roof_color": "#a3afa7",
+     "window_pitch": 24
+    }
+   ]
+  },
+  {
+   "id": "p10665",
+   "source_poi": "p10665",
+   "label": "学生公寓230",
+   "status": "manual_reference_trace",
+   "clone_of": "p10666",
+   "offset": [
+    -14,
+    23
+   ]
+  },
+  {
+   "id": "p10670",
+   "source_poi": "p10670",
+   "label": "学生公寓221",
+   "status": "manual_reference_trace",
+   "wall_color": "#b99073",
+   "parts": [
+    {
+     "footprint": [
+      [
+       467,
+       492
+      ],
+      [
+       479,
+       473
+      ],
+      [
+       540,
+       490
+      ],
+      [
+       527,
+       510
+      ]
+     ],
+     "floors": 4,
+     "roof_type": "gable",
+     "roof_color": "#a9b6ac",
+     "window_pitch": 23,
+     "wall_color": "#b0573f",
+     "facade_style": "balcony"
+    }
+   ]
+  },
+  {
+   "id": "p10672",
+   "source_poi": "p10672",
+   "label": "学生公寓366",
+   "status": "manual_reference_trace",
+   "wall_color": "#d0d6c8",
+   "parts": [
+    {
+     "footprint": [
+      [
+       7,
+       467
+      ],
+      [
+       20,
+       447
+      ],
+      [
+       83,
+       464
+      ],
+      [
+       70,
+       485
+      ]
+     ],
+     "floors": 5,
+     "roof_type": "gable",
+     "roof_color": "#bac7bd",
+     "window_pitch": 24,
+     "wall_color": "#b0573f",
+     "facade_style": "balcony"
+    }
+   ]
+  },
+  {
+   "id": "p10671",
+   "source_poi": "p10671",
+   "label": "学生公寓367",
+   "status": "manual_reference_trace",
+   "clone_of": "p10672",
+   "offset": [
+    -12,
+    24
+   ]
+  },
+  {
+   "id": "p10678",
+   "source_poi": "p10678",
+   "label": "7号楼",
+   "status": "manual_reference_trace",
+   "reuse_family": "east_residential_low_north",
+   "wall_color": "#d3ceb1",
+   "parts": [
+    {
+     "footprint": [
+      [
+       841,
+       165
+      ],
+      [
+       852,
+       148
+      ],
+      [
+       899,
+       160
+      ],
+      [
+       889,
+       178
+      ]
+     ],
+     "floors": 4,
+     "roof_type": "flat",
+     "roof_color": "#bcc7b8",
+     "window_pitch": 25,
+     "roof_feature": "vents"
+    }
+   ]
+  },
+  {
+   "id": "p10679",
+   "source_poi": "p10679",
+   "label": "15号楼",
+   "status": "manual_reference_trace",
+   "clone_of": "p10678",
+   "offset": [
+    62,
+    16
+   ]
+  },
+  {
+   "id": "p10680",
+   "source_poi": "p10680",
+   "label": "8号楼",
+   "status": "manual_reference_trace",
+   "clone_of": "p10678",
+   "offset": [
+    -11.7,
+    24.7
+   ],
+   "trace_note": "2026-10-31 克隆体微调避让重叠"
+  },
+  {
+   "id": "p10682",
+   "source_poi": "p10682",
+   "label": "17号楼",
+   "status": "manual_reference_trace",
+   "wall_color": "#d5d1b8",
+   "parts": [
+    {
+     "footprint": [
+      [
+       875,
+       207
+      ],
+      [
+       883,
+       193
+      ],
+      [
+       921,
+       203
+      ],
+      [
+       912,
+       219
+      ]
+     ],
+     "floors": 4,
+     "roof_type": "flat",
+     "roof_color": "#c1c8b9",
+     "windows": 5,
+     "roof_feature": "vents"
+    }
+   ]
+  },
+  {
+   "id": "p10683",
+   "source_poi": "p10683",
+   "label": "12号楼",
+   "status": "manual_reference_trace",
+   "reuse_family": "east_residential_north_four",
+   "wall_color": "#c6cfc7",
+   "parts": [
+    {
+     "footprint": [
+      [
+       804,
+       240
+      ],
+      [
+       817,
+       221
+      ],
+      [
+       860,
+       233
+      ],
+      [
+       847,
+       252
+      ]
+     ],
+     "floors": 6,
+     "roof_type": "flat",
+     "roof_color": "#aebfb8",
+     "window_pitch": 23,
+     "roof_feature": "vents"
+    }
+   ]
+  },
+  {
+   "id": "p10685",
+   "source_poi": "p10685",
+   "label": "13号楼",
+   "status": "manual_reference_trace",
+   "clone_of": "p10683",
+   "offset": [
+    -10,
+    20
+   ]
+  },
+  {
+   "id": "p10687",
+   "source_poi": "p10687",
+   "label": "14号楼",
+   "status": "manual_reference_trace",
+   "clone_of": "p10683",
+   "offset": [
+    -21,
+    40
+   ]
+  },
+  {
+   "id": "p10684",
+   "source_poi": "p10684",
+   "label": "19号楼",
+   "status": "manual_reference_trace",
+   "wall_color": "#c8d0c7",
+   "parts": [
+    {
+     "footprint": [
+      [
+       858,
+       253
+      ],
+      [
+       871,
+       234
+      ],
+      [
+       923,
+       248
+      ],
+      [
+       910,
+       269
+      ]
+     ],
+     "floors": 6,
+     "roof_type": "flat",
+     "roof_color": "#b2c1b7",
+     "window_pitch": 23,
+     "roof_feature": "vents"
+    }
+   ]
+  },
+  {
+   "id": "p10686",
+   "source_poi": "p10686",
+   "label": "20号楼",
+   "status": "manual_reference_trace",
+   "clone_of": "p10684",
+   "offset": [
+    -9,
+    21
+   ]
+  },
+  {
+   "id": "p10688",
+   "source_poi": "p10688",
+   "label": "21号楼",
+   "status": "manual_reference_trace",
+   "clone_of": "p10684",
+   "offset": [
+    -18.0,
+    42.0
+   ],
+   "trace_note": "2026-10-31 克隆体微调避让重叠"
+  },
+  {
+   "id": "p10711",
+   "source_poi": "p10711",
+   "label": "23号楼",
+   "status": "manual_reference_trace",
+   "reuse_family": "east_residential_east_finger",
+   "wall_color": "#d0d6c8",
+   "parts": [
+    {
+     "footprint": [
+      [
+       964,
+       213
+      ],
+      [
+       977,
+       193
+      ],
+      [
+       1011,
+       203
+      ],
+      [
+       998,
+       224
+      ]
+     ],
+     "floors": 5,
+     "roof_type": "flat",
+     "roof_color": "#b3c2b8",
+     "window_pitch": 24,
+     "roof_feature": "vents"
+    },
+    {
+     "footprint": [
+      [
+       999,
+       223
+      ],
+      [
+       1008,
+       209
+      ],
+      [
+       1021,
+       213
+      ],
+      [
+       1011,
+       229
+      ]
+     ],
+     "floors": 6,
+     "roof_type": "flat",
+     "roof_color": "#b7c4ba",
+     "windows": 2,
+     "roof_feature": "vents"
+    }
+   ]
+  },
+  {
+   "id": "p10710",
+   "source_poi": "p10710",
+   "label": "24号楼",
+   "status": "manual_reference_trace",
+   "wall_color": "#cad4c8",
+   "parts": [
+    {
+     "footprint": [
+      [
+       1014,
+       212
+      ],
+      [
+       1024,
+       197
+      ],
+      [
+       1047,
+       203
+      ],
+      [
+       1037,
+       219
+      ]
+     ],
+     "floors": 6,
+     "roof_type": "flat",
+     "roof_color": "#bac7bc",
+     "windows": 3,
+     "roof_feature": "vents"
+    }
+   ]
+  },
+  {
+   "id": "p10712",
+   "source_poi": "p10712",
+   "label": "27号楼",
+   "status": "manual_reference_trace",
+   "clone_of": "p10711",
+   "offset": [
+    -12.9,
+    20.8
+   ],
+   "trace_note": "2026-10-31 克隆体微调避让重叠"
+  },
+  {
+   "id": "p10713",
+   "source_poi": "p10713",
+   "label": "25号楼",
+   "status": "manual_reference_trace",
+   "clone_of": "p10710",
+   "offset": [
+    -4.7,
+    19.5
+   ],
+   "trace_note": "2026-10-31 克隆体微调避让重叠"
+  },
+  {
+   "id": "p10715",
+   "source_poi": "p10715",
+   "label": "28号楼",
+   "status": "manual_reference_trace",
+   "clone_of": "p10711",
+   "offset": [
+    -25.2,
+    43.7
+   ],
+   "trace_note": "2026-10-31 克隆体微调避让重叠"
+  },
+  {
+   "id": "p10714",
+   "source_poi": "p10714",
+   "label": "26号楼",
+   "status": "manual_reference_trace",
+   "clone_of": "p10710",
+   "offset": [
+    -20,
+    44
+   ]
+  },
+  {
+   "id": "p10717",
+   "source_poi": "p10717",
+   "label": "29号楼",
+   "status": "manual_reference_trace",
+   "clone_of": "p10711",
+   "offset": [
+    -31,
+    63
+   ],
+   "enabled": false,
+   "disabled_reason": "克隆落位与「30号楼」重叠且周边无空位"
+  },
+  {
+   "id": "p10716",
+   "source_poi": "p10716",
+   "label": "33号楼",
+   "status": "manual_reference_trace",
+   "clone_of": "p10710",
+   "offset": [
+    -31,
+    65
+   ]
+  },
+  {
+   "id": "p10718",
+   "source_poi": "p10718",
+   "label": "30号楼",
+   "status": "manual_reference_trace",
+   "wall_color": "#cfc59f",
+   "parts": [
+    {
+     "footprint": [
+      [
+       917,
+       276
+      ],
+      [
+       930,
+       257
+      ],
+      [
+       980,
+       270
+      ],
+      [
+       967,
+       291
+      ]
+     ],
+     "floors": 5,
+     "roof_type": "flat",
+     "roof_color": "#b7c2b0",
+     "window_pitch": 22,
+     "roof_feature": "vents"
+    }
+   ]
+  },
+  {
+   "id": "p10719",
+   "source_poi": "p10719",
+   "label": "34号楼",
+   "status": "manual_reference_trace",
+   "clone_of": "p10710",
+   "offset": [
+    -41,
+    87
+   ]
+  },
+  {
+   "id": "p10835",
+   "source_poi": "p10835",
+   "label": "老干部活动中心 D40",
+   "status": "manual_reference_trace",
+   "wall_color": "#d3d6b8",
+   "parts": [
+    {
+     "footprint": [
+      [
+       811.0,
+       298.1
+      ],
+      [
+       788.0,
+       291.9
+      ],
+      [
+       778.1,
+       307.0
+      ],
+      [
+       787.3,
+       310.1
+      ],
+      [
+       787.9,
+       309.0
+      ],
+      [
+       803.0,
+       313.1
+      ]
+     ],
+     "floors": 3,
+     "roof_type": "flat",
+     "roof_color": "#b0bfae",
+     "windows": 3
+    }
+   ],
+   "trace_note": "2026-10-31 与邻楼重叠裁边（p10690）"
+  },
+  {
+   "id": "p10834",
+   "source_poi": "p10834",
+   "label": "41号楼",
+   "status": "manual_reference_trace",
+   "reuse_family": "east_residential_mid_41_45",
+   "wall_color": "#d7d9bd",
+   "parts": [
+    {
+     "footprint": [
+      [
+       844.1,
+       326.1
+      ],
+      [
+       855.0,
+       307.0
+      ],
+      [
+       821.1,
+       298.1
+      ],
+      [
+       810.0,
+       314.9
+      ],
+      [
+       842.9,
+       324.1
+      ],
+      [
+       842.1,
+       325.4
+      ]
+     ],
+     "floors": 5,
+     "roof_type": "flat",
+     "roof_color": "#b6c3ac",
+     "window_pitch": 23,
+     "roof_feature": "vents"
+    }
+   ],
+   "trace_note": "2026-10-31 与邻楼重叠裁边（p10690）"
+  },
+  {
+   "id": "p10690",
+   "source_poi": "p10690",
+   "label": "42号楼",
+   "status": "manual_reference_trace",
+   "wall_color": "#d6d8bb",
+   "parts": [
+    {
+     "footprint": [
+      [
+       775,
+       330
+      ],
+      [
+       788,
+       309
+      ],
+      [
+       843,
+       324
+      ],
+      [
+       830,
+       346
+      ]
+     ],
+     "floors": 5,
+     "roof_type": "flat",
+     "roof_color": "#b8c3ad",
+     "window_pitch": 23,
+     "roof_feature": "vents"
+    }
+   ]
+  },
+  {
+   "id": "p10691",
+   "source_poi": "p10691",
+   "label": "44号楼",
+   "status": "manual_reference_trace",
+   "clone_of": "p10690",
+   "offset": [
+    -11,
+    25
+   ]
+  },
+  {
+   "id": "p10692",
+   "source_poi": "p10692",
+   "label": "45号楼",
+   "status": "manual_reference_trace",
+   "clone_of": "p10690",
+   "offset": [
+    -22,
+    49
+   ]
+  },
+  {
+   "id": "p13866",
+   "source_poi": "p13866",
+   "label": "幼儿园35号楼",
+   "status": "manual_reference_trace",
+   "wall_color": "#9bc4cb",
+   "parts": [
+    {
+     "footprint": [
+      [
+       910,
+       299
+      ],
+      [
+       919,
+       287
+      ],
+      [
+       942,
+       293
+      ],
+      [
+       934,
+       307
+      ]
+     ],
+     "floors": 3,
+     "roof_type": "flat",
+     "roof_color": "#90b3bd",
+     "windows": 3
+    },
+    {
+     "footprint": [
+      [
+       936,
+       306
+      ],
+      [
+       945,
+       293
+      ],
+      [
+       967,
+       299
+      ],
+      [
+       958,
+       314
+      ]
+     ],
+     "floors": 2,
+     "roof_type": "flat",
+     "roof_color": "#83b1c0",
+     "windows": 3
+    }
+   ]
+  },
+  {
+   "id": "p13867",
+   "source_poi": "p13867",
+   "label": "幼儿园36号楼",
+   "status": "manual_reference_trace",
+   "wall_color": "#c1d0c1",
+   "parts": [
+    {
+     "footprint": [
+      [
+       857,
+       325
+      ],
+      [
+       868,
+       310
+      ],
+      [
+       897,
+       318
+      ],
+      [
+       887,
+       335
+      ]
+     ],
+     "floors": 2,
+     "roof_type": "flat",
+     "roof_color": "#b8c7b8",
+     "windows": 4
+    }
+   ]
+  },
+  {
+   "id": "p13869",
+   "source_poi": "p13869",
+   "label": "幼儿园37号楼",
+   "status": "manual_reference_trace",
+   "clone_of": "p13867",
+   "offset": [
+    -15.0,
+    18.0
+   ],
+   "trace_note": "2026-10-31 克隆体微调避让重叠"
+  },
+  {
+   "id": "p13870",
+   "source_poi": "p13870",
+   "label": "幼儿园38号楼",
+   "status": "manual_reference_trace",
+   "wall_color": "#c8d2bd",
+   "parts": [
+    {
+     "footprint": [
+      [
+       922.0,
+       363.9
+      ],
+      [
+       931.0,
+       348.1
+      ],
+      [
+       903.0,
+       339.9
+      ],
+      [
+       895.9,
+       351.9
+      ],
+      [
+       908.9,
+       355.0
+      ],
+      [
+       906.5,
+       359.0
+      ]
+     ],
+     "floors": 2,
+     "roof_type": "flat",
+     "roof_color": "#b7c5b4",
+     "windows": 4
+    }
+   ],
+   "trace_note": "2026-10-31 与邻楼重叠裁边（east_kindergarten_wing）"
+  },
+  {
+   "id": "p13871",
+   "source_poi": "p13871",
+   "label": "幼儿园39号楼",
+   "status": "manual_reference_trace",
+   "wall_color": "#cdd2ba",
+   "parts": [
+    {
+     "footprint": [
+      [
+       871,
+       364
+      ],
+      [
+       881,
+       349
+      ],
+      [
+       908,
+       357
+      ],
+      [
+       899,
+       373
+      ]
+     ],
+     "floors": 2,
+     "roof_type": "flat",
+     "roof_color": "#bcc6b4",
+     "windows": 4
+    }
+   ],
+   "enabled": false,
+   "disabled_reason": "与复查层「东区幼儿园东侧小楼（边线待核对）」重复"
+  },
+  {
+   "id": "p10675",
+   "source_poi": "p10675",
+   "label": "学生公寓47",
+   "status": "manual_reference_trace",
+   "wall_color": "#d0c6ae",
+   "parts": [
+    {
+     "footprint": [
+      [
+       724,
+       420
+      ],
+      [
+       737,
+       399
+      ],
+      [
+       795,
+       415
+      ],
+      [
+       781,
+       438
+      ]
+     ],
+     "floors": 6,
+     "roof_type": "gable",
+     "roof_color": "#aebcb5",
+     "window_pitch": 23,
+     "wall_color": "#b0573f",
+     "facade_style": "balcony"
+    },
+    {
+     "footprint": [
+      [
+       734,
+       402
+      ],
+      [
+       746,
+       385
+      ],
+      [
+       806,
+       401
+      ],
+      [
+       795,
+       419
+      ]
+     ],
+     "floors": 3,
+     "roof_type": "gable",
+     "roof_color": "#b6c2b7",
+     "window_pitch": 24,
+     "wall_color": "#b0573f",
+     "facade_style": "balcony"
+    }
+   ]
+  },
+  {
+   "id": "p10708",
+   "source_poi": "p10708",
+   "label": "67号楼",
+   "status": "manual_reference_trace",
+   "wall_color": "#ced0bc",
+   "parts": [
+    {
+     "footprint": [
+      [
+       762.0,
+       455.0
+      ],
+      [
+       772.8,
+       435.3
+      ],
+      [
+       714.0,
+       417.1
+      ],
+      [
+       702.4,
+       436.4
+      ],
+      [
+       729.1,
+       444.1
+      ]
+     ],
+     "floors": 5,
+     "roof_type": "flat",
+     "roof_color": "#b3c0b4",
+     "window_pitch": 23,
+     "roof_feature": "vents"
+    }
+   ],
+   "trace_note": "2026-10-31 与邻楼重叠裁边（p10675,p10706）"
+  },
+  {
+   "id": "p10706",
+   "source_poi": "p10706",
+   "label": "68号楼",
+   "status": "manual_reference_trace",
+   "wall_color": "#ccd0ba",
+   "parts": [
+    {
+     "footprint": [
+      [
+       678,
+       452
+      ],
+      [
+       690,
+       433
+      ],
+      [
+       729,
+       444
+      ],
+      [
+       717,
+       464
+      ]
+     ],
+     "floors": 4,
+     "roof_type": "flat",
+     "roof_color": "#b5c0b4",
+     "window_pitch": 23,
+     "roof_feature": "vents"
+    }
+   ]
+  },
+  {
+   "id": "p10707",
+   "source_poi": "p10707",
+   "label": "69号楼",
+   "status": "manual_reference_trace",
+   "clone_of": "p10706",
+   "offset": [
+    -12,
+    22
+   ],
+   "enabled": false,
+   "disabled_reason": "克隆落位与「71号楼」重叠且周边无空位"
+  },
+  {
+   "id": "p10704",
+   "source_poi": "p10704",
+   "label": "59号楼",
+   "status": "manual_reference_trace",
+   "wall_color": "#cdd3c2",
+   "parts": [
+    {
+     "footprint": [
+      [
+       776,
+       444
+      ],
+      [
+       790,
+       424
+      ],
+      [
+       843,
+       439
+      ],
+      [
+       830,
+       461
+      ]
+     ],
+     "floors": 6,
+     "roof_type": "flat",
+     "roof_color": "#b6c3b8",
+     "window_pitch": 23,
+     "roof_feature": "vents"
+    }
+   ]
+  },
+  {
+   "id": "p10705",
+   "source_poi": "p10705",
+   "label": "60号楼",
+   "status": "manual_reference_trace",
+   "clone_of": "p10704",
+   "offset": [
+    -11,
+    24
+   ]
+  },
+  {
+   "id": "p10709",
+   "source_poi": "p10709",
+   "label": "61号楼",
+   "status": "manual_reference_trace",
+   "clone_of": "p10704",
+   "offset": [
+    60.99999999999997,
+    47.0
+   ]
+  },
+  {
+   "id": "p10722",
+   "source_poi": "p10722",
+   "label": "78号楼",
+   "status": "manual_reference_trace",
+   "reuse_family": "east_red_roof_residential_southeast",
+   "wall_color": "#d6d8c4",
+   "parts": [
+    {
+     "footprint": [
+      [
+       761,
+       504
+      ],
+      [
+       775,
+       483
+      ],
+      [
+       831,
+       498
+      ],
+      [
+       817,
+       521
+      ]
+     ],
+     "floors": 6,
+     "roof_type": "gable",
+     "roof_color": "#b27068",
+     "window_pitch": 24
+    }
+   ]
+  },
+  {
+   "id": "p10725",
+   "source_poi": "p10725",
+   "label": "79号楼",
+   "status": "manual_reference_trace",
+   "clone_of": "p10722",
+   "offset": [
+    -14,
+    25
+   ]
+  },
+  {
+   "id": "p10728",
+   "source_poi": "p10728",
+   "label": "80号楼",
+   "status": "manual_reference_trace",
+   "clone_of": "p10722",
+   "offset": [
+    -27,
+    49
+   ]
+  },
+  {
+   "id": "p17956",
+   "source_poi": "p17956",
+   "label": "71号楼",
+   "status": "manual_reference_trace",
+   "reuse_family": "east_southeast_long_residential",
+   "wall_color": "#cbd0b7",
+   "parts": [
+    {
+     "footprint": [
+      [
+       676,
+       485
+      ],
+      [
+       689,
+       465
+      ],
+      [
+       741,
+       480
+      ],
+      [
+       728,
+       501
+      ]
+     ],
+     "floors": 5,
+     "roof_type": "flat",
+     "roof_color": "#b2c0b1",
+     "window_pitch": 24,
+     "roof_feature": "vents"
+    }
+   ]
+  },
+  {
+   "id": "p17955",
+   "source_poi": "p17955",
+   "label": "72号楼",
+   "status": "manual_reference_trace",
+   "clone_of": "p17956",
+   "offset": [
+    -12,
+    23
+   ]
+  },
+  {
+   "id": "p17954",
+   "source_poi": "p17954",
+   "label": "73号楼",
+   "status": "manual_reference_trace",
+   "clone_of": "p17956",
+   "offset": [
+    -23,
+    45
+   ]
+  },
+  {
+   "id": "p17953",
+   "source_poi": "p17953",
+   "label": "74号楼",
+   "status": "manual_reference_trace",
+   "clone_of": "p17956",
+   "offset": [
+    -35,
+    67
+   ]
+  },
+  {
+   "id": "p17952",
+   "source_poi": "p17952",
+   "label": "75号楼",
+   "status": "manual_reference_trace",
+   "clone_of": "p17956",
+   "offset": [
+    -47,
+    89
+   ]
+  },
+  {
+   "id": "infill_east_10620",
+   "label": "教学一楼（D201）",
+   "status": "estimated_by_kind_infill",
+   "parts": [
+    {
+     "footprint": [
+      [
+       581.6,
+       214.5
+      ],
+      [
+       607.6,
+       175.4
+      ],
+      [
+       621.0,
+       184.3
+      ],
+      [
+       594.9,
+       223.4
+      ]
+     ],
+     "floors": 6,
+     "roof_type": "gable",
+     "roof_feature": "",
+     "wall_color": "#b0573f",
+     "roof_color": "#b2bab6",
+     "trim_color": "#e9e2cf",
+     "facade_style": "balcony",
+     "windows": 8
+    }
+   ],
+   "enabled": false,
+   "disabled_reason": "同点位正式楼已建（p10620），估算楼冗余"
+  },
+  {
+   "id": "infill_east_10699",
+   "label": "57号楼",
+   "status": "estimated_by_kind_infill",
+   "parts": [
+    {
+     "footprint": [
+      [
+       861.1,
+       395.0
+      ],
+      [
+       906.2,
+       408.5
+      ],
+      [
+       901.5,
+       423.9
+      ],
+      [
+       856.5,
+       410.4
+      ]
+     ],
+     "floors": 6,
+     "roof_type": "gable",
+     "roof_feature": "",
+     "wall_color": "#b0573f",
+     "roof_color": "#b2bab6",
+     "trim_color": "#e9e2cf",
+     "facade_style": "balcony",
+     "windows": 8
+    }
+   ]
+  },
+  {
+   "id": "infill_east_10700",
+   "label": "63号楼",
+   "status": "estimated_by_kind_infill",
+   "parts": [
+    {
+     "footprint": [
+      [
+       863.2,
+       418.9
+      ],
+      [
+       908.3,
+       432.4
+      ],
+      [
+       903.7,
+       447.8
+      ],
+      [
+       858.6,
+       434.3
+      ]
+     ],
+     "floors": 6,
+     "roof_type": "gable",
+     "roof_feature": "",
+     "wall_color": "#b0573f",
+     "roof_color": "#b2bab6",
+     "trim_color": "#e9e2cf",
+     "facade_style": "balcony",
+     "windows": 8
+    }
+   ]
+  },
+  {
+   "id": "infill_east_10800",
+   "label": "郭沫若像",
+   "status": "estimated_by_kind_infill",
+   "parts": [
+    {
+     "footprint": [
+      [
+       573.2,
+       245.7
+      ],
+      [
+       586.1,
+       223.0
+      ],
+      [
+       595.5,
+       228.3
+      ],
+      [
+       582.5,
+       251.1
+      ]
+     ],
+     "floors": 4,
+     "roof_type": "flat",
+     "roof_feature": "vents",
+     "wall_color": "#d8d1bf",
+     "roof_color": "#b9c0bb",
+     "trim_color": "#e9e2cf",
+     "facade_style": "punched",
+     "windows": 8
+    }
+   ],
+   "enabled": false,
+   "disabled_reason": "「郭沫若像」不是楼栋（像），不应按建筑建模"
+  },
+  {
+   "id": "infill_east_10833",
+   "label": "咖啡馆USTC1958现代艺术中心D202",
+   "status": "estimated_by_kind_infill",
+   "parts": [
+    {
+     "footprint": [
+      [
+       511.2,
+       241.4
+      ],
+      [
+       566.1,
+       256.1
+      ],
+      [
+       560.1,
+       278.8
+      ],
+      [
+       505.1,
+       264.1
+      ]
+     ],
+     "floors": 4,
+     "roof_type": "flat",
+     "roof_feature": "vents",
+     "wall_color": "#d8d1bf",
+     "roof_color": "#b9c0bb",
+     "trim_color": "#e9e2cf",
+     "facade_style": "punched",
+     "windows": 8
+    }
+   ]
+  },
+  {
+   "id": "infill_east_10838",
+   "label": "樱花大道",
+   "status": "estimated_by_kind_infill",
+   "parts": [
+    {
+     "footprint": [
+      [
+       621.6,
+       159.8
+      ],
+      [
+       651.3,
+       111.2
+      ],
+      [
+       671.3,
+       123.5
+      ],
+      [
+       641.6,
+       172.0
+      ]
+     ],
+     "floors": 4,
+     "roof_type": "flat",
+     "roof_feature": "vents",
+     "wall_color": "#d8d1bf",
+     "roof_color": "#b9c0bb",
+     "trim_color": "#e9e2cf",
+     "facade_style": "punched",
+     "windows": 8
+    }
+   ],
+   "enabled": false,
+   "disabled_reason": "「樱花大道」不是楼栋（大道），不应按建筑建模"
+  },
+  {
+   "id": "infill_east_12868",
+   "label": "可再生洁净能源实验室",
+   "status": "estimated_by_kind_infill",
+   "parts": [
+    {
+     "footprint": [
+      [
+       219.5,
+       436.2
+      ],
+      [
+       252.9,
+       375.5
+      ],
+      [
+       276.8,
+       388.6
+      ],
+      [
+       243.4,
+       449.3
+      ]
+     ],
+     "floors": 5,
+     "roof_type": "flat",
+     "roof_feature": "vents",
+     "wall_color": "#d8d1bf",
+     "roof_color": "#b9c0bb",
+     "trim_color": "#e9e2cf",
+     "facade_style": "punched",
+     "windows": 8
+    }
+   ],
+   "enabled": false,
+   "disabled_reason": "与复查层「东区操场南侧低层附楼」重复"
+  },
+  {
+   "id": "infill_east_16879",
+   "label": "运动场（东区）",
+   "status": "estimated_by_kind_infill",
+   "parts": [
+    {
+     "footprint": [
+      [
+       243.9,
+       358.9
+      ],
+      [
+       270.8,
+       308.8
+      ],
+      [
+       291.5,
+       319.9
+      ],
+      [
+       264.6,
+       370.1
+      ]
+     ],
+     "floors": 4,
+     "roof_type": "flat",
+     "roof_feature": "vents",
+     "wall_color": "#d8d1bf",
+     "roof_color": "#b9c0bb",
+     "trim_color": "#e9e2cf",
+     "facade_style": "punched",
+     "windows": 8
+    }
+   ],
+   "enabled": false,
+   "disabled_reason": "「运动场（东区）」不是楼栋（运动场），不应按建筑建模"
+  },
+  {
+   "id": "infill_east_10000277",
+   "label": "东区地下通道",
+   "status": "estimated_by_kind_infill",
+   "parts": [
+    {
+     "footprint": [
+      [
+       370.4,
+       218.6
+      ],
+      [
+       407.9,
+       216.2
+      ],
+      [
+       408.9,
+       231.7
+      ],
+      [
+       371.4,
+       234.0
+      ]
+     ],
+     "floors": 4,
+     "roof_type": "flat",
+     "roof_feature": "vents",
+     "wall_color": "#d8d1bf",
+     "roof_color": "#b9c0bb",
+     "trim_color": "#e9e2cf",
+     "facade_style": "punched",
+     "windows": 8
+    }
+   ]
+  },
+  {
+   "id": "infill_east_10000308",
+   "label": "小卖部",
+   "status": "estimated_by_kind_infill",
+   "parts": [
+    {
+     "footprint": [
+      [
+       260.5,
+       421.0
+      ],
+      [
+       287.9,
+       371.2
+      ],
+      [
+       308.5,
+       382.5
+      ],
+      [
+       281.1,
+       432.4
+      ]
+     ],
+     "floors": 4,
+     "roof_type": "flat",
+     "roof_feature": "vents",
+     "wall_color": "#d8d1bf",
+     "roof_color": "#b9c0bb",
+     "trim_color": "#e9e2cf",
+     "facade_style": "punched",
+     "windows": 8
+    }
+   ],
+   "enabled": false,
+   "disabled_reason": "与运动场地重叠且无处可挪"
+  }
+ ],
+ "tree_rows": [
+  {
+   "id": "central_allee",
+   "points": [
+    [
+     395,
+     415
+    ],
+    [
+     354,
+     493
+    ],
+    [
+     323,
+     548
+    ]
+   ],
+   "height": 65,
+   "spacing": 70,
+   "palette": "green"
+  },
+  {
+   "id": "east_library_green",
+   "points": [
+    [
+     486,
+     390
+    ],
+    [
+     462,
+     437
+    ],
+    [
+     439,
+     475
+    ]
+   ],
+   "height": 62,
+   "spacing": 65,
+   "palette": "green"
+  },
+  {
+   "id": "east_south_green",
+   "points": [
+    [
+     371,
+     575
+    ],
+    [
+     452,
+     598
+    ],
+    [
+     531,
+     621
+    ]
+   ],
+   "height": 70,
+   "spacing": 72,
+   "palette": "green"
+  },
+  {
+   "id": "library_west_green",
+   "points": [
+    [
+     450,
+     334
+    ],
+    [
+     424,
+     382
+    ],
+    [
+     397,
+     432
+    ]
+   ],
+   "height": 66,
+   "spacing": 68,
+   "palette": "green"
+  },
+  {
+   "id": "north_residential_axis",
+   "points": [
+    [
+     723,
+     219
+    ],
+    [
+     797,
+     239
+    ],
+    [
+     867,
+     258
+    ]
+   ],
+   "height": 59,
+   "spacing": 74,
+   "palette": "green"
+  },
+  {
+   "id": "east_north_gate_allee",
+   "points": [
+    [
+     793,
+     88
+    ],
+    [
+     753,
+     113
+    ]
+   ],
+   "height": 58,
+   "spacing": 67,
+   "palette": "green"
+  },
+  {
+   "id": "southwest_wall_green",
+   "points": [
+    [
+     117,
+     570
+    ],
+    [
+     191,
+     591
+    ],
+    [
+     264,
+     613
+    ]
+   ],
+   "height": 62,
+   "spacing": 70,
+   "palette": "green"
+  },
+  {
+   "id": "southeast_wall_green",
+   "points": [
+    [
+     607,
+     679
+    ],
+    [
+     648,
+     609
+    ],
+    [
+     680,
+     555
+    ]
+   ],
+   "height": 67,
+   "spacing": 72,
+   "palette": "green"
+  },
+  {
+   "id": "school_history_path",
+   "points": [
+    [
+     518,
+     426
+    ],
+    [
+     544,
+     434
+    ],
+    [
+     574,
+     443
+    ]
+   ],
+   "height": 61,
+   "spacing": 68,
+   "palette": "green"
+  }
+ ],
+ "groves": [
+  {
+   "id": "west_of_d201_green",
+   "boundary": [
+    [
+     418,
+     225
+    ],
+    [
+     449,
+     226
+    ],
+    [
+     482,
+     237
+    ],
+    [
+     450,
+     268
+    ],
+    [
+     406,
+     255
+    ],
+    [
+     384,
+     243
+    ]
+   ],
+   "spacing": 13,
+   "height": 62,
+   "clearance": 2.0
+  },
+  {
+   "id": "library_west_wood",
+   "boundary": [
+    [
+     439,
+     317
+    ],
+    [
+     459,
+     322
+    ],
+    [
+     434,
+     365
+    ],
+    [
+     420,
+     362
+    ]
+   ],
+   "spacing": 13,
+   "height": 64,
+   "clearance": 2.0
+  },
+  {
+   "id": "library_southwest_wood",
+   "boundary": [
+    [
+     429,
+     393
+    ],
+    [
+     452,
+     397
+    ],
+    [
+     430,
+     441
+    ],
+    [
+     408,
+     435
+    ]
+   ],
+   "spacing": 15,
+   "height": 65,
+   "clearance": 2.0
+  },
+  {
+   "id": "administration_courtyard_green",
+   "boundary": [
+    [
+     536,
+     414
+    ],
+    [
+     568,
+     423
+    ],
+    [
+     558,
+     439
+    ],
+    [
+     526,
+     431
+    ]
+   ],
+   "spacing": 13,
+   "height": 55,
+   "clearance": 1.8
+  },
+  {
+   "id": "old_gate_north_green",
+   "boundary": [
+    [
+     706,
+     79
+    ],
+    [
+     778,
+     99
+    ],
+    [
+     764,
+     117
+    ],
+    [
+     691,
+     95
+    ]
+   ],
+   "spacing": 16,
+   "height": 56,
+   "clearance": 2.0
+  },
+  {
+   "id": "west_sports_wood",
+   "boundary": [
+    [
+     185,
+     391
+    ],
+    [
+     202,
+     398
+    ],
+    [
+     177,
+     440
+    ],
+    [
+     159,
+     433
+    ]
+   ],
+   "spacing": 14,
+   "height": 62,
+   "clearance": 1.8
+  },
+  {
+   "id": "east_pond_south_green",
+   "boundary": [
+    [
+     724,
+     239
+    ],
+    [
+     770,
+     249
+    ],
+    [
+     753,
+     282
+    ],
+    [
+     716,
+     272
+    ]
+   ],
+   "spacing": 15,
+   "height": 57,
+   "clearance": 1.8
+  },
+  {
+   "id": "south_plaza_green",
+   "boundary": [
+    [
+     402,
+     542
+    ],
+    [
+     442,
+     552
+    ],
+    [
+     424,
+     578
+    ],
+    [
+     389,
+     568
+    ]
+   ],
+   "spacing": 15,
+   "height": 61,
+   "clearance": 2.0
+  }
+ ],
+ "lakes": [
+  {
+   "id": "east_teaching_pond",
+   "points": [
+    [
+     688.0,
+     278.0
+    ],
+    [
+     700.0,
+     275.0
+    ],
+    [
+     719.0,
+     280.0
+    ],
+    [
+     739.0,
+     282.0
+    ],
+    [
+     745.0,
+     289.0
+    ],
+    [
+     737.0,
+     301.0
+    ],
+    [
+     719.0,
+     295.5
+    ],
+    [
+     699.5,
+     290.0
+    ],
+    [
+     683.0,
+     285.7
+    ]
+   ]
+  }
+ ],
+ "instances": [],
+ "omitted_reference_regions": [
+  {
+   "reason": "东南角官网灰色半透明体块未提供可靠现状外观，保留定位待核对，不凭透明盒子补全立面。",
+   "overview_bounds": [
+    [
+     610,
+     525
+    ],
+    [
+     839,
+     552
+    ],
+    [
+     726,
+     758
+    ],
+    [
+     604,
+     704
+    ]
+   ]
+  },
+  {
+   "reason": "幼儿园边界及东侧局部小楼存在遮挡，未在此批次凭POI单点编造体量。",
+   "overview_bounds": [
+    [
+     845,
+     305
+    ],
+    [
+     985,
+     330
+    ],
+    [
+     923,
+     418
+    ],
+    [
+     836,
+     395
+    ]
+   ]
+  }
+ ],
+ "replace_ids": [
+  "p10620",
+  "p10630",
+  "p10631",
+  "p10649",
+  "p10652",
+  "p10662",
+  "east_auditorium_lakeside"
+ ]
+}

@@ -1,0 +1,35 @@
+{
+  "region": "north",
+  "source": "https://map.ustc.edu.cn/",
+  "source_image": "assets/reconstruction/references/full_north/official_zoom2.png",
+  "coordinates": "Map illustration rescaled to a height of 760, origin at upper left. at is the trunk at the ground; crown is a visual review point, not a placement point.",
+  "scope": "Small open planting beds beside the western service parking bays, including the planted tip directly east of the bays. Counts cover the illustrated tree trunks inside the polygons only, not hidden trees or all plants. Crown classes are visual forms, not botanical identifications.",
+  "areas": [
+    {
+      "id": "north_west_service_parking_lawn_front",
+      "polygon": [[283.5,422.2],[307.5,425.6],[323.2,416.6],[326.8,420.0],[321.5,431.2],[321.0,435.4],[283.5,429.7]],
+      "notes": "Two trunks visible along the front edge of the lawn below the blue-roof service building. The pale, pink and yellow compact low planting between and behind them is not a separate tree. The densely occluded back of the plot is outside this outline.",
+      "trees": [
+        {"id":"N_ServiceLawn_01","at":[293.3,428.8],"crown":[292.5,420.8],"kind":"broadleaf","height":6.2},
+        {"id":"N_ServiceLawn_02","at":[316.7,433.9],"crown":[316.8,418.5],"kind":"broadleaf","height":9.8}
+      ]
+    },
+    {
+      "id": "north_west_parking_paved_island",
+      "polygon": [[353.6,442.6],[356.5,439.9],[360.2,438.4],[365.6,438.6],[371.9,440.3],[371.2,445.8],[365.4,445.0]],
+      "notes": "Single exposed deciduous trunk on the triangular end of the planted island. A round yellow shrub is drawn next to it. The white-flowering multi-stem shrub across the paving and the crowns behind the footpath are not trees rooted in this triangle.",
+      "trees": [
+        {"id":"N_PavedIsland_01","at":[359.3,442.6],"crown":[358.7,430.8],"kind":"broadleaf","height":8.1}
+      ]
+    },
+    {
+      "id": "north_service_east_parking_bed_tip",
+      "polygon": [[404.6,454.7],[406.7,450.3],[408.8,446.7],[417.7,445.8],[422.4,442.8],[420.6,448.8],[418.0,454.4],[414.4,456.1],[410.4,456.3]],
+      "notes": "Two exposed upright trunks on the rounded south tip, between the pale sidewalk and the diagonal access road. The pale round planting at the kerb is low and has no visible trunk. Crowns farther north overlap those in front; their bases are outside this small area. These are elongated illustrated crowns; tree heights are visual estimates.",
+      "trees": [
+        {"id":"N_EastParkingTip_01","at":[408.2,453.9],"crown":[407.4,432.3],"kind":"columnar","height":11.0},
+        {"id":"N_EastParkingTip_02","at":[417.3,451.7],"crown":[417.0,431.6],"kind":"columnar","height":10.3}
+      ]
+    }
+  ]
+}

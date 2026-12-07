@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "id": "middle_academic_authored",
+  "label": "中区其余十一栋 · 独立 Blender 建筑",
+  "source_geometry": "data/reconstruction/individual_rebuild/middle.json",
+  "source_reference": "assets/reconstruction/references/full_middle/official_zoom2.png",
+  "coordinate_space": "overview_1280x760",
+  "projection": {"shared_with": "build_middle_sports", "origin": [495,365], "unit": 0.575},
+  "height_policy": "Keep the legacy campus-inventory height factor; floor counts and hidden elevations are interpreted, not surveyed.",
+  "reuse_policy": "Only three explicitly declared residential copies; every other building has its own editable source and authored details.",
+  "accuracy_notes": [
+    "官方斜视绘图用于外形参考，不是测绘数据；遮挡立面和楼名仍需核验。",
+    "红砖楼改为参考图中的平屋面、太阳能板和屋顶机房，不沿用旧坡屋顶。",
+    "M01 北侧阶梯楼在原占地范围内细分高低翼及白色侧楼梯间。",
+    "实验中心保留三翼及院落；白色折线楼保留全部三翼和开放转角。",
+    "东侧小厅保留原八点轮廓，替换不符参考的圆顶为浅屋顶、玻璃幕墙和圆形天窗。",
+    "重复宿舍的屋顶小设备仍共享原型；图中个别设备差异及背立面尚未核验。"
+  ],
+  "buildings": [
+    {
+      "id": "p10756", "family": "laboratory_wings", "wall": "cream", "facade": "laboratory",
+      "parts": [
+        {"id": "rear_bar", "source_part": 0, "roof": "gable_red", "roof_rise_overview": 3.2},
+        {"id": "perpendicular_wing", "source_part": 1, "roof": "gable_red", "roof_rise_overview": 2.8},
+        {"id": "west_wing", "source_part": 2, "roof": "gable_red", "roof_rise_overview": 2.8}
+      ],
+      "roof_frame_part": 0,
+      "portal": {"edge": 3, "u": 0.23, "width": 5.6, "height_fraction": 0.88},
+      "ridge_vents": [{"part": 0, "uv": [0.73,0.5]}, {"part": 1, "uv": [0.58,0.5]}]
+    },
+    {
+      "id": "middle_north_hall", "family": "stepped_hall", "wall": "orange_brick", "facade": "hall",
+      "parts": [
+        {"id": "rear_high_hall", "footprint": [[402,152],[410,141],[487,162],[479,174]], "floors": 3, "roof": "flat"},
+        {"id": "front_low_wing", "footprint": [[397,162],[403,152],[477,173],[474,182],[452,176],[428,170]], "floors": 2, "roof": "flat", "height_overview": 9.2},
+        {"id": "east_stair_tower", "footprint": [[476,167],[481,158],[487,162],[482,174]], "floors": 3, "height_overview": 17.0, "roof": "flat", "wall": "white", "facade": "stair"}
+      ],
+      "roof_frame_part": 0,
+      "entrance": {"part": 1, "edge": 0, "u": 0.5, "width": 8.0},
+      "service_room": {"uv_rect": [0.14,0.58,0.29,0.88], "height": 1.4, "color": "orange_brick"}
+    },
+    {
+      "id": "middle_red_slab_01", "family": "red_dorm_step", "wall": "red_brick", "facade": "residential",
+      "parts": [
+        {"id": "main_slab", "source_part": 0, "roof": "flat"},
+        {"id": "east_step", "source_part": 1, "roof": "flat"}
+      ],
+      "shell_union": [[437,225],[452,203],[530,225],[525.1843971631,233.2553191489],[531,235],[523,249],[517.2727272727,246.8181818182],[516,249]],
+      "shell_union_note": "Exact union of both traced wings at their common height; collision records retain both original wings. Prevents coplanar roof overlap, does not truncate either footprint.",
+      "roof_frame_part": 0,
+      "roof_glazed_plant": {"uv_rect": [0.16,0.66,0.80,0.88], "height": 1.7, "rise": 0.8},
+      "roof_rooms": [
+        {"uv_rect": [0.03,0.13,0.14,0.85], "height": 2.8, "color": "red_brick"},
+        {"uv_rect": [0.86,0.22,0.96,0.76], "height": 2.4, "color": "red_dark"}
+      ],
+      "solar": {"uv_rect": [0.22,0.16,0.77,0.52], "columns": 9, "rows": 2},
+      "endwall_piers": [0.06,0.91]
+    },
+    {"id": "middle_red_slab_02", "clone_of": "middle_red_slab_01", "offset": [116,31], "reuse_kind": "dormitory"},
+    {"id": "middle_red_slab_03", "clone_of": "middle_red_slab_01", "offset": [233,69], "reuse_kind": "dormitory"},
+    {
+      "id": "middle_red_slab_04", "family": "red_dorm_north", "wall": "red_light", "facade": "residential",
+      "parts": [{"id": "north_slab", "source_part": 0, "roof": "flat"}],
+      "roof_frame_part": 0,
+      "roof_glazed_plant": {"uv_rect": [0.19,0.62,0.80,0.86], "height": 1.6, "rise": 0.75},
+      "roof_rooms": [
+        {"uv_rect": [0.03,0.12,0.15,0.86], "height": 2.9, "color": "red_light"},
+        {"uv_rect": [0.85,0.36,0.96,0.86], "height": 2.2, "color": "red_brick"}
+      ],
+      "solar": {"uv_rect": [0.23,0.13,0.77,0.48], "columns": 8, "rows": 2},
+      "endwall_piers": [0.07,0.91]
+    },
+    {"id": "middle_red_slab_05", "clone_of": "middle_red_slab_04", "offset": [125,35], "reuse_kind": "dormitory"},
+    {
+      "id": "middle_red_slab_06", "family": "red_dorm_northeast", "wall": "red_mid", "facade": "residential",
+      "parts": [{"id": "northeast_slab", "source_part": 0, "roof": "flat"}],
+      "roof_frame_part": 0,
+      "roof_glazed_plant": {"uv_rect": [0.12,0.61,0.73,0.86], "height": 1.45, "rise": 0.7},
+      "roof_rooms": [
+        {"uv_rect": [0.03,0.19,0.12,0.83], "height": 2.3, "color": "red_mid"},
+        {"uv_rect": [0.79,0.12,0.96,0.88], "height": 3.0, "color": "red_brick"}
+      ],
+      "solar": {"uv_rect": [0.18,0.16,0.71,0.49], "columns": 7, "rows": 2},
+      "endwall_piers": [0.07,0.87]
+    },
+    {
+      "id": "middle_white_court", "family": "white_angled_court", "wall": "white_wall", "facade": "white_court",
+      "parts": [
+        {"id": "south_bar", "source_part": 0, "roof": "gable_gray", "roof_rise_overview": 2.1},
+        {"id": "angled_east_wing", "source_part": 1, "roof": "gable_gray", "roof_rise_overview": 2.2},
+        {"id": "north_return", "source_part": 2, "roof": "gable_gray", "roof_rise_overview": 1.8}
+      ],
+      "roof_frame_part": 0,
+      "red_entrance": {"part": 0, "edge": 3, "u": 0.58, "width": 9.8, "height": 3.9},
+      "roof_stair_room": {"uv_rect": [0.78,0.34,0.96,0.75], "height": 2.1, "color": "red_brick"}
+    },
+    {
+      "id": "middle_south_office", "family": "cream_office", "wall": "office_wall", "facade": "office",
+      "parts": [{"id": "office_bar", "source_part": 0, "roof": "gable_blue", "roof_rise_overview": 2.7}],
+      "roof_frame_part": 0,
+      "roof_stair_room": {"uv_rect": [0.04,0.56,0.17,0.89], "height": 1.9, "color": "red_brick"},
+      "rear_parapet_edge": 1
+    },
+    {
+      "id": "middle_east_pavilion", "family": "blue_pavilion", "wall": "glass", "facade": "curtain",
+      "parts": [{"id": "curved_hall", "source_part": 0, "roof": "flat", "height_overview": 7.4}],
+      "roof_oculi": [
+        {"raw_center": [899,378], "radius": 2.4},
+        {"raw_center": [915,379], "radius": 1.65}
+      ],
+      "roof_vents": [{"raw_center": [905,372], "size": [2.6,1.4,0.7]}, {"raw_center": [920,376], "size": [1.7,1.2,0.6]}]
+    }
+  ]
+}

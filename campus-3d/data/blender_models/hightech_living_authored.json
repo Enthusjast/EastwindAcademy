@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "id": "hightech_living",
+  "label": "高新生活区 · 食堂与八栋宿舍",
+  "source_reference": "assets/reconstruction/references/full_hightech/official_zoom2.png",
+  "coordinate_space": "official_overview_1280x760",
+  "origin": [270,340],
+  "camera_blender": [90,-250,260],
+  "scale_policy": "One shared orthographic inverse projection. Roof outlines traced in overview coordinates; base is roof + elevation. Cartographic heights are not surveyed metres. Doors 2.4 and student 1.7 use the same design units throughout.",
+  "floor_sources": {
+    "west_and_towers": "https://news.ustc.edu.cn/info/1056/79767.htm",
+    "stepped_and_dining": "https://5b2.cscec.com/xwzx/gsyw/201810/3061130.html"
+  },
+  "review_notes": [
+    "2026-11-04: corrected old guessed 25/23/20/13 floor counts to published 20/16/12. Roof plant rooms are separate from occupied storeys.",
+    "Three west slabs are individually traced; their shapes and roof layouts are not linked copies.",
+    "The official drawing exaggerates heights differently. Roof/body silhouettes take priority over claiming survey accuracy; hidden facades remain interpreted.",
+    "Removed the unsupported octagonal podium from the old high-tower model.",
+    "Dining retains the 41-point traced concave footprint and roof-path centerline without automatic overlap repositioning."
+  ],
+  "buildings": [
+    {"id":"p18007","kind":"dining","label":"一期食堂","floors":2,"height_overview":12,"legacy_trace":true},
+    {
+      "id":"p18003","kind":"tower","label":"9-7号学生公寓","floors":20,"height_overview":64,
+      "roof_outline":[[178,198],[189,188],[192,189],[197,184],[238,199],[221,215],[210,211],[213,208],[201,204],[198,207],[187,203],[190,200]],
+      "solar_areas":[[184.5,196.5,6,2.4],[196,202,7,3],[218,211,6,2.4]],
+      "plant_rooms":[[198,191,8,5,3.6],[212,196,9,5,3.2],[225,201,7,5,3.0]]
+    },
+    {"id":"p18004","label":"9-8号学生公寓","clone_of":"p18003","offset":[78,16],"reuse_kind":"dormitory","reuse_evidence":"Same paired comb-plan towers in the official map; translation only, no scaling."},
+    {
+      "id":"p18002","kind":"west_slab","label":"9-6号学生公寓","floors":16,"height_overview":61.6,
+      "roof_outline":[[111.6,237.4],[129.5,220.7],[161.6,233.8],[144,251.8]],
+      "solar_areas":[[142,228,22,3.2],[121.5,237,10,4],[153,235,6,4],[140,245,9,3]],
+      "plant_rooms":[[129,233,9,7,2.8],[140,240,9,7,3.0],[151,240,5,4,2.5]]
+    },
+    {
+      "id":"p18001","kind":"west_slab","label":"9-5号学生公寓","floors":16,"height_overview":61.6,
+      "roof_outline":[[101.4,285.5],[119.2,268.2],[151.6,281.8],[134,299.4]],
+      "solar_areas":[[132,276,22,3.2],[111.5,285,10,4],[143,283,6,4],[130,293,9,3]],
+      "plant_rooms":[[118,282,8,7,2.7],[130,288,9,7,3.1],[141,287,5,4,2.6]]
+    },
+    {
+      "id":"p18000","kind":"west_slab","label":"9-4号学生公寓","floors":16,"height_overview":61.6,
+      "roof_outline":[[124.6,333.5],[143.8,315.8],[178,329.6],[159.1,348.2]],
+      "solar_areas":[[156,324,22,3.2],[135.5,333,10,4],[167,331,6,4],[154,341,9,3]],
+      "plant_rooms":[[142,329,9,7,3.0],[154,336,9,7,3.0],[167,336,5,4,2.5]]
+    },
+    {
+      "id":"p18009","kind":"stepped_slab","label":"9-3号学生公寓","floors":12,"height_overview":34,
+      "roof_outline":[[224.5,282],[236,271.5],[263,280.5],[267,277.6],[295,288],[289,301],[276.8,303.2],[255,295.6],[250.6,299],[225,289.5]],
+      "solar_areas":[[257,286,9,5],[269,289,11,6],[282,293,7,5]],
+      "plant_rooms":[[240,280,13,7,3.4],[257,284,6,5,2.8],[269,286,6,4,2.5]]
+    },
+    {"id":"p18008","label":"9-2号学生公寓","clone_of":"p18009","offset":[-17,39],"reuse_kind":"dormitory","reuse_evidence":"Same stepped double-slab dormitory group, matching facade bands and roof plant layout."},
+    {"id":"p17999","label":"9-1号学生公寓","clone_of":"p18009","offset":[-17,78],"reuse_kind":"dormitory","reuse_evidence":"Same stepped double-slab dormitory group, matching facade bands and roof plant layout."}
+  ],
+  "paths": [
+    {"id":"dorm_front_walk","width":2.7,"points":[[172,286],[169,315],[158,342],[177,369],[183,386],[186,395],[197,401],[219,410],[238,417],[254,424],[266,428],[279,436],[285,439]]},
+    {"id":"tower_approach","width":3.8,"points":[[175,290],[200,298],[221,300]]},
+    {"id":"dorm_links","width":3.0,"points":[[164,349],[190,350]]},
+    {"id":"lakeside_road","width":7.2,"points":[[330,424],[313,418],[311,395],[314,372],[323,360],[346,350],[371,336],[382,313],[380,285]]},
+    {"id":"waterfront_walk","width":2.6,"points":[[330,424],[336,407],[343,390],[356,374],[366,350],[377,334],[390,319]]}
+  ],
+  "trees_overview": [[89,327,5],[91,342,5.4],[89,360,5.8],[109,385,5.5],[118,404,5.2],[180,309,5],[182,333,5.6],[194,370,5.3],[196,389,5.4],[230,424,5],[251,435,5.6],[337,401,5],[343,379,5.3],[359,347,5.8],[381,312,5.4],[403,300,5.4],[425,302,5.6],[449,331,5],[444,357,5.4],[416,390,5.6],[424,426,5.3],[391,449,5.4]],
+  "dining_pavilions": [[353,297,11,5],[316,330,14,4],[283,393,10,3]],
+  "bounds_overview": [75,241,455,459],
+  "overview_screen_rect": [72,164,457,464],
+  "spawn_overview": [291,438],
+  "entrance_overview": [290,433.5],
+  "entrance_label": "食堂南侧模型预览",
+  "entrance_status": "Illustrative preview approach on the traced south facade; not a surveyed official gameplay entrance."
+}

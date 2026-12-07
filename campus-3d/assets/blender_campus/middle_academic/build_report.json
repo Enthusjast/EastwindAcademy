@@ -1,0 +1,297 @@
+{
+  "blender_version": "4.5.14 LTS",
+  "unique_buildings": 8,
+  "residential_copies": 3,
+  "building_instances": 11,
+  "buildings": [
+    {
+      "id": "p10756",
+      "label": "理化科学实验中心",
+      "blend": "art/blender/middle_academic/p10756.blend",
+      "glb": "assets/blender_campus/middle_academic/p10756.glb",
+      "mesh_objects": 10,
+      "clone_of": null,
+      "reuse_kind": "none",
+      "reuse_evidence": "individually authored; no prototype reuse",
+      "offset_overview": [
+        0,
+        0
+      ],
+      "reference_status": "silhouette_and_roof_interpreted_hidden_facades_unverified"
+    },
+    {
+      "id": "middle_north_hall",
+      "label": "中区北侧阶梯楼（外形编号 M01）",
+      "blend": "art/blender/middle_academic/middle_north_hall.blend",
+      "glb": "assets/blender_campus/middle_academic/middle_north_hall.glb",
+      "mesh_objects": 10,
+      "clone_of": null,
+      "reuse_kind": "none",
+      "reuse_evidence": "individually authored; no prototype reuse",
+      "offset_overview": [
+        0,
+        0
+      ],
+      "reference_status": "silhouette_and_roof_interpreted_hidden_facades_unverified"
+    },
+    {
+      "id": "middle_red_slab_01",
+      "label": "中区红砖楼 M01（名称待核对）",
+      "blend": "art/blender/middle_academic/middle_red_slab_01.blend",
+      "glb": "assets/blender_campus/middle_academic/middle_red_slab_01.glb",
+      "mesh_objects": 5,
+      "clone_of": null,
+      "reuse_kind": "none",
+      "reuse_evidence": "individually authored; no prototype reuse",
+      "offset_overview": [
+        0,
+        0
+      ],
+      "reference_status": "silhouette_and_roof_interpreted_hidden_facades_unverified"
+    },
+    {
+      "id": "middle_red_slab_02",
+      "label": "中区红砖楼 M02（同型楼）",
+      "blend": "art/blender/middle_academic/middle_red_slab_01.blend",
+      "glb": "assets/blender_campus/middle_academic/middle_red_slab_02.glb",
+      "mesh_objects": 5,
+      "clone_of": "middle_red_slab_01",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+      "offset_overview": [
+        116,
+        31
+      ],
+      "reference_status": "silhouette_and_roof_interpreted_hidden_facades_unverified"
+    },
+    {
+      "id": "middle_red_slab_03",
+      "label": "中区红砖楼 M03（同型楼）",
+      "blend": "art/blender/middle_academic/middle_red_slab_01.blend",
+      "glb": "assets/blender_campus/middle_academic/middle_red_slab_03.glb",
+      "mesh_objects": 5,
+      "clone_of": "middle_red_slab_01",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+      "offset_overview": [
+        233,
+        69
+      ],
+      "reference_status": "silhouette_and_roof_interpreted_hidden_facades_unverified"
+    },
+    {
+      "id": "middle_red_slab_04",
+      "label": "中区北排红砖楼 M04（名称待核对）",
+      "blend": "art/blender/middle_academic/middle_red_slab_04.blend",
+      "glb": "assets/blender_campus/middle_academic/middle_red_slab_04.glb",
+      "mesh_objects": 5,
+      "clone_of": null,
+      "reuse_kind": "none",
+      "reuse_evidence": "individually authored; no prototype reuse",
+      "offset_overview": [
+        0,
+        0
+      ],
+      "reference_status": "silhouette_and_roof_interpreted_hidden_facades_unverified"
+    },
+    {
+      "id": "middle_red_slab_05",
+      "label": "中区北排红砖楼 M05（同型楼）",
+      "blend": "art/blender/middle_academic/middle_red_slab_04.blend",
+      "glb": "assets/blender_campus/middle_academic/middle_red_slab_05.glb",
+      "mesh_objects": 5,
+      "clone_of": "middle_red_slab_04",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+      "offset_overview": [
+        125,
+        35
+      ],
+      "reference_status": "silhouette_and_roof_interpreted_hidden_facades_unverified"
+    },
+    {
+      "id": "middle_red_slab_06",
+      "label": "中区东北红砖楼 M06（名称待核对）",
+      "blend": "art/blender/middle_academic/middle_red_slab_06.blend",
+      "glb": "assets/blender_campus/middle_academic/middle_red_slab_06.glb",
+      "mesh_objects": 5,
+      "clone_of": null,
+      "reuse_kind": "none",
+      "reuse_evidence": "individually authored; no prototype reuse",
+      "offset_overview": [
+        0,
+        0
+      ],
+      "reference_status": "silhouette_and_roof_interpreted_hidden_facades_unverified"
+    },
+    {
+      "id": "middle_white_court",
+      "label": "中区西南折线楼 M07（名称待核对）",
+      "blend": "art/blender/middle_academic/middle_white_court.blend",
+      "glb": "assets/blender_campus/middle_academic/middle_white_court.glb",
+      "mesh_objects": 10,
+      "clone_of": null,
+      "reuse_kind": "none",
+      "reuse_evidence": "individually authored; no prototype reuse",
+      "offset_overview": [
+        0,
+        0
+      ],
+      "reference_status": "silhouette_and_roof_interpreted_hidden_facades_unverified"
+    },
+    {
+      "id": "middle_south_office",
+      "label": "中区东南白色独立楼 M08（名称待核对）",
+      "blend": "art/blender/middle_academic/middle_south_office.blend",
+      "glb": "assets/blender_campus/middle_academic/middle_south_office.glb",
+      "mesh_objects": 4,
+      "clone_of": null,
+      "reuse_kind": "none",
+      "reuse_evidence": "individually authored; no prototype reuse",
+      "offset_overview": [
+        0,
+        0
+      ],
+      "reference_status": "silhouette_and_roof_interpreted_hidden_facades_unverified"
+    },
+    {
+      "id": "middle_east_pavilion",
+      "label": "中区东侧圆形小厅（名称待核对）",
+      "blend": "art/blender/middle_academic/middle_east_pavilion.blend",
+      "glb": "assets/blender_campus/middle_academic/middle_east_pavilion.glb",
+      "mesh_objects": 4,
+      "clone_of": null,
+      "reuse_kind": "none",
+      "reuse_evidence": "individually authored; no prototype reuse",
+      "offset_overview": [
+        0,
+        0
+      ],
+      "reference_status": "silhouette_and_roof_interpreted_hidden_facades_unverified"
+    }
+  ],
+  "all_mesh_objects": 68,
+  "collision_parts": 20,
+  "image_textures": 0,
+  "generated_sources": {
+    "art/blender/middle_academic/p10756.blend": "a6624d40ec3c3b9efecc01c4a8c7d25a433fb06a2ed1c51bd6bb6491d624a278",
+    "art/blender/middle_academic/middle_north_hall.blend": "8bdf9f089a5a4c8cd154f8890e318deb7a6580d3a0f0f7f8381ee303cf40a46f",
+    "art/blender/middle_academic/middle_red_slab_01.blend": "e0d2cccde85076ffc40c75af7f6f2d1572e16936a211edb390812667a70a3770",
+    "art/blender/middle_academic/middle_red_slab_04.blend": "6c95c836625f488a12a5400f4b20923d105db5cef4fbf036a2519c9b4f87a01a",
+    "art/blender/middle_academic/middle_red_slab_06.blend": "4d776799fd89407959a298174a831294716eb9aaf375eee1a44e1e1b56aa49c5",
+    "art/blender/middle_academic/middle_white_court.blend": "840484f33432a795459ed2929bd48df24f0655f67485e3c3ad9c42d8b142be12",
+    "art/blender/middle_academic/middle_south_office.blend": "476a89bb660642f6f6cf201179e445f6f9dd627f4261464158a7a7e1c452b94f",
+    "art/blender/middle_academic/middle_east_pavilion.blend": "71e17dd2530dcfc7b58c26797dd15493aa024a5239619441915b15bfe50294da",
+    "art/blender/middle_academic/middle_academic_group.blend": "942d0c1df9968707c4235abb832acdb9c3ecf8a8a5700e718001dc47f99dae72"
+  },
+  "source_validation": {
+    "p10756": {
+      "mesh_objects": 10,
+      "building_ids": [
+        "p10756"
+      ],
+      "image_textures": 0,
+      "normal_scene_open": true
+    },
+    "middle_north_hall": {
+      "mesh_objects": 10,
+      "building_ids": [
+        "middle_north_hall"
+      ],
+      "image_textures": 0,
+      "normal_scene_open": true
+    },
+    "middle_red_slab_01": {
+      "mesh_objects": 5,
+      "building_ids": [
+        "middle_red_slab_01"
+      ],
+      "image_textures": 0,
+      "normal_scene_open": true
+    },
+    "middle_red_slab_04": {
+      "mesh_objects": 5,
+      "building_ids": [
+        "middle_red_slab_04"
+      ],
+      "image_textures": 0,
+      "normal_scene_open": true
+    },
+    "middle_red_slab_06": {
+      "mesh_objects": 5,
+      "building_ids": [
+        "middle_red_slab_06"
+      ],
+      "image_textures": 0,
+      "normal_scene_open": true
+    },
+    "middle_white_court": {
+      "mesh_objects": 10,
+      "building_ids": [
+        "middle_white_court"
+      ],
+      "image_textures": 0,
+      "normal_scene_open": true
+    },
+    "middle_south_office": {
+      "mesh_objects": 4,
+      "building_ids": [
+        "middle_south_office"
+      ],
+      "image_textures": 0,
+      "normal_scene_open": true
+    },
+    "middle_east_pavilion": {
+      "mesh_objects": 4,
+      "building_ids": [
+        "middle_east_pavilion"
+      ],
+      "image_textures": 0,
+      "normal_scene_open": true
+    },
+    "middle_academic_group": {
+      "mesh_objects": 68,
+      "building_ids": [
+        "middle_east_pavilion",
+        "middle_north_hall",
+        "middle_red_slab_01",
+        "middle_red_slab_02",
+        "middle_red_slab_03",
+        "middle_red_slab_04",
+        "middle_red_slab_05",
+        "middle_red_slab_06",
+        "middle_south_office",
+        "middle_white_court",
+        "p10756"
+      ],
+      "image_textures": 0,
+      "normal_scene_open": true
+    },
+    "middle_red_slab_02": {
+      "shared_mesh_prototype": "middle_red_slab_01",
+      "translation_only": true,
+      "mesh_objects": 5
+    },
+    "middle_red_slab_03": {
+      "shared_mesh_prototype": "middle_red_slab_01",
+      "translation_only": true,
+      "mesh_objects": 5
+    },
+    "middle_red_slab_05": {
+      "shared_mesh_prototype": "middle_red_slab_04",
+      "translation_only": true,
+      "mesh_objects": 5
+    }
+  },
+  "source_reference": "assets/reconstruction/references/full_middle/official_zoom2.png",
+  "review_image": "assets/blender_campus/middle_academic/middle_academic_review.png",
+  "fidelity_gaps": [
+    "官方斜视绘图用于外形参考，不是测绘数据；遮挡立面和楼名仍需核验。",
+    "红砖楼改为参考图中的平屋面、太阳能板和屋顶机房，不沿用旧坡屋顶。",
+    "M01 北侧阶梯楼在原占地范围内细分高低翼及白色侧楼梯间。",
+    "实验中心保留三翼及院落；白色折线楼保留全部三翼和开放转角。",
+    "东侧小厅保留原八点轮廓，替换不符参考的圆顶为浅屋顶、玻璃幕墙和圆形天窗。",
+    "重复宿舍的屋顶小设备仍共享原型；图中个别设备差异及背立面尚未核验。"
+  ],
+  "status": "blender_source_and_render_verified_pending_combined_godot_review"
+}

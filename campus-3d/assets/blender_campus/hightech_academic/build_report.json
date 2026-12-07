@@ -1,0 +1,165 @@
+{
+  "blender_version": "4.5.14 LTS",
+  "buildings": [
+    {
+      "id": "p17994",
+      "label": "人才公寓",
+      "kind": "red_apartment_and_rear_block",
+      "clone_of": "",
+      "reuse_kind": "",
+      "blend": "art/blender/hightech_academic/p17994.blend",
+      "glb": "assets/blender_campus/hightech_academic/p17994.glb",
+      "mesh_objects": 11,
+      "parts": 2,
+      "features": [
+        "White full-height pilasters around orange-red window panels",
+        "Flat roof replaces unsupported legacy gable",
+        "Solar array and service penthouses on the tall front slab"
+      ],
+      "reference_status": "all_wings_preserved_unique_facades_roof_details_hidden_sides_interpreted"
+    },
+    {
+      "id": "p17995",
+      "label": "教工食堂及北侧低楼",
+      "kind": "three_wing_glazed_restaurant",
+      "clone_of": "",
+      "reuse_kind": "",
+      "blend": "art/blender/hightech_academic/p17995.blend",
+      "glb": "assets/blender_campus/hightech_academic/p17995.glb",
+      "mesh_objects": 16,
+      "parts": 3,
+      "features": [
+        "Three traced wings and open court",
+        "Continuous red/white vertical fins instead of classroom-window grid",
+        "Exposed white triangular roof frames on southern wing and connector"
+      ],
+      "reference_status": "all_wings_preserved_unique_facades_roof_details_hidden_sides_interpreted"
+    },
+    {
+      "id": "p17993",
+      "label": "行政与师生服务中心",
+      "kind": "segmented_long_office",
+      "clone_of": "",
+      "reuse_kind": "",
+      "blend": "art/blender/hightech_academic/p17993.blend",
+      "glb": "assets/blender_campus/hightech_academic/p17993.glb",
+      "mesh_objects": 16,
+      "parts": 3,
+      "features": [
+        "Three-storey facade bands per published project description",
+        "Two long solar roofs with different heights",
+        "Mostly solid red eastern end hall with sparse slots"
+      ],
+      "reference_status": "all_wings_preserved_unique_facades_roof_details_hidden_sides_interpreted"
+    },
+    {
+      "id": "p17992",
+      "label": "一号学科楼 · 中庭与东侧方厅",
+      "kind": "courtyard_with_detached_hall",
+      "clone_of": "",
+      "reuse_kind": "",
+      "blend": "art/blender/hightech_academic/p17992.blend",
+      "glb": "assets/blender_campus/hightech_academic/p17992.glb",
+      "mesh_objects": 26,
+      "parts": 5,
+      "features": [
+        "Four separately traced courtyard wings, never a filled block",
+        "Blue horizontal window bands and red spandrels",
+        "Detached eastern hall has red solid walls and rooftop air handlers"
+      ],
+      "reference_status": "all_wings_preserved_unique_facades_roof_details_hidden_sides_interpreted"
+    },
+    {
+      "id": "p17991",
+      "label": "信智楼 · 白格窗翼与高红屏墙",
+      "kind": "two_high_red_screens",
+      "clone_of": "",
+      "reuse_kind": "",
+      "blend": "art/blender/hightech_academic/p17991.blend",
+      "glb": "assets/blender_campus/hightech_academic/p17991.glb",
+      "mesh_objects": 20,
+      "parts": 4,
+      "features": [
+        "White structural window grid on the two lower teaching slabs",
+        "Tall eastern red screens with vertical relief and limited windows",
+        "Solar strips along two separate high roofs"
+      ],
+      "reference_status": "all_wings_preserved_unique_facades_roof_details_hidden_sides_interpreted"
+    },
+    {
+      "id": "p17990",
+      "label": "二号学科楼 · 错落院落与长翼",
+      "kind": "staggered_teaching_cluster",
+      "clone_of": "",
+      "reuse_kind": "",
+      "blend": "art/blender/hightech_academic/p17990.blend",
+      "glb": "assets/blender_campus/hightech_academic/p17990.glb",
+      "mesh_objects": 25,
+      "parts": 5,
+      "features": [
+        "Five preserved masses at two elevations",
+        "Two shorter red/blue teaching blocks and three taller white/red vertical-finned wings",
+        "Long rooftop solar strips and glazed stair accents"
+      ],
+      "reference_status": "all_wings_preserved_unique_facades_roof_details_hidden_sides_interpreted"
+    },
+    {
+      "id": "p17997",
+      "label": "三号学科楼 · 双院落楼群",
+      "kind": "double_courtyard_teaching",
+      "clone_of": "",
+      "reuse_kind": "",
+      "blend": "art/blender/hightech_academic/p17997.blend",
+      "glb": "assets/blender_campus/hightech_academic/p17997.glb",
+      "mesh_objects": 23,
+      "parts": 5,
+      "features": [
+        "Five traced wings form two genuine open courtyards",
+        "Lower central connector with solar roof",
+        "Horizontal glazing plus occasional white structural corner piers"
+      ],
+      "reference_status": "all_wings_preserved_unique_facades_roof_details_hidden_sides_interpreted"
+    },
+    {
+      "id": "p17998",
+      "label": "师生活动中心 · 玻璃转角与内院",
+      "kind": "wrapped_glass_courtyard",
+      "clone_of": "",
+      "reuse_kind": "",
+      "blend": "art/blender/hightech_academic/p17998.blend",
+      "glb": "assets/blender_campus/hightech_academic/p17998.glb",
+      "mesh_objects": 17,
+      "parts": 4,
+      "features": [
+        "Four-storey courtyard building per construction description",
+        "Continuous blue glazed lower bands wrap around corners",
+        "Raised north roof block and a visible open central court"
+      ],
+      "reference_status": "all_wings_preserved_unique_facades_roof_details_hidden_sides_interpreted"
+    }
+  ],
+  "unique_buildings": 8,
+  "residential_copies": 0,
+  "all_mesh_objects": 154,
+  "vertices": 673638,
+  "faces": 168427,
+  "image_textures": 0,
+  "generated_sources": {
+    "art/blender/hightech_academic/p17994.blend": "83d6586acab74f8ac0fb7db841569cc5379533a6949f52a59f590128bc256869",
+    "art/blender/hightech_academic/p17995.blend": "b391d1c0e8b2f05976f51bfc64b140258d5be79af1153100c5b48b246d0ce0fc",
+    "art/blender/hightech_academic/p17993.blend": "798f38381cade9f944507d650e8e877fd9cf7af09ae780c132609e76e25a5e4f",
+    "art/blender/hightech_academic/p17992.blend": "c39f1b38cc525564dc19a5a8bd6d2f08ec4e8f1b1832ca48e315ecb37219977e",
+    "art/blender/hightech_academic/p17991.blend": "16589a0aa6aac2d5ce24ac7b0cc2d416983294bec73e043f6c49ec611d6105c4",
+    "art/blender/hightech_academic/p17990.blend": "744081a08ed894e0853c8992eba031a0541d02a0246ec49d47cdbfdb792b4c29",
+    "art/blender/hightech_academic/p17997.blend": "d9291c069925305fbf959f791311c36284c3ef23cd21c576c648a491400a5472",
+    "art/blender/hightech_academic/p17998.blend": "8283eeefe390cf9ad3afd61656118150bd5ff9b9f90f4d6636d15d7a7208c226",
+    "art/blender/hightech_academic/hightech_academic_group.blend": "baca7b2ef06b185c1abc0414583e4bde147600c0ab005afd181be72e70f999d3"
+  },
+  "authoring": "data/blender_models/hightech_academic_authored.json",
+  "status": "actual_blender_exports_ready_for_godot_visual_review",
+  "known_limits": [
+    "Cartographic footprints and elevations are not surveyed dimensions.",
+    "Hidden facades and interiors are inferred; courtyard openings are retained.",
+    "Traced wing endpoints are preserved even where the reference needs later connector refinement."
+  ]
+}

@@ -1,0 +1,628 @@
+{
+  "review_date": "2026-10-30",
+  "notice": "未通过严格来源检查的旧记录；未自动删除，需对照官方原图逐栋核验，不能将改标签视为完成还原。",
+  "failed_checks": 89,
+  "items": [
+    {
+      "region": "east",
+      "id": "infill_east_10620",
+      "label": "教学一楼（D201）",
+      "status": "estimated_by_kind_infill",
+      "source": "data/reconstruction/authored/east.json"
+    },
+    {
+      "region": "east",
+      "id": "infill_east_10699",
+      "label": "57号楼",
+      "status": "estimated_by_kind_infill",
+      "source": "data/reconstruction/authored/east.json"
+    },
+    {
+      "region": "east",
+      "id": "infill_east_10700",
+      "label": "63号楼",
+      "status": "estimated_by_kind_infill",
+      "source": "data/reconstruction/authored/east.json"
+    },
+    {
+      "region": "east",
+      "id": "infill_east_10800",
+      "label": "郭沫若像",
+      "status": "estimated_by_kind_infill",
+      "source": "data/reconstruction/authored/east.json"
+    },
+    {
+      "region": "east",
+      "id": "infill_east_10833",
+      "label": "咖啡馆USTC1958现代艺术中心D202",
+      "status": "estimated_by_kind_infill",
+      "source": "data/reconstruction/authored/east.json"
+    },
+    {
+      "region": "east",
+      "id": "infill_east_10838",
+      "label": "樱花大道",
+      "status": "estimated_by_kind_infill",
+      "source": "data/reconstruction/authored/east.json"
+    },
+    {
+      "region": "east",
+      "id": "infill_east_12868",
+      "label": "可再生洁净能源实验室",
+      "status": "estimated_by_kind_infill",
+      "source": "data/reconstruction/authored/east.json"
+    },
+    {
+      "region": "east",
+      "id": "infill_east_16879",
+      "label": "运动场（东区）",
+      "status": "estimated_by_kind_infill",
+      "source": "data/reconstruction/authored/east.json"
+    },
+    {
+      "region": "east",
+      "id": "infill_east_10000277",
+      "label": "东区地下通道",
+      "status": "estimated_by_kind_infill",
+      "source": "data/reconstruction/authored/east.json"
+    },
+    {
+      "region": "east",
+      "id": "infill_east_10000308",
+      "label": "小卖部",
+      "status": "estimated_by_kind_infill",
+      "source": "data/reconstruction/authored/east.json"
+    },
+    {
+      "region": "west",
+      "id": "west_red_north",
+      "label": "学生公寓二号楼",
+      "status": "estimated_by_kind_nearest_poi",
+      "source": "data/reconstruction/authored/west.json"
+    },
+    {
+      "region": "west",
+      "id": "west_white_north01",
+      "label": "学生公寓五号楼",
+      "status": "estimated_by_kind_nearest_poi",
+      "source": "data/reconstruction/authored/west.json"
+    },
+    {
+      "region": "west",
+      "id": "west_white_north02",
+      "label": "学生公寓三号楼",
+      "status": "estimated_by_kind_nearest_poi",
+      "source": "data/reconstruction/authored/west.json"
+    },
+    {
+      "region": "west",
+      "id": "west_mid_lab01",
+      "label": "特种实验楼火灾楼（新大楼）",
+      "status": "estimated_by_kind_nearest_poi",
+      "source": "data/reconstruction/authored/west.json"
+    },
+    {
+      "region": "west",
+      "id": "west_mid_lab02",
+      "label": "火灾实验厅群房（科研楼）",
+      "status": "estimated_by_kind_nearest_poi",
+      "source": "data/reconstruction/authored/west.json"
+    },
+    {
+      "region": "west",
+      "id": "west_west_small",
+      "label": "先导C新建洁净室",
+      "status": "estimated_by_kind_nearest_poi",
+      "source": "data/reconstruction/authored/west.json"
+    },
+    {
+      "region": "west",
+      "id": "west_lake_south01",
+      "label": "严济慈铜像",
+      "status": "estimated_by_kind_nearest_poi",
+      "source": "data/reconstruction/authored/west.json"
+    },
+    {
+      "region": "west",
+      "id": "west_lake_south02",
+      "label": "电三楼",
+      "status": "estimated_by_kind_nearest_poi",
+      "source": "data/reconstruction/authored/west.json"
+    },
+    {
+      "region": "west",
+      "id": "west_lake_eastlab",
+      "label": "工程科学学院",
+      "status": "estimated_by_kind_nearest_poi",
+      "source": "data/reconstruction/authored/west.json"
+    },
+    {
+      "region": "west",
+      "id": "west_southeast_lab",
+      "label": "力四楼",
+      "status": "estimated_by_kind_nearest_poi",
+      "source": "data/reconstruction/authored/west.json"
+    },
+    {
+      "region": "west",
+      "id": "west_south_red01",
+      "label": "国家同步辐射实验室新建光源预研科研用房（5号楼）",
+      "status": "estimated_by_kind_nearest_poi",
+      "source": "data/reconstruction/authored/west.json"
+    },
+    {
+      "region": "west",
+      "id": "west_south_red02",
+      "label": "加速器实验楼（用户楼/3号楼）",
+      "status": "estimated_by_kind_nearest_poi",
+      "source": "data/reconstruction/authored/west.json"
+    },
+    {
+      "region": "west",
+      "id": "west_dorm_type_a",
+      "label": "3号楼",
+      "status": "estimated_by_kind_nearest_poi",
+      "source": "data/reconstruction/authored/west.json"
+    },
+    {
+      "region": "west",
+      "id": "west_dorm_a02",
+      "label": "4号楼",
+      "status": "estimated_by_kind_nearest_poi",
+      "source": "data/reconstruction/authored/west.json"
+    },
+    {
+      "region": "west",
+      "id": "west_dorm_a03",
+      "label": "西苑餐厅",
+      "status": "estimated_by_kind_nearest_poi",
+      "source": "data/reconstruction/authored/west.json"
+    },
+    {
+      "region": "west",
+      "id": "west_dorm_type_b",
+      "label": "学生公寓十号楼",
+      "status": "estimated_by_kind_nearest_poi",
+      "source": "data/reconstruction/authored/west.json"
+    },
+    {
+      "region": "west",
+      "id": "west_dorm_b02",
+      "label": "学生公寓九号楼",
+      "status": "estimated_by_kind_nearest_poi",
+      "source": "data/reconstruction/authored/west.json"
+    },
+    {
+      "region": "west",
+      "id": "west_dorm_b03",
+      "label": "西区南侧阶梯宿舍 W-D06（同型）",
+      "source": "data/reconstruction/authored/west.json"
+    },
+    {
+      "region": "west",
+      "id": "west_dorm_b04",
+      "label": "西区南侧阶梯宿舍 W-D07（同型）",
+      "source": "data/reconstruction/authored/west.json"
+    },
+    {
+      "region": "west",
+      "id": "infill_west_10746",
+      "label": "图书馆",
+      "status": "estimated_by_kind_infill",
+      "source": "data/reconstruction/authored/west.json"
+    },
+    {
+      "region": "west",
+      "id": "infill_west_10773",
+      "label": "食堂",
+      "status": "estimated_by_kind_infill",
+      "source": "data/reconstruction/authored/west.json"
+    },
+    {
+      "region": "west",
+      "id": "infill_west_10792",
+      "label": "学生活动中心",
+      "status": "estimated_by_kind_infill",
+      "source": "data/reconstruction/authored/west.json"
+    },
+    {
+      "region": "west",
+      "id": "infill_west_10813",
+      "label": "学生公寓七号楼",
+      "status": "estimated_by_kind_infill",
+      "source": "data/reconstruction/authored/west.json"
+    },
+    {
+      "region": "west",
+      "id": "infill_west_10814",
+      "label": "学生公寓八号楼",
+      "status": "estimated_by_kind_infill",
+      "source": "data/reconstruction/authored/west.json"
+    },
+    {
+      "region": "west",
+      "id": "infill_west_10848",
+      "label": "芦花映雪",
+      "status": "estimated_by_kind_infill",
+      "source": "data/reconstruction/authored/west.json"
+    },
+    {
+      "region": "west",
+      "id": "infill_west_10853",
+      "label": "生命科学教学科研楼",
+      "status": "estimated_by_kind_infill",
+      "source": "data/reconstruction/authored/west.json"
+    },
+    {
+      "region": "west",
+      "id": "infill_west_10854",
+      "label": "生命科学楼扩建项目（二期）",
+      "status": "estimated_by_kind_infill",
+      "source": "data/reconstruction/authored/west.json"
+    },
+    {
+      "region": "west",
+      "id": "infill_west_10860",
+      "label": "特种实验室（特种楼）",
+      "status": "estimated_by_kind_infill",
+      "source": "data/reconstruction/authored/west.json"
+    },
+    {
+      "region": "west",
+      "id": "infill_west_13885",
+      "label": "加速器电源房",
+      "status": "estimated_by_kind_infill",
+      "source": "data/reconstruction/authored/west.json"
+    },
+    {
+      "region": "west",
+      "id": "infill_west_13886",
+      "label": "加速器光学元件实验室（光栅实验室）",
+      "status": "estimated_by_kind_infill",
+      "source": "data/reconstruction/authored/west.json"
+    },
+    {
+      "region": "west",
+      "id": "infill_west_13887",
+      "label": "加速器新调试间（超导高频实验室）",
+      "status": "estimated_by_kind_infill",
+      "source": "data/reconstruction/authored/west.json"
+    },
+    {
+      "region": "west",
+      "id": "infill_west_13888",
+      "label": "加速器八角厅",
+      "status": "estimated_by_kind_infill",
+      "source": "data/reconstruction/authored/west.json"
+    },
+    {
+      "region": "west",
+      "id": "infill_west_13890",
+      "label": "加速器软物质实验室（软物质实验室1）",
+      "status": "estimated_by_kind_infill",
+      "source": "data/reconstruction/authored/west.json"
+    },
+    {
+      "region": "west",
+      "id": "infill_west_15877",
+      "label": "图书馆扩建",
+      "status": "estimated_by_kind_infill",
+      "source": "data/reconstruction/authored/west.json"
+    },
+    {
+      "region": "west",
+      "id": "infill_west_17930",
+      "label": "T2变电所",
+      "status": "estimated_by_kind_infill",
+      "source": "data/reconstruction/authored/west.json"
+    },
+    {
+      "region": "west",
+      "id": "infill_west_17934",
+      "label": "加速器办公楼（2号楼）",
+      "status": "estimated_by_kind_infill",
+      "source": "data/reconstruction/authored/west.json"
+    },
+    {
+      "region": "west",
+      "id": "infill_west_17936",
+      "label": "加速器专家楼",
+      "status": "estimated_by_kind_infill",
+      "source": "data/reconstruction/authored/west.json"
+    },
+    {
+      "region": "west",
+      "id": "infill_west_17938",
+      "label": "鸣蛙听月",
+      "status": "estimated_by_kind_infill",
+      "source": "data/reconstruction/authored/west.json"
+    },
+    {
+      "region": "west",
+      "id": "infill_west_10000118",
+      "label": "信息科学技术学院",
+      "status": "estimated_by_kind_infill",
+      "source": "data/reconstruction/authored/west.json"
+    },
+    {
+      "region": "west",
+      "id": "infill_west_10000120",
+      "label": "生命科学学院",
+      "status": "estimated_by_kind_infill",
+      "source": "data/reconstruction/authored/west.json"
+    },
+    {
+      "region": "west",
+      "id": "infill_west_10000125",
+      "label": "大数据学院",
+      "status": "estimated_by_kind_infill",
+      "source": "data/reconstruction/authored/west.json"
+    },
+    {
+      "region": "west",
+      "id": "infill_west_10000204",
+      "label": "图书馆打印机",
+      "status": "estimated_by_kind_infill",
+      "source": "data/reconstruction/authored/west.json"
+    },
+    {
+      "region": "west",
+      "id": "infill_west_10000303",
+      "label": "水果店",
+      "status": "estimated_by_kind_infill",
+      "source": "data/reconstruction/authored/west.json"
+    },
+    {
+      "region": "west",
+      "id": "infill_west_10000323",
+      "label": "快递收发点（西区）",
+      "status": "estimated_by_kind_infill",
+      "source": "data/reconstruction/authored/west.json"
+    },
+    {
+      "region": "middle",
+      "id": "middle_red_slab_01",
+      "label": "学生公寓3号楼",
+      "status": "estimated_by_kind_nearest_poi",
+      "source": "data/reconstruction/authored/middle.json"
+    },
+    {
+      "region": "middle",
+      "id": "middle_red_slab_02",
+      "label": "中区红砖公寓 M02（楼号待核验）",
+      "status": "estimated_by_kind_nearest_poi",
+      "source": "data/reconstruction/authored/middle.json"
+    },
+    {
+      "region": "middle",
+      "id": "middle_red_slab_03",
+      "label": "学生公寓1号楼",
+      "status": "estimated_by_kind_nearest_poi",
+      "source": "data/reconstruction/authored/middle.json"
+    },
+    {
+      "region": "middle",
+      "id": "middle_red_slab_04",
+      "label": "学生公寓2、4号楼",
+      "status": "estimated_by_kind_nearest_poi",
+      "source": "data/reconstruction/authored/middle.json"
+    },
+    {
+      "region": "middle",
+      "id": "middle_red_slab_06",
+      "label": "学生公寓5、6号楼",
+      "status": "estimated_by_kind_nearest_poi",
+      "source": "data/reconstruction/authored/middle.json"
+    },
+    {
+      "region": "middle",
+      "id": "middle_white_court",
+      "label": "食堂",
+      "status": "estimated_by_kind_nearest_poi",
+      "source": "data/reconstruction/authored/middle.json"
+    },
+    {
+      "region": "middle",
+      "id": "middle_south_office",
+      "label": "能源保障站房",
+      "status": "estimated_by_kind_nearest_poi",
+      "source": "data/reconstruction/authored/middle.json"
+    },
+    {
+      "region": "south",
+      "id": "south_north_slab",
+      "label": "3号楼",
+      "status": "estimated_by_kind_nearest_poi",
+      "source": "data/reconstruction/authored/south.json"
+    },
+    {
+      "region": "south",
+      "id": "south_north_slab02",
+      "label": "5号楼",
+      "status": "estimated_by_kind_nearest_poi",
+      "source": "data/reconstruction/authored/south.json"
+    },
+    {
+      "region": "south",
+      "id": "south_north_slab03",
+      "label": "7号楼",
+      "status": "estimated_by_kind_nearest_poi",
+      "source": "data/reconstruction/authored/south.json"
+    },
+    {
+      "region": "south",
+      "id": "south_north_slab04",
+      "label": "9号楼",
+      "status": "estimated_by_kind_nearest_poi",
+      "source": "data/reconstruction/authored/south.json"
+    },
+    {
+      "region": "south",
+      "id": "south_west_slab",
+      "label": "4号楼",
+      "status": "estimated_by_kind_nearest_poi",
+      "source": "data/reconstruction/authored/south.json"
+    },
+    {
+      "region": "south",
+      "id": "south_west_slab02",
+      "label": "6号楼",
+      "status": "estimated_by_kind_nearest_poi",
+      "source": "data/reconstruction/authored/south.json"
+    },
+    {
+      "region": "south",
+      "id": "south_west_slab03",
+      "label": "8号楼",
+      "status": "estimated_by_kind_nearest_poi",
+      "source": "data/reconstruction/authored/south.json"
+    },
+    {
+      "region": "south",
+      "id": "south_west_slab04",
+      "label": "10号楼",
+      "status": "estimated_by_kind_nearest_poi",
+      "source": "data/reconstruction/authored/south.json"
+    },
+    {
+      "region": "south",
+      "id": "south_west_facility",
+      "label": "接待中心（成教中心）",
+      "status": "estimated_by_kind_nearest_poi",
+      "source": "data/reconstruction/authored/south.json"
+    },
+    {
+      "region": "south",
+      "id": "south_northeast_hall",
+      "label": "食堂",
+      "status": "estimated_by_kind_nearest_poi",
+      "source": "data/reconstruction/authored/south.json"
+    },
+    {
+      "region": "south",
+      "id": "south_northeast_slab",
+      "label": "学生公寓5号楼（女学生宿舍）",
+      "status": "estimated_by_kind_nearest_poi",
+      "source": "data/reconstruction/authored/south.json"
+    },
+    {
+      "region": "south",
+      "id": "south_northeast_slab02",
+      "label": "水泵房",
+      "status": "estimated_by_kind_nearest_poi",
+      "source": "data/reconstruction/authored/south.json"
+    },
+    {
+      "region": "south",
+      "id": "south_east_lab",
+      "label": "附中小学部（智科楼、彗科楼）",
+      "status": "estimated_by_kind_nearest_poi",
+      "source": "data/reconstruction/authored/south.json"
+    },
+    {
+      "region": "south",
+      "id": "south_east_slab",
+      "label": "附中办公楼",
+      "status": "estimated_by_kind_nearest_poi",
+      "source": "data/reconstruction/authored/south.json"
+    },
+    {
+      "region": "south",
+      "id": "south_east_court",
+      "label": "附中初中部（润科楼）",
+      "status": "estimated_by_kind_nearest_poi",
+      "source": "data/reconstruction/authored/south.json"
+    },
+    {
+      "region": "south",
+      "id": "south_east_white_l",
+      "label": "徽州大道沿街房（北）",
+      "status": "estimated_by_kind_nearest_poi",
+      "source": "data/reconstruction/authored/south.json"
+    },
+    {
+      "region": "south",
+      "id": "infill_south_10736",
+      "label": "电教楼（人文学院）",
+      "status": "estimated_by_kind_infill",
+      "source": "data/reconstruction/authored/south.json"
+    },
+    {
+      "region": "south",
+      "id": "infill_south_10737",
+      "label": "实验二楼",
+      "status": "estimated_by_kind_infill",
+      "source": "data/reconstruction/authored/south.json"
+    },
+    {
+      "region": "south",
+      "id": "infill_south_10738",
+      "label": "实验一楼",
+      "status": "estimated_by_kind_infill",
+      "source": "data/reconstruction/authored/south.json"
+    },
+    {
+      "region": "south",
+      "id": "infill_south_10749",
+      "label": "徽州大道沿街房（南）",
+      "status": "estimated_by_kind_infill",
+      "source": "data/reconstruction/authored/south.json"
+    },
+    {
+      "region": "south",
+      "id": "infill_south_10775",
+      "label": "体育馆",
+      "status": "estimated_by_kind_infill",
+      "source": "data/reconstruction/authored/south.json"
+    },
+    {
+      "region": "south",
+      "id": "infill_south_10782",
+      "label": "图书馆",
+      "status": "estimated_by_kind_infill",
+      "source": "data/reconstruction/authored/south.json"
+    },
+    {
+      "region": "south",
+      "id": "infill_south_10783",
+      "label": "教学楼（附中高中部）",
+      "status": "estimated_by_kind_infill",
+      "source": "data/reconstruction/authored/south.json"
+    },
+    {
+      "region": "south",
+      "id": "infill_south_10820",
+      "label": "中心变电所",
+      "status": "estimated_by_kind_infill",
+      "source": "data/reconstruction/authored/south.json"
+    },
+    {
+      "region": "south",
+      "id": "infill_south_10862",
+      "label": "游泳池",
+      "status": "estimated_by_kind_infill",
+      "source": "data/reconstruction/authored/south.json"
+    },
+    {
+      "region": "south",
+      "id": "infill_south_17950",
+      "label": "运动场（南区）",
+      "status": "estimated_by_kind_infill",
+      "source": "data/reconstruction/authored/south.json"
+    },
+    {
+      "region": "south",
+      "id": "infill_south_10000215",
+      "label": "图书馆ATM",
+      "status": "estimated_by_kind_infill",
+      "source": "data/reconstruction/authored/south.json"
+    },
+    {
+      "region": "south",
+      "id": "infill_south_10001354",
+      "label": "附中高中部",
+      "status": "estimated_by_kind_infill",
+      "source": "data/reconstruction/authored/south.json"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "source": "https://map.ustc.edu.cn/search_pois",
+  "checked_at": "2026-10-24",
+  "note": "Read-only verification of selected public search results. Existing full cached POIs are retained separately. Coordinates are rendered scene coordinates, not GPS.",
+  "queries": ["教一", "教二", "少年班", "地下通道"],
+  "points": [
+    {"pid":"10620","value":"教学一楼（D201）","x0":"19197","y0":"6220","poitype":"0","sortcode":"002002"},
+    {"pid":"10630","value":"第二教学楼（D205）","x0":"20040","y0":"7065","poitype":"0","sortcode":"002002"},
+    {"pid":"10631","value":"少年班（D204）","x0":"19641","y0":"7171","poitype":"0","sortcode":"002002"},
+    {"pid":"10000113","value":"少年班学院","x0":"19624","y0":"7155","poitype":"1","sortcode":"003001"},
+    {"pid":"17941","value":"地下通道","x0":"17088","y0":"6126","poitype":"0","sortcode":"010007"},
+    {"pid":"10000277","value":"东区地下通道","x0":"17426","y0":"6324","poitype":"1","sortcode":"010007"},
+    {"pid":"10000278","value":"中区地下通道","x0":"16478","y0":"5840","poitype":"1","sortcode":"010007"}
+  ]
+}

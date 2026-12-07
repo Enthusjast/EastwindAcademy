@@ -1,0 +1,5631 @@
+{
+  "schema_version": 3,
+  "id": "east_buildings",
+  "label": "东区 · 九十五栋建筑建模稿",
+  "buildings": [
+    {
+      "id": "p10620",
+      "label": "第一教学楼 D201",
+      "blend": "art/blender/east_buildings/p10620.blend",
+      "glb": "assets/blender_campus/east_buildings/p10620.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 22,
+      "parts": 7,
+      "features": [
+        "复用已验收一教七分件原生网格",
+        "地面平面仿射配准",
+        "竖向层高保持3.2"
+      ]
+    },
+    {
+      "id": "p10621",
+      "label": "专家楼",
+      "blend": "art/blender/east_buildings/p10621.blend",
+      "glb": "assets/blender_campus/east_buildings/p10621.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 12,
+      "parts": 3,
+      "features": [
+        "分体橙色专家楼",
+        "灰色坡屋顶",
+        "中部玻璃入口"
+      ]
+    },
+    {
+      "id": "p10622",
+      "label": "教学行政楼",
+      "blend": "art/blender/east_buildings/p10622.blend",
+      "glb": "assets/blender_campus/east_buildings/p10622.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 9,
+      "parts": 2,
+      "features": [
+        "橙灰双色高层",
+        "白色顶部框带",
+        "底层门厅与侧裙房"
+      ]
+    },
+    {
+      "id": "p10623",
+      "label": "管理科学教学科研楼",
+      "blend": "art/blender/east_buildings/p10623.blend",
+      "glb": "assets/blender_campus/east_buildings/p10623.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 9,
+      "parts": 2,
+      "features": [
+        "科研双塔中的灰橙分区塔楼",
+        "顶层白色窗带"
+      ]
+    },
+    {
+      "id": "p10624",
+      "label": "第五教学楼",
+      "blend": "art/blender/east_buildings/p10624.blend",
+      "glb": "assets/blender_campus/east_buildings/p10624.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 16,
+      "parts": 4,
+      "features": [
+        "三段独立灰坡屋顶",
+        "白蓝横向窗带",
+        "连接低翼"
+      ]
+    },
+    {
+      "id": "p10625",
+      "label": "东区科研楼",
+      "blend": "art/blender/east_buildings/p10625.blend",
+      "glb": "assets/blender_campus/east_buildings/p10625.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 13,
+      "parts": 3,
+      "features": [
+        "灰白横带科研楼",
+        "竖向玻璃楼梯",
+        "低高翼连接"
+      ]
+    },
+    {
+      "id": "p10626",
+      "label": "所系结合专家公寓2",
+      "blend": "art/blender/east_buildings/p10626.blend",
+      "glb": "assets/blender_campus/east_buildings/p10626.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 8,
+      "parts": 2,
+      "features": [
+        "橙色长窗带公寓",
+        "白色竖向柱",
+        "真实分段灰坡顶"
+      ]
+    },
+    {
+      "id": "p10627",
+      "label": "所系结合专家公寓1",
+      "blend": "art/blender/east_buildings/p10626.blend",
+      "glb": "assets/blender_campus/east_buildings/p10627.glb",
+      "clone_of": "p10626",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+      "mesh_objects": 8,
+      "parts": 2,
+      "features": []
+    },
+    {
+      "id": "p10630",
+      "label": "第二教学楼 D205",
+      "blend": "art/blender/east_buildings/p10630.blend",
+      "glb": "assets/blender_campus/east_buildings/p10630.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 12,
+      "parts": 3,
+      "features": [
+        "教二白橙主立面",
+        "中心白钢架屋顶亭",
+        "橙色端厅"
+      ]
+    },
+    {
+      "id": "p10631",
+      "label": "少年班学院 D204",
+      "blend": "art/blender/east_buildings/p10631.blend",
+      "glb": "assets/blender_campus/east_buildings/p10631.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 5,
+      "parts": 1,
+      "features": [
+        "少年班白色凹窗格",
+        "橙色端墙",
+        "平屋顶"
+      ]
+    },
+    {
+      "id": "p10632",
+      "label": "水上报告厅 D203",
+      "blend": "art/blender/east_buildings/p10632.blend",
+      "glb": "assets/blender_campus/east_buildings/p10632.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 5,
+      "parts": 1,
+      "features": [
+        "水上低厅",
+        "浅灰平缓屋面",
+        "真实白色钢架"
+      ]
+    },
+    {
+      "id": "p16877",
+      "label": "教二楼南侧附楼",
+      "blend": "art/blender/east_buildings/p16877.blend",
+      "glb": "assets/blender_campus/east_buildings/p16877.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 4,
+      "parts": 1,
+      "features": [
+        "教二南侧折线附楼",
+        "橙色低入口端墙",
+        "玻璃门厅"
+      ]
+    },
+    {
+      "id": "p10662",
+      "label": "东区图书馆与办公楼组团",
+      "blend": "art/blender/east_buildings/p10662.blend",
+      "glb": "assets/blender_campus/east_buildings/p10662.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 26,
+      "parts": 6,
+      "features": [
+        "橙色图书馆组团",
+        "前侧两座大窗格厅",
+        "中部门厅与独立翼"
+      ]
+    },
+    {
+      "id": "p17946",
+      "label": "行政楼 D218",
+      "blend": "art/blender/east_buildings/p17946.blend",
+      "glb": "assets/blender_campus/east_buildings/p17946.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 9,
+      "parts": 2,
+      "features": [
+        "红瓦行政长楼",
+        "中央白色立柱门廊",
+        "三角山墙"
+      ]
+    },
+    {
+      "id": "p17947",
+      "label": "校史馆 D219",
+      "blend": "art/blender/east_buildings/p17947.blend",
+      "glb": "assets/blender_campus/east_buildings/p17947.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 9,
+      "parts": 2,
+      "features": [
+        "红瓦校史馆",
+        "中央凸厅",
+        "传统白色窗框"
+      ]
+    },
+    {
+      "id": "p10633",
+      "label": "东区食堂 D208",
+      "blend": "art/blender/east_buildings/p10633.blend",
+      "glb": "assets/blender_campus/east_buildings/p10633.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 8,
+      "parts": 2,
+      "features": [
+        "浅灰平顶食堂",
+        "橙色入口厅",
+        "蓝色雨棚与屋顶设备"
+      ]
+    },
+    {
+      "id": "p10636",
+      "label": "师生活动中心 D211",
+      "blend": "art/blender/east_buildings/p10636.blend",
+      "glb": "assets/blender_campus/east_buildings/p10636.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 13,
+      "parts": 3,
+      "features": [
+        "活动中心错层体量",
+        "蓝色露台连廊",
+        "集中屋顶设备"
+      ]
+    },
+    {
+      "id": "p10637",
+      "label": "服务楼 D213",
+      "blend": "art/blender/east_buildings/p10637.blend",
+      "glb": "assets/blender_campus/east_buildings/p10637.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 4,
+      "parts": 1,
+      "features": [
+        "狭长低层服务楼",
+        "白框小窗",
+        "低坡浅灰屋顶"
+      ]
+    },
+    {
+      "id": "p10638",
+      "label": "档案馆 D214",
+      "blend": "art/blender/east_buildings/p10638.blend",
+      "glb": "assets/blender_campus/east_buildings/p10638.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 4,
+      "parts": 1,
+      "features": [
+        "档案馆黑色横窗带",
+        "白色横梁和侧端窗"
+      ]
+    },
+    {
+      "id": "p10667",
+      "label": "物质科学教研 A 楼",
+      "blend": "art/blender/east_buildings/p10667.blend",
+      "glb": "assets/blender_campus/east_buildings/p10667.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 10,
+      "parts": 2,
+      "features": [
+        "灰色物质A楼",
+        "白色端部几何格栅",
+        "屋顶钢架"
+      ]
+    },
+    {
+      "id": "p10640",
+      "label": "物质科学教研 B 楼",
+      "blend": "art/blender/east_buildings/p10640.blend",
+      "glb": "assets/blender_campus/east_buildings/p10640.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 10,
+      "parts": 2,
+      "features": [
+        "独立B塔和低核心",
+        "白格栅与灰色竖窗",
+        "屋顶框架"
+      ]
+    },
+    {
+      "id": "p17948",
+      "label": "物质科学教研 C 楼",
+      "blend": "art/blender/east_buildings/p17948.blend",
+      "glb": "assets/blender_campus/east_buildings/p17948.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 10,
+      "parts": 2,
+      "features": [
+        "最高C塔",
+        "深灰幕墙与白格栅",
+        "屋顶连排框架"
+      ]
+    },
+    {
+      "id": "p10652",
+      "label": "基础科学教学实验中心（18层大楼）",
+      "blend": "art/blender/east_buildings/p10652.blend",
+      "glb": "assets/blender_campus/east_buildings/p10652.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 9,
+      "parts": 4,
+      "features": [
+        "基础实验高楼密集灰窗",
+        "顶层阶梯设备房",
+        "白色雷达球与低裙房"
+      ]
+    },
+    {
+      "id": "p10651",
+      "label": "新数学楼 D224",
+      "blend": "art/blender/east_buildings/p10651.blend",
+      "glb": "assets/blender_campus/east_buildings/p10651.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 5,
+      "parts": 1,
+      "features": [
+        "新数学楼窄条高窗",
+        "浅色顶部设备层"
+      ]
+    },
+    {
+      "id": "p17949",
+      "label": "地球和空间科学前沿研究中心",
+      "blend": "art/blender/east_buildings/p17949.blend",
+      "glb": "assets/blender_campus/east_buildings/p17949.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 14,
+      "parts": 3,
+      "features": [
+        "地空蓝色玻璃主塔",
+        "橙色低裙房",
+        "屋顶白色球天线"
+      ]
+    },
+    {
+      "id": "p10649",
+      "label": "大礼堂 D331",
+      "blend": "art/blender/east_buildings/p10649.blend",
+      "glb": "assets/blender_campus/east_buildings/p10649.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 4,
+      "parts": 1,
+      "features": [
+        "大礼堂大跨度低屋顶",
+        "侧向折线端厅",
+        "底层成排入口"
+      ]
+    },
+    {
+      "id": "p10643",
+      "label": "单分子实验楼 D232",
+      "blend": "art/blender/east_buildings/p10643.blend",
+      "glb": "assets/blender_campus/east_buildings/p10643.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 8,
+      "parts": 2,
+      "features": [
+        "单分子实验白色长楼",
+        "蓝灰窗格",
+        "低连接翼"
+      ]
+    },
+    {
+      "id": "p10642",
+      "label": "计算小楼 D233",
+      "blend": "art/blender/east_buildings/p10642.blend",
+      "glb": "assets/blender_campus/east_buildings/p10642.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 4,
+      "parts": 1,
+      "features": [
+        "计算小楼方窗",
+        "浅灰平顶"
+      ]
+    },
+    {
+      "id": "p10644",
+      "label": "近代物理楼 D234",
+      "blend": "art/blender/east_buildings/p10644.blend",
+      "glb": "assets/blender_campus/east_buildings/p10644.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 9,
+      "parts": 4,
+      "features": [
+        "近代物理白色长楼",
+        "端部蓝玻璃楼梯",
+        "屋顶成排通风井"
+      ]
+    },
+    {
+      "id": "p10645",
+      "label": "化学实验楼 D347",
+      "blend": "art/blender/east_buildings/p10645.blend",
+      "glb": "assets/blender_campus/east_buildings/p10645.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 4,
+      "parts": 1,
+      "features": [
+        "化学实验楼石色外墙",
+        "大方窗"
+      ]
+    },
+    {
+      "id": "p10646",
+      "label": "材料楼 D345",
+      "blend": "art/blender/east_buildings/p10646.blend",
+      "glb": "assets/blender_campus/east_buildings/p10646.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 5,
+      "parts": 1,
+      "features": [
+        "材料小楼",
+        "平屋顶与白色竖向楼梯"
+      ]
+    },
+    {
+      "id": "p10648",
+      "label": "环境与资源楼",
+      "blend": "art/blender/east_buildings/p10648.blend",
+      "glb": "assets/blender_campus/east_buildings/p10648.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 14,
+      "parts": 3,
+      "features": [
+        "环境资源三段灰色楼",
+        "真实高低转折",
+        "栏杆设备与竖向白端墙"
+      ]
+    },
+    {
+      "id": "p11862",
+      "label": "化材院行政楼 D336",
+      "blend": "art/blender/east_buildings/p11862.blend",
+      "glb": "assets/blender_campus/east_buildings/p11862.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 8,
+      "parts": 2,
+      "features": [
+        "化材行政独立双翼",
+        "屋顶白框护栏"
+      ]
+    },
+    {
+      "id": "p11867",
+      "label": "校医院门诊楼",
+      "blend": "art/blender/east_buildings/p11867.blend",
+      "glb": "assets/blender_campus/east_buildings/p11867.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 10,
+      "parts": 2,
+      "features": [
+        "校医院白色玻璃门诊",
+        "屋顶天窗和格栅"
+      ]
+    },
+    {
+      "id": "p10664",
+      "label": "国际学院 D325",
+      "blend": "art/blender/east_buildings/p10664.blend",
+      "glb": "assets/blender_campus/east_buildings/p10664.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 9,
+      "parts": 2,
+      "features": [
+        "国际学院橙色端框",
+        "深色横窗带",
+        "开放屋顶庭院"
+      ]
+    },
+    {
+      "id": "p10660",
+      "label": "学生服务中心",
+      "blend": "art/blender/east_buildings/p10660.blend",
+      "glb": "assets/blender_campus/east_buildings/p10660.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 9,
+      "parts": 2,
+      "features": [
+        "学生服务中心水平窄窗",
+        "独立侧厅和高楼梯"
+      ]
+    },
+    {
+      "id": "p17945",
+      "label": "机械厂平房 D357",
+      "blend": "art/blender/east_buildings/p17945.blend",
+      "glb": "assets/blender_campus/east_buildings/p17945.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 8,
+      "parts": 2,
+      "features": [
+        "机械工房双长翼",
+        "竖向橙色窗间柱",
+        "灰色平屋顶"
+      ]
+    },
+    {
+      "id": "east_visual_west_lab",
+      "label": "西侧橙墙实验楼（外形 E36，名称待复核）",
+      "blend": "art/blender/east_buildings/east_visual_west_lab.blend",
+      "glb": "assets/blender_campus/east_buildings/east_visual_west_lab.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 10,
+      "parts": 2,
+      "features": [
+        "西侧橙墙实验楼",
+        "多重设备房和烟囱"
+      ]
+    },
+    {
+      "id": "p10657",
+      "label": "学生公寓320",
+      "blend": "art/blender/east_buildings/p10657.blend",
+      "glb": "assets/blender_campus/east_buildings/p10657.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 4,
+      "parts": 1,
+      "features": [
+        "长条六层公寓原型",
+        "双向成排窗格",
+        "低矮浅灰屋顶"
+      ]
+    },
+    {
+      "id": "p10656",
+      "label": "学生公寓321",
+      "blend": "art/blender/east_buildings/p10657.blend",
+      "glb": "assets/blender_campus/east_buildings/p10656.glb",
+      "clone_of": "p10657",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+      "mesh_objects": 4,
+      "parts": 1,
+      "features": []
+    },
+    {
+      "id": "p10655",
+      "label": "学生公寓322",
+      "blend": "art/blender/east_buildings/p10657.blend",
+      "glb": "assets/blender_campus/east_buildings/p10655.glb",
+      "clone_of": "p10657",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+      "mesh_objects": 4,
+      "parts": 1,
+      "features": []
+    },
+    {
+      "id": "p10654",
+      "label": "学生公寓323",
+      "blend": "art/blender/east_buildings/p10657.blend",
+      "glb": "assets/blender_campus/east_buildings/p10654.glb",
+      "clone_of": "p10657",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+      "mesh_objects": 4,
+      "parts": 1,
+      "features": []
+    },
+    {
+      "id": "p10666",
+      "label": "学生公寓229",
+      "blend": "art/blender/east_buildings/p10666.blend",
+      "glb": "assets/blender_campus/east_buildings/p10666.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 4,
+      "parts": 1,
+      "features": [
+        "砖色229住宅原型",
+        "浅色底层",
+        "灰色平顶"
+      ]
+    },
+    {
+      "id": "p10665",
+      "label": "学生公寓230",
+      "blend": "art/blender/east_buildings/p10666.blend",
+      "glb": "assets/blender_campus/east_buildings/p10665.glb",
+      "clone_of": "p10666",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+      "mesh_objects": 4,
+      "parts": 1,
+      "features": []
+    },
+    {
+      "id": "p10670",
+      "label": "学生公寓221",
+      "blend": "art/blender/east_buildings/p10670.blend",
+      "glb": "assets/blender_campus/east_buildings/p10670.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 5,
+      "parts": 1,
+      "features": [
+        "221砖色公寓",
+        "中部白色楼梯间与凸机房"
+      ]
+    },
+    {
+      "id": "p10672",
+      "label": "学生公寓366",
+      "blend": "art/blender/east_buildings/p10672.blend",
+      "glb": "assets/blender_campus/east_buildings/p10672.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 5,
+      "parts": 1,
+      "features": [
+        "366白灰宿舍原型",
+        "两端楼梯机房",
+        "浅色窗框"
+      ]
+    },
+    {
+      "id": "p10671",
+      "label": "学生公寓367",
+      "blend": "art/blender/east_buildings/p10672.blend",
+      "glb": "assets/blender_campus/east_buildings/p10671.glb",
+      "clone_of": "p10672",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+      "mesh_objects": 5,
+      "parts": 1,
+      "features": []
+    },
+    {
+      "id": "p10678",
+      "label": "7号楼",
+      "blend": "art/blender/east_buildings/p10678.blend",
+      "glb": "assets/blender_campus/east_buildings/p10678.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 4,
+      "parts": 1,
+      "features": [
+        "7号住宅原型",
+        "深色阳台凹槽",
+        "实心侧墙"
+      ]
+    },
+    {
+      "id": "p10679",
+      "label": "15号楼",
+      "blend": "art/blender/east_buildings/p10678.blend",
+      "glb": "assets/blender_campus/east_buildings/p10679.glb",
+      "clone_of": "p10678",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+      "mesh_objects": 4,
+      "parts": 1,
+      "features": []
+    },
+    {
+      "id": "p10680",
+      "label": "8号楼",
+      "blend": "art/blender/east_buildings/p10678.blend",
+      "glb": "assets/blender_campus/east_buildings/p10680.glb",
+      "clone_of": "p10678",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+      "mesh_objects": 4,
+      "parts": 1,
+      "features": []
+    },
+    {
+      "id": "p10682",
+      "label": "17号楼",
+      "blend": "art/blender/east_buildings/p10682.blend",
+      "glb": "assets/blender_campus/east_buildings/p10682.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 4,
+      "parts": 1,
+      "features": [
+        "17号独立住宅",
+        "中间双排玻璃阳台",
+        "两端浅墙"
+      ]
+    },
+    {
+      "id": "p10683",
+      "label": "12号楼",
+      "blend": "art/blender/east_buildings/p10683.blend",
+      "glb": "assets/blender_campus/east_buildings/p10683.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 5,
+      "parts": 1,
+      "features": [
+        "12号粉灰住宅原型",
+        "一排独立楼梯屋面盒",
+        "竖向粉色墙带"
+      ]
+    },
+    {
+      "id": "p10685",
+      "label": "13号楼",
+      "blend": "art/blender/east_buildings/p10683.blend",
+      "glb": "assets/blender_campus/east_buildings/p10685.glb",
+      "clone_of": "p10683",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+      "mesh_objects": 5,
+      "parts": 1,
+      "features": []
+    },
+    {
+      "id": "p10687",
+      "label": "14号楼",
+      "blend": "art/blender/east_buildings/p10683.blend",
+      "glb": "assets/blender_campus/east_buildings/p10687.glb",
+      "clone_of": "p10683",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+      "mesh_objects": 5,
+      "parts": 1,
+      "features": []
+    },
+    {
+      "id": "p10684",
+      "label": "19号楼",
+      "blend": "art/blender/east_buildings/p10684.blend",
+      "glb": "assets/blender_campus/east_buildings/p10684.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 5,
+      "parts": 1,
+      "features": [
+        "19号独立粉灰住宅原型",
+        "楼梯盒与白色阳台"
+      ]
+    },
+    {
+      "id": "p10686",
+      "label": "20号楼",
+      "blend": "art/blender/east_buildings/p10684.blend",
+      "glb": "assets/blender_campus/east_buildings/p10686.glb",
+      "clone_of": "p10684",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+      "mesh_objects": 5,
+      "parts": 1,
+      "features": []
+    },
+    {
+      "id": "p10688",
+      "label": "21号楼",
+      "blend": "art/blender/east_buildings/p10684.blend",
+      "glb": "assets/blender_campus/east_buildings/p10688.glb",
+      "clone_of": "p10684",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+      "mesh_objects": 5,
+      "parts": 1,
+      "features": []
+    },
+    {
+      "id": "p10711",
+      "label": "23号楼",
+      "blend": "art/blender/east_buildings/p10711.blend",
+      "glb": "assets/blender_campus/east_buildings/p10711.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 8,
+      "parts": 2,
+      "features": [
+        "23号住宅独立原型",
+        "白墙深凹阳台",
+        "侧附楼"
+      ]
+    },
+    {
+      "id": "p10710",
+      "label": "24号楼",
+      "blend": "art/blender/east_buildings/p10710.blend",
+      "glb": "assets/blender_campus/east_buildings/p10710.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 5,
+      "parts": 1,
+      "features": [
+        "24号窄住宅原型",
+        "白色楼梯与窗带"
+      ]
+    },
+    {
+      "id": "p10712",
+      "label": "27号楼",
+      "blend": "art/blender/east_buildings/p10711.blend",
+      "glb": "assets/blender_campus/east_buildings/p10712.glb",
+      "clone_of": "p10711",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+      "mesh_objects": 8,
+      "parts": 2,
+      "features": []
+    },
+    {
+      "id": "p10713",
+      "label": "25号楼",
+      "blend": "art/blender/east_buildings/p10710.blend",
+      "glb": "assets/blender_campus/east_buildings/p10713.glb",
+      "clone_of": "p10710",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+      "mesh_objects": 5,
+      "parts": 1,
+      "features": []
+    },
+    {
+      "id": "p10715",
+      "label": "28号楼",
+      "blend": "art/blender/east_buildings/p10711.blend",
+      "glb": "assets/blender_campus/east_buildings/p10715.glb",
+      "clone_of": "p10711",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+      "mesh_objects": 8,
+      "parts": 2,
+      "features": []
+    },
+    {
+      "id": "p10714",
+      "label": "26号楼",
+      "blend": "art/blender/east_buildings/p10710.blend",
+      "glb": "assets/blender_campus/east_buildings/p10714.glb",
+      "clone_of": "p10710",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+      "mesh_objects": 5,
+      "parts": 1,
+      "features": []
+    },
+    {
+      "id": "p10717",
+      "label": "29号楼",
+      "blend": "art/blender/east_buildings/p10711.blend",
+      "glb": "assets/blender_campus/east_buildings/p10717.glb",
+      "clone_of": "p10711",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+      "mesh_objects": 8,
+      "parts": 2,
+      "features": []
+    },
+    {
+      "id": "p10716",
+      "label": "33号楼",
+      "blend": "art/blender/east_buildings/p10710.blend",
+      "glb": "assets/blender_campus/east_buildings/p10716.glb",
+      "clone_of": "p10710",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+      "mesh_objects": 5,
+      "parts": 1,
+      "features": []
+    },
+    {
+      "id": "p10718",
+      "label": "30号楼",
+      "blend": "art/blender/east_buildings/p10718.blend",
+      "glb": "assets/blender_campus/east_buildings/p10718.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 4,
+      "parts": 1,
+      "features": [
+        "30号金褐住宅",
+        "深色坡屋顶",
+        "前侧连续阳台"
+      ]
+    },
+    {
+      "id": "p10719",
+      "label": "34号楼",
+      "blend": "art/blender/east_buildings/p10710.blend",
+      "glb": "assets/blender_campus/east_buildings/p10719.glb",
+      "clone_of": "p10710",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+      "mesh_objects": 5,
+      "parts": 1,
+      "features": []
+    },
+    {
+      "id": "p10835",
+      "label": "老干部活动中心 D40",
+      "blend": "art/blender/east_buildings/p10835.blend",
+      "glb": "assets/blender_campus/east_buildings/p10835.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 4,
+      "parts": 1,
+      "features": [
+        "老干部中心低楼",
+        "浅灰低坡屋顶"
+      ]
+    },
+    {
+      "id": "p10834",
+      "label": "41号楼",
+      "blend": "art/blender/east_buildings/p10834.blend",
+      "glb": "assets/blender_campus/east_buildings/p10834.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 4,
+      "parts": 1,
+      "features": [
+        "41号独立住宅",
+        "中间深阳台",
+        "两端实墙"
+      ]
+    },
+    {
+      "id": "p10690",
+      "label": "42号楼",
+      "blend": "art/blender/east_buildings/p10690.blend",
+      "glb": "assets/blender_campus/east_buildings/p10690.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 4,
+      "parts": 1,
+      "features": [
+        "42号原型折线阳台",
+        "白灰宽楼梯窗",
+        "灰色屋顶"
+      ]
+    },
+    {
+      "id": "p10691",
+      "label": "44号楼",
+      "blend": "art/blender/east_buildings/p10690.blend",
+      "glb": "assets/blender_campus/east_buildings/p10691.glb",
+      "clone_of": "p10690",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+      "mesh_objects": 4,
+      "parts": 1,
+      "features": []
+    },
+    {
+      "id": "p10692",
+      "label": "45号楼",
+      "blend": "art/blender/east_buildings/p10690.blend",
+      "glb": "assets/blender_campus/east_buildings/p10692.glb",
+      "clone_of": "p10690",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+      "mesh_objects": 4,
+      "parts": 1,
+      "features": []
+    },
+    {
+      "id": "p13866",
+      "label": "幼儿园35号楼",
+      "blend": "art/blender/east_buildings/p13866.blend",
+      "glb": "assets/blender_campus/east_buildings/p13866.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 9,
+      "parts": 2,
+      "features": [
+        "35号幼儿园蓝色立面",
+        "蓝色屋顶侧塔",
+        "独立低附翼"
+      ]
+    },
+    {
+      "id": "p13867",
+      "label": "幼儿园36号楼",
+      "blend": "art/blender/east_buildings/p13867.blend",
+      "glb": "assets/blender_campus/east_buildings/p13867.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 4,
+      "parts": 1,
+      "features": [
+        "36号蓝色幼儿园",
+        "粉色窗套"
+      ]
+    },
+    {
+      "id": "p13869",
+      "label": "幼儿园37号楼 · 独立园舍",
+      "blend": "art/blender/east_buildings/p13869.blend",
+      "glb": "assets/blender_campus/east_buildings/p13869.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 4,
+      "parts": 1,
+      "features": [
+        "37号独立灰白园舍",
+        "端部粉色立墙"
+      ]
+    },
+    {
+      "id": "p13870",
+      "label": "幼儿园38号楼",
+      "blend": "art/blender/east_buildings/p13870.blend",
+      "glb": "assets/blender_campus/east_buildings/p13870.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 4,
+      "parts": 1,
+      "features": [
+        "38号独立蓝灰幼儿园",
+        "粉色窗套"
+      ]
+    },
+    {
+      "id": "p13871",
+      "label": "幼儿园39号楼",
+      "blend": "art/blender/east_buildings/p13871.blend",
+      "glb": "assets/blender_campus/east_buildings/p13871.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 4,
+      "parts": 1,
+      "features": [
+        "39号独立园舍",
+        "平顶与粉色窗套"
+      ]
+    },
+    {
+      "id": "p10675",
+      "label": "学生公寓47",
+      "blend": "art/blender/east_buildings/p10675.blend",
+      "glb": "assets/blender_campus/east_buildings/p10675.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 8,
+      "parts": 2,
+      "features": [
+        "47号独立红白住宅",
+        "水平阳台与低翼"
+      ]
+    },
+    {
+      "id": "p10708",
+      "label": "67号楼",
+      "blend": "art/blender/east_buildings/p10708.blend",
+      "glb": "assets/blender_campus/east_buildings/p10708.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 4,
+      "parts": 1,
+      "features": [
+        "67号独立住宅",
+        "成组凸窗塔"
+      ]
+    },
+    {
+      "id": "p10706",
+      "label": "68号楼",
+      "blend": "art/blender/east_buildings/p10706.blend",
+      "glb": "assets/blender_campus/east_buildings/p10706.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 4,
+      "parts": 1,
+      "features": [
+        "68号住宅原型",
+        "中部高楼梯窗带"
+      ]
+    },
+    {
+      "id": "p10707",
+      "label": "69号楼",
+      "blend": "art/blender/east_buildings/p10706.blend",
+      "glb": "assets/blender_campus/east_buildings/p10707.glb",
+      "clone_of": "p10706",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+      "mesh_objects": 4,
+      "parts": 1,
+      "features": []
+    },
+    {
+      "id": "p10704",
+      "label": "59号楼",
+      "blend": "art/blender/east_buildings/p10704.blend",
+      "glb": "assets/blender_campus/east_buildings/p10704.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 4,
+      "parts": 1,
+      "features": [
+        "59号住宅原型",
+        "重复白色凸阳台与实墙"
+      ]
+    },
+    {
+      "id": "p10705",
+      "label": "60号楼",
+      "blend": "art/blender/east_buildings/p10704.blend",
+      "glb": "assets/blender_campus/east_buildings/p10705.glb",
+      "clone_of": "p10704",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+      "mesh_objects": 4,
+      "parts": 1,
+      "features": []
+    },
+    {
+      "id": "p10709",
+      "label": "61号楼",
+      "blend": "art/blender/east_buildings/p10704.blend",
+      "glb": "assets/blender_campus/east_buildings/p10709.glb",
+      "clone_of": "p10704",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+      "mesh_objects": 4,
+      "parts": 1,
+      "features": []
+    },
+    {
+      "id": "p10722",
+      "label": "78号楼",
+      "blend": "art/blender/east_buildings/p10722.blend",
+      "glb": "assets/blender_campus/east_buildings/p10722.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 4,
+      "parts": 1,
+      "features": [
+        "78号红坡顶住宅原型",
+        "白色凸阳台",
+        "多段屋顶老虎窗"
+      ]
+    },
+    {
+      "id": "p10725",
+      "label": "79号楼",
+      "blend": "art/blender/east_buildings/p10722.blend",
+      "glb": "assets/blender_campus/east_buildings/p10725.glb",
+      "clone_of": "p10722",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+      "mesh_objects": 4,
+      "parts": 1,
+      "features": []
+    },
+    {
+      "id": "p10728",
+      "label": "80号楼",
+      "blend": "art/blender/east_buildings/p10722.blend",
+      "glb": "assets/blender_campus/east_buildings/p10728.glb",
+      "clone_of": "p10722",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+      "mesh_objects": 4,
+      "parts": 1,
+      "features": []
+    },
+    {
+      "id": "p17956",
+      "label": "71号楼",
+      "blend": "art/blender/east_buildings/p17956.blend",
+      "glb": "assets/blender_campus/east_buildings/p17956.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 4,
+      "parts": 1,
+      "features": [
+        "71号独立住宅原型",
+        "蓝灰连续楼梯窗",
+        "浅灰平屋顶"
+      ]
+    },
+    {
+      "id": "p17955",
+      "label": "72号楼",
+      "blend": "art/blender/east_buildings/p17956.blend",
+      "glb": "assets/blender_campus/east_buildings/p17955.glb",
+      "clone_of": "p17956",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+      "mesh_objects": 4,
+      "parts": 1,
+      "features": []
+    },
+    {
+      "id": "p17954",
+      "label": "73号楼",
+      "blend": "art/blender/east_buildings/p17956.blend",
+      "glb": "assets/blender_campus/east_buildings/p17954.glb",
+      "clone_of": "p17956",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+      "mesh_objects": 4,
+      "parts": 1,
+      "features": []
+    },
+    {
+      "id": "p17953",
+      "label": "74号楼",
+      "blend": "art/blender/east_buildings/p17956.blend",
+      "glb": "assets/blender_campus/east_buildings/p17953.glb",
+      "clone_of": "p17956",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+      "mesh_objects": 4,
+      "parts": 1,
+      "features": []
+    },
+    {
+      "id": "p17952",
+      "label": "75号楼",
+      "blend": "art/blender/east_buildings/p17956.blend",
+      "glb": "assets/blender_campus/east_buildings/p17952.glb",
+      "clone_of": "p17956",
+      "reuse_kind": "dormitory",
+      "reuse_evidence": "官方参考图中同一住宅/宿舍组团的同朝向、同层数、同轮廓；仅平移复用，逐实例保留坐标。",
+      "mesh_objects": 4,
+      "parts": 1,
+      "features": []
+    },
+    {
+      "id": "east_kindergarten_wing",
+      "label": "东区幼儿园东侧小楼（边线待核对）",
+      "blend": "art/blender/east_buildings/east_kindergarten_wing.blend",
+      "glb": "assets/blender_campus/east_buildings/east_kindergarten_wing.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 4,
+      "parts": 1,
+      "features": [
+        "幼儿园独立东侧低翼",
+        "保留原有待核对轮廓"
+      ]
+    },
+    {
+      "id": "east_kindergarten_wing_b",
+      "label": "东区幼儿园南侧小楼（边线待核对）",
+      "blend": "art/blender/east_buildings/east_kindergarten_wing_b.blend",
+      "glb": "assets/blender_campus/east_buildings/east_kindergarten_wing_b.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 4,
+      "parts": 1,
+      "features": [
+        "幼儿园南侧独立低翼",
+        "保留原有待核对轮廓"
+      ]
+    },
+    {
+      "id": "east_sports_annex",
+      "label": "东区操场南侧低层附楼",
+      "blend": "art/blender/east_buildings/east_sports_annex.blend",
+      "glb": "assets/blender_campus/east_buildings/east_sports_annex.glb",
+      "clone_of": "",
+      "reuse_kind": "",
+      "reuse_evidence": "",
+      "mesh_objects": 4,
+      "parts": 1,
+      "features": [
+        "操场南侧低层附楼",
+        "灰色平顶和红色封边"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "p10620__WestMain",
+      "building_id": "p10620",
+      "polygon": [
+        [
+          -52.01711654663086,
+          145.23153686523438
+        ],
+        [
+          -22.50836181640625,
+          145.58154296875
+        ],
+        [
+          -21.775421142578125,
+          155.00906372070312
+        ],
+        [
+          -51.284175872802734,
+          154.6590576171875
+        ]
+      ],
+      "height": 9.600000000000001,
+      "floors": 3,
+      "source_part": "WestMain"
+    },
+    {
+      "id": "p10620__EntranceMain",
+      "building_id": "p10620",
+      "polygon": [
+        [
+          -22.708253860473633,
+          143.01040649414062
+        ],
+        [
+          -0.062003061175346375,
+          143.2790069580078
+        ],
+        [
+          0.8708305954933167,
+          155.2776641845703
+        ],
+        [
+          -21.775421142578125,
+          155.00906372070312
+        ]
+      ],
+      "height": 9.600000000000001,
+      "floors": 3,
+      "source_part": "EntranceMain"
+    },
+    {
+      "id": "p10620__EastMain",
+      "building_id": "p10620",
+      "polygon": [
+        [
+          0.13788986206054688,
+          145.8501434326172
+        ],
+        [
+          30.332897186279297,
+          146.20828247070312
+        ],
+        [
+          31.065837860107422,
+          155.63580322265625
+        ],
+        [
+          0.8708305954933167,
+          155.2776641845703
+        ]
+      ],
+      "height": 9.600000000000001,
+      "floors": 3,
+      "source_part": "EastMain"
+    },
+    {
+      "id": "p10620__WestWing",
+      "building_id": "p10620",
+      "polygon": [
+        [
+          -53.882781982421875,
+          121.23420715332031
+        ],
+        [
+          -46.33403015136719,
+          121.32374572753906
+        ],
+        [
+          -44.46836471557617,
+          145.32107543945312
+        ],
+        [
+          -52.01711654663086,
+          145.23153686523438
+        ]
+      ],
+      "height": 9.600000000000001,
+      "floors": 3,
+      "source_part": "WestWing"
+    },
+    {
+      "id": "p10620__WestEnd",
+      "building_id": "p10620",
+      "polygon": [
+        [
+          -54.282569885253906,
+          116.09192657470703
+        ],
+        [
+          -43.30257034301758,
+          116.22216033935547
+        ],
+        [
+          -42.90278625488281,
+          121.36444091796875
+        ],
+        [
+          -53.882781982421875,
+          121.23420715332031
+        ]
+      ],
+      "height": 9.600000000000001,
+      "floors": 3,
+      "source_part": "WestEnd"
+    },
+    {
+      "id": "p10620__EastWing",
+      "building_id": "p10620",
+      "polygon": [
+        [
+          20.91847801208496,
+          122.12141418457031
+        ],
+        [
+          28.46722984313965,
+          122.21095275878906
+        ],
+        [
+          30.332897186279297,
+          146.20828247070312
+        ],
+        [
+          22.78414535522461,
+          146.11874389648438
+        ]
+      ],
+      "height": 9.600000000000001,
+      "floors": 3,
+      "source_part": "EastWing"
+    },
+    {
+      "id": "p10620__EastEnd",
+      "building_id": "p10620",
+      "polygon": [
+        [
+          17.087440490722656,
+          116.93843841552734
+        ],
+        [
+          28.06744384765625,
+          117.06867218017578
+        ],
+        [
+          28.46722984313965,
+          122.21095275878906
+        ],
+        [
+          17.487226486206055,
+          122.08071899414062
+        ]
+      ],
+      "height": 9.600000000000001,
+      "floors": 3,
+      "source_part": "EastEnd"
+    },
+    {
+      "id": "p10621__west_guest_block",
+      "building_id": "p10621",
+      "polygon": [
+        [
+          23.524951934814453,
+          228.72283935546875
+        ],
+        [
+          23.66497230529785,
+          244.18197631835938
+        ],
+        [
+          7.051908493041992,
+          244.54603576660156
+        ],
+        [
+          6.350688934326172,
+          228.88487243652344
+        ]
+      ],
+      "height": 9.600000000000001,
+      "floors": 3,
+      "source_part": 0
+    },
+    {
+      "id": "p10621__east_guest_block",
+      "building_id": "p10621",
+      "polygon": [
+        [
+          44.91640853881836,
+          229.17262268066406
+        ],
+        [
+          45.88996505737305,
+          245.83819580078125
+        ],
+        [
+          28.715702056884766,
+          246.00022888183594
+        ],
+        [
+          26.89210319519043,
+          229.9350128173828
+        ]
+      ],
+      "height": 9.600000000000001,
+      "floors": 3,
+      "source_part": 1
+    },
+    {
+      "id": "p10621__entrance_lantern",
+      "building_id": "p10621",
+      "polygon": [
+        [
+          35.15342712402344,
+          219.3131866455078
+        ],
+        [
+          34.20414352416992,
+          230.7545623779297
+        ],
+        [
+          26.60323715209961,
+          230.7374267578125
+        ],
+        [
+          25.852405548095703,
+          220.49679565429688
+        ]
+      ],
+      "height": 6.4,
+      "floors": 2,
+      "source_part": 2
+    },
+    {
+      "id": "p10622__orange_admin_tower",
+      "building_id": "p10622",
+      "polygon": [
+        [
+          130.35772705078125,
+          275.3402099609375
+        ],
+        [
+          132.16477966308594,
+          293.2122497558594
+        ],
+        [
+          78.10838317871094,
+          293.692626953125
+        ],
+        [
+          75.72358703613281,
+          277.4253845214844
+        ]
+      ],
+      "height": 51.2,
+      "floors": 16,
+      "source_part": 0
+    },
+    {
+      "id": "p10622__entry_podium",
+      "building_id": "p10622",
+      "polygon": [
+        [
+          94.37525177001953,
+          269.6376647949219
+        ],
+        [
+          94.27600860595703,
+          280.47869873046875
+        ],
+        [
+          81.04664611816406,
+          280.2480773925781
+        ],
+        [
+          79.44574737548828,
+          270.6078186035156
+        ]
+      ],
+      "height": 6.4,
+      "floors": 2,
+      "source_part": 1
+    },
+    {
+      "id": "p10623__management_tower",
+      "building_id": "p10623",
+      "polygon": [
+        [
+          209.1562042236328,
+          278.32861328125
+        ],
+        [
+          211.52447509765625,
+          296.4026794433594
+        ],
+        [
+          162.8076629638672,
+          297.89892578125
+        ],
+        [
+          159.8782196044922,
+          279.622802734375
+        ]
+      ],
+      "height": 48.0,
+      "floors": 15,
+      "source_part": 0
+    },
+    {
+      "id": "p10623__research_base",
+      "building_id": "p10623",
+      "polygon": [
+        [
+          169.5342559814453,
+          270.40948486328125
+        ],
+        [
+          168.84075927734375,
+          284.662109375
+        ],
+        [
+          158.4173583984375,
+          285.441650390625
+        ],
+        [
+          157.4107208251953,
+          272.3897705078125
+        ]
+      ],
+      "height": 9.600000000000001,
+      "floors": 3,
+      "source_part": 1
+    },
+    {
+      "id": "p10624__west_teaching_block",
+      "building_id": "p10624",
+      "polygon": [
+        [
+          126.40510559082031,
+          245.81903076171875
+        ],
+        [
+          129.02915954589844,
+          266.704345703125
+        ],
+        [
+          114.09967803955078,
+          267.67449951171875
+        ],
+        [
+          111.47561645507812,
+          246.7891845703125
+        ]
+      ],
+      "height": 16.0,
+      "floors": 5,
+      "source_part": 0
+    },
+    {
+      "id": "p10624__central_teaching_block",
+      "building_id": "p10624",
+      "polygon": [
+        [
+          150.61907958984375,
+          245.47210693359375
+        ],
+        [
+          151.83187866210938,
+          266.75579833984375
+        ],
+        [
+          136.34121704101562,
+          267.5238952636719
+        ],
+        [
+          135.12840270996094,
+          246.240234375
+        ]
+      ],
+      "height": 16.0,
+      "floors": 5,
+      "source_part": 1
+    },
+    {
+      "id": "p10624__east_teaching_block",
+      "building_id": "p10624",
+      "polygon": [
+        [
+          175.9719696044922,
+          243.72242736816406
+        ],
+        [
+          177.1847686767578,
+          265.006103515625
+        ],
+        [
+          162.25527954101562,
+          265.97625732421875
+        ],
+        [
+          160.48129272460938,
+          244.49053955078125
+        ]
+      ],
+      "height": 16.0,
+      "floors": 5,
+      "source_part": 2
+    },
+    {
+      "id": "p10624__rear_link",
+      "building_id": "p10624",
+      "polygon": [
+        [
+          171.9278564453125,
+          254.95606994628906
+        ],
+        [
+          172.6621551513672,
+          267.0035400390625
+        ],
+        [
+          116.63331604003906,
+          267.68023681640625
+        ],
+        [
+          115.33782196044922,
+          255.43072509765625
+        ]
+      ],
+      "height": 9.600000000000001,
+      "floors": 3,
+      "source_part": 3
+    },
+    {
+      "id": "p10625__west_research_wing",
+      "building_id": "p10625",
+      "polygon": [
+        [
+          219.50575256347656,
+          254.86260986328125
+        ],
+        [
+          219.91810607910156,
+          271.326171875
+        ],
+        [
+          191.48692321777344,
+          271.061279296875
+        ],
+        [
+          189.93565368652344,
+          256.00048828125
+        ]
+      ],
+      "height": 19.200000000000003,
+      "floors": 6,
+      "source_part": 0
+    },
+    {
+      "id": "p10625__east_research_wing",
+      "building_id": "p10625",
+      "polygon": [
+        [
+          231.34042358398438,
+          253.68472290039062
+        ],
+        [
+          234.13755798339844,
+          286.4154968261719
+        ],
+        [
+          222.86407470703125,
+          287.79541015625
+        ],
+        [
+          219.21688842773438,
+          255.66500854492188
+        ]
+      ],
+      "height": 19.200000000000003,
+      "floors": 6,
+      "source_part": 1
+    },
+    {
+      "id": "p10625__rear_research_wing",
+      "building_id": "p10625",
+      "polygon": [
+        [
+          230.9027099609375,
+          270.7486267089844
+        ],
+        [
+          232.47052001953125,
+          284.0025634765625
+        ],
+        [
+          220.07467651367188,
+          284.97845458984375
+        ],
+        [
+          218.21798706054688,
+          272.52691650390625
+        ]
+      ],
+      "height": 22.400000000000002,
+      "floors": 7,
+      "source_part": 2
+    },
+    {
+      "id": "p10626__south_guest_apartment",
+      "building_id": "p10626",
+      "polygon": [
+        [
+          100.54944610595703,
+          210.22555541992188
+        ],
+        [
+          102.0676498413086,
+          228.89999389648438
+        ],
+        [
+          59.82936477661133,
+          230.0093231201172
+        ],
+        [
+          57.73343276977539,
+          212.93968200683594
+        ]
+      ],
+      "height": 16.0,
+      "floors": 5,
+      "source_part": 0
+    },
+    {
+      "id": "p10626__north_guest_apartment",
+      "building_id": "p10626",
+      "polygon": [
+        [
+          93.97169494628906,
+          221.45347595214844
+        ],
+        [
+          93.8559341430664,
+          234.101318359375
+        ],
+        [
+          60.91867446899414,
+          234.0270538330078
+        ],
+        [
+          58.21193313598633,
+          222.17587280273438
+        ]
+      ],
+      "height": 19.200000000000003,
+      "floors": 6,
+      "source_part": 1
+    },
+    {
+      "id": "p10627__south_guest_apartment",
+      "building_id": "p10627",
+      "polygon": [
+        [
+          99.46894836425781,
+          174.4871826171875
+        ],
+        [
+          100.98715209960938,
+          193.16162109375
+        ],
+        [
+          58.74886703491211,
+          194.27096557617188
+        ],
+        [
+          56.65293502807617,
+          177.20132446289062
+        ]
+      ],
+      "height": 16.0,
+      "floors": 5,
+      "source_part": 0
+    },
+    {
+      "id": "p10627__north_guest_apartment",
+      "building_id": "p10627",
+      "polygon": [
+        [
+          92.89119720458984,
+          185.71511840820312
+        ],
+        [
+          92.77543640136719,
+          198.36294555664062
+        ],
+        [
+          59.83817672729492,
+          198.2886962890625
+        ],
+        [
+          57.13143539428711,
+          186.4375
+        ]
+      ],
+      "height": 19.200000000000003,
+      "floors": 6,
+      "source_part": 1
+    },
+    {
+      "id": "p10630__main_teaching_block",
+      "building_id": "p10630",
+      "polygon": [
+        [
+          103.5560302734375,
+          66.28479766845703
+        ],
+        [
+          104.78536987304688,
+          85.76164245605469
+        ],
+        [
+          58.329872131347656,
+          86.2591552734375
+        ],
+        [
+          56.522804260253906,
+          68.38712310791016
+        ]
+      ],
+      "height": 25.6,
+      "floors": 8,
+      "source_part": 0
+    },
+    {
+      "id": "p10630__east_teaching_wing",
+      "building_id": "p10630",
+      "polygon": [
+        [
+          60.06306076049805,
+          81.44474029541016
+        ],
+        [
+          59.575740814208984,
+          103.92916870117188
+        ],
+        [
+          50.00239181518555,
+          104.10833740234375
+        ],
+        [
+          49.078460693359375,
+          82.02225494384766
+        ]
+      ],
+      "height": 25.6,
+      "floors": 8,
+      "source_part": 1
+    },
+    {
+      "id": "p10630__west_teaching_wing",
+      "building_id": "p10630",
+      "polygon": [
+        [
+          105.78426361083984,
+          68.89974975585938
+        ],
+        [
+          107.03013610839844,
+          86.56975555419922
+        ],
+        [
+          99.42922973632812,
+          86.55261993408203
+        ],
+        [
+          98.16682434082031,
+          70.68943786621094
+        ]
+      ],
+      "height": 28.8,
+      "floors": 9,
+      "source_part": 2
+    },
+    {
+      "id": "p10631__young_class_slab",
+      "building_id": "p10631",
+      "polygon": [
+        [
+          53.849143981933594,
+          52.92229080200195
+        ],
+        [
+          54.211883544921875,
+          74.80634307861328
+        ],
+        [
+          46.03324890136719,
+          76.39401245117188
+        ],
+        [
+          45.109310150146484,
+          54.30792236328125
+        ]
+      ],
+      "height": 16.0,
+      "floors": 5,
+      "source_part": 0
+    },
+    {
+      "id": "p10632__water_lecture_hall",
+      "building_id": "p10632",
+      "polygon": [
+        [
+          85.30018615722656,
+          92.3428955078125
+        ],
+        [
+          85.76216125488281,
+          103.38594055175781
+        ],
+        [
+          52.53602981567383,
+          104.11405181884766
+        ],
+        [
+          52.34639358520508,
+          94.07544708251953
+        ]
+      ],
+      "height": 3.2,
+      "floors": 1,
+      "source_part": 0
+    },
+    {
+      "id": "p16877__dogleg_annex",
+      "building_id": "p16877",
+      "polygon": [
+        [
+          91.6309585571289,
+          46.58306121826172
+        ],
+        [
+          93.2483901977539,
+          54.4164924621582
+        ],
+        [
+          103.36639404296875,
+          56.246185302734375
+        ],
+        [
+          102.68943786621094,
+          68.69200134277344
+        ],
+        [
+          92.5383529663086,
+          70.47598266601562
+        ],
+        [
+          90.07086944580078,
+          63.24292755126953
+        ],
+        [
+          78.52507781982422,
+          63.618412017822266
+        ],
+        [
+          76.66840362548828,
+          51.1668815612793
+        ]
+      ],
+      "height": 6.4,
+      "floors": 2,
+      "source_part": 0
+    },
+    {
+      "id": "p10662__north_west_archive",
+      "building_id": "p10662",
+      "polygon": [
+        [
+          -2.765162229537964,
+          25.28998374938965
+        ],
+        [
+          -2.0639421939849854,
+          40.95112609863281
+        ],
+        [
+          -49.080631256103516,
+          41.24661636352539
+        ],
+        [
+          -50.070716857910156,
+          26.387874603271484
+        ]
+      ],
+      "height": 9.600000000000001,
+      "floors": 3,
+      "source_part": 0
+    },
+    {
+      "id": "p10662__north_east_archive",
+      "building_id": "p10662",
+      "polygon": [
+        [
+          23.132387161254883,
+          25.54915428161621
+        ],
+        [
+          23.83360481262207,
+          41.21030044555664
+        ],
+        [
+          2.1532700061798096,
+          41.562931060791016
+        ],
+        [
+          1.4520518779754639,
+          25.901784896850586
+        ]
+      ],
+      "height": 9.600000000000001,
+      "floors": 3,
+      "source_part": 1
+    },
+    {
+      "id": "p10662__west_reading_hall",
+      "building_id": "p10662",
+      "polygon": [
+        [
+          -27.35841178894043,
+          5.559679985046387
+        ],
+        [
+          -26.401403427124023,
+          24.032093048095703
+        ],
+        [
+          -51.465431213378906,
+          24.97938346862793
+        ],
+        [
+          -52.9836311340332,
+          6.3049397468566895
+        ]
+      ],
+      "height": 16.0,
+      "floors": 5,
+      "source_part": 2
+    },
+    {
+      "id": "p10662__east_reading_hall",
+      "building_id": "p10662",
+      "polygon": [
+        [
+          19.67481803894043,
+          3.4573559761047363
+        ],
+        [
+          19.2205753326416,
+          22.328115463256836
+        ],
+        [
+          -6.4046454429626465,
+          23.073373794555664
+        ],
+        [
+          -6.5115966796875,
+          4.000586986541748
+        ]
+      ],
+      "height": 16.0,
+      "floors": 5,
+      "source_part": 3
+    },
+    {
+      "id": "p10662__central_glazed_atrium",
+      "building_id": "p10662",
+      "polygon": [
+        [
+          -6.495059013366699,
+          2.193751335144043
+        ],
+        [
+          -6.099242687225342,
+          20.464136123657227
+        ],
+        [
+          -23.273500442504883,
+          20.62616539001465
+        ],
+        [
+          -24.808238983154297,
+          3.7585577964782715
+        ]
+      ],
+      "height": 12.8,
+      "floors": 4,
+      "source_part": 4
+    },
+    {
+      "id": "p10662__front_entrance_portal",
+      "building_id": "p10662",
+      "polygon": [
+        [
+          -10.11800479888916,
+          -1.8296927213668823
+        ],
+        [
+          -10.217230796813965,
+          9.011321067810059
+        ],
+        [
+          -18.668195724487305,
+          9.594552040100098
+        ],
+        [
+          -18.857833862304688,
+          -0.4440581202507019
+        ]
+      ],
+      "height": 6.4,
+      "floors": 2,
+      "source_part": 5
+    },
+    {
+      "id": "p17946__historic_admin_bar",
+      "building_id": "p17946",
+      "polygon": [
+        [
+          38.76417922973633,
+          -21.394283294677734
+        ],
+        [
+          39.75426483154297,
+          -6.535539150238037
+        ],
+        [
+          -1.633965015411377,
+          -6.026594638824463
+        ],
+        [
+          -2.624049425125122,
+          -20.885337829589844
+        ]
+      ],
+      "height": 9.600000000000001,
+      "floors": 3,
+      "source_part": 0
+    },
+    {
+      "id": "p17946__projecting_admin_entrance",
+      "building_id": "p17946",
+      "polygon": [
+        [
+          23.578901290893555,
+          -23.235403060913086
+        ],
+        [
+          23.47967529296875,
+          -12.394391059875488
+        ],
+        [
+          14.46751880645752,
+          -12.013188362121582
+        ],
+        [
+          14.277878761291504,
+          -22.05179786682129
+        ]
+      ],
+      "height": 9.600000000000001,
+      "floors": 3,
+      "source_part": 1
+    },
+    {
+      "id": "p17947__museum_bar",
+      "building_id": "p17947",
+      "polygon": [
+        [
+          38.9383659362793,
+          -71.18327331542969
+        ],
+        [
+          40.217315673828125,
+          -57.12693405151367
+        ],
+        [
+          -1.459778904914856,
+          -55.81558609008789
+        ],
+        [
+          -2.7387278079986572,
+          -69.8719253540039
+        ]
+      ],
+      "height": 9.600000000000001,
+      "floors": 3,
+      "source_part": 0
+    },
+    {
+      "id": "p17947__museum_front_hall",
+      "building_id": "p17947",
+      "polygon": [
+        [
+          24.586610794067383,
+          -71.81793212890625
+        ],
+        [
+          23.926191329956055,
+          -61.17894744873047
+        ],
+        [
+          14.641707420349121,
+          -61.802181243896484
+        ],
+        [
+          15.013258934020996,
+          -71.63876342773438
+        ]
+      ],
+      "height": 9.600000000000001,
+      "floors": 3,
+      "source_part": 1
+    },
+    {
+      "id": "p10633__west_dining_bar",
+      "building_id": "p10633",
+      "polygon": [
+        [
+          100.57804870605469,
+          -8.205235481262207
+        ],
+        [
+          101.79085540771484,
+          13.078449249267578
+        ],
+        [
+          55.33535385131836,
+          13.57596492767334
+        ],
+        [
+          52.9836311340332,
+          -6.3049397468566895
+        ]
+      ],
+      "height": 9.600000000000001,
+      "floors": 3,
+      "source_part": 0
+    },
+    {
+      "id": "p10633__east_dining_bar",
+      "building_id": "p10633",
+      "polygon": [
+        [
+          68.1027603149414,
+          2.7635228633880615
+        ],
+        [
+          67.98699951171875,
+          15.411373138427734
+        ],
+        [
+          52.785179138183594,
+          15.37708568572998
+        ],
+        [
+          52.05088806152344,
+          3.3296115398406982
+        ]
+      ],
+      "height": 9.600000000000001,
+      "floors": 3,
+      "source_part": 1
+    },
+    {
+      "id": "p10636__activity_main",
+      "building_id": "p10636",
+      "polygon": [
+        [
+          97.50857543945312,
+          -41.94044876098633
+        ],
+        [
+          98.97716522216797,
+          -17.845500946044922
+        ],
+        [
+          62.36734390258789,
+          -16.522722244262695
+        ],
+        [
+          60.626426696777344,
+          -41.62210464477539
+        ]
+      ],
+      "height": 19.200000000000003,
+      "floors": 6,
+      "source_part": 0,
+      "roof_void": {
+        "polygon": [
+          [
+            91.66278076171875,
+            -35.09193420410156
+          ],
+          [
+            75.83624267578125,
+            -34.834110260009766
+          ],
+          [
+            76.55431365966797,
+            -23.9671630859375
+          ],
+          [
+            92.32933044433594,
+            -24.41502571105957
+          ]
+        ],
+        "bottom": 14.720000000000002,
+        "open_to_roof": true
+      }
+    },
+    {
+      "id": "p10636__activity_low_west",
+      "building_id": "p10636",
+      "polygon": [
+        [
+          64.81056213378906,
+          -37.39663314819336
+        ],
+        [
+          65.46217346191406,
+          -16.314979553222656
+        ],
+        [
+          55.88882064819336,
+          -16.135807037353516
+        ],
+        [
+          54.09829330444336,
+          -35.81467819213867
+        ]
+      ],
+      "height": 9.600000000000001,
+      "floors": 3,
+      "source_part": 1
+    },
+    {
+      "id": "p10636__activity_low_east",
+      "building_id": "p10636",
+      "polygon": [
+        [
+          97.50857543945312,
+          -41.94044876098633
+        ],
+        [
+          97.64859771728516,
+          -26.48133659362793
+        ],
+        [
+          87.22518920898438,
+          -25.701786041259766
+        ],
+        [
+          86.235107421875,
+          -40.56052780151367
+        ]
+      ],
+      "height": 12.8,
+      "floors": 4,
+      "source_part": 2
+    },
+    {
+      "id": "p10637__service_slab",
+      "building_id": "p10637",
+      "polygon": [
+        [
+          98.60669708251953,
+          -69.64335632324219
+        ],
+        [
+          100.71916961669922,
+          -54.380558013916016
+        ],
+        [
+          59.042076110839844,
+          -53.06920623779297
+        ],
+        [
+          57.20193099975586,
+          -67.32757568359375
+        ]
+      ],
+      "height": 9.600000000000001,
+      "floors": 3,
+      "source_part": 0
+    },
+    {
+      "id": "p10638__archive_block",
+      "building_id": "p10638",
+      "polygon": [
+        [
+          89.19872283935547,
+          -87.53253936767578
+        ],
+        [
+          90.17227172851562,
+          -70.86695861816406
+        ],
+        [
+          54.973697662353516,
+          -69.9425277709961
+        ],
+        [
+          52.877769470214844,
+          -87.01216888427734
+        ]
+      ],
+      "height": 9.600000000000001,
+      "floors": 3,
+      "source_part": 0
+    },
+    {
+      "id": "p10667__material_science_A",
+      "building_id": "p10667",
+      "polygon": [
+        [
+          40.58222961425781,
+          -158.51174926757812
+        ],
+        [
+          42.10042953491211,
+          -139.83731079101562
+        ],
+        [
+          0.42333683371543884,
+          -138.5259552001953
+        ],
+        [
+          -1.383731722831726,
+          -156.3979949951172
+        ]
+      ],
+      "height": 38.400000000000006,
+      "floors": 12,
+      "source_part": 0
+    },
+    {
+      "id": "p10667__A_rear_core",
+      "building_id": "p10667",
+      "polygon": [
+        [
+          32.06511306762695,
+          -150.70118713378906
+        ],
+        [
+          32.76633071899414,
+          -135.0400390625
+        ],
+        [
+          1.5126478672027588,
+          -134.50823974609375
+        ],
+        [
+          -0.32749229669570923,
+          -148.7666015625
+        ]
+      ],
+      "height": 41.6,
+      "floors": 13,
+      "source_part": 1,
+      "roof_void": {
+        "polygon": [
+          [
+            27.736709594726562,
+            -146.7187957763672
+          ],
+          [
+            3.9684531688690186,
+            -145.5363311767578
+          ],
+          [
+            4.854257106781006,
+            -138.03445434570312
+          ],
+          [
+            28.184255599975586,
+            -138.67713928222656
+          ]
+        ],
+        "bottom": 37.120000000000005,
+        "open_to_roof": true
+      }
+    },
+    {
+      "id": "p10640__material_science_B",
+      "building_id": "p10640",
+      "polygon": [
+        [
+          88.58900451660156,
+          -143.94850158691406
+        ],
+        [
+          90.36299133300781,
+          -122.46278381347656
+        ],
+        [
+          51.780731201171875,
+          -120.94369506835938
+        ],
+        [
+          49.42900848388672,
+          -140.82460021972656
+        ]
+      ],
+      "height": 41.6,
+      "floors": 13,
+      "source_part": 0
+    },
+    {
+      "id": "p10640__B_rear_core",
+      "building_id": "p10640",
+      "polygon": [
+        [
+          78.04983520507812,
+          -130.52110290527344
+        ],
+        [
+          80.14575958251953,
+          -113.45146179199219
+        ],
+        [
+          51.69804382324219,
+          -111.90951538085938
+        ],
+        [
+          49.60211181640625,
+          -128.97915649414062
+        ]
+      ],
+      "height": 44.800000000000004,
+      "floors": 14,
+      "source_part": 1,
+      "roof_void": {
+        "polygon": [
+          [
+            74.57017517089844,
+            -126.20852661132812
+          ],
+          [
+            53.518863677978516,
+            -125.06747436523438
+          ],
+          [
+            54.60874557495117,
+            -116.1912612915039
+          ],
+          [
+            75.66006469726562,
+            -117.3322982788086
+          ]
+        ],
+        "bottom": 40.32000000000001,
+        "open_to_roof": true
+      }
+    },
+    {
+      "id": "p17948__material_science_C",
+      "building_id": "p17948",
+      "polygon": [
+        [
+          91.97378540039062,
+          -206.17759704589844
+        ],
+        [
+          92.59231567382812,
+          -181.48228454589844
+        ],
+        [
+          52.03760528564453,
+          -179.76686096191406
+        ],
+        [
+          49.99128341674805,
+          -202.2570037841797
+        ]
+      ],
+      "height": 54.400000000000006,
+      "floors": 17,
+      "source_part": 0
+    },
+    {
+      "id": "p17948__C_rear_core",
+      "building_id": "p17948",
+      "polygon": [
+        [
+          83.40705108642578,
+          -192.94650268554688
+        ],
+        [
+          85.19758605957031,
+          -173.26763916015625
+        ],
+        [
+          51.12139892578125,
+          -171.93914794921875
+        ],
+        [
+          49.04200744628906,
+          -190.8156280517578
+        ]
+      ],
+      "height": 57.6,
+      "floors": 18,
+      "source_part": 1,
+      "roof_void": {
+        "polygon": [
+          [
+            79.0353775024414,
+            -187.95220947265625
+          ],
+          [
+            53.65654754638672,
+            -186.51788330078125
+          ],
+          [
+            54.719810485839844,
+            -176.65203857421875
+          ],
+          [
+            79.98748779296875,
+            -177.7776336669922
+          ]
+        ],
+        "bottom": 53.120000000000005,
+        "open_to_roof": true
+      }
+    },
+    {
+      "id": "p10652__foundation_experiment_tower",
+      "building_id": "p10652",
+      "polygon": [
+        [
+          -8.075069427490234,
+          -255.7910919189453
+        ],
+        [
+          -8.851251602172852,
+          -232.50425720214844
+        ],
+        [
+          -38.96601486206055,
+          -233.37522888183594
+        ],
+        [
+          -39.88994216918945,
+          -255.46133422851562
+        ]
+      ],
+      "height": 57.6,
+      "floors": 18,
+      "source_part": 0
+    },
+    {
+      "id": "p10652__low_experiment_podium",
+      "building_id": "p10652",
+      "polygon": [
+        [
+          5.7981858253479,
+          -264.39263916015625
+        ],
+        [
+          7.6052470207214355,
+          -246.52059936523438
+        ],
+        [
+          -29.27689552307129,
+          -246.2022705078125
+        ],
+        [
+          -34.19533157348633,
+          -262.4751892089844
+        ]
+      ],
+      "height": 6.4,
+      "floors": 2,
+      "source_part": 1
+    },
+    {
+      "id": "p10652__foundation_experiment_tower_RoundedStair0",
+      "building_id": "p10652",
+      "polygon": [
+        [
+          -7.997664928436279,
+          -255.7779083251953
+        ],
+        [
+          -8.043664932250977,
+          -255.42849731445312
+        ],
+        [
+          -8.1785306930542,
+          -255.1029052734375
+        ],
+        [
+          -8.393070220947266,
+          -254.8233184814453
+        ],
+        [
+          -8.672664642333984,
+          -254.60877990722656
+        ],
+        [
+          -8.998259544372559,
+          -254.47390747070312
+        ],
+        [
+          -9.347664833068848,
+          -254.4279022216797
+        ],
+        [
+          -9.697070121765137,
+          -254.47390747070312
+        ],
+        [
+          -10.022665023803711,
+          -254.60877990722656
+        ],
+        [
+          -10.30225944519043,
+          -254.8233184814453
+        ],
+        [
+          -10.516798973083496,
+          -255.1029052734375
+        ],
+        [
+          -10.651664733886719,
+          -255.42849731445312
+        ],
+        [
+          -10.697665214538574,
+          -255.7779083251953
+        ],
+        [
+          -10.651664733886719,
+          -256.1273193359375
+        ],
+        [
+          -10.516798973083496,
+          -256.4529113769531
+        ],
+        [
+          -10.30225944519043,
+          -256.7325134277344
+        ],
+        [
+          -10.022665023803711,
+          -256.9470520019531
+        ],
+        [
+          -9.697070121765137,
+          -257.0819091796875
+        ],
+        [
+          -9.347664833068848,
+          -257.1278991699219
+        ],
+        [
+          -8.998259544372559,
+          -257.0819091796875
+        ],
+        [
+          -8.672664642333984,
+          -256.9470520019531
+        ],
+        [
+          -8.393070220947266,
+          -256.7325134277344
+        ],
+        [
+          -8.1785306930542,
+          -256.4529113769531
+        ],
+        [
+          -8.043664932250977,
+          -256.1273193359375
+        ]
+      ],
+      "height": 57.6,
+      "floors": 18,
+      "source_part": 0,
+      "reference_extension": "rounded blue-glazed stair bay visible on the official illustration"
+    },
+    {
+      "id": "p10652__foundation_experiment_tower_RoundedStair1",
+      "building_id": "p10652",
+      "polygon": [
+        [
+          -37.2673454284668,
+          -255.47451782226562
+        ],
+        [
+          -37.3133430480957,
+          -255.12510681152344
+        ],
+        [
+          -37.44820785522461,
+          -254.7995147705078
+        ],
+        [
+          -37.662750244140625,
+          -254.51992797851562
+        ],
+        [
+          -37.942344665527344,
+          -254.30538940429688
+        ],
+        [
+          -38.26793670654297,
+          -254.17051696777344
+        ],
+        [
+          -38.61734390258789,
+          -254.12451171875
+        ],
+        [
+          -38.96675109863281,
+          -254.17051696777344
+        ],
+        [
+          -39.29234313964844,
+          -254.30538940429688
+        ],
+        [
+          -39.571937561035156,
+          -254.51992797851562
+        ],
+        [
+          -39.78647994995117,
+          -254.7995147705078
+        ],
+        [
+          -39.92134475708008,
+          -255.12510681152344
+        ],
+        [
+          -39.967342376708984,
+          -255.47451782226562
+        ],
+        [
+          -39.92134475708008,
+          -255.8239288330078
+        ],
+        [
+          -39.78647994995117,
+          -256.1495056152344
+        ],
+        [
+          -39.571937561035156,
+          -256.4291076660156
+        ],
+        [
+          -39.29234313964844,
+          -256.6436462402344
+        ],
+        [
+          -38.96675109863281,
+          -256.77850341796875
+        ],
+        [
+          -38.61734390258789,
+          -256.82452392578125
+        ],
+        [
+          -38.26793670654297,
+          -256.77850341796875
+        ],
+        [
+          -37.942344665527344,
+          -256.6436462402344
+        ],
+        [
+          -37.662750244140625,
+          -256.4291076660156
+        ],
+        [
+          -37.44820785522461,
+          -256.1495056152344
+        ],
+        [
+          -37.3133430480957,
+          -255.8239288330078
+        ]
+      ],
+      "height": 57.6,
+      "floors": 18,
+      "source_part": 0,
+      "reference_extension": "rounded blue-glazed stair bay visible on the official illustration"
+    },
+    {
+      "id": "p10651__mathematics_long_hall",
+      "building_id": "p10651",
+      "polygon": [
+        [
+          -0.10369560867547989,
+          -203.97610473632812
+        ],
+        [
+          0.30865904688835144,
+          -187.51254272460938
+        ],
+        [
+          -45.6021842956543,
+          -185.00616455078125
+        ],
+        [
+          -46.84805679321289,
+          -202.67617797851562
+        ]
+      ],
+      "height": 16.0,
+      "floors": 5,
+      "source_part": 0
+    },
+    {
+      "id": "p17949__space_science_front",
+      "building_id": "p17949",
+      "polygon": [
+        [
+          96.15901184082031,
+          -263.5865783691406
+        ],
+        [
+          96.48867797851562,
+          -238.08883666992188
+        ],
+        [
+          63.26254653930664,
+          -237.3607177734375
+        ],
+        [
+          60.94389724731445,
+          -260.85528564453125
+        ]
+      ],
+      "height": 12.8,
+      "floors": 4,
+      "source_part": 0
+    },
+    {
+      "id": "p17949__space_science_blue_tower",
+      "building_id": "p17949",
+      "polygon": [
+        [
+          81.86459350585938,
+          -239.72793579101562
+        ],
+        [
+          83.09392547607422,
+          -220.25106811523438
+        ],
+        [
+          57.74103546142578,
+          -218.5013885498047
+        ],
+        [
+          56.78402328491211,
+          -236.9738006591797
+        ]
+      ],
+      "height": 32.0,
+      "floors": 10,
+      "source_part": 1
+    },
+    {
+      "id": "p17949__space_science_east_podium",
+      "building_id": "p17949",
+      "polygon": [
+        [
+          112.75553894042969,
+          -262.143798828125
+        ],
+        [
+          112.8128662109375,
+          -237.65048217773438
+        ],
+        [
+          96.76100158691406,
+          -237.08441162109375
+        ],
+        [
+          95.27587127685547,
+          -259.3725280761719
+        ]
+      ],
+      "height": 12.8,
+      "floors": 4,
+      "source_part": 2
+    },
+    {
+      "id": "p10649__grand_auditorium",
+      "building_id": "p10649",
+      "polygon": [
+        [
+          -81.87353515625,
+          -189.9062957763672
+        ],
+        [
+          -80.96612548828125,
+          -166.0133819580078
+        ],
+        [
+          -127.11622619628906,
+          -168.12510681152344
+        ],
+        [
+          -128.61788940429688,
+          -188.60638427734375
+        ]
+      ],
+      "height": 6.4,
+      "floors": 2,
+      "source_part": 0
+    },
+    {
+      "id": "p10643__single_molecule_main",
+      "building_id": "p10643",
+      "polygon": [
+        [
+          -87.74897003173828,
+          -224.65167236328125
+        ],
+        [
+          -86.61885070800781,
+          -194.33380126953125
+        ],
+        [
+          -95.63101959228516,
+          -193.95260620117188
+        ],
+        [
+          -97.04998779296875,
+          -223.4680633544922
+        ]
+      ],
+      "height": 16.0,
+      "floors": 5,
+      "source_part": 0
+    },
+    {
+      "id": "p10643__single_molecule_annex",
+      "building_id": "p10643",
+      "polygon": [
+        [
+          -66.91869354248047,
+          -224.40391540527344
+        ],
+        [
+          -65.4004898071289,
+          -205.72947692871094
+        ],
+        [
+          -85.95843505859375,
+          -204.97279357910156
+        ],
+        [
+          -88.03783416748047,
+          -223.84925842285156
+        ]
+      ],
+      "height": 9.600000000000001,
+      "floors": 3,
+      "source_part": 1
+    },
+    {
+      "id": "p10642__computation_small_hall",
+      "building_id": "p10642",
+      "polygon": [
+        [
+          -63.94736099243164,
+          -241.46212768554688
+        ],
+        [
+          -62.39607620239258,
+          -226.40135192871094
+        ],
+        [
+          -85.48766326904297,
+          -225.65037536621094
+        ],
+        [
+          -87.32779693603516,
+          -239.90875244140625
+        ]
+      ],
+      "height": 9.600000000000001,
+      "floors": 3,
+      "source_part": 0
+    },
+    {
+      "id": "p10644__modern_physics_main",
+      "building_id": "p10644",
+      "polygon": [
+        [
+          -121.24742126464844,
+          -224.927978515625
+        ],
+        [
+          -118.65645599365234,
+          -200.42897033691406
+        ],
+        [
+          -130.49110412597656,
+          -199.25108337402344
+        ],
+        [
+          -133.0820770263672,
+          -223.75009155273438
+        ]
+      ],
+      "height": 16.0,
+      "floors": 5,
+      "source_part": 0
+    },
+    {
+      "id": "p10644__physics_low_link",
+      "building_id": "p10644",
+      "polygon": [
+        [
+          -108.83504486083984,
+          -227.71067810058594
+        ],
+        [
+          -107.84495544433594,
+          -212.8519287109375
+        ],
+        [
+          -123.89682006835938,
+          -212.2858428955078
+        ],
+        [
+          -125.73696899414062,
+          -226.54421997070312
+        ]
+      ],
+      "height": 6.4,
+      "floors": 2,
+      "source_part": 1
+    },
+    {
+      "id": "p10644__modern_physics_main_RoundedStair0",
+      "building_id": "p10644",
+      "polygon": [
+        [
+          -119.91605377197266,
+          -223.2130584716797
+        ],
+        [
+          -119.95523834228516,
+          -222.91542053222656
+        ],
+        [
+          -120.07012939453125,
+          -222.6380615234375
+        ],
+        [
+          -120.25288391113281,
+          -222.39988708496094
+        ],
+        [
+          -120.49105834960938,
+          -222.21713256835938
+        ],
+        [
+          -120.7684097290039,
+          -222.1022491455078
+        ],
+        [
+          -121.06605529785156,
+          -222.0630645751953
+        ],
+        [
+          -121.36370086669922,
+          -222.1022491455078
+        ],
+        [
+          -121.64105224609375,
+          -222.21713256835938
+        ],
+        [
+          -121.87922668457031,
+          -222.39988708496094
+        ],
+        [
+          -122.06198120117188,
+          -222.6380615234375
+        ],
+        [
+          -122.17687225341797,
+          -222.91542053222656
+        ],
+        [
+          -122.21605682373047,
+          -223.2130584716797
+        ],
+        [
+          -122.17687225341797,
+          -223.5106964111328
+        ],
+        [
+          -122.06198120117188,
+          -223.78805541992188
+        ],
+        [
+          -121.87922668457031,
+          -224.02622985839844
+        ],
+        [
+          -121.64105224609375,
+          -224.208984375
+        ],
+        [
+          -121.36370086669922,
+          -224.32386779785156
+        ],
+        [
+          -121.06605529785156,
+          -224.36305236816406
+        ],
+        [
+          -120.7684097290039,
+          -224.32386779785156
+        ],
+        [
+          -120.49105834960938,
+          -224.208984375
+        ],
+        [
+          -120.25288391113281,
+          -224.02622985839844
+        ],
+        [
+          -120.07012939453125,
+          -223.78805541992188
+        ],
+        [
+          -119.95523834228516,
+          -223.5106964111328
+        ]
+      ],
+      "height": 16.0,
+      "floors": 5,
+      "source_part": 0,
+      "reference_extension": "rounded blue-glazed stair bay visible on the official illustration"
+    },
+    {
+      "id": "p10644__modern_physics_main_RoundedStair1",
+      "building_id": "p10644",
+      "polygon": [
+        [
+          -117.73963928222656,
+          -202.63388061523438
+        ],
+        [
+          -117.77882385253906,
+          -202.33624267578125
+        ],
+        [
+          -117.89371490478516,
+          -202.0588836669922
+        ],
+        [
+          -118.07646942138672,
+          -201.82070922851562
+        ],
+        [
+          -118.31464385986328,
+          -201.63795471191406
+        ],
+        [
+          -118.59199523925781,
+          -201.5230712890625
+        ],
+        [
+          -118.88964080810547,
+          -201.48388671875
+        ],
+        [
+          -119.18728637695312,
+          -201.5230712890625
+        ],
+        [
+          -119.46463775634766,
+          -201.63795471191406
+        ],
+        [
+          -119.70281219482422,
+          -201.82070922851562
+        ],
+        [
+          -119.88556671142578,
+          -202.0588836669922
+        ],
+        [
+          -120.00045776367188,
+          -202.33624267578125
+        ],
+        [
+          -120.03964233398438,
+          -202.63388061523438
+        ],
+        [
+          -120.00045776367188,
+          -202.9315185546875
+        ],
+        [
+          -119.88556671142578,
+          -203.20887756347656
+        ],
+        [
+          -119.70281219482422,
+          -203.44705200195312
+        ],
+        [
+          -119.46463775634766,
+          -203.6298065185547
+        ],
+        [
+          -119.18728637695312,
+          -203.74468994140625
+        ],
+        [
+          -118.88964080810547,
+          -203.78387451171875
+        ],
+        [
+          -118.59199523925781,
+          -203.74468994140625
+        ],
+        [
+          -118.31464385986328,
+          -203.6298065185547
+        ],
+        [
+          -118.07646942138672,
+          -203.44705200195312
+        ],
+        [
+          -117.89371490478516,
+          -203.20887756347656
+        ],
+        [
+          -117.77882385253906,
+          -202.9315185546875
+        ]
+      ],
+      "height": 16.0,
+      "floors": 5,
+      "source_part": 0,
+      "reference_extension": "rounded blue-glazed stair bay visible on the official illustration"
+    },
+    {
+      "id": "p10645__chemistry_laboratory",
+      "building_id": "p10645",
+      "polygon": [
+        [
+          -120.77664947509766,
+          -245.60557556152344
+        ],
+        [
+          -119.81963348388672,
+          -227.13314819335938
+        ],
+        [
+          -136.4326934814453,
+          -226.76910400390625
+        ],
+        [
+          -137.67857360839844,
+          -244.43910217285156
+        ]
+      ],
+      "height": 9.600000000000001,
+      "floors": 3,
+      "source_part": 0
+    },
+    {
+      "id": "p10646__materials_small",
+      "building_id": "p10646",
+      "polygon": [
+        [
+          -153.8792724609375,
+          -227.6114959716797
+        ],
+        [
+          -152.08876037597656,
+          -207.9326171875
+        ],
+        [
+          -165.89585876464844,
+          -206.5584259033203
+        ],
+        [
+          -167.68638610839844,
+          -226.2373046875
+        ]
+      ],
+      "height": 9.600000000000001,
+      "floors": 3,
+      "source_part": 0
+    },
+    {
+      "id": "p10648__environment_west_bar",
+      "building_id": "p10648",
+      "polygon": [
+        [
+          -178.18475341796875,
+          -186.50978088378906
+        ],
+        [
+          -176.41075134277344,
+          -165.02406311035156
+        ],
+        [
+          -217.7989959716797,
+          -164.51512145996094
+        ],
+        [
+          -219.30064392089844,
+          -184.99639892578125
+        ]
+      ],
+      "height": 28.8,
+      "floors": 9,
+      "source_part": 0
+    },
+    {
+      "id": "p10648__environment_central_link",
+      "building_id": "p10648",
+      "polygon": [
+        [
+          -168.03367614746094,
+          -188.2937469482422
+        ],
+        [
+          -166.6147003173828,
+          -158.77828979492188
+        ],
+        [
+          -176.47691345214844,
+          -157.79672241210938
+        ],
+        [
+          -179.03480529785156,
+          -185.90940856933594
+        ]
+      ],
+      "height": 28.8,
+      "floors": 9,
+      "source_part": 1
+    },
+    {
+      "id": "p10648__environment_east_tower",
+      "building_id": "p10648",
+      "polygon": [
+        [
+          -154.1361541748047,
+          -168.788330078125
+        ],
+        [
+          -152.12290954589844,
+          -142.6845245361328
+        ],
+        [
+          -170.14723205566406,
+          -141.922119140625
+        ],
+        [
+          -172.4493408203125,
+          -167.22352600097656
+        ]
+      ],
+      "height": 32.0,
+      "floors": 10,
+      "source_part": 2
+    },
+    {
+      "id": "p11862__chem_admin_west",
+      "building_id": "p11862",
+      "polygon": [
+        [
+          -187.23880004882812,
+          -150.7942657470703
+        ],
+        [
+          -186.04254150390625,
+          -127.70375061035156
+        ],
+        [
+          -198.14952087402344,
+          -127.53028869628906
+        ],
+        [
+          -199.63465881347656,
+          -149.8184051513672
+        ]
+      ],
+      "height": 12.8,
+      "floors": 4,
+      "source_part": 0
+    },
+    {
+      "id": "p11862__chem_admin_east",
+      "building_id": "p11862",
+      "polygon": [
+        [
+          -174.28175354003906,
+          -151.56809997558594
+        ],
+        [
+          -173.03587341308594,
+          -133.89808654785156
+        ],
+        [
+          -185.7040557861328,
+          -133.92665100097656
+        ],
+        [
+          -187.23880004882812,
+          -150.7942657470703
+        ]
+      ],
+      "height": 12.8,
+      "floors": 4,
+      "source_part": 1
+    },
+    {
+      "id": "p11867__hospital_main",
+      "building_id": "p11867",
+      "polygon": [
+        [
+          -207.58065795898438,
+          -235.16087341308594
+        ],
+        [
+          -206.0790252685547,
+          -214.67959594726562
+        ],
+        [
+          -238.7439422607422,
+          -213.7494354248047
+        ],
+        [
+          -240.551025390625,
+          -231.62149047851562
+        ]
+      ],
+      "height": 9.600000000000001,
+      "floors": 3,
+      "source_part": 0
+    },
+    {
+      "id": "p11867__hospital_low_clinic",
+      "building_id": "p11867",
+      "polygon": [
+        [
+          -192.92352294921875,
+          -237.1354522705078
+        ],
+        [
+          -191.72726440429688,
+          -214.04493713378906
+        ],
+        [
+          -204.68429565429688,
+          -213.27110290527344
+        ],
+        [
+          -206.16941833496094,
+          -235.55921936035156
+        ]
+      ],
+      "height": 9.600000000000001,
+      "floors": 3,
+      "source_part": 1
+    },
+    {
+      "id": "p10664__international_main",
+      "building_id": "p10664",
+      "polygon": [
+        [
+          -83.9220199584961,
+          -89.12757110595703
+        ],
+        [
+          -81.8095474243164,
+          -73.8647689819336
+        ],
+        [
+          -102.9286880493164,
+          -73.31010437011719
+        ],
+        [
+          -104.76882934570312,
+          -87.56847381591797
+        ]
+      ],
+      "height": 12.8,
+      "floors": 4,
+      "source_part": 0,
+      "roof_void": {
+        "polygon": [
+          [
+            -88.43394470214844,
+            -85.1481704711914
+          ],
+          [
+            -99.09915161132812,
+            -84.4759750366211
+          ],
+          [
+            -98.1450424194336,
+            -77.22123718261719
+          ],
+          [
+            -87.41039276123047,
+            -77.6373062133789
+          ]
+        ],
+        "bottom": 8.32,
+        "open_to_roof": true
+      }
+    },
+    {
+      "id": "p10664__international_rear_wing",
+      "building_id": "p10664",
+      "polygon": [
+        [
+          -89.08850860595703,
+          -78.29798126220703
+        ],
+        [
+          -88.6100082397461,
+          -69.06178283691406
+        ],
+        [
+          -105.78426361083984,
+          -68.89974975585938
+        ],
+        [
+          -106.5516357421875,
+          -77.33354949951172
+        ]
+      ],
+      "height": 9.600000000000001,
+      "floors": 3,
+      "source_part": 1
+    },
+    {
+      "id": "p10660__student_service_main",
+      "building_id": "p10660",
+      "polygon": [
+        [
+          -85.20869445800781,
+          -133.09771728515625
+        ],
+        [
+          -83.96282196044922,
+          -115.42769622802734
+        ],
+        [
+          -103.1095199584961,
+          -115.06935119628906
+        ],
+        [
+          -105.2054443359375,
+          -132.1389923095703
+        ]
+      ],
+      "height": 12.8,
+      "floors": 4,
+      "source_part": 0
+    },
+    {
+      "id": "p10660__student_service_stair",
+      "building_id": "p10660",
+      "polygon": [
+        [
+          -86.17451477050781,
+          -119.8494873046875
+        ],
+        [
+          -85.72908782958984,
+          -106.9996109008789
+        ],
+        [
+          -98.95845031738281,
+          -107.23020935058594
+        ],
+        [
+          -99.98161315917969,
+          -118.47528076171875
+        ]
+      ],
+      "height": 16.0,
+      "floors": 5,
+      "source_part": 1
+    },
+    {
+      "id": "p17945__machine_west_hall",
+      "building_id": "p17945",
+      "polygon": [
+        [
+          -206.0062255859375,
+          -130.35870361328125
+        ],
+        [
+          -205.09881591796875,
+          -106.46577453613281
+        ],
+        [
+          -255.49920654296875,
+          -105.57562255859375
+        ],
+        [
+          -256.69549560546875,
+          -128.66615295410156
+        ]
+      ],
+      "height": 16.0,
+      "floors": 5,
+      "source_part": 0
+    },
+    {
+      "id": "p17945__machine_east_hall",
+      "building_id": "p17945",
+      "polygon": [
+        [
+          -200.8650665283203,
+          -107.66080474853516
+        ],
+        [
+          -198.49681091308594,
+          -89.58673858642578
+        ],
+        [
+          -228.06690979003906,
+          -88.44884490966797
+        ],
+        [
+          -229.87399291992188,
+          -106.32089233398438
+        ]
+      ],
+      "height": 16.0,
+      "floors": 5,
+      "source_part": 1
+    },
+    {
+      "id": "east_visual_west_lab__west_orange_lab_main",
+      "building_id": "east_visual_west_lab",
+      "polygon": [
+        [
+          -209.56410217285156,
+          -79.97504425048828
+        ],
+        [
+          -208.3347625732422,
+          -60.49820327758789
+        ],
+        [
+          -238.1772003173828,
+          -60.36473846435547
+        ],
+        [
+          -239.98426818847656,
+          -78.23678588867188
+        ]
+      ],
+      "height": 12.8,
+      "floors": 4,
+      "source_part": 0
+    },
+    {
+      "id": "east_visual_west_lab__west_orange_lab_annex",
+      "building_id": "east_visual_west_lab",
+      "polygon": [
+        [
+          -210.8518524169922,
+          -62.31074905395508
+        ],
+        [
+          -209.8948516845703,
+          -43.83833694458008
+        ],
+        [
+          -229.0415496826172,
+          -43.4799919128418
+        ],
+        [
+          -231.42636108398438,
+          -59.74722671508789
+        ]
+      ],
+      "height": 12.8,
+      "floors": 4,
+      "source_part": 1
+    },
+    {
+      "id": "p10657__dorm320_prototype",
+      "building_id": "p10657",
+      "polygon": [
+        [
+          -79.42583465576172,
+          4.0369038581848145
+        ],
+        [
+          -77.90763092041016,
+          22.711347579956055
+        ],
+        [
+          -127.746826171875,
+          23.80352210998535
+        ],
+        [
+          -128.99270629882812,
+          6.133512020111084
+        ]
+      ],
+      "height": 19.200000000000003,
+      "floors": 6,
+      "source_part": 0
+    },
+    {
+      "id": "p10656__dorm320_prototype",
+      "building_id": "p10656",
+      "polygon": [
+        [
+          -80.60556030273438,
+          -20.860448837280273
+        ],
+        [
+          -79.08735656738281,
+          -2.186004638671875
+        ],
+        [
+          -128.92654418945312,
+          -1.0938301086425781
+        ],
+        [
+          -130.17242431640625,
+          -18.763839721679688
+        ]
+      ],
+      "height": 19.200000000000003,
+      "floors": 6,
+      "source_part": 0
+    },
+    {
+      "id": "p10655__dorm320_prototype",
+      "building_id": "p10655",
+      "polygon": [
+        [
+          -81.818359375,
+          -42.14413070678711
+        ],
+        [
+          -80.30015563964844,
+          -23.46968650817871
+        ],
+        [
+          -130.13934326171875,
+          -22.377511978149414
+        ],
+        [
+          -131.38522338867188,
+          -40.047523498535156
+        ]
+      ],
+      "height": 19.200000000000003,
+      "floors": 6,
+      "source_part": 0
+    },
+    {
+      "id": "p10654__dorm320_prototype",
+      "building_id": "p10654",
+      "polygon": [
+        [
+          -81.90877532958984,
+          -63.02375793457031
+        ],
+        [
+          -80.39057159423828,
+          -44.34931182861328
+        ],
+        [
+          -130.22976684570312,
+          -43.25714111328125
+        ],
+        [
+          -131.47564697265625,
+          -60.92715072631836
+        ]
+      ],
+      "height": 19.200000000000003,
+      "floors": 6,
+      "source_part": 0
+    },
+    {
+      "id": "p10666__residence229_prototype",
+      "building_id": "p10666",
+      "polygon": [
+        [
+          -25.67266273498535,
+          -117.10311126708984
+        ],
+        [
+          -23.86559295654297,
+          -99.23107147216797
+        ],
+        [
+          -61.59779739379883,
+          -98.31234741210938
+        ],
+        [
+          -63.40487289428711,
+          -116.18438720703125
+        ]
+      ],
+      "height": 12.8,
+      "floors": 4,
+      "source_part": 0
+    },
+    {
+      "id": "p10665__residence229_prototype",
+      "building_id": "p10665",
+      "polygon": [
+        [
+          -26.885461807250977,
+          -138.3867950439453
+        ],
+        [
+          -25.078392028808594,
+          -120.51475524902344
+        ],
+        [
+          -62.81059646606445,
+          -119.59603118896484
+        ],
+        [
+          -64.61767578125,
+          -137.4680633544922
+        ]
+      ],
+      "height": 12.8,
+      "floors": 4,
+      "source_part": 0
+    },
+    {
+      "id": "p10670__residence221",
+      "building_id": "p10670",
+      "polygon": [
+        [
+          30.256959915161133,
+          -106.93878173828125
+        ],
+        [
+          31.775161743164062,
+          -88.26433563232422
+        ],
+        [
+          -7.368293762207031,
+          -86.94727325439453
+        ],
+        [
+          -8.614169120788574,
+          -104.6172866821289
+        ]
+      ],
+      "height": 12.8,
+      "floors": 4,
+      "source_part": 0
+    },
+    {
+      "id": "p10672__residence366_prototype",
+      "building_id": "p10672",
+      "polygon": [
+        [
+          -233.42970275878906,
+          -179.20611572265625
+        ],
+        [
+          -232.20034790039062,
+          -159.72926330566406
+        ],
+        [
+          -272.4662170410156,
+          -158.81626892089844
+        ],
+        [
+          -273.9844055175781,
+          -177.49070739746094
+        ]
+      ],
+      "height": 16.0,
+      "floors": 5,
+      "source_part": 0
+    },
+    {
+      "id": "p10671__residence366_prototype",
+      "building_id": "p10671",
+      "polygon": [
+        [
+          -233.2312469482422,
+          -200.8881378173828
+        ],
+        [
+          -232.00189208984375,
+          -181.41128540039062
+        ],
+        [
+          -272.26776123046875,
+          -180.498291015625
+        ],
+        [
+          -273.78594970703125,
+          -199.1727294921875
+        ]
+      ],
+      "height": 16.0,
+      "floors": 5,
+      "source_part": 0
+    },
+    {
+      "id": "p10678__residence7_prototype",
+      "building_id": "p10678",
+      "polygon": [
+        [
+          137.50547790527344,
+          232.59365844726562
+        ],
+        [
+          137.91783142089844,
+          249.0572052001953
+        ],
+        [
+          108.07538604736328,
+          249.190673828125
+        ],
+        [
+          106.81298828125,
+          233.32749938964844
+        ]
+      ],
+      "height": 12.8,
+      "floors": 4,
+      "source_part": 0
+    },
+    {
+      "id": "p10679__residence7_prototype",
+      "building_id": "p10679",
+      "polygon": [
+        [
+          176.9212646484375,
+          232.28102111816406
+        ],
+        [
+          177.3336181640625,
+          248.74456787109375
+        ],
+        [
+          147.4911651611328,
+          248.87803649902344
+        ],
+        [
+          146.22877502441406,
+          233.01486206054688
+        ]
+      ],
+      "height": 12.8,
+      "floors": 4,
+      "source_part": 0
+    },
+    {
+      "id": "p10680__residence7_prototype",
+      "building_id": "p10680",
+      "polygon": [
+        [
+          138.26512145996094,
+          211.11366271972656
+        ],
+        [
+          138.67747497558594,
+          227.57720947265625
+        ],
+        [
+          108.83502960205078,
+          227.71067810058594
+        ],
+        [
+          107.5726318359375,
+          211.84750366210938
+        ]
+      ],
+      "height": 12.8,
+      "floors": 4,
+      "source_part": 0
+    },
+    {
+      "id": "p10682__residence17",
+      "building_id": "p10682",
+      "polygon": [
+        [
+          162.25636291503906,
+          204.34181213378906
+        ],
+        [
+          162.6852569580078,
+          218.99851989746094
+        ],
+        [
+          138.47128295898438,
+          219.34544372558594
+        ],
+        [
+          138.02587890625,
+          206.4955596923828
+        ]
+      ],
+      "height": 12.8,
+      "floors": 4,
+      "source_part": 0
+    },
+    {
+      "id": "p10683__residence12_prototype",
+      "building_id": "p10683",
+      "polygon": [
+        [
+          135.3114013671875,
+          164.73060607910156
+        ],
+        [
+          137.11846923828125,
+          182.60264587402344
+        ],
+        [
+          109.52079772949219,
+          183.54421997070312
+        ],
+        [
+          107.71373748779297,
+          165.67218017578125
+        ]
+      ],
+      "height": 19.200000000000003,
+      "floors": 6,
+      "source_part": 0
+    },
+    {
+      "id": "p10685__residence12_prototype",
+      "building_id": "p10685",
+      "polygon": [
+        [
+          135.47677612304688,
+          146.66224670410156
+        ],
+        [
+          137.28384399414062,
+          164.53428649902344
+        ],
+        [
+          109.68617248535156,
+          165.47586059570312
+        ],
+        [
+          107.87911224365234,
+          147.60382080078125
+        ]
+      ],
+      "height": 19.200000000000003,
+      "floors": 6,
+      "source_part": 0
+    },
+    {
+      "id": "p10687__residence12_prototype",
+      "building_id": "p10687",
+      "polygon": [
+        [
+          135.08096313476562,
+          128.39186096191406
+        ],
+        [
+          136.88803100585938,
+          146.26390075683594
+        ],
+        [
+          109.29035949707031,
+          147.20547485351562
+        ],
+        [
+          107.4832992553711,
+          129.33343505859375
+        ]
+      ],
+      "height": 19.200000000000003,
+      "floors": 6,
+      "source_part": 0
+    },
+    {
+      "id": "p10684__residence19_prototype",
+      "building_id": "p10684",
+      "polygon": [
+        [
+          175.57723999023438,
+          163.81759643554688
+        ],
+        [
+          176.80657958984375,
+          183.29444885253906
+        ],
+        [
+          143.58045959472656,
+          184.02256774902344
+        ],
+        [
+          141.77337646484375,
+          166.15052795410156
+        ]
+      ],
+      "height": 19.200000000000003,
+      "floors": 6,
+      "source_part": 0
+    },
+    {
+      "id": "p10686__residence19_prototype",
+      "building_id": "p10686",
+      "polygon": [
+        [
+          176.59266662597656,
+          145.14886474609375
+        ],
+        [
+          177.82200622558594,
+          164.62571716308594
+        ],
+        [
+          144.59588623046875,
+          165.3538360595703
+        ],
+        [
+          142.78880310058594,
+          147.48179626464844
+        ]
+      ],
+      "height": 19.200000000000003,
+      "floors": 6,
+      "source_part": 0
+    },
+    {
+      "id": "p10688__residence19_prototype",
+      "building_id": "p10688",
+      "polygon": [
+        [
+          177.03038024902344,
+          128.08494567871094
+        ],
+        [
+          178.2597198486328,
+          147.56179809570312
+        ],
+        [
+          145.03359985351562,
+          148.2899169921875
+        ],
+        [
+          143.2265167236328,
+          130.41787719726562
+        ]
+      ],
+      "height": 19.200000000000003,
+      "floors": 6,
+      "source_part": 0
+    },
+    {
+      "id": "p10711__residence23_main",
+      "building_id": "p10711",
+      "polygon": [
+        [
+          211.96327209472656,
+          217.70431518554688
+        ],
+        [
+          213.19259643554688,
+          237.18116760253906
+        ],
+        [
+          191.22340393066406,
+          238.33619689941406
+        ],
+        [
+          189.7052001953125,
+          219.66175842285156
+        ]
+      ],
+      "height": 16.0,
+      "floors": 5,
+      "source_part": 0
+    },
+    {
+      "id": "p10711__residence23_side",
+      "building_id": "p10711",
+      "polygon": [
+        [
+          220.70309448242188,
+          216.31869506835938
+        ],
+        [
+          221.69317626953125,
+          231.17742919921875
+        ],
+        [
+          213.24221801757812,
+          231.7606658935547
+        ],
+        [
+          212.23558044433594,
+          218.708740234375
+        ]
+      ],
+      "height": 19.200000000000003,
+      "floors": 6,
+      "source_part": 1
+    },
+    {
+      "id": "p10710__residence24_prototype",
+      "building_id": "p10710",
+      "polygon": [
+        [
+          232.40545654296875,
+          229.59548950195312
+        ],
+        [
+          233.3955535888672,
+          244.4542236328125
+        ],
+        [
+          218.75489807128906,
+          244.62196350097656
+        ],
+        [
+          217.47596740722656,
+          230.5656280517578
+        ]
+      ],
+      "height": 19.200000000000003,
+      "floors": 6,
+      "source_part": 0
+    },
+    {
+      "id": "p10712__residence23_main",
+      "building_id": "p10712",
+      "polygon": [
+        [
+          212.12864685058594,
+          199.63595581054688
+        ],
+        [
+          213.35797119140625,
+          219.11280822753906
+        ],
+        [
+          191.38877868652344,
+          220.26783752441406
+        ],
+        [
+          189.87057495117188,
+          201.59339904785156
+        ]
+      ],
+      "height": 16.0,
+      "floors": 5,
+      "source_part": 0
+    },
+    {
+      "id": "p10712__residence23_side",
+      "building_id": "p10712",
+      "polygon": [
+        [
+          220.86846923828125,
+          198.25033569335938
+        ],
+        [
+          221.85855102539062,
+          213.10906982421875
+        ],
+        [
+          213.4075927734375,
+          213.6923065185547
+        ],
+        [
+          212.4009552001953,
+          200.640380859375
+        ]
+      ],
+      "height": 19.200000000000003,
+      "floors": 6,
+      "source_part": 1
+    },
+    {
+      "id": "p10713__residence24_prototype",
+      "building_id": "p10713",
+      "polygon": [
+        [
+          233.7097625732422,
+          210.12435913085938
+        ],
+        [
+          234.69985961914062,
+          224.98309326171875
+        ],
+        [
+          220.0592041015625,
+          225.1508331298828
+        ],
+        [
+          218.7802734375,
+          211.09449768066406
+        ]
+      ],
+      "height": 19.200000000000003,
+      "floors": 6,
+      "source_part": 0
+    },
+    {
+      "id": "p10715__residence23_main",
+      "building_id": "p10715",
+      "polygon": [
+        [
+          212.02169799804688,
+          180.56317138671875
+        ],
+        [
+          213.2510223388672,
+          200.04002380371094
+        ],
+        [
+          191.28182983398438,
+          201.19505310058594
+        ],
+        [
+          189.7636260986328,
+          182.52061462402344
+        ]
+      ],
+      "height": 16.0,
+      "floors": 5,
+      "source_part": 0
+    },
+    {
+      "id": "p10715__residence23_side",
+      "building_id": "p10715",
+      "polygon": [
+        [
+          220.7615203857422,
+          179.17755126953125
+        ],
+        [
+          221.75160217285156,
+          194.03628540039062
+        ],
+        [
+          213.30064392089844,
+          194.61952209472656
+        ],
+        [
+          212.29400634765625,
+          181.56759643554688
+        ]
+      ],
+      "height": 19.200000000000003,
+      "floors": 6,
+      "source_part": 1
+    },
+    {
+      "id": "p10714__residence24_prototype",
+      "building_id": "p10714",
+      "polygon": [
+        [
+          233.89166259765625,
+          190.24917602539062
+        ],
+        [
+          234.8817596435547,
+          205.10791015625
+        ],
+        [
+          220.24110412597656,
+          205.275634765625
+        ],
+        [
+          218.96217346191406,
+          191.21929931640625
+        ]
+      ],
+      "height": 19.200000000000003,
+      "floors": 6,
+      "source_part": 0
+    },
+    {
+      "id": "p10717__residence23_main",
+      "building_id": "p10717",
+      "polygon": [
+        [
+          212.76480102539062,
+          160.8900146484375
+        ],
+        [
+          213.99412536621094,
+          180.3668670654297
+        ],
+        [
+          192.02493286132812,
+          181.5218963623047
+        ],
+        [
+          190.50672912597656,
+          162.8474578857422
+        ]
+      ],
+      "height": 16.0,
+      "floors": 5,
+      "source_part": 0
+    },
+    {
+      "id": "p10717__residence23_side",
+      "building_id": "p10717",
+      "polygon": [
+        [
+          221.50462341308594,
+          159.50439453125
+        ],
+        [
+          222.4947052001953,
+          174.36312866210938
+        ],
+        [
+          214.0437469482422,
+          174.9463653564453
+        ],
+        [
+          213.037109375,
+          161.89443969726562
+        ]
+      ],
+      "height": 19.200000000000003,
+      "floors": 6,
+      "source_part": 1
+    },
+    {
+      "id": "p10716__residence24_prototype",
+      "building_id": "p10716",
+      "polygon": [
+        [
+          233.7847137451172,
+          171.17637634277344
+        ],
+        [
+          234.77481079101562,
+          186.0351104736328
+        ],
+        [
+          220.1341552734375,
+          186.20285034179688
+        ],
+        [
+          218.855224609375,
+          172.14651489257812
+        ]
+      ],
+      "height": 19.200000000000003,
+      "floors": 6,
+      "source_part": 0
+    },
+    {
+      "id": "p10718__residence30",
+      "building_id": "p10718",
+      "polygon": [
+        [
+          213.92025756835938,
+          157.68040466308594
+        ],
+        [
+          215.1495819091797,
+          177.15724182128906
+        ],
+        [
+          183.334716796875,
+          177.4870147705078
+        ],
+        [
+          181.52764892578125,
+          159.61497497558594
+        ]
+      ],
+      "height": 16.0,
+      "floors": 5,
+      "source_part": 0
+    },
+    {
+      "id": "p10719__residence24_prototype",
+      "building_id": "p10719",
+      "polygon": [
+        [
+          234.52781677246094,
+          151.5032196044922
+        ],
+        [
+          235.51791381835938,
+          166.36195373535156
+        ],
+        [
+          220.87725830078125,
+          166.52969360351562
+        ],
+        [
+          219.59832763671875,
+          152.47335815429688
+        ]
+      ],
+      "height": 19.200000000000003,
+      "floors": 6,
+      "source_part": 0
+    },
+    {
+      "id": "p10835__retired_activity_hall",
+      "building_id": "p10835",
+      "polygon": [
+        [
+          128.25624084472656,
+          105.087890625
+        ],
+        [
+          128.39627075195312,
+          120.54700469970703
+        ],
+        [
+          113.7556381225586,
+          120.7147445678711
+        ],
+        [
+          112.47669982910156,
+          106.65840911865234
+        ]
+      ],
+      "height": 9.600000000000001,
+      "floors": 3,
+      "source_part": 0
+    },
+    {
+      "id": "p10834__residence41",
+      "building_id": "p10834",
+      "polygon": [
+        [
+          155.0038299560547,
+          104.7466812133789
+        ],
+        [
+          155.6885223388672,
+          122.21466827392578
+        ],
+        [
+          134.0081787109375,
+          122.56729888916016
+        ],
+        [
+          132.74578857421875,
+          106.7041244506836
+        ]
+      ],
+      "height": 16.0,
+      "floors": 5,
+      "source_part": 0
+    },
+    {
+      "id": "p10690__residence42_prototype",
+      "building_id": "p10690",
+      "polygon": [
+        [
+          152.92445373535156,
+          85.8702163696289
+        ],
+        [
+          153.86492919921875,
+          106.14946746826172
+        ],
+        [
+          118.66634368896484,
+          107.07389068603516
+        ],
+        [
+          117.43701171875,
+          87.59705352783203
+        ]
+      ],
+      "height": 16.0,
+      "floors": 5,
+      "source_part": 0
+    },
+    {
+      "id": "p10691__residence42_prototype",
+      "building_id": "p10691",
+      "polygon": [
+        [
+          153.97296142578125,
+          63.58781433105469
+        ],
+        [
+          154.91343688964844,
+          83.8670654296875
+        ],
+        [
+          119.71485137939453,
+          84.79148864746094
+        ],
+        [
+          118.48551940917969,
+          65.31465148925781
+        ]
+      ],
+      "height": 16.0,
+      "floors": 5,
+      "source_part": 0
+    },
+    {
+      "id": "p10692__residence42_prototype",
+      "building_id": "p10692",
+      "polygon": [
+        [
+          154.73260498046875,
+          42.107818603515625
+        ],
+        [
+          155.67308044433594,
+          62.38706970214844
+        ],
+        [
+          120.47449493408203,
+          63.311492919921875
+        ],
+        [
+          119.24516296386719,
+          43.83465576171875
+        ]
+      ],
+      "height": 16.0,
+      "floors": 5,
+      "source_part": 0
+    },
+    {
+      "id": "p13866__kindergarten35_main",
+      "building_id": "p13866",
+      "polygon": [
+        [
+          200.0227508544922,
+          138.17498779296875
+        ],
+        [
+          200.46817016601562,
+          151.0248565673828
+        ],
+        [
+          185.82754516601562,
+          151.19259643554688
+        ],
+        [
+          184.24319458007812,
+          139.74549865722656
+        ]
+      ],
+      "height": 9.600000000000001,
+      "floors": 3,
+      "source_part": 0
+    },
+    {
+      "id": "p13866__kindergarten35_annex",
+      "building_id": "p13866",
+      "polygon": [
+        [
+          215.51341247558594,
+          137.40687561035156
+        ],
+        [
+          216.23118591308594,
+          151.2611846923828
+        ],
+        [
+          202.15174865722656,
+          151.63095092773438
+        ],
+        [
+          200.85626220703125,
+          139.38145446777344
+        ]
+      ],
+      "height": 6.4,
+      "floors": 2,
+      "source_part": 1
+    },
+    {
+      "id": "p13867__kindergarten36",
+      "building_id": "p13867",
+      "polygon": [
+        [
+          181.7349090576172,
+          106.21231842041016
+        ],
+        [
+          182.43612670898438,
+          121.87346649169922
+        ],
+        [
+          163.8506317138672,
+          122.433837890625
+        ],
+        [
+          162.01048278808594,
+          108.17546844482422
+        ]
+      ],
+      "height": 6.4,
+      "floors": 2,
+      "source_part": 0
+    },
+    {
+      "id": "p13869__kindergarten37",
+      "building_id": "p13869",
+      "polygon": [
+        [
+          191.80331420898438,
+          113.4625244140625
+        ],
+        [
+          192.23219299316406,
+          128.11923217773438
+        ],
+        [
+          171.11305236816406,
+          128.67388916015625
+        ],
+        [
+          169.8341064453125,
+          114.6175537109375
+        ]
+      ],
+      "height": 9.600000000000001,
+      "floors": 3,
+      "source_part": 0
+    },
+    {
+      "id": "p13870__kindergarten38",
+      "building_id": "p13870",
+      "polygon": [
+        [
+          209.7537384033203,
+          90.01365661621094
+        ],
+        [
+          210.18263244628906,
+          104.67037200927734
+        ],
+        [
+          192.1583251953125,
+          105.43277740478516
+        ],
+        [
+          191.44056701660156,
+          91.57846069335938
+        ]
+      ],
+      "height": 6.4,
+      "floors": 2,
+      "source_part": 0
+    },
+    {
+      "id": "p13871__kindergarten39",
+      "building_id": "p13871",
+      "polygon": [
+        [
+          199.44610595703125,
+          78.14535522460938
+        ],
+        [
+          199.87498474121094,
+          92.80206298828125
+        ],
+        [
+          182.411865234375,
+          93.76649475097656
+        ],
+        [
+          181.13291931152344,
+          79.71015930175781
+        ]
+      ],
+      "height": 6.4,
+      "floors": 2,
+      "source_part": 0
+    },
+    {
+      "id": "p10675__residence47_main",
+      "building_id": "p10675",
+      "polygon": [
+        [
+          152.0015869140625,
+          2.149686813354492
+        ],
+        [
+          153.2144012451172,
+          23.433372497558594
+        ],
+        [
+          116.04338836669922,
+          24.554121017456055
+        ],
+        [
+          114.81404113769531,
+          5.077272891998291
+        ]
+      ],
+      "height": 19.200000000000003,
+      "floors": 6,
+      "source_part": 0
+    },
+    {
+      "id": "p10675__residence47_low_link",
+      "building_id": "p10675",
+      "polygon": [
+        [
+          154.36985778808594,
+          20.2237606048584
+        ],
+        [
+          155.34341430664062,
+          36.889339447021484
+        ],
+        [
+          117.05000305175781,
+          37.60602569580078
+        ],
+        [
+          115.22640228271484,
+          21.540822982788086
+        ]
+      ],
+      "height": 9.600000000000001,
+      "floors": 3,
+      "source_part": 1
+    },
+    {
+      "id": "p10708__residence67",
+      "building_id": "p10708",
+      "polygon": [
+        [
+          146.24964904785156,
+          -15.329721450805664
+        ],
+        [
+          146.62892150878906,
+          4.747501850128174
+        ],
+        [
+          108.33552551269531,
+          5.464189052581787
+        ],
+        [
+          107.3785171508789,
+          -13.008224487304688
+        ]
+      ],
+      "height": 16.0,
+      "floors": 5,
+      "source_part": 0
+    },
+    {
+      "id": "p10706__residence68_prototype",
+      "building_id": "p10706",
+      "polygon": [
+        [
+          123.59576416015625,
+          -31.642669677734375
+        ],
+        [
+          124.55277252197266,
+          -13.17025375366211
+        ],
+        [
+          99.4887466430664,
+          -12.222963333129883
+        ],
+        [
+          98.24286651611328,
+          -29.892974853515625
+        ]
+      ],
+      "height": 12.8,
+      "floors": 4,
+      "source_part": 0
+    },
+    {
+      "id": "p10707__residence68_prototype",
+      "building_id": "p10707",
+      "polygon": [
+        [
+          123.21648406982422,
+          -51.71989059448242
+        ],
+        [
+          124.17349243164062,
+          -33.247474670410156
+        ],
+        [
+          99.10946655273438,
+          -32.30018615722656
+        ],
+        [
+          97.86358642578125,
+          -49.97019577026367
+        ]
+      ],
+      "height": 12.8,
+      "floors": 4,
+      "source_part": 0
+    },
+    {
+      "id": "p10704__residence59_prototype",
+      "building_id": "p10704",
+      "polygon": [
+        [
+          186.14393615722656,
+          -6.406143665313721
+        ],
+        [
+          187.08441162109375,
+          13.873106956481934
+        ],
+        [
+          153.0082244873047,
+          15.201597213745117
+        ],
+        [
+          150.9288330078125,
+          -3.674872636795044
+        ]
+      ],
+      "height": 19.200000000000003,
+      "floors": 6,
+      "source_part": 0
+    },
+    {
+      "id": "p10705__residence59_prototype",
+      "building_id": "p10705",
+      "polygon": [
+        [
+          186.90357971191406,
+          -27.886140823364258
+        ],
+        [
+          187.84405517578125,
+          -7.606890678405762
+        ],
+        [
+          153.7678680419922,
+          -6.278400421142578
+        ],
+        [
+          151.6884765625,
+          -25.154870986938477
+        ]
+      ],
+      "height": 19.200000000000003,
+      "floors": 6,
+      "source_part": 0
+    },
+    {
+      "id": "p10709__residence59_prototype",
+      "building_id": "p10709",
+      "polygon": [
+        [
+          186.81317138671875,
+          -48.76576232910156
+        ],
+        [
+          187.75364685058594,
+          -28.48651123046875
+        ],
+        [
+          153.67745971679688,
+          -27.158021926879883
+        ],
+        [
+          151.5980682373047,
+          -46.03449249267578
+        ]
+      ],
+      "height": 19.200000000000003,
+      "floors": 6,
+      "source_part": 0
+    },
+    {
+      "id": "p10722__residence78_prototype",
+      "building_id": "p10722",
+      "polygon": [
+        [
+          196.18032836914062,
+          -57.17670822143555
+        ],
+        [
+          197.3931427001953,
+          -35.89303207397461
+        ],
+        [
+          161.6333770751953,
+          -35.170623779296875
+        ],
+        [
+          159.84283447265625,
+          -54.8494987487793
+        ]
+      ],
+      "height": 19.200000000000003,
+      "floors": 6,
+      "source_part": 0
+    },
+    {
+      "id": "p10725__residence78_prototype",
+      "building_id": "p10725",
+      "polygon": [
+        [
+          195.54525756835938,
+          -80.06520080566406
+        ],
+        [
+          196.75807189941406,
+          -58.78152084350586
+        ],
+        [
+          160.99830627441406,
+          -58.059112548828125
+        ],
+        [
+          159.207763671875,
+          -77.73799133300781
+        ]
+      ],
+      "height": 19.200000000000003,
+      "floors": 6,
+      "source_part": 0
+    },
+    {
+      "id": "p10728__residence78_prototype",
+      "building_id": "p10728",
+      "polygon": [
+        [
+          195.18252563476562,
+          -101.94924926757812
+        ],
+        [
+          196.3953399658203,
+          -80.66557312011719
+        ],
+        [
+          160.6355743408203,
+          -79.94316864013672
+        ],
+        [
+          158.84503173828125,
+          -99.62203979492188
+        ]
+      ],
+      "height": 19.200000000000003,
+      "floors": 6,
+      "source_part": 0
+    },
+    {
+      "id": "p17956__residence71_prototype",
+      "building_id": "p17956",
+      "polygon": [
+        [
+          140.45689392089844,
+          -59.109256744384766
+        ],
+        [
+          141.68621826171875,
+          -39.632415771484375
+        ],
+        [
+          108.17123413085938,
+          -38.101890563964844
+        ],
+        [
+          106.65303802490234,
+          -56.77633285522461
+        ]
+      ],
+      "height": 16.0,
+      "floors": 5,
+      "source_part": 0
+    },
+    {
+      "id": "p17955__residence71_prototype",
+      "building_id": "p17955",
+      "polygon": [
+        [
+          140.36648559570312,
+          -79.98887634277344
+        ],
+        [
+          141.59580993652344,
+          -60.51203918457031
+        ],
+        [
+          108.08081817626953,
+          -58.98151397705078
+        ],
+        [
+          106.5626220703125,
+          -77.65596008300781
+        ]
+      ],
+      "height": 16.0,
+      "floors": 5,
+      "source_part": 0
+    },
+    {
+      "id": "p17954__residence71_prototype",
+      "building_id": "p17954",
+      "polygon": [
+        [
+          140.54840087890625,
+          -99.86407470703125
+        ],
+        [
+          141.77772521972656,
+          -80.3872299194336
+        ],
+        [
+          108.26273345947266,
+          -78.85670471191406
+        ],
+        [
+          106.74453735351562,
+          -97.53114318847656
+        ]
+      ],
+      "height": 16.0,
+      "floors": 5,
+      "source_part": 0
+    },
+    {
+      "id": "p17953__residence71_prototype",
+      "building_id": "p17953",
+      "polygon": [
+        [
+          140.1691131591797,
+          -119.94129180908203
+        ],
+        [
+          141.3984375,
+          -100.46444702148438
+        ],
+        [
+          107.88345336914062,
+          -98.93392944335938
+        ],
+        [
+          106.3652572631836,
+          -117.60836791992188
+        ]
+      ],
+      "height": 16.0,
+      "floors": 5,
+      "source_part": 0
+    },
+    {
+      "id": "p17952__residence71_prototype",
+      "building_id": "p17952",
+      "polygon": [
+        [
+          139.7898406982422,
+          -140.0185089111328
+        ],
+        [
+          141.0191650390625,
+          -120.54167175292969
+        ],
+        [
+          107.5041732788086,
+          -119.01114654541016
+        ],
+        [
+          105.98597717285156,
+          -137.6855926513672
+        ]
+      ],
+      "height": 16.0,
+      "floors": 5,
+      "source_part": 0
+    },
+    {
+      "id": "east_kindergarten_wing__kindergarten_east_annex",
+      "building_id": "east_kindergarten_wing",
+      "polygon": [
+        [
+          198.61257934570312,
+          76.93889617919922
+        ],
+        [
+          199.8584442138672,
+          94.60890197753906
+        ],
+        [
+          179.02818298339844,
+          94.36116027832031
+        ],
+        [
+          177.47689819335938,
+          79.3003921508789
+        ]
+      ],
+      "height": 6.4,
+      "floors": 2,
+      "source_part": 0
+    },
+    {
+      "id": "east_kindergarten_wing_b__kindergarten_south_annex",
+      "building_id": "east_kindergarten_wing_b",
+      "polygon": [
+        [
+          196.2443084716797,
+          58.86482238769531
+        ],
+        [
+          197.779052734375,
+          75.73242950439453
+        ],
+        [
+          180.31593322753906,
+          76.69686126708984
+        ],
+        [
+          178.49232482910156,
+          60.631656646728516
+        ]
+      ],
+      "height": 6.4,
+      "floors": 2,
+      "source_part": 0
+    },
+    {
+      "id": "east_sports_annex__sports_south_annex",
+      "building_id": "east_sports_annex",
+      "polygon": [
+        [
+          -152.0247802734375,
+          -91.89109802246094
+        ],
+        [
+          -151.06776428222656,
+          -73.4186782836914
+        ],
+        [
+          -164.02481079101562,
+          -72.64485168457031
+        ],
+        [
+          -165.5430145263672,
+          -91.31929016113281
+        ]
+      ],
+      "height": 6.4,
+      "floors": 2,
+      "source_part": 0
+    }
+  ],
+  "bounds": [
+    -285.9844055175781,
+    -276.39263916015625,
+    247.51791381835938,
+    309.89892578125
+  ],
+  "floor_height": 3.2,
+  "trees": [],
+  "water": [],
+  "source_reference": "assets/reconstruction/references/full_east/official_zoom2.png",
+  "reference_projection": {
+    "origin": [
+      540.0,
+      380.0
+    ],
+    "unit": 0.5964503030825552,
+    "right": [
+      0.9408873915672302,
+      0.3387194573879242,
+      0.0
+    ],
+    "up": [
+      -0.23689696192741394,
+      0.6580471396446228,
+      0.7147404551506042
+    ]
+  },
+  "spawn": [
+    -1.8257769346237183,
+    107.20367431640625
+  ],
+  "entrance": [
+    -9.474318504333496,
+    140.07150268554688
+  ],
+  "entrance_label": "第一教学楼",
+  "accuracy": "Official oblique illustration interpretation with per-campus floor calibration (3.2 units); hidden facades and exact dimensions are provisional, not surveyed.",
+  "fidelity_gaps": [
+    "背立面不可见，依照同栋建筑可见窗格延续，未宣称实测一致。",
+    "原有住宅clone声明保留；例如320组、229/230、47号连接翼存在细节差异，尚未逐个变体细化。",
+    "D201复用已验原生模型，XY仿射匹配三个官方描摹锚点，竖向9.6不缩放；翼端与不规则主楼尚有轮廓差异。",
+    "行政双塔实际灰橙分区和立面细节以斜视图解释，未逐窗核对。",
+    "未通过单一斜视图判定室内结构；屋顶庭院为高层开孔而非底层可通行洞口。",
+    "附楼和幼儿园待核对的原描摹轮廓已保留；未用挪移/缩楼消除相交。",
+    "当前是建筑批次，不包含道路/水体/绿化，待root统一接入Godot并进行同视角检查。",
+    "本轮实际对照已修：专家楼两翼由旧两层改为参考三层；物质三塔屋顶核心开槽；活动中心采光井；历史门廊柱。其余复杂顶层、门厅曲线与每扇窗仍需细化。"
+  ]
+}
