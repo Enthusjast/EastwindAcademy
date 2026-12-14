@@ -2,7 +2,7 @@
   "image_textures": 0,
   "all_mesh_objects": 269,
   "generated_sources": {
-    "art/blender/south_campus/south_landscape.blend": "e1c3d5759b80932726d4890425d5c9ce40b19dba139bef1fdb02746c6b3ce7f9"
+    "art/blender/south_campus/south_landscape.blend": "55d296e7836af7e1130a8734606c9d1412e92e01aafb31762313c38ad6f67570"
   },
   "assembled_assets": [
     "assets/blender_campus/south_campus/south_landscape.glb",

@@ -2,7 +2,7 @@
   "image_textures": 0,
   "all_mesh_objects": 64,
   "generated_sources": {
-    "art/blender/north_campus/north_landscape.blend": "3e7dc26cebe2058cbef3278ba784d07f54989527483233d8f340d1645684b0a2"
+    "art/blender/north_campus/north_landscape.blend": "7fb6e8f8f30d40b89310cd0315759916d1bf17e414c8f4ec6e86ed6216fb9ff2"
   },
   "assembled_assets": [
     "assets/blender_campus/north_campus/north_landscape.glb",

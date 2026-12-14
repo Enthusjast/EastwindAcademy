@@ -11,6 +11,6 @@
   "accuracy": "Reference-interpreted proportions, not surveyed dimensions. Hidden facades are provisional.",
   "status": "model_exported_pending_godot_render_review",
   "generated_sources": {
-    "art/blender/d201/d201_pixel_courtyard.blend": "1ac2dcd6f9521d6f1b0f1182ff99d23139b946a574867b614bafa3c333d09752"
+    "art/blender/d201/d201_pixel_courtyard.blend": "8d492f39f87366f8f841ed3d17de04518baf04abfdb8c54cf5436dfd9ff56e97"
   }
 }

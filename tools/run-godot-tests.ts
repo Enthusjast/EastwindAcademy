@@ -67,6 +67,11 @@ try {
     "--import",
     "--quit",
   ]);
+  // Xvfb supplies a display but the hosted runner has no ALSA device.
+  const renderArgs =
+    process.env.GITHUB_ACTIONS === "true" && process.platform === "linux"
+      ? ["--audio-driver", "Dummy"]
+      : [];
   for (const script of [
     "world/campus_smoke.gd",
     "events/event_smoke.gd",
@@ -79,7 +84,7 @@ try {
     await run(
       [
         ...(script === "tests/ui_smoke.gd" && process.env.GODOT_RENDER_TESTS
-          ? []
+          ? renderArgs
           : ["--headless"]),
         "--path",
         "godot",

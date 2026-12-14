@@ -2,7 +2,7 @@
   "image_textures": 0,
   "all_mesh_objects": 433,
   "generated_sources": {
-    "art/blender/west_campus/west_landscape.blend": "90ced1a2bcf2407adfde975a21e93947167a31eae0f460046b1be4ac9c8e537e"
+    "art/blender/west_campus/west_landscape.blend": "e4d6f7eee5f1a54c840ad26d28e03f8b5fbda953cdbd4ac49801f95ee9b25320"
   },
   "assembled_assets": [
     "assets/blender_campus/west_campus/west_landscape.glb",

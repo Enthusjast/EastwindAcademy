@@ -1,0 +1,36 @@
+{
+  "meshes": 23,
+  "tree_quads": {
+    "cherry_near": 3382,
+    "cherry_mid": 1148,
+    "cherry_far": 336,
+    "cherry_green_near": 3520,
+    "cherry_green_mid": 1210,
+    "cherry_green_far": 366,
+    "plane_near": 2744,
+    "plane_mid": 974,
+    "plane_far": 294,
+    "broadleaf_near": 2132,
+    "broadleaf_mid": 734,
+    "broadleaf_far": 222,
+    "conifer_near": 1186,
+    "conifer_mid": 416,
+    "conifer_far": 132,
+    "columnar_near": 814,
+    "columnar_mid": 310,
+    "columnar_far": 100,
+    "flowering_near": 3398,
+    "flowering_mid": 1186,
+    "flowering_far": 356,
+    "palm_near": 1544,
+    "palm_mid": 488,
+    "palm_far": 154,
+    "golden_near": 2112,
+    "golden_mid": 726,
+    "golden_far": 226
+  },
+  "generated_sources": {
+    "art/blender/voxel_campus/student.blend": "640ccf83964d9e8d514d0fb88cdf3d42ba1505e5e26bef51a2d90d04a980438b",
+    "art/blender/voxel_campus/trees.blend": "786723ea5e8920ebeb175e354a515eb0f328cf83c995e384a058f2b317bd37ab"
+  }
+}

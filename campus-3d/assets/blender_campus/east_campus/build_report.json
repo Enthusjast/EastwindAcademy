@@ -1,8 +1,8 @@
 {
   "image_textures": 0,
-  "all_mesh_objects": 426,
+  "all_mesh_objects": 542,
   "generated_sources": {
-    "art/blender/east_campus/east_landscape.blend": "92e780bb9b78d55d4396d677dc0784f822617d55f3f18c2a593b6eeebf217267"
+    "art/blender/east_campus/east_landscape.blend": "80864740a83402fa16782e5d6c17f430933fade3d71d304bd281b6c61523ba66"
   },
   "assembled_assets": [
     "assets/blender_campus/east_campus/east_landscape.glb",
@@ -102,7 +102,7 @@
     "assets/blender_campus/east_buildings/east_kindergarten_wing_b.glb",
     "assets/blender_campus/east_buildings/east_sports_annex.glb"
   ],
-  "trees": 412,
+  "trees": 526,
   "campus_building_instances": 95,
   "status": "pending_geometry_and_gpu_review"
 }
