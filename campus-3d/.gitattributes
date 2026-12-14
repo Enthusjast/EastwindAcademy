@@ -1,0 +1,11 @@
+*.blend binary
+*.glb binary
+*.scn binary
+*.png binary
+*.gif binary
+*.json text eol=lf
+*.gd text eol=lf
+*.tscn text eol=lf
+*.gdshader text eol=lf
+*.py text eol=lf
+*.import text eol=lf

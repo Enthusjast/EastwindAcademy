@@ -4,7 +4,7 @@
   "regions": {
     "east": {
       "source_glb": "assets/blender_campus/east_campus/east_landscape.glb",
-      "sha256": "250c0a6891b1044189b5615ae8f5b4fbd190d3004987cf5d764fc15ff3dafe91",
+      "sha256": "f6b82780b76724408eab310a4dc1a2f13cd018deb672e0f613e4ffbe6fd4093d",
       "obstacles": [
         {
           "kind": "basket_post",

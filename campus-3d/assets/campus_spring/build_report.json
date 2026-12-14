@@ -1,0 +1,44 @@
+{
+  "campuses": {
+    "east": {
+      "bays": 24441,
+      "buildings": 95,
+      "tufts": 23123
+    },
+    "middle": {
+      "bays": 5088,
+      "buildings": 11,
+      "tufts": 8182
+    },
+    "west": {
+      "bays": 11869,
+      "buildings": 35,
+      "tufts": 23337
+    },
+    "north": {
+      "bays": 4493,
+      "buildings": 25,
+      "tufts": 2410
+    },
+    "south": {
+      "bays": 5547,
+      "buildings": 27,
+      "tufts": 8795
+    },
+    "hightech": {
+      "bays": 25256,
+      "buildings": 18,
+      "tufts": 18002
+    }
+  },
+  "generated_sources": {
+    "art/blender/campus_spring/campus_details.blend": "9111f2a33780d6e81166c6d52eb8789645493caab938e6a4ad73aa441c1a1bb0",
+    "assets/campus_spring/campus_details.glb": "7afd8bfbd75425ed93f283a0de3def0baffc695d9e8ae05c30db0778a3612a8d",
+    "assets/campus_spring/east.json": "030d2526d8e8362868c32ffa75fc053be37b2186c9f57b7b8c9289a603346643",
+    "assets/campus_spring/middle.json": "6be9e6cf1664bfe1b98e0a957a9d78702bc831b14dfbd6125db7a2ba9f953af2",
+    "assets/campus_spring/west.json": "3b93057dc1b95d355842b3d97b894ecd5b0cd1d9bcdb83d2b7cc71bc8a490074",
+    "assets/campus_spring/north.json": "8b8e7d30a281b52d257f864020ad2136869a6b05df84c9fd5f6327e6d44c6676",
+    "assets/campus_spring/south.json": "d928559db25b62f59194a76393da0c0eab8880b9882d7470e35d9782d33b2190",
+    "assets/campus_spring/hightech.json": "83b4a77813376d132340e4100dda7fc47f7fdc56296cd1ef59612422aa8fd310"
+  }
+}

@@ -13,6 +13,8 @@
       "entry_look_toward": [462,502],
       "station_look_toward": [572,215],
       "markers": [
+        {"id":"east_yuquan_cherry","label":"玉泉北路 · 樱花大道","kind":"avenue","position":[632.82,165.9],"look_toward":[657.1,123.44],"description":"眼镜湖之间的玉泉北路。沿路走，粉色晚樱中间能找到黄绿色的御衣黄。"},
+        {"id":"east_tianshi_plane","label":"天使路 · 梧桐树道","kind":"avenue","position":[646.95,305.15],"look_toward":[668.96,265.85],"description":"沿天使路走向教一东侧，留意两旁斑驳的梧桐树干和在头顶相接的树冠。"},
         {"id":"p10620","label":"第一教学楼 · 大学物理","kind":"course","course":"physics","position":[604,223]},
         {"id":"p10624","label":"第五教学楼 · 程序设计","kind":"course","course":"coding","position":[703,208]},
         {"id":"p10630","label":"第二教学楼 · 高等数学","kind":"course","course":"math","position":[680,277]},

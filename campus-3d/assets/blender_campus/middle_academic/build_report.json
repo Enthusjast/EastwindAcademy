@@ -174,15 +174,15 @@
   "collision_parts": 20,
   "image_textures": 0,
   "generated_sources": {
-    "art/blender/middle_academic/p10756.blend": "a6624d40ec3c3b9efecc01c4a8c7d25a433fb06a2ed1c51bd6bb6491d624a278",
-    "art/blender/middle_academic/middle_north_hall.blend": "8bdf9f089a5a4c8cd154f8890e318deb7a6580d3a0f0f7f8381ee303cf40a46f",
-    "art/blender/middle_academic/middle_red_slab_01.blend": "e0d2cccde85076ffc40c75af7f6f2d1572e16936a211edb390812667a70a3770",
-    "art/blender/middle_academic/middle_red_slab_04.blend": "6c95c836625f488a12a5400f4b20923d105db5cef4fbf036a2519c9b4f87a01a",
-    "art/blender/middle_academic/middle_red_slab_06.blend": "4d776799fd89407959a298174a831294716eb9aaf375eee1a44e1e1b56aa49c5",
-    "art/blender/middle_academic/middle_white_court.blend": "840484f33432a795459ed2929bd48df24f0655f67485e3c3ad9c42d8b142be12",
-    "art/blender/middle_academic/middle_south_office.blend": "476a89bb660642f6f6cf201179e445f6f9dd627f4261464158a7a7e1c452b94f",
-    "art/blender/middle_academic/middle_east_pavilion.blend": "71e17dd2530dcfc7b58c26797dd15493aa024a5239619441915b15bfe50294da",
-    "art/blender/middle_academic/middle_academic_group.blend": "942d0c1df9968707c4235abb832acdb9c3ecf8a8a5700e718001dc47f99dae72"
+    "art/blender/middle_academic/p10756.blend": "a1a2d279bf8f6761e4b392f605e4cfaf11d82f73f97e71e3b27e9097644a7792",
+    "art/blender/middle_academic/middle_north_hall.blend": "2dc983863b8837400f51e8fe6906de3f69c37335ea7b61756b22e08f9342bedc",
+    "art/blender/middle_academic/middle_red_slab_01.blend": "ef29c0ebc46f9eea540fba306378a409f2efe7194f3b80933283f5b90f58b65e",
+    "art/blender/middle_academic/middle_red_slab_04.blend": "908fe9a8b53d5e0f48c8649b8847afd99d8c631f45abfb3f5dbc3a983c6056c1",
+    "art/blender/middle_academic/middle_red_slab_06.blend": "52b60bfaca219e16455b0412071b8c5344b148870fcef9503b6c3d711f224e42",
+    "art/blender/middle_academic/middle_white_court.blend": "bcbf42c99322338db7dd01e272d601eaff6432d205a94741847418a57f21dd76",
+    "art/blender/middle_academic/middle_south_office.blend": "1ddbe11ad518ddf4d2bd2a791b662675c70473fc5a32eb26722aa9626f46fc16",
+    "art/blender/middle_academic/middle_east_pavilion.blend": "447131b7773f03912c101522e8a3ee07785008d472a70f39b05fc8e4093fafec",
+    "art/blender/middle_academic/middle_academic_group.blend": "e25da7ba3ed64cd7cffad3983b7d849f293f8dc8300ab8895ba96824393267c8"
   },
   "source_validation": {
     "p10756": {

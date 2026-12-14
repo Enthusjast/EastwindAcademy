@@ -30,9 +30,9 @@
   "all_mesh_objects": 10,
   "status": "exported_pending_godot_visual_review",
   "generated_sources": {
-    "art/blender/middle_sports/p10777.blend": "8dee58a89acd8c74078ce7a42c3b2e10e4295501b8d1ceccd80bcfa7f0a09973",
-    "art/blender/middle_sports/p10776.blend": "3befd0c804eaa23a1807abf54cb521a1d67b0dcee28bcae898df4ff87e37af83",
-    "art/blender/middle_sports/p10778.blend": "6f640bd7a6e8ba2a5bf8da41d3a5d4865548ef7f4f2485cdb51a0907eb08b1fe",
-    "art/blender/middle_sports/middle_sports_group.blend": "68d6f61a7389d58bc3acca957f3dbf017212d6f09b3c6a3f4524586e72f766f4"
+    "art/blender/middle_sports/p10777.blend": "fcf3434b18cacaf0da3e0aa961d77a1a72ab8ed3216531c8f98d52717589ab22",
+    "art/blender/middle_sports/p10776.blend": "f3c25a30570676b5bf4ec517d8020902e1fd0b6a7ac78bcd415ee2c6ec4ec5e7",
+    "art/blender/middle_sports/p10778.blend": "cb6421d51b0bbc721b87cfa7426f7a90fb39da9cc0c8d99e9c322fad1cf34844",
+    "art/blender/middle_sports/middle_sports_group.blend": "39afc4342813d3d1d1b08398caad2ddf16cf2b3e4e0c3cfc84b8650088f69df9"
   }
 }

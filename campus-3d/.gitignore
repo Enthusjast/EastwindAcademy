@@ -1,0 +1,14 @@
+# Local Godot imports, Blender recovery files and QA scratch
+.godot/
+*.blend[0-9]*
+__pycache__/
+*.py[cod]
+tools/qa/*
+!tools/qa/.gdignore
+!tools/qa/voxel_title.png
+!tools/qa/native_student_pose_plate.png
+!tools/qa/six_campuses_third_person.png
+!tools/qa/east_tianshi_plane_walk.png
+!tools/qa/east_yuquan_cherry_walk.png
+!tools/qa/cherry_walk_run_turn.gif
+!tools/qa/blender_playable_login_map.png
