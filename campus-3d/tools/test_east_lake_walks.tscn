@@ -1,0 +1,4 @@
+[gd_scene load_steps=2 format=3]
+[ext_resource type="Script" path="res://tools/test_east_lake_walks.gd" id="1"]
+[node name="EastLakeWalkRegression" type="Node"]
+script = ExtResource("1")
