@@ -167,7 +167,7 @@ def run():
             area.spaces.active.shading.color_type="MATERIAL"
     bpy.context.preferences.filepaths.save_version=0
     bpy.ops.wm.save_as_mainfile(filepath=str(BLEND))
-    LAYOUT.write_text(json.dumps(layout,ensure_ascii=False,indent=2),encoding="utf-8")
+    LAYOUT.write_text(json.dumps(layout,ensure_ascii=False,indent=2),encoding="utf-8",newline="\n")
     report={"unique_building":"chem_c","source_vertices":len(poly),"source_area_square_m":round(ring_area(poly),3),
             "building_meshes":len(lib.BUILDING_OBJECTS),"study_base_meshes":1,"image_textures":0,
             "photo_wall_edge_px":settings["photo_end_edge_px"],"height_is_measured":False,
