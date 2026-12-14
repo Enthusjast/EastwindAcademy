@@ -1,0 +1,3 @@
+# tools/generate.ts compares these generated files byte for byte with LF output.
+/shared/openapi.json text eol=lf
+/godot/gen/api_contracts.gd text eol=lf
